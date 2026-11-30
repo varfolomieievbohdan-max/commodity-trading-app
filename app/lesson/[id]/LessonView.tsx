@@ -6,7 +6,9 @@ import { useMemo, useState } from 'react';
 import { CountUp } from '@/components/CountUp';
 import { Hanko } from '@/components/Hanko';
 import { QuestionPlayer, type PlayerResult } from '@/components/QuestionPlayer';
+import { RealWorldCard } from '@/components/RealWorldCard';
 import { RichText } from '@/components/RichText';
+import { extraFor } from '@/lib/extras';
 import { lessonOpen } from '@/lib/access';
 import { getLesson } from '@/lib/content';
 import { XP, finishLesson, liveStreak, useHydrated, useProgress } from '@/lib/progress';
@@ -96,7 +98,7 @@ function Briefing({ id, title, kicker, points, closeHref, onStart }: { id: strin
 
       <div className="relative min-h-[300px] grow">
         <AnimatePresence mode="popLayout" custom={dir} initial={false}>
-          <motion.article
+          <motion.div
             key={i}
             custom={dir}
             variants={{
@@ -112,13 +114,16 @@ function Briefing({ id, title, kicker, points, closeHref, onStart }: { id: strin
             dragConstraints={{ left: 0, right: 0 }}
             dragElastic={0.35}
             onDragEnd={onDragEnd}
-            className="flex min-h-[280px] cursor-grab flex-col gap-5 rounded-[2px] border border-line3 bg-panel2 p-6 active:cursor-grabbing"
+            className="flex cursor-grab flex-col gap-3 active:cursor-grabbing"
           >
-            <span className="font-serif text-[44px] leading-none text-brass">{String(i + 1).padStart(2, '0')}</span>
-            <p className="m-0 text-[17px] leading-[1.6] text-paper">
-              <RichText text={points[i]} />
-            </p>
-          </motion.article>
+            <article className={`flex flex-col gap-5 rounded-[2px] border border-line3 bg-panel2 p-6 ${extraFor(id, i) ? '' : 'min-h-[280px]'}`}>
+              <span className="font-serif text-[44px] leading-none text-brass">{String(i + 1).padStart(2, '0')}</span>
+              <p className="m-0 text-[17px] leading-[1.6] text-paper">
+                <RichText text={points[i]} />
+              </p>
+            </article>
+            {extraFor(id, i) && <RealWorldCard extra={extraFor(id, i)!} />}
+          </motion.div>
         </AnimatePresence>
       </div>
 
