@@ -4,6 +4,13 @@ Learn physical commodity trading, one shift at a time.
 
 A phone-first learning app for people heading into entry-level **Trader Assistant** and **Trade Operator** roles at energy and metals trading houses. You walk around a 2D office, step through doors into rooms, and work through short lessons. You climb a career ladder as you go.
 
+<p>
+<img src="docs/screenshots/welcome.png" width="200" alt="Welcome screen">
+<img src="docs/screenshots/office.png" width="200" alt="The office floor plan">
+<img src="docs/screenshots/lesson.png" width="200" alt="A lesson question">
+<img src="docs/screenshots/lesson-complete.png" width="200" alt="Lesson complete with hanko stamp">
+</p>
+
 ## What is in v1
 
 - **Welcome:** a dark, cream and brass design with a red hanko seal.

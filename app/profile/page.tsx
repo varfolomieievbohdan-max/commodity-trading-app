@@ -1,0 +1,68 @@
+'use client';
+
+import { useState } from 'react';
+import { BottomNav } from '@/components/BottomNav';
+import { Hanko } from '@/components/Hanko';
+import { LESSONS } from '@/lib/content';
+import { RANKS, earnedRank } from '@/lib/ranks';
+import { liveStreak, resetProgress, setDemo, useHydrated, useProgress } from '@/lib/progress';
+
+export default function Profile() {
+  const p = useProgress();
+  const ready = useHydrated();
+  const [confirm, setConfirm] = useState(false);
+  const done = Object.keys(p.completed).length;
+  const stats: [string, string | number][] = ready
+    ? [
+        ['XP', p.xp],
+        ['Streak', `${liveStreak(p)} days`],
+        ['Lessons', `${done}/${LESSONS.length}`],
+        ['To review', Object.keys(p.review).length],
+      ]
+    : [];
+
+  return (
+    <main className="flex min-h-dvh flex-col px-6 pb-28 pt-12">
+      <div className="flex items-center gap-4">
+        <Hanko size={52} />
+        <div className="flex flex-col">
+          <span className="label text-muted">Your book</span>
+          <span className="font-serif text-[30px] leading-tight">{RANKS[(ready ? earnedRank(p) : 1) - 1].title}</span>
+        </div>
+      </div>
+
+      <dl className="mt-8 grid grid-cols-2 border-t border-line">
+        {stats.map(([k, v], i) => (
+          <div key={k} className={`flex flex-col gap-1 border-b border-line py-4 ${i % 2 ? 'border-l pl-4' : ''}`}>
+            <dt className="text-[10px] tracking-[0.18em] text-muted uppercase">{k}</dt>
+            <dd className="m-0 font-serif text-[28px]">{v}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <section className="mt-10 flex flex-col gap-3">
+        <span className="label text-brass">Settings</span>
+        <label className="flex cursor-pointer items-center justify-between gap-4 border border-line3 bg-panel p-4">
+          <span className="flex flex-col gap-1">
+            <span className="text-sm">Demo mode</span>
+            <span className="text-xs text-muted">Opens every room and lesson, for showing the app to someone. Your progress is kept.</span>
+          </span>
+          <input type="checkbox" className="h-5 w-5 accent-[#C9A961]" checked={p.demo} onChange={(e) => setDemo(e.target.checked)} />
+        </label>
+        <button
+          type="button"
+          onClick={() => {
+            if (!confirm) return setConfirm(true);
+            resetProgress();
+            setConfirm(false);
+          }}
+          className={`h-12 rounded-[2px] border text-xs tracking-[0.14em] ${confirm ? 'border-hanko text-hanko' : 'border-line3 text-muted'}`}
+        >
+          {confirm ? 'TAP AGAIN TO ERASE ALL PROGRESS' : 'RESET PROGRESS'}
+        </button>
+        <p className="text-xs leading-relaxed text-dim">Progress is saved in this browser only. Clearing site data erases it.</p>
+      </section>
+      <BottomNav />
+    </main>
+  );
+}
