@@ -1,0 +1,4015 @@
+[
+ {
+  "id": "1.1",
+  "title": "How a trading house makes money",
+  "category": 1,
+  "keyPoints": [
+   "A physical trader buys, moves, stores, blends and sells real cargoes. Deals are bilateral, over the counter, not on an exchange.",
+   "Margin comes from three transformations: **space** (move it where it is worth more), **time** (store it until it is worth more) and **form** (blend or process it to a better spec).",
+   "Traders hedge the flat price and earn on **differentials**, so they can make money when prices fall.",
+   "Margins per barrel or tonne are thin and volumes huge. Small costs like demurrage can wipe out a deal's profit.",
+   "Some houses own assets (mines, refineries, terminals) to secure flows; others stay asset-light.",
+   "Independents grew after the 1970s, when nationalisations and OPEC broke up the majors' integrated chains. Today they are huge: Vitol handled 8 mb/d of crude and products in 2025.",
+   "Traders win supply with **prepayments and offtakes**: cash advanced to a producer in return for future cargoes."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "1.1-q1",
+    "type": "mc",
+    "why": "Moving a commodity to a place where it is worth more is transformation in space.",
+    "prompt": "A trader buys gasoline in Europe and ships it to West Africa where it sells higher. Which transformation is this?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Time"
+     },
+     {
+      "key": "B",
+      "text": "Space"
+     },
+     {
+      "key": "C",
+      "text": "Form"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.1-q2",
+    "type": "mc",
+    "why": "A strong contango can pay for storage, which is transformation in time.",
+    "prompt": "The forward price is above today's price by more than storage and financing costs. What might a trader do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Store the cargo and sell forward"
+     },
+     {
+      "key": "B",
+      "text": "Sell immediately"
+     },
+     {
+      "key": "C",
+      "text": "Blend it"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "1.1-q3",
+    "type": "tf",
+    "why": "The flat price is hedged; profit comes from differentials and logistics.",
+    "prompt": "A fully hedged physical trader loses money whenever the oil price falls.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "1.1-q4",
+    "type": "fill",
+    "why": "Blending changes quality, which is transformation in form.",
+    "prompt": "Mixing high-sulphur crude with a sweet crude to meet a refinery's spec is transformation in ____.",
+    "answer": "form",
+    "rank": "intern",
+    "bank": [
+     "space",
+     "form",
+     "time",
+     "value"
+    ]
+   },
+   {
+    "id": "1.1-q5",
+    "type": "mc",
+    "why": "Thin margins mean small costs have a big effect on deal profit.",
+    "prompt": "Why can a 2-day ship delay matter so much?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Margins are thin and demurrage eats them"
+     },
+     {
+      "key": "B",
+      "text": "Ships are illegal to delay"
+     },
+     {
+      "key": "C",
+      "text": "Prices always fall"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "1.1-q6",
+    "type": "mc",
+    "why": "Prepayments secure future supply from producers.",
+    "prompt": "A trader advances cash to an NOC in return for cargoes over the next 3 years. This is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "A prepayment"
+     },
+     {
+      "key": "B",
+      "text": "A tender"
+     },
+     {
+      "key": "C",
+      "text": "A swap"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "1.2",
+  "title": "Who's who",
+  "category": 1,
+  "keyPoints": [
+   "The big independents: Vitol (1966), Glencore (1974, as Marc Rich + Co), Trafigura (1993), Gunvor (2000) and Mercuria (2004).",
+   "Glencore is now a listed miner with a marketing arm. The others are privately owned by their employees or partners.",
+   "Mid-size and US players such as CCI, Hartree, Freepoint and Macquarie are strong in energy, especially in Houston. IXM, Concord, Traxys and Ocean Partners trade metals.",
+   "Oil majors (Shell, BP, TotalEnergies, Equinor) and NOC trading arms (Aramco Trading, ADNOC Global Trading, Unipec) trade too.",
+   "Brokers match buyers and sellers without owning the cargo. Banks provide credit and hedging lines but have mostly left physical trading.",
+   "**Hedgers** offset risk; **speculators** such as hedge funds take price views and add liquidity.",
+   "LNG **portfolio players** and utilities (Shell, TotalEnergies, JERA, Kogas) are the core LNG counterparties."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "1.2-q1",
+    "type": "mc",
+    "why": "Glencore was founded in 1974 as Marc Rich + Co.",
+    "prompt": "Which firm started as Marc Rich + Co?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vitol"
+     },
+     {
+      "key": "B",
+      "text": "Glencore"
+     },
+     {
+      "key": "C",
+      "text": "Trafigura"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.2-q2",
+    "type": "tf",
+    "why": "Brokers match parties and take no ownership or price risk.",
+    "prompt": "A broker takes ownership of the cargo for a short time.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "1.2-q3",
+    "type": "mc",
+    "why": "Unipec is Sinopec's trading arm.",
+    "prompt": "Unipec is the trading arm of which company?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Saudi Aramco"
+     },
+     {
+      "key": "B",
+      "text": "Sinopec"
+     },
+     {
+      "key": "C",
+      "text": "Petrobras"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.2-q4",
+    "type": "mc",
+    "why": "Vitol, Trafigura, Mercuria and Gunvor are private.",
+    "prompt": "Which is publicly listed?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vitol"
+     },
+     {
+      "key": "B",
+      "text": "Glencore"
+     },
+     {
+      "key": "C",
+      "text": "Mercuria"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.2-q5",
+    "type": "tf",
+    "why": "Hedgers need someone to take the other side.",
+    "prompt": "Speculators such as hedge funds add liquidity that hedgers rely on.",
+    "answer": "True",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "1.3",
+  "title": "Physical value chains",
+  "category": 1,
+  "keyPoints": [
+   "**Upstream** produces, **midstream** transports and stores, **downstream** processes and sells. Traders mostly sit in the middle, but Vitol now also has stakes in refineries (about 1.2 mb/d of capacity) and its own production.",
+   "**Primary** commodities come from wells and mines (crude, concentrate). **Secondary** ones are processed (diesel, copper cathode).",
+   "Refining separates, converts and purifies crude into products.",
+   "Copper goes from ore (under 2% Cu) to concentrate (20 to 30%), blister (98 to 99%), anode (about 99.5%) and cathode (99.99%).",
+   "LNG lets gas cross oceans. Trade hit a record 437 Mt in 2025, led by the US, Qatar and Australia.",
+   "In metals, traders **aggregate and blend** small mines' concentrate to suit smelters.",
+   "**Power** runs from generation to grid to retail. It is hard to store, so supply must match demand every moment."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "1.3-q1",
+    "type": "mc",
+    "why": "Transport and storage are midstream.",
+    "prompt": "A pipeline and tank farm operator is part of which segment?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Upstream"
+     },
+     {
+      "key": "B",
+      "text": "Midstream"
+     },
+     {
+      "key": "C",
+      "text": "Downstream"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.3-q2",
+    "type": "fill",
+    "why": "Ore is concentrated from under 2% to 20 to 30% at the mine.",
+    "prompt": "Copper concentrate typically contains about ____ % copper.",
+    "answer": "20 to 30",
+    "rank": "intern",
+    "bank": [
+     "20 to 30",
+     "1 to 2",
+     "95 to 99",
+     "60 to 70"
+    ]
+   },
+   {
+    "id": "1.3-q3",
+    "type": "tf",
+    "why": "Cathode is refined, so it is secondary.",
+    "prompt": "Copper cathode is a primary commodity.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "1.3-q4",
+    "type": "mc",
+    "why": "The US exported about 111 Mt, ahead of Qatar and Australia.",
+    "prompt": "Which country was the largest LNG exporter in 2025?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Qatar"
+     },
+     {
+      "key": "B",
+      "text": "Australia"
+     },
+     {
+      "key": "C",
+      "text": "United States"
+     }
+    ],
+    "answer": "C",
+    "rank": "intern"
+   },
+   {
+    "id": "1.3-q5",
+    "type": "mc",
+    "why": "Small mines alone struggle to meet a smelter's volume and quality needs.",
+    "prompt": "How do traders help small copper mines?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aggregate and blend their concentrate to smelter specs"
+     },
+     {
+      "key": "B",
+      "text": "Set the LME price"
+     },
+     {
+      "key": "C",
+      "text": "Run the smelters"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "1.3-q6",
+    "type": "tf",
+    "why": "Power is hard to store, so tight moments cause sharp spikes.",
+    "prompt": "Power can be stored cheaply, so its price rarely spikes.",
+    "answer": "False",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "1.4",
+  "title": "Trading hubs",
+  "category": 1,
+  "keyPoints": [
+   "**Geneva:** the main hub for Vitol, Trafigura, Gunvor and Mercuria oil books, covering Europe, Africa and the Middle East.",
+   "**Houston:** US crude, products, gas, LNG and power, next to Gulf Coast refining and export terminals.",
+   "**London** hosts ICE Brent and the LME. **Singapore** is Asia's hub. **Dubai** grew fast after 2022.",
+   "Glencore is based in Baar (Zug), with its oil desk in London.",
+   "Physical hubs are where the oil sits, not where the desks are: **ARA** for European products, **Cushing**, the **US Gulf Coast** and **Fujairah**."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "1.4-q1",
+    "type": "mc",
+    "why": "Houston is the centre of US pipeline, gas and power markets.",
+    "prompt": "Which hub is best known for pipeline scheduling and power trading?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Geneva"
+     },
+     {
+      "key": "B",
+      "text": "Houston"
+     },
+     {
+      "key": "C",
+      "text": "Singapore"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.4-q2",
+    "type": "mc",
+    "why": "The London Metal Exchange is in London.",
+    "prompt": "Where is the LME based?",
+    "options": [
+     {
+      "key": "A",
+      "text": "London"
+     },
+     {
+      "key": "B",
+      "text": "Geneva"
+     },
+     {
+      "key": "C",
+      "text": "Chicago"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "1.4-q3",
+    "type": "tf",
+    "why": "It is in Baar, in the canton of Zug.",
+    "prompt": "Glencore's headquarters is in Geneva.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "1.4-q4",
+    "type": "mc",
+    "why": "ARA is Europe's main oil products storage hub.",
+    "prompt": "In \"diesel FOB ARA\", ARA stands for:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Amsterdam-Rotterdam-Antwerp"
+     },
+     {
+      "key": "B",
+      "text": "A US pipeline"
+     },
+     {
+      "key": "C",
+      "text": "An Asian benchmark"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "1.5",
+  "title": "Exchanges and clearing",
+  "category": 1,
+  "keyPoints": [
+   "Futures exchanges trade standardised contracts. They are used for price discovery and hedging, not to move most physical cargoes.",
+   "**ICE:** Brent, gasoil, TTF. **CME/NYMEX:** WTI, Henry Hub, RBOB, ULSD. **COMEX:** copper. **LME:** base metals. **SHFE/INE:** Chinese metals and crude.",
+   "WTI futures deliver at Cushing, Oklahoma, a major storage hub, but most contracts are closed or rolled before delivery.",
+   "A clearing house stands between buyer and seller and collects initial and variation margin, so big price moves cause margin calls.",
+   "**ICE Brent** settles in cash; **NYMEX WTI** and the **LME** can end in delivery.",
+   "Power trades on **EEX** and **EPEX SPOT** in Europe, and through grid operators such as **ERCOT** and **PJM** in the US."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "1.5-q1",
+    "type": "mc",
+    "why": "TTF futures trade on ICE Endex.",
+    "prompt": "Where is TTF gas futures mainly traded?",
+    "options": [
+     {
+      "key": "A",
+      "text": "CME"
+     },
+     {
+      "key": "B",
+      "text": "ICE"
+     },
+     {
+      "key": "C",
+      "text": "LME"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.5-q2",
+    "type": "fill",
+    "why": "Cushing is the contract's delivery point.",
+    "prompt": "NYMEX WTI futures are delivered at ____, Oklahoma.",
+    "answer": "Cushing",
+    "rank": "intern",
+    "bank": [
+     "Houston",
+     "St. James",
+     "Cushing",
+     "Midland"
+    ]
+   },
+   {
+    "id": "1.5-q3",
+    "type": "tf",
+    "why": "Grades, places and timing vary too much; physical trades are bilateral OTC.",
+    "prompt": "Physical cargoes of crude are usually bought and sold on the exchange.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "1.5-q4",
+    "type": "mc",
+    "why": "Variation margin is paid daily as positions are marked to market.",
+    "prompt": "Prices spike against a trader's futures position. What follows?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A margin call"
+     },
+     {
+      "key": "B",
+      "text": "Nothing until expiry"
+     },
+     {
+      "key": "C",
+      "text": "The cargo is cancelled"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "1.5-q5",
+    "type": "mc",
+    "why": "ICE Brent is cash-settled; WTI and LME can end in delivery.",
+    "prompt": "Which futures contract settles in cash?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ICE Brent"
+     },
+     {
+      "key": "B",
+      "text": "NYMEX WTI"
+     },
+     {
+      "key": "C",
+      "text": "LME copper"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "1.6",
+  "title": "Price reporting agencies",
+  "category": 1,
+  "keyPoints": [
+   "PRAs (S&P Global Platts, Argus, Fastmarkets) publish daily assessments of physical prices.",
+   "Most physical contracts price off a PRA assessment, not an exchange settlement.",
+   "Each PRA follows a published methodology that defines which deals count.",
+   "Platts leads in Dated Brent; Argus in US crude (such as WTI Houston); Fastmarkets in metals premiums and concentrates."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "1.6-q1",
+    "type": "mc",
+    "why": "Dated Brent is a Platts assessment.",
+    "prompt": "Who publishes Dated Brent?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ICE"
+     },
+     {
+      "key": "B",
+      "text": "S&P Global Platts"
+     },
+     {
+      "key": "C",
+      "text": "LME"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "1.6-q2",
+    "type": "tf",
+    "why": "PRAs assess physical deals; exchanges settle futures.",
+    "prompt": "A PRA price is the same as an exchange settlement price.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "1.6-q3",
+    "type": "mc",
+    "why": "Fastmarkets is the main reference for metals premiums and concentrates.",
+    "prompt": "Which agency is best known for metals premiums?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fastmarkets"
+     },
+     {
+      "key": "B",
+      "text": "Argus"
+     },
+     {
+      "key": "C",
+      "text": "Bloomberg"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "2.1",
+  "title": "Who does what on a trading floor",
+  "category": 2,
+  "keyPoints": [
+   "**Front office:** traders, originators, Trader Assistants and analysts make and manage deals.",
+   "A **trader** runs a book day to day. An **originator** builds long-term supply and offtake deals.",
+   "The **operator** (called a scheduler on US pipelines) executes the deal after it is agreed.",
+   "**Chartering** hires ships. **Risk** tracks positions and P&L. **Credit** sets counterparty limits. **Contracts** checks paperwork.",
+   "**Settlements** invoices and collects payment. **Claims** recovers demurrage and quality claims. **Compliance** checks counterparties, vessels and sanctions.",
+   "**Middle office** (risk, product control, confirmations) sits between front and back office."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "2.1-q1",
+    "type": "mc",
+    "why": "Credit sets and monitors counterparty limits.",
+    "prompt": "Who approves whether a counterparty can be sold to on open credit?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Risk"
+     },
+     {
+      "key": "B",
+      "text": "Credit"
+     },
+     {
+      "key": "C",
+      "text": "Chartering"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "2.1-q2",
+    "type": "mc",
+    "why": "Originators build long-term supply deals.",
+    "prompt": "Who signs a 3-year offtake with a copper mine?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Originator"
+     },
+     {
+      "key": "B",
+      "text": "Operator"
+     },
+     {
+      "key": "C",
+      "text": "Settlements"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "2.1-q3",
+    "type": "fill",
+    "why": "Pipeline batches are scheduled, so the title is scheduler.",
+    "prompt": "On US pipelines, the operator role is usually called a ____.",
+    "answer": "scheduler",
+    "rank": "intern",
+    "bank": [
+     "dispatcher",
+     "planner",
+     "scheduler",
+     "controller"
+    ]
+   },
+   {
+    "id": "2.1-q4",
+    "type": "tf",
+    "why": "Risk is the official P&L, so mismatches must be explained.",
+    "prompt": "The TA's P&L figures should match what Risk reports.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "2.1-q5",
+    "type": "fill",
+    "why": "Middle office controls what front office does.",
+    "prompt": "Risk, product control and confirmations together are often called the ____ office.",
+    "answer": "middle",
+    "rank": "intern",
+    "bank": [
+     "middle",
+     "front",
+     "risk",
+     "back"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2.2",
+  "title": "The life of a trade",
+  "category": 2,
+  "keyPoints": [
+   "A deal on **subs** is not binding until the conditions clear.",
+   "The **recap** is the first written record. It is not the full contract.",
+   "**Deal capture** in the ETRM feeds risk, Ops and invoicing, so errors spread.",
+   "**Hedging** must match the pricing period.",
+   "A deal is only closed when claims are settled.",
+   "Two steps overlap: counterparties are approved before negotiation, and hedges go on as soon as price exposure starts, often before the contract exists."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "2.2-q1",
+    "type": "mc",
+    "why": "The recap follows the deal; nomination and invoicing come later.",
+    "prompt": "Which comes first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nomination"
+     },
+     {
+      "key": "B",
+      "text": "Recap"
+     },
+     {
+      "key": "C",
+      "text": "Invoicing"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "2.2-q2",
+    "type": "tf",
+    "why": "Demurrage and quality claims can stay open for months.",
+    "prompt": "Once the cargo is discharged, the deal is finished.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "2.2-q3",
+    "type": "mc",
+    "why": "The ETRM feeds every downstream team.",
+    "prompt": "A TA books the wrong quantity in the ETRM. Who is affected?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Only the TA"
+     },
+     {
+      "key": "B",
+      "text": "Risk, Ops and settlements"
+     },
+     {
+      "key": "C",
+      "text": "Nobody until year-end"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "2.2-q4",
+    "type": "fill",
+    "why": "Vessel acceptance is a common subject.",
+    "prompt": "A deal that still needs vessel approval is \"done, subject to ____ acceptance\".",
+    "answer": "vessel",
+    "rank": "intern",
+    "bank": [
+     "credit",
+     "terminal",
+     "buyer",
+     "vessel"
+    ]
+   },
+   {
+    "id": "2.2-q5",
+    "type": "mc",
+    "why": "Waiting for paperwork would leave the price exposed.",
+    "prompt": "When does a desk usually hedge a fixed-price purchase?",
+    "options": [
+     {
+      "key": "A",
+      "text": "As soon as price exposure starts"
+     },
+     {
+      "key": "B",
+      "text": "After the long-form contract is signed"
+     },
+     {
+      "key": "C",
+      "text": "After discharge"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "2.2-q6",
+    "type": "tf",
+    "why": "Counterparties are approved before trading; each deal is then checked against the limit.",
+    "prompt": "Credit and KYC checks on a new counterparty only start after the deal is done.",
+    "answer": "False",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "2.3",
+  "title": "Desk systems and tools",
+  "category": 2,
+  "keyPoints": [
+   "The **ETRM** (Endur, Allegro, RightAngle, or in-house) holds every deal, position and P&L.",
+   "**Excel**, and more and more Python, runs reports and arb sheets.",
+   "**Bloomberg, LSEG Eikon and ICE Chat** carry prices and deal talk. Chats are recorded.",
+   "**Platts and Argus** screens show assessments and news.",
+   "**Kpler, Vortexa and AIS** track ships. **Q88, SIRE and RightShip** are used to vet vessels."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "2.3-q1",
+    "type": "mc",
+    "why": "The ETRM is the single source of truth.",
+    "prompt": "Where is a done deal officially recorded?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ICE Chat"
+     },
+     {
+      "key": "B",
+      "text": "The ETRM"
+     },
+     {
+      "key": "C",
+      "text": "Excel"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "2.3-q2",
+    "type": "tf",
+    "why": "Chats are recorded and reviewed by compliance.",
+    "prompt": "Desk chats are private and not monitored.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "2.3-q3",
+    "type": "mc",
+    "why": "Q88 is the standard tanker questionnaire.",
+    "prompt": "An operator checks a tanker's details before accepting it. What do they ask for?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Q88"
+     },
+     {
+      "key": "B",
+      "text": "Recap"
+     },
+     {
+      "key": "C",
+      "text": "Invoice"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "2.3-q4",
+    "type": "mc",
+    "why": "AIS gaps are a classic sign of dark fleet activity.",
+    "prompt": "A tanker turns off its AIS for a week. What does this suggest?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Normal maintenance"
+     },
+     {
+      "key": "B",
+      "text": "A possible sanctions red flag"
+     },
+     {
+      "key": "C",
+      "text": "Better fuel efficiency"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "2.4",
+  "title": "A day on the desk",
+  "category": 2,
+  "keyPoints": [
+   "The day starts with a **morning meeting**, usually with numbers the TA prepared.",
+   "**Geneva** starts with Asia's close and ends as the US opens. **Houston** starts early to overlap with Europe and works around NYMEX and gas nomination deadlines.",
+   "At **end of day**, prices are marked and positions and P&L go to risk.",
+   "A **handover** passes open issues to the next time zone.",
+   "The **position report** shows the book's net exposure by month and is one of the TA's top daily outputs."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "2.4-q1",
+    "type": "mc",
+    "why": "Morning reports are a core TA task.",
+    "prompt": "Who often prepares the numbers for the morning meeting?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The TA"
+     },
+     {
+      "key": "B",
+      "text": "Settlements"
+     },
+     {
+      "key": "C",
+      "text": "The broker"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "2.4-q2",
+    "type": "tf",
+    "why": "Asia's day ends as Geneva's begins.",
+    "prompt": "A Geneva desk may receive a handover from Singapore in the morning.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "2.4-q3",
+    "type": "fill",
+    "why": "Daily mark-to-market drives P&L.",
+    "prompt": "At end of day, open positions are ____ to market.",
+    "answer": "marked",
+    "rank": "intern",
+    "bank": [
+     "priced",
+     "marked",
+     "booked",
+     "settled"
+    ]
+   },
+   {
+    "id": "2.4-q4",
+    "type": "mc",
+    "why": "The position report drives hedging decisions.",
+    "prompt": "Which TA report shows the book's net exposure by month?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Position report"
+     },
+     {
+      "key": "B",
+      "text": "Recap"
+     },
+     {
+      "key": "C",
+      "text": "Q88"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "3.1",
+  "title": "Long, short and flat",
+  "category": 3,
+  "keyPoints": [
+   "**Long:** you own or have bought more than you sold, so you gain if prices rise.",
+   "**Short:** you have sold more than you own, so you gain if prices fall. A physical short must be covered with real supply.",
+   "**Flat** (or square) means no net exposure. You can be flat on price but still exposed to spreads.",
+   "The **book** is the set of positions a desk manages. **Exposure** is how much it gains or loses on a price move, shown by month."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.1-q1",
+    "type": "mc",
+    "why": "Selling more than you own makes you short.",
+    "prompt": "You sold a cargo you haven't bought yet. You are:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Long"
+     },
+     {
+      "key": "B",
+      "text": "Short"
+     },
+     {
+      "key": "C",
+      "text": "Flat"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.1-q2",
+    "type": "tf",
+    "why": "Flat price neutral does not mean flat on spreads.",
+    "prompt": "A trader who is flat price can still lose money on a spread move.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "3.1-q3",
+    "type": "fill",
+    "why": "Purchases and sales offset.",
+    "prompt": "Bought 2 cargoes, sold 2 cargoes at matching prices and dates: the position is ____.",
+    "answer": "flat",
+    "rank": "intern",
+    "bank": [
+     "flat",
+     "long",
+     "open",
+     "short"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3.2",
+  "title": "Making a deal",
+  "category": 3,
+  "keyPoints": [
+   "A **bid** is what a buyer will pay; an **offer** is what a seller wants. The gap is the bid-offer spread.",
+   "**Firm** prices can be held against you; **indicative** ones cannot.",
+   "**Subjects (subs)** are conditions to clear before a deal binds.",
+   "A **counter** replaces the last price. You **hit** a bid to sell and **lift** an offer to buy.",
+   "After **done**, a **recap** goes out. NOCs and utilities often buy and sell by **tender**.",
+   "**Spot** is a one-off cargo; **term** means regular cargoes over months or years."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.2-q1",
+    "type": "mc",
+    "why": "Lifting the offer means buying at the seller's price.",
+    "prompt": "You want to buy immediately at the seller's price. You:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hit the bid"
+     },
+     {
+      "key": "B",
+      "text": "Lift the offer"
+     },
+     {
+      "key": "C",
+      "text": "Counter"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.2-q2",
+    "type": "tf",
+    "why": "Only firm prices can be accepted, and a price only counts as indicative if you say so clearly.",
+    "prompt": "An indicative price can be accepted and becomes a binding deal.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "3.2-q3",
+    "type": "mc",
+    "why": "The deal waits on the subject being lifted.",
+    "prompt": "\"Done, subject to credit approval\" means:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fully binding"
+     },
+     {
+      "key": "B",
+      "text": "Binding only once credit approves"
+     },
+     {
+      "key": "C",
+      "text": "Cancelled"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.2-q4",
+    "type": "fill",
+    "why": "The gap between the two prices.",
+    "prompt": "Bid minus 0.60, offer minus 0.40: the bid-offer spread is ____.",
+    "answer": "0.20",
+    "rank": "intern",
+    "bank": [
+     "0.50",
+     "0.40",
+     "1.00",
+     "0.20"
+    ]
+   },
+   {
+    "id": "3.2-q5",
+    "type": "mc",
+    "why": "Hitting the bid means selling at the buyer's price.",
+    "prompt": "You want to sell immediately at the buyer's price. You:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hit the bid"
+     },
+     {
+      "key": "B",
+      "text": "Lift the offer"
+     },
+     {
+      "key": "C",
+      "text": "Counter"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.2-q6",
+    "type": "mc",
+    "why": "Regular cargoes over a period make it term.",
+    "prompt": "An NOC agrees to sell you 2 cargoes a month for a year. This is a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Spot deal"
+     },
+     {
+      "key": "B",
+      "text": "Term deal"
+     },
+     {
+      "key": "C",
+      "text": "Tender"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "3.3",
+  "title": "Physical vs paper",
+  "category": 3,
+  "keyPoints": [
+   "**Physical** is the real cargo. **Paper** is a financial contract on its price, usually settled in cash.",
+   "**Futures** are standardised exchange contracts; one Brent or WTI lot is 1,000 barrels.",
+   "**Swaps** exchange a fixed price for an average floating price.",
+   "An **EFP** swaps a futures position for a physical one.",
+   "**Options** (light): a call is the right to buy, a put the right to sell. The buyer has the right; the seller has the obligation."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.3-q1",
+    "type": "fill",
+    "why": "Standard contract size.",
+    "prompt": "One lot of Brent futures is ____ barrels.",
+    "answer": "1,000",
+    "rank": "intern",
+    "bank": [
+     "100",
+     "10,000",
+     "5,000",
+     "1,000"
+    ]
+   },
+   {
+    "id": "3.3-q2",
+    "type": "tf",
+    "why": "Most are cash-settled or closed before expiry.",
+    "prompt": "Most paper trades end with physical delivery.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "3.3-q3",
+    "type": "mc",
+    "why": "Paper offsets flat price risk on cargoes.",
+    "prompt": "Why does a physical desk use paper?",
+    "options": [
+     {
+      "key": "A",
+      "text": "To hedge price risk"
+     },
+     {
+      "key": "B",
+      "text": "To avoid shipping"
+     },
+     {
+      "key": "C",
+      "text": "To skip documents"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.3-q4",
+    "type": "mc",
+    "why": "Swaps hedge average-priced physical deals.",
+    "prompt": "A swap usually exchanges:",
+    "options": [
+     {
+      "key": "A",
+      "text": "A fixed price for an average floating price"
+     },
+     {
+      "key": "B",
+      "text": "A cargo for cash"
+     },
+     {
+      "key": "C",
+      "text": "Oil for gas"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.3-q5",
+    "type": "tf",
+    "why": "The buyer has a right, not an obligation.",
+    "prompt": "Buying a call option obliges you to buy.",
+    "answer": "False",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "3.4",
+  "title": "Reading the market's shape",
+  "category": 3,
+  "keyPoints": [
+   "The **forward curve** shows prices for each future month.",
+   "**Backwardation:** prompt above later months, a sign of tightness. It rewards selling now.",
+   "**Contango:** later months above prompt, a sign of oversupply. It can pay for storage.",
+   "**Prompt** is the nearest period. A **time spread** is the gap between two months.",
+   "A **crack spread** is products minus crude, a rough refining margin. An **arb** is open when moving a cargo pays after costs.",
+   "The **front month** is the nearest contract; hedges are **rolled** before expiry.",
+   "The **spark spread** is power price minus gas cost, the power version of a crack."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.4-q1",
+    "type": "mc",
+    "why": "Prompt above later months is backwardation.",
+    "prompt": "March is 80, June is 77. The market is in:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Contango"
+     },
+     {
+      "key": "B",
+      "text": "Backwardation"
+     },
+     {
+      "key": "C",
+      "text": "Neither"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.4-q2",
+    "type": "mc",
+    "why": "Higher forward prices can cover storage costs.",
+    "prompt": "Which structure favours storing oil?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Contango"
+     },
+     {
+      "key": "B",
+      "text": "Backwardation"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.4-q3",
+    "type": "tf",
+    "why": "Higher margins pull refinery output towards that product.",
+    "prompt": "Strong diesel cracks encourage refiners to make more diesel.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "3.4-q4",
+    "type": "tf",
+    "why": "It shows current tightness, not a forecast.",
+    "prompt": "Backwardation means prices will definitely fall.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "3.4-q5",
+    "type": "mc",
+    "why": "Rolling keeps the hedge alive past the front month's expiry.",
+    "prompt": "Before expiry, a TA moves February hedges into March. This is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "A roll"
+     },
+     {
+      "key": "B",
+      "text": "An EFP"
+     },
+     {
+      "key": "C",
+      "text": "A book-out"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.4-q6",
+    "type": "mc",
+    "why": "The spark spread is a gas plant's rough margin.",
+    "prompt": "Power price minus the cost of gas to generate it is the:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Crack spread"
+     },
+     {
+      "key": "B",
+      "text": "Spark spread"
+     },
+     {
+      "key": "C",
+      "text": "Time spread"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.4-q7",
+    "type": "fill",
+    "why": "Traders use time spreads to express views on tightness.",
+    "prompt": "The price difference between two delivery months is a ____ spread.",
+    "answer": "time",
+    "rank": "intern",
+    "bank": [
+     "quality",
+     "crack",
+     "time",
+     "location"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3.5",
+  "title": "P&L and price words",
+  "category": 3,
+  "keyPoints": [
+   "**Mark-to-market (MTM)** values open positions at today's prices.",
+   "**Realised** P&L is locked in; **unrealised** can still change.",
+   "**Flat price** is the outright price. A **differential** (premium or discount) is the gap to a benchmark, and that is where physical traders earn.",
+   "A **P&L explain** breaks down why P&L moved.",
+   "**Basis** is the gap between a physical price and its hedge. Basis moves are why a hedged book still moves."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.5-q1",
+    "type": "mc",
+    "why": "Minus means below the benchmark.",
+    "prompt": "A cargo sold at Dated minus 0.50 is priced at a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Premium"
+     },
+     {
+      "key": "B",
+      "text": "Discount"
+     },
+     {
+      "key": "C",
+      "text": "Flat price"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.5-q2",
+    "type": "tf",
+    "why": "It depends on prices until the position closes.",
+    "prompt": "Unrealised P&L can still disappear.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "3.5-q3",
+    "type": "fill",
+    "why": "A standard daily TA task.",
+    "prompt": "Breaking down why P&L changed day on day is called a P&L ____.",
+    "answer": "explain",
+    "rank": "intern",
+    "bank": [
+     "statement",
+     "explain",
+     "forecast",
+     "summary"
+    ]
+   },
+   {
+    "id": "3.5-q4",
+    "type": "tf",
+    "why": "This is basis risk.",
+    "prompt": "A fully hedged cargo can still lose money if the gap between its physical price and the hedge moves.",
+    "answer": "True",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "3.6",
+  "title": "Cargo words",
+  "category": 3,
+  "keyPoints": [
+   "A **cargo** is a full ship; a **parcel** is part of one.",
+   "A **lifting** is a loading, often under a term contract.",
+   "**Quantity tolerance** (such as plus or minus 5%) allows the final volume to vary, at the **buyer's or seller's option**.",
+   "**Laycan** is the window in which the ship must arrive to load.",
+   "Oil is traded in barrels (bbl, kb, Mb), products and metals in tonnes, gas in MMBtu.",
+   "Power is priced per **MWh**, in shapes such as **baseload** (every hour) and **peakload** (busy daytime hours)."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.6-q1",
+    "type": "mc",
+    "why": "Laycan is the arrival window.",
+    "prompt": "Laycan 10 to 12 May means:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Loading must finish by 12 May"
+     },
+     {
+      "key": "B",
+      "text": "The ship must arrive between 10 and 12 May"
+     },
+     {
+      "key": "C",
+      "text": "Payment is due"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.6-q2",
+    "type": "fill",
+    "why": "5% of 1 Mb is 50,000 barrels.",
+    "prompt": "A 1 Mb cargo with plus or minus 5% tolerance can load between ____ barrels.",
+    "answer": "950,000 and 1,050,000",
+    "rank": "intern",
+    "bank": [
+     "900,000 and 1,100,000",
+     "950,000 and 1,000,000",
+     "950,000 and 1,050,000",
+     "995,000 and 1,005,000"
+    ]
+   },
+   {
+    "id": "3.6-q3",
+    "type": "tf",
+    "why": "Gas is priced per MMBtu (or MWh in Europe).",
+    "prompt": "Gas is usually priced per barrel.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "3.6-q4",
+    "type": "mc",
+    "why": "Peakload covers the busy daytime hours.",
+    "prompt": "A baseload power contract covers:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Every hour"
+     },
+     {
+      "key": "B",
+      "text": "Daytime hours only"
+     },
+     {
+      "key": "C",
+      "text": "Weekends only"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "3.7",
+  "title": "Broker and chat shorthand",
+  "category": 3,
+  "keyPoints": [
+   "**Mine** means I buy at your offer; **yours** means I sell at your bid. One word on a recorded chat can make a trade.",
+   "**Paid** means traded at the offer; **given** means traded at the bid.",
+   "**Off** cancels your price; **refresh** re-confirms it.",
+   "**Size** or **clip** is the volume. **Outright** is one price; a **spread** is two legs.",
+   "**Working an order** means leaving a target price with a broker. **Bullish** expects prices up, **bearish** down."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.7-q1",
+    "type": "mc",
+    "why": "\"Mine\" accepts the offer.",
+    "prompt": "A broker offers at minus 0.40 and you type \"mine\". You have:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sold"
+     },
+     {
+      "key": "B",
+      "text": "Bought"
+     },
+     {
+      "key": "C",
+      "text": "Asked a question"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.7-q2",
+    "type": "mc",
+    "why": "Given means the bid was hit.",
+    "prompt": "\"May/June given at 0.35\" means a trade happened at:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The bid"
+     },
+     {
+      "key": "B",
+      "text": "The offer"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.7-q3",
+    "type": "tf",
+    "why": "You must say \"off\" to cancel.",
+    "prompt": "A firm offer with no time limit is cancelled automatically if you stop replying.",
+    "answer": "False",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "3.8",
+  "title": "More market and cargo words",
+  "category": 3,
+  "keyPoints": [
+   "A **tight** market has too little supply; a **long** market has too much.",
+   "**Balances** estimate supply and demand. A **squeeze** happens when shorts cannot find supply, as on the LME nickel market in 2022.",
+   "A cargo **afloat** is at sea; a **distressed** cargo must be sold fast, often cheap.",
+   "A **chain** is the same cargo traded through several parties. A **book-out** cancels offsetting US deals with cash. A **co-load** puts several parcels on one ship."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "3.8-q1",
+    "type": "tf",
+    "why": "It means the market has too much supply.",
+    "prompt": "A \"long market\" means traders are long.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "3.8-q2",
+    "type": "mc",
+    "why": "The LME nickel market was suspended in March 2022.",
+    "prompt": "Which famous squeeze led the LME to suspend trading in 2022?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Copper"
+     },
+     {
+      "key": "B",
+      "text": "Nickel"
+     },
+     {
+      "key": "C",
+      "text": "Zinc"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "3.8-q3",
+    "type": "mc",
+    "why": "One late link delays everyone.",
+    "prompt": "Why are chains risky for Ops?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Every party must pass on nominations and documents on time"
+     },
+     {
+      "key": "B",
+      "text": "Chains are illegal"
+     },
+     {
+      "key": "C",
+      "text": "Prices are fixed"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "3.8-q4",
+    "type": "mc",
+    "why": "Book-outs avoid moving barrels that would only cancel out.",
+    "prompt": "Two Houston firms in a chain cancel offsetting barrels and settle the difference in cash. This is a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Book-out"
+     },
+     {
+      "key": "B",
+      "text": "Co-load"
+     },
+     {
+      "key": "C",
+      "text": "Distressed cargo"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "4.1",
+  "title": "Benchmarks",
+  "category": 4,
+  "keyPoints": [
+   "Hundreds of crude grades price off three benchmarks: **WTI** (Americas), **Brent** (Europe and Africa) and **Dubai/Oman** (Middle East to Asia).",
+   "**Dated Brent** is Platts' price for physical North Sea cargoes. Since 2023 its basket includes US WTI Midland.",
+   "**WTI** futures deliver at Cushing; Gulf Coast physical trades at WTI Houston and Midland.",
+   "NOCs publish monthly **OSPs**, differentials to a benchmark for their grades.",
+   "Gas: **Henry Hub** (US), **TTF** (Europe), **NBP** (UK), **JKM** (Asian LNG).",
+   "Metals: **LME** official prices, plus regional **physical premiums** and the annual **TC/RC benchmark** for copper concentrate.",
+   "Products price off **NYMEX RBOB and ULSD**, **ICE gasoil** and regional assessments such as **CIF NWE**.",
+   "Middle East crude also uses **Oman** futures (GME) and **Murban** (IFAD). Houston prices imported sour crude off **ASCI**.",
+   "Power benchmarks: **ERCOT** hubs, **PJM West** and **German baseload** on EEX."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "4.1-q1",
+    "type": "mc",
+    "why": "Middle East crude to Asia prices off Dubai/Oman.",
+    "prompt": "Iraqi crude sold to India would most likely price off:",
+    "options": [
+     {
+      "key": "A",
+      "text": "WTI"
+     },
+     {
+      "key": "B",
+      "text": "Dubai/Oman"
+     },
+     {
+      "key": "C",
+      "text": "Henry Hub"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.1-q2",
+    "type": "tf",
+    "why": "Dated is a physical assessment; ICE Brent is a futures contract.",
+    "prompt": "Dated Brent and ICE Brent futures are the same price.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "4.1-q3",
+    "type": "mc",
+    "why": "An OSP is a differential to the benchmark.",
+    "prompt": "Saudi Aramco raises its OSP to Asia. This changes:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The flat price of Brent"
+     },
+     {
+      "key": "B",
+      "text": "The differential for Saudi grades"
+     },
+     {
+      "key": "C",
+      "text": "Freight rates"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.1-q4",
+    "type": "mc",
+    "why": "JKM is the Japan-Korea Marker for LNG.",
+    "prompt": "JKM is a benchmark for:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Asian LNG"
+     },
+     {
+      "key": "B",
+      "text": "US crude"
+     },
+     {
+      "key": "C",
+      "text": "European power"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "4.1-q5",
+    "type": "tf",
+    "why": "Smelters accept lower charges when concentrate is hard to get.",
+    "prompt": "A very low TC/RC means copper concentrate is scarce.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "4.1-q6",
+    "type": "mc",
+    "why": "ULSD is ultra-low sulphur diesel; RBOB is gasoline.",
+    "prompt": "Which is the NYMEX diesel futures contract?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ULSD"
+     },
+     {
+      "key": "B",
+      "text": "RBOB"
+     },
+     {
+      "key": "C",
+      "text": "TTF"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "4.1-q7",
+    "type": "mc",
+    "why": "ERCOT runs the Texas grid and its markets.",
+    "prompt": "Which grid sets Texas power prices?",
+    "options": [
+     {
+      "key": "A",
+      "text": "PJM"
+     },
+     {
+      "key": "B",
+      "text": "ERCOT"
+     },
+     {
+      "key": "C",
+      "text": "EEX"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "4.2",
+  "title": "Formula pricing and pricing periods",
+  "category": 4,
+  "keyPoints": [
+   "Most physical deals use a **floating, formula price**: benchmark average plus or minus a differential.",
+   "The differential is fixed at deal time. The benchmark average is set later, during the **pricing period**.",
+   "The pricing period is anchored to a **pricing event**, such as the B/L date.",
+   "In metals, the **QP** (such as M+1) is when the LME price is averaged. Deals invoice **provisionally**, then **finally**.",
+   "**Trigger pricing** lets the buyer pick when to fix.",
+   "Hedges must mirror the pricing period. Futures and physical prices **converge** near delivery.",
+   "**Concentrates** are valued as the payable metal at the LME price over the QP, minus **TC/RC**, minus **penalties** for impurities."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "4.2-q1",
+    "type": "mc",
+    "why": "Only the differential is agreed at deal time.",
+    "prompt": "\"Average Dated Brent 5 days around B/L, plus 1.20.\" What is fixed today?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The Dated average"
+     },
+     {
+      "key": "B",
+      "text": "The plus 1.20"
+     },
+     {
+      "key": "C",
+      "text": "Both"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.2-q2",
+    "type": "tf",
+    "why": "The period is anchored to the B/L date.",
+    "prompt": "If the B/L date moves, the pricing period can move too.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "4.2-q3",
+    "type": "fill",
+    "why": "Standard metals term.",
+    "prompt": "In metals, the period over which the LME price is averaged is the ____.",
+    "answer": "QP",
+    "rank": "intern",
+    "bank": [
+     "prompt",
+     "laycan",
+     "tenor",
+     "QP"
+    ]
+   },
+   {
+    "id": "4.2-q4",
+    "type": "mc",
+    "why": "Final value comes after pricing and assays.",
+    "prompt": "Why is a provisional invoice sent?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The final price and assays are not known yet"
+     },
+     {
+      "key": "B",
+      "text": "The buyer asked for a discount"
+     },
+     {
+      "key": "C",
+      "text": "It replaces the contract"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "4.2-q5",
+    "type": "tf",
+    "why": "Only the payable share is paid, minus TC/RC and penalties.",
+    "prompt": "A copper mine is paid for 100% of the copper in its concentrate.",
+    "answer": "False",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "4.3",
+  "title": "The Platts window",
+  "category": 4,
+  "keyPoints": [
+   "The **Market on Close (MOC) window** is a short daily period, such as 16:00 to 16:30 London for Brent.",
+   "Bids, offers and trades reported in it set the day's assessment.",
+   "Because window trades move published prices, they are monitored for manipulation.",
+   "**Argus** mostly uses volume-weighted averages of the day's trades, not a closing window. Always check which PRA a contract uses."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "4.3-q1",
+    "type": "mc",
+    "why": "Window activity sets the assessment.",
+    "prompt": "What does the Platts window determine?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Freight rates"
+     },
+     {
+      "key": "B",
+      "text": "The day's price assessment"
+     },
+     {
+      "key": "C",
+      "text": "Exchange margins"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.3-q2",
+    "type": "tf",
+    "why": "It is monitored because it affects benchmarks.",
+    "prompt": "Trading in the window is unregulated.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "4.3-q3",
+    "type": "tf",
+    "why": "Argus mostly uses volume-weighted averages of the day's trades.",
+    "prompt": "Every PRA sets its prices from a closing window, like Platts.",
+    "answer": "False",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "4.4",
+  "title": "Netbacks and arbitrage",
+  "category": 4,
+  "keyPoints": [
+   "A **netback** is a cargo's value back at origin: delivered price minus freight, insurance, losses, port, inspection and financing costs.",
+   "Traders run netbacks for several outlets and sell where the netback is highest.",
+   "An **arbitrage** buys in one market and sells in another when the price gap beats the costs. It can be by location, time or quality.",
+   "Arbs close as cargoes flow, prices converge and freight rises.",
+   "Key spreads: **Brent-WTI** (US exports), **Brent-Dubai EFS** (whether Atlantic crude goes east), **TTF vs JKM** (where US LNG goes), and **SHFE vs LME** (copper into China).",
+   "Classic **products arbs**: European gasoline to the US East Coast, US Gulf diesel to Latin America and Europe.",
+   "The **time arb** stores product while the contango pays for it.",
+   "A refiner values a crude by its **gross product worth (GPW)**, the value of what it yields."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "4.4-q1",
+    "type": "mc",
+    "why": "The netback, not the headline price, decides.",
+    "prompt": "Asia pays more for a cargo than Europe, but the voyage costs much more. Where should it go?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Always Asia"
+     },
+     {
+      "key": "B",
+      "text": "Wherever the netback is higher"
+     },
+     {
+      "key": "C",
+      "text": "Always Europe"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.4-q2",
+    "type": "mc",
+    "why": "The destination price is the starting point; costs are deducted from it.",
+    "prompt": "Which is NOT a cargo cost deducted in a netback?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Freight"
+     },
+     {
+      "key": "B",
+      "text": "Port fees"
+     },
+     {
+      "key": "C",
+      "text": "The destination price"
+     },
+     {
+      "key": "D",
+      "text": "Insurance"
+     }
+    ],
+    "answer": "C",
+    "rank": "intern"
+   },
+   {
+    "id": "4.4-q3",
+    "type": "tf",
+    "why": "Flows narrow the price gap and push up freight.",
+    "prompt": "When many traders exploit an arb, it tends to close.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "4.4-q4",
+    "type": "mc",
+    "why": "A wider gap makes US crude cheaper delivered abroad.",
+    "prompt": "Brent-WTI widens. What happens to US crude exports?",
+    "options": [
+     {
+      "key": "A",
+      "text": "They become more attractive"
+     },
+     {
+      "key": "B",
+      "text": "They stop"
+     },
+     {
+      "key": "C",
+      "text": "No effect"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "4.4-q5",
+    "type": "mc",
+    "why": "The gas price gap minus shipping decides the route.",
+    "prompt": "Which spread most decides whether a US LNG cargo goes to Europe or Asia?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Brent-WTI"
+     },
+     {
+      "key": "B",
+      "text": "TTF vs JKM"
+     },
+     {
+      "key": "C",
+      "text": "LME cash-to-3s"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.4-q6",
+    "type": "tf",
+    "why": "Money is tied up longer.",
+    "prompt": "Longer voyages raise financing costs in a netback.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "4.4-q7",
+    "type": "mc",
+    "why": "Each refinery's GPW for a crude depends on what it can make from it.",
+    "prompt": "Why can the same crude be worth more to one refinery than another?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Different product yields and values"
+     },
+     {
+      "key": "B",
+      "text": "Different flag states"
+     },
+     {
+      "key": "C",
+      "text": "Different brokers"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   }
+  ]
+ },
+ {
+  "id": "4.5",
+  "title": "Regional pricing conventions",
+  "category": 4,
+  "keyPoints": [
+   "The **Brent complex** links ICE Brent futures, forward Brent, Dated Brent and **CFDs** (weekly swaps between Dated and forward).",
+   "US domestic crude often prices at **WTI CMA plus roll** plus a differential.",
+   "US gas trades at a **basis** to Henry Hub, and pipeline bottlenecks can make it negative (such as at Waha).",
+   "LNG is either **oil-indexed** (a slope times Brent) or **hub-indexed** (about 115% of Henry Hub plus a fee for US cargoes).",
+   "**CIF = FOB + freight + insurance.** The **LME cash-to-3s** spread shows how tight metals are.",
+   "Asian products price off **MOPS**.",
+   "Power trades **day-ahead** and **real-time**; real-time is far more volatile.",
+   "US gas trades daily and in the monthly **bidweek**."
+  ],
+  "rank": "intern",
+  "questions": [
+   {
+    "id": "4.5-q1",
+    "type": "mc",
+    "why": "CFDs swap Dated against forward Brent week by week.",
+    "prompt": "Which tool hedges the timing of a North Sea cargo?",
+    "options": [
+     {
+      "key": "A",
+      "text": "CFDs"
+     },
+     {
+      "key": "B",
+      "text": "Henry Hub futures"
+     },
+     {
+      "key": "C",
+      "text": "TC/RC"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "4.5-q2",
+    "type": "tf",
+    "why": "Waha has seen negative prices during pipeline bottlenecks.",
+    "prompt": "US gas prices at local hubs can go below zero.",
+    "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "id": "4.5-q3",
+    "type": "fill",
+    "why": "The \"I\" in CIF is insurance.",
+    "prompt": "CIF price = FOB price + freight + ____.",
+    "answer": "insurance",
+    "rank": "intern",
+    "bank": [
+     "insurance",
+     "margin",
+     "demurrage",
+     "duty"
+    ]
+   },
+   {
+    "id": "4.5-q4",
+    "type": "mc",
+    "why": "US LNG is usually hub-indexed.",
+    "prompt": "A typical US LNG contract prices at:",
+    "options": [
+     {
+      "key": "A",
+      "text": "A slope to Brent"
+     },
+     {
+      "key": "B",
+      "text": "About 115% of Henry Hub plus a fee"
+     },
+     {
+      "key": "C",
+      "text": "LME plus premium"
+     }
+    ],
+    "answer": "B",
+    "rank": "intern"
+   },
+   {
+    "id": "4.5-q5",
+    "type": "mc",
+    "why": "MOPS is the standard Asian products basis.",
+    "prompt": "Gasoil sold in Singapore usually prices at:",
+    "options": [
+     {
+      "key": "A",
+      "text": "MOPS plus a differential"
+     },
+     {
+      "key": "B",
+      "text": "Henry Hub"
+     },
+     {
+      "key": "C",
+      "text": "LME cash"
+     }
+    ],
+    "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "id": "4.5-q6",
+    "type": "tf",
+    "why": "Real-time balances the grid live and spikes far more.",
+    "prompt": "Real-time power prices are usually calmer than day-ahead prices.",
+    "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "id": "4.5-q7",
+    "type": "fill",
+    "why": "The roll adjusts for WTI futures expiring before the physical delivery month ends.",
+    "prompt": "US pipeline crude often prices at WTI CMA plus ____, plus a differential.",
+    "answer": "roll",
+    "rank": "intern",
+    "bank": [
+     "freight",
+     "crack",
+     "premium",
+     "roll"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5.1",
+  "title": "The morning report",
+  "category": 5,
+  "keyPoints": [
+   "The **morning report** goes out before the morning meeting. It covers overnight moves, the curve and spreads, freight, key news and open issues.",
+   "It is a decision tool: pick the few headlines that affect the book, not every headline.",
+   "Know the regular data releases: **EIA** weekly US stocks (Wednesday), **ARA** product stocks (Thursday) and **LME** warehouse stocks (daily). The **API** estimate on Tuesday is unofficial.",
+   "Keep a **market calendar** of OPEC+ meetings, OSP releases, futures expiries and holidays.",
+   "Save a snapshot of the forward curve and key spreads at the close, so the next day's moves can be compared.",
+   "Prepare for the pricing window (such as the Platts MOC): levels, open pricing and planned bids or offers.",
+   "Friday brings the CFTC Commitments of Traders report (positions as of Tuesday) and the Baker Hughes rig count.",
+   "LME Official prices (set around midday London) price most physical metals contracts; Closing prices are used for valuations. LME dates run daily out to 3 months.",
+   "Conduct rules (REMIT, MAR, CFTC) ban manipulation and spoofing, and desk activity is monitored."
+  ],
+  "rank": "ta",
+  "questions": [
+   {
+    "id": "5.1-q1",
+    "type": "mc",
+    "why": "The EIA is the government agency; API is an industry estimate.",
+    "prompt": "Which US weekly stock report is official?",
+    "options": [
+     {
+      "key": "A",
+      "text": "API on Tuesday"
+     },
+     {
+      "key": "B",
+      "text": "EIA on Wednesday"
+     },
+     {
+      "key": "C",
+      "text": "Broker estimates"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.1-q2",
+    "type": "scenario",
+    "why": "Traders want relevance to their book.",
+    "prompt": "You have 40 headlines and 10 minutes before the meeting. What do you include?",
+    "options": [
+     {
+      "key": "A",
+      "text": "All 40"
+     },
+     {
+      "key": "B",
+      "text": "The few that affect the book's positions"
+     },
+     {
+      "key": "C",
+      "text": "Only price moves"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.1-q3",
+    "type": "tf",
+    "why": "A missed expiry can leave an unwanted position or delivery.",
+    "prompt": "A futures expiry date belongs on the TA's market calendar.",
+    "answer": "True",
+    "rank": "ta"
+   },
+   {
+    "id": "5.1-q4",
+    "type": "tf",
+    "why": "It shows positions as of the Tuesday before.",
+    "prompt": "CFTC Commitments of Traders data released on Friday shows positions as of that Friday.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.1-q5",
+    "type": "tf",
+    "why": "Window activity is monitored by the PRA and compliance.",
+    "prompt": "Bids and offers shown in the Platts window are not monitored, so any level can be shown.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.1-q6",
+    "type": "mc",
+    "why": "Official prices are the physical reference; Closing prices are for valuations.",
+    "prompt": "Most physical metals contracts price on the LME:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Closing price"
+     },
+     {
+      "key": "B",
+      "text": "Official price"
+     },
+     {
+      "key": "C",
+      "text": "Opening price"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.1-q7",
+    "type": "tf",
+    "why": "Unlike monthly futures, LME hedges are matched to exact dates.",
+    "prompt": "LME contracts settle on specific prompt dates, with daily dates out to 3 months.",
+    "answer": "True",
+    "rank": "ta"
+   }
+  ]
+ },
+ {
+  "id": "5.2",
+  "title": "Positions and P&L",
+  "category": 5,
+  "keyPoints": [
+   "Show exposure in the month it **prices**, which may differ from the month it loads.",
+   "**Reconcile** every physical deal against its hedge: right month, right size.",
+   "A **P&L explain** splits the result into price, spreads, new deals, costs, FX and corrections.",
+   "The desk's numbers must match **risk's** official P&L. Explain any break quickly.",
+   "Use the official **marks** (settlements or PRA assessments). **Month-end** deadlines are strict.",
+   "Keep a pricing (QP) tracker: priced and unpriced days for every deal. A shifted B/L date changes it.",
+   "Roll hedges before futures expire, as the trader decides. Rolls cost money in backwardation or contango.",
+   "Reconcile broker and clearer statements daily, and make sure margin calls are funded."
+  ],
+  "rank": "ta",
+  "questions": [
+   {
+    "id": "5.2-q1",
+    "type": "mc",
+    "why": "Pricing days fall on both sides of month-end, so exposure splits across March and April.",
+    "prompt": "A cargo prices on the 5 quoted days around a 30 March B/L (two before, the B/L day, two after). Its exposure sits in:",
+    "options": [
+     {
+      "key": "A",
+      "text": "March only"
+     },
+     {
+      "key": "B",
+      "text": "March and April"
+     },
+     {
+      "key": "C",
+      "text": "April only"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.2-q2",
+    "type": "scenario",
+    "why": "The trader decides on hedges; the TA flags gaps.",
+    "prompt": "A new cargo appears in the position report but no hedge is linked. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ignore it"
+     },
+     {
+      "key": "B",
+      "text": "Flag it to the trader as unhedged"
+     },
+     {
+      "key": "C",
+      "text": "Book a hedge yourself"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.2-q3",
+    "type": "tf",
+    "why": "Risk or product control holds the official number.",
+    "prompt": "If the desk's P&L differs from risk's, the desk's number is the official one.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.2-q4",
+    "type": "fill",
+    "why": "A wrong mark creates false P&L.",
+    "prompt": "Valuing open positions at the official settlement or PRA price is called using the official ____.",
+    "answer": "marks",
+    "rank": "ta",
+    "bank": [
+     "bids",
+     "quotes",
+     "offers",
+     "marks"
+    ]
+   },
+   {
+    "id": "5.2-q5",
+    "type": "scenario",
+    "why": "A missed roll leaves an unwanted delivery or an unhedged gap.",
+    "prompt": "Your WTI hedges expire Thursday but the cargo prices next month. What should happen first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nothing"
+     },
+     {
+      "key": "B",
+      "text": "Roll the hedges to the next month, as the trader decides"
+     },
+     {
+      "key": "C",
+      "text": "Take delivery at Cushing"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.2-q6",
+    "type": "mc",
+    "why": "Spread moves are their own line in the explain.",
+    "prompt": "Today's P&L moved because the Brent time spread widened. In the P&L explain this sits under:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Spreads"
+     },
+     {
+      "key": "B",
+      "text": "New deals"
+     },
+     {
+      "key": "C",
+      "text": "Costs"
+     }
+    ],
+    "answer": "A",
+    "rank": "ta"
+   },
+   {
+    "id": "5.2-q7",
+    "type": "scenario",
+    "why": "A wrong position must be found and fixed the same day.",
+    "prompt": "The clearer's statement shows 25 lots but the desk booked 20. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ignore it"
+     },
+     {
+      "key": "B",
+      "text": "Find the gap with the broker and tell the trader today"
+     },
+     {
+      "key": "C",
+      "text": "Book 5 more lots yourself"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   }
+  ]
+ },
+ {
+  "id": "5.3",
+  "title": "Booking deals and recaps",
+  "category": 5,
+  "keyPoints": [
+   "A **trade ticket** holds counterparty, product, quantity and tolerance, delivery term, laycan, price formula, payment terms and GT&Cs.",
+   "Book every trade in the ETRM **the same day**.",
+   "A **recap** must be quick and unambiguous. Missing terms can be argued later.",
+   "**Confirmation matching**: compare their confirmation with our booking. Silence on a wrong confirmation can count as acceptance.",
+   "Version every **amendment**, and **link** hedges to the physical deal.",
+   "Before trading, check the counterparty is onboarded (KYC) and within its credit limit, or that security such as an LC is in place.",
+   "In metals, customers fix prices on average-price contracts; book and hedge each fixation at once."
+  ],
+  "rank": "ta",
+  "questions": [
+   {
+    "id": "5.3-q1",
+    "type": "scenario",
+    "why": "Differences must be resolved before the cargo moves.",
+    "prompt": "The counterparty's confirmation says 5 days around B/L; you booked 3. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Accept theirs"
+     },
+     {
+      "key": "B",
+      "text": "Flag the difference at once and check the recap"
+     },
+     {
+      "key": "C",
+      "text": "Wait for the invoice"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.3-q2",
+    "type": "tf",
+    "why": "The position report would be wrong overnight.",
+    "prompt": "Booking a deal the next morning is fine if the trader is busy.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.3-q3",
+    "type": "mc",
+    "why": "Previous cargoes are a vetting and Ops matter.",
+    "prompt": "Which field is NOT on a trade ticket?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Laycan"
+     },
+     {
+      "key": "B",
+      "text": "Payment terms"
+     },
+     {
+      "key": "C",
+      "text": "The vessel's last three cargoes"
+     }
+    ],
+    "answer": "C",
+    "rank": "ta"
+   },
+   {
+    "id": "5.3-q4",
+    "type": "mc",
+    "why": "Exposure above the limit needs security or credit approval.",
+    "prompt": "A $40m cargo is offered by a counterparty with $15m of free credit limit. What is usually needed?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nothing"
+     },
+     {
+      "key": "B",
+      "text": "Security such as an LC or guarantee"
+     },
+     {
+      "key": "C",
+      "text": "A lower price"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.3-q5",
+    "type": "tf",
+    "why": "That is why it must be quick and unambiguous.",
+    "prompt": "The recap sent right after the trade is the first written record of the deal terms.",
+    "answer": "True",
+    "rank": "ta"
+   },
+   {
+    "id": "5.3-q6",
+    "type": "scenario",
+    "why": "An unhedged fixation leaves the desk with price risk.",
+    "prompt": "A customer fixes 500t of copper at today's official price. What must happen at the same time?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hedge the fixation"
+     },
+     {
+      "key": "B",
+      "text": "Ship the metal"
+     },
+     {
+      "key": "C",
+      "text": "Send the final invoice"
+     }
+    ],
+    "answer": "A",
+    "rank": "ta"
+   }
+  ]
+ },
+ {
+  "id": "5.4",
+  "title": "Market intelligence",
+  "category": 5,
+  "keyPoints": [
+   "**Ship tracking** (Kpler, Vortexa, AIS) shows flows before prices do, but data gets revised.",
+   "Watch **outages** at refineries, smelters, mines, pipelines and terminals.",
+   "The monthly **EIA STEO**, **IEA Oil Market Report** and **OPEC MOMR** shape views on balances.",
+   "**China data** (customs imports, refinery runs, SHFE stocks) drives metals and oil.",
+   "**Broker colour** is useful but never pass one counterparty's confidential information to another."
+  ],
+  "rank": "ta",
+  "questions": [
+   {
+    "id": "5.4-q1",
+    "type": "mc",
+    "why": "MOMR is OPEC's Monthly Oil Market Report.",
+    "prompt": "Which report is published by OPEC?",
+    "options": [
+     {
+      "key": "A",
+      "text": "STEO"
+     },
+     {
+      "key": "B",
+      "text": "MOMR"
+     },
+     {
+      "key": "C",
+      "text": "OMR"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.4-q2",
+    "type": "tf",
+    "why": "That breaches confidentiality and can break conduct rules.",
+    "prompt": "It is fine to tell one counterparty what another told you in confidence, if it helps a deal.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.4-q3",
+    "type": "scenario",
+    "why": "Fewer arrivals tighten the destination market.",
+    "prompt": "Tracking shows three VLCCs heading east instead of to Europe. What might it mean?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Less crude arriving in Europe, possibly stronger European differentials"
+     },
+     {
+      "key": "B",
+      "text": "Nothing"
+     },
+     {
+      "key": "C",
+      "text": "Lower freight everywhere"
+     }
+    ],
+    "answer": "A",
+    "rank": "ta"
+   }
+  ]
+ },
+ {
+  "id": "5.5",
+  "title": "Arb and economics sheets",
+  "category": 5,
+  "keyPoints": [
+   "An **arb sheet** compares routes: origin price, destination price, freight and costs, giving the netback or margin.",
+   "**Freight** inputs come from chartering or brokers, often in **Worldscale**, an index rather than a dollar price.",
+   "**Sensitivities** show which input matters most.",
+   "**Storage economics** compare the contango with storage, financing and insurance.",
+   "Keep **data hygiene**: sources, update times and versions for every input."
+  ],
+  "rank": "ta",
+  "questions": [
+   {
+    "id": "5.5-q1",
+    "type": "tf",
+    "why": "WS points are a percentage of the route's flat rate (WS100, in $/t), so WS80 means 80% of the flat rate.",
+    "prompt": "Worldscale is a dollar price per tonne.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.5-q2",
+    "type": "scenario",
+    "why": "A stale input gives a wrong answer.",
+    "prompt": "The freight on your sheet is three days old and freight just jumped. What happens?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The arb may look open when it is shut"
+     },
+     {
+      "key": "B",
+      "text": "Nothing"
+     },
+     {
+      "key": "C",
+      "text": "Prices adjust automatically"
+     }
+    ],
+    "answer": "A",
+    "rank": "ta"
+   },
+   {
+    "id": "5.5-q3",
+    "type": "mc",
+    "why": "All carrying costs must be covered.",
+    "prompt": "Storage pays when the contango is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Wider than storage, financing and insurance costs"
+     },
+     {
+      "key": "B",
+      "text": "Any size"
+     },
+     {
+      "key": "C",
+      "text": "Negative"
+     }
+    ],
+    "answer": "A",
+    "rank": "ta"
+   },
+   {
+    "id": "5.5-q4",
+    "type": "mc",
+    "why": "Sensitivities show where a wrong input hurts most.",
+    "prompt": "A sensitivity table shows the arb moves most with freight. What does that tell the trader?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Freight is the input to check first"
+     },
+     {
+      "key": "B",
+      "text": "Freight does not matter"
+     },
+     {
+      "key": "C",
+      "text": "The arb is always open"
+     }
+    ],
+    "answer": "A",
+    "rank": "ta"
+   }
+  ]
+ },
+ {
+  "id": "5.6",
+  "title": "Working with the trader",
+  "category": 5,
+  "keyPoints": [
+   "Lead with the **number**, unit and period, and read back prices and volumes.",
+   "**Anticipate**: prepare sheets, window prep and reminders before you are asked.",
+   "**Check everything** twice, and keep an audit trail.",
+   "**Own mistakes**: flag early, explain, bring a fix.",
+   "Follow **desk conduct**: recorded lines, confidentiality, no unapproved personal trading.",
+   "Know who to ask across Ops, chartering, risk, credit and brokers. Strong **Excel** and some **Python** help.",
+   "The path is TA to junior trader: a small book, a market view, earned trust.",
+   "Write a clear handover between Geneva, Houston and Singapore: actions, owners and times."
+  ],
+  "rank": "ta",
+  "questions": [
+   {
+    "id": "5.6-q1",
+    "type": "scenario",
+    "why": "Early, honest flagging limits the damage and builds trust.",
+    "prompt": "You booked a deal in the wrong month an hour ago. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fix it quietly"
+     },
+     {
+      "key": "B",
+      "text": "Tell the trader now with the correction"
+     },
+     {
+      "key": "C",
+      "text": "Wait to see if risk notices"
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.6-q2",
+    "type": "mc",
+    "why": "Number, unit, period and price, read back.",
+    "prompt": "Which message is best?",
+    "options": [
+     {
+      "key": "A",
+      "text": "\"Done some barrels, decent level\""
+     },
+     {
+      "key": "B",
+      "text": "\"Done 500 kb Apr at minus 0.35, confirming\""
+     },
+     {
+      "key": "C",
+      "text": "\"Done 500 Apr, details later\""
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   },
+   {
+    "id": "5.6-q3",
+    "type": "tf",
+    "why": "Desk communications are recorded and monitored.",
+    "prompt": "Chats with brokers on the desk system are private.",
+    "answer": "False",
+    "rank": "ta"
+   },
+   {
+    "id": "5.6-q4",
+    "type": "mc",
+    "why": "Actions, owners and times.",
+    "prompt": "Which handover note is best?",
+    "options": [
+     {
+      "key": "A",
+      "text": "\"Busy day, all fine\""
+     },
+     {
+      "key": "B",
+      "text": "\"Fixation for 500t pending, customer calls at 9:00 Houston time\""
+     },
+     {
+      "key": "C",
+      "text": "\"See emails\""
+     }
+    ],
+    "answer": "B",
+    "rank": "ta"
+   }
+  ]
+ },
+ {
+  "id": "6.1",
+  "title": "Setting up the deal",
+  "category": 6,
+  "keyPoints": [
+   "Read the recap for **what must happen and by when**: delivery term, laycan, quantity and tolerance, quality, ports, nomination deadlines, laytime, payment and documents.",
+   "Flag **non-standard terms**, such as a short time bar.",
+   "In a **back-to-back** deal, check that purchase and sale terms fit together. A mismatch is a cost nobody else will pay.",
+   "Build a **deal timeline** of every deadline, and keep the ETRM record complete.",
+   "Declare each cargo to the insurer under the open cargo policy.",
+   "Track declaration deadlines, such as QP declarations in metals. Missing one means the contract default applies."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.1-q1",
+    "type": "scenario",
+    "why": "Mismatched laytime leaves a gap in the back-to-back chain.",
+    "prompt": "You buy DES with 24 hours laytime and sell DES with 36 hours at the same discharge port. What is the risk?",
+    "options": [
+     {
+      "key": "A",
+      "text": "None"
+     },
+     {
+      "key": "B",
+      "text": "You may pay demurrage to your seller that you cannot recover from your buyer"
+     },
+     {
+      "key": "C",
+      "text": "Higher freight"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.1-q2",
+    "type": "tf",
+    "why": "Ops executes the written terms.",
+    "prompt": "An operator should rely on the trader's memory of the terms rather than the recap.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.1-q3",
+    "type": "fill",
+    "why": "Missed deadlines are the most common Ops failure.",
+    "prompt": "A dated list of every deadline from nomination to final invoice is the deal ____.",
+    "answer": "timeline",
+    "rank": "ops",
+    "bank": [
+     "ledger",
+     "recap",
+     "ticket",
+     "timeline"
+    ]
+   },
+   {
+    "id": "6.1-q4",
+    "type": "fill",
+    "why": "An undeclared cargo may not be covered.",
+    "prompt": "Each cargo must be ____ to the insurer under the open cargo policy.",
+    "answer": "declared",
+    "rank": "ops",
+    "bank": [
+     "invoiced",
+     "declared",
+     "nominated",
+     "chartered"
+    ]
+   },
+   {
+    "id": "6.1-q5",
+    "type": "tf",
+    "why": "Declaration rights have deadlines and defaults.",
+    "prompt": "If the buyer misses its QP declaration deadline, the contract's default QP usually applies.",
+    "answer": "True",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.2",
+  "title": "Nominations",
+  "category": 6,
+  "keyPoints": [
+   "A **vessel nomination** gives the ship's name, IMO number, size and ETA by the contract deadline.",
+   "**Laycan narrowing** turns a wide window into the final laycan. Who narrows depends on the delivery term.",
+   "**Substitution** swaps in a similar ship, usually with the other side's acceptance.",
+   "Book the **terminal berth**, and send **documentary instructions** for the B/L.",
+   "In a **chain**, pass every nomination on quickly.",
+   "LNG term cargoes follow an annual delivery programme (ADP), and regas terminal slots can be lost if unused."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.2-q1",
+    "type": "mc",
+    "why": "Names and flags can change; the IMO number stays.",
+    "prompt": "Which detail identifies a ship uniquely?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Its name"
+     },
+     {
+      "key": "B",
+      "text": "Its IMO number"
+     },
+     {
+      "key": "C",
+      "text": "Its flag"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.2-q2",
+    "type": "tf",
+    "why": "Substitution normally needs acceptance and a similar ship.",
+    "prompt": "A seller can always substitute any ship without the buyer's agreement.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.2-q3",
+    "type": "scenario",
+    "why": "Each link in the chain must forward nominations in time.",
+    "prompt": "You receive the buyer's vessel nomination for a cargo you bought from a supplier. What next?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pass it to the supplier promptly"
+     },
+     {
+      "key": "B",
+      "text": "Wait until loading"
+     },
+     {
+      "key": "C",
+      "text": "Ignore it"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.2-q4",
+    "type": "fill",
+    "why": "Who narrows, and when, is set by the contract.",
+    "prompt": "Turning a wide delivery window into the final, shorter one is laycan ____.",
+    "answer": "narrowing",
+    "rank": "ops",
+    "bank": [
+     "nomination",
+     "narrowing",
+     "fixing",
+     "extension"
+    ]
+   },
+   {
+    "id": "6.2-q5",
+    "type": "mc",
+    "why": "The annual delivery programme drives LNG nominations.",
+    "prompt": "The yearly schedule of cargoes under an LNG term contract is the:",
+    "options": [
+     {
+      "key": "A",
+      "text": "ADP"
+     },
+     {
+      "key": "B",
+      "text": "SOF"
+     },
+     {
+      "key": "C",
+      "text": "COT"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.3",
+  "title": "Vetting and accepting ships",
+  "category": 6,
+  "keyPoints": [
+   "**Vetting** checks a ship's safety and inspection record (SIRE for tankers, RightShip for bulkers).",
+   "**Terminal acceptance** checks the ship fits the port (length, draft, age, equipment).",
+   "The **Q88** is the standard tanker questionnaire.",
+   "**Sanctions screening** checks owner, manager, flag and AIS history.",
+   "**Acceptance rights** usually must not be \"unreasonably withheld\".",
+   "Vetting is done by the firm's own vetting team or a third-party service, not the shipowner. SIRE 2.0 is the current tanker inspection regime, and reports older than about 6 months carry less weight."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.3-q1",
+    "type": "mc",
+    "why": "RightShip is mainly for dry bulk; the Q88 is a questionnaire, not an inspection database.",
+    "prompt": "Which OCIMF inspection programme covers tankers?",
+    "options": [
+     {
+      "key": "A",
+      "text": "SIRE"
+     },
+     {
+      "key": "B",
+      "text": "RightShip"
+     },
+     {
+      "key": "C",
+      "text": "Q88"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.3-q2",
+    "type": "scenario",
+    "why": "Acceptance should not be unreasonably withheld.",
+    "prompt": "Freight fell and your trader wants to reject the buyer's ship to renegotiate. The ship passes vetting. What is the risk?",
+    "options": [
+     {
+      "key": "A",
+      "text": "None"
+     },
+     {
+      "key": "B",
+      "text": "Rejecting without a good reason can be a breach"
+     },
+     {
+      "key": "C",
+      "text": "Freight is refunded"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.3-q3",
+    "type": "tf",
+    "why": "Terminals have their own physical and safety limits.",
+    "prompt": "A ship that fits the contract can still be refused by the terminal.",
+    "answer": "True",
+    "rank": "ops"
+   },
+   {
+    "id": "6.3-q4",
+    "type": "mc",
+    "why": "The Q88 is the standard tanker questionnaire.",
+    "prompt": "Which document gives a tanker's standard particulars to charterers and terminals?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Q88"
+     },
+     {
+      "key": "B",
+      "text": "SOF"
+     },
+     {
+      "key": "C",
+      "text": "NOR"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.4a",
+  "title": "At the port",
+  "category": 6,
+  "keyPoints": [
+   "The **ship's agent** handles the port call and is the operator's main contact.",
+   "**Inspectors** (SGS, Saybolt, Intertek) sample and measure. Their figures go on the documents.",
+   "**A valid NOR (ship arrived and truly ready) triggers laytime, usually after a 6-hour notice period or at all fast, as the contract says**.",
+   "The **SOF** is the timed log of the port call and the key evidence for demurrage.",
+   "Send **ETA notices** on time** (usually 72, 48 and 24 hours before arrival) and handle customs. STS transfers have normal uses, such as lightering or combining cargoes, but get extra sanctions scrutiny**.",
+   "Voyage orders tell the ship where to load and discharge, what quantity, and which notices to send.",
+   "Ship and shore figures are compared using the vessel experience factor (VEF). The B/L usually shows the shore figure.",
+   "Keep a daily ops line-up of every live cargo: position, ETA, next deadline and open issues.",
+   "LNG loses some cargo to boil-off; a heel keeps tanks cold, and warm tanks need cool-down before loading."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.4a-q1",
+    "type": "mc",
+    "why": "A valid notice of readiness triggers laytime, usually after a 6-hour notice period or when the ship is all fast, as the contract says.",
+    "prompt": "Which notice triggers laytime under most contracts?",
+    "options": [
+     {
+      "key": "A",
+      "text": "B/L"
+     },
+     {
+      "key": "B",
+      "text": "NOR"
+     },
+     {
+      "key": "C",
+      "text": "Invoice"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4a-q2",
+    "type": "fill",
+    "why": "The SOF is the basis for laytime calculations.",
+    "prompt": "The agent's timed log of a port call is the statement of ____.",
+    "answer": "facts",
+    "rank": "ops",
+    "bank": [
+     "readiness",
+     "loading",
+     "facts",
+     "account"
+    ]
+   },
+   {
+    "id": "6.4a-q3",
+    "type": "tf",
+    "why": "That NOR may be invalid, so laytime may not start until a valid NOR is given or loading begins.",
+    "prompt": "The ship tenders NOR at anchorage before free pratique, and the contract requires free pratique first. Laytime is sure to start.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4a-q4",
+    "type": "mc",
+    "why": "Independent figures avoid disputes.",
+    "prompt": "Who usually measures and samples the cargo?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The trader"
+     },
+     {
+      "key": "B",
+      "text": "An independent inspector"
+     },
+     {
+      "key": "C",
+      "text": "The ship's agent"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4a-q5",
+    "type": "mc",
+    "why": "The ship's figure, adjusted by VEF, is the cross-check.",
+    "prompt": "Which figure usually goes on a crude B/L?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The ship's figure"
+     },
+     {
+      "key": "B",
+      "text": "The shore tank figure at load"
+     },
+     {
+      "key": "C",
+      "text": "The outturn figure at discharge"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4a-q6",
+    "type": "tf",
+    "why": "They go to the vessel or owner; nominations go to the terminal and counterparty.",
+    "prompt": "Voyage orders are sent to the terminal.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4a-q7",
+    "type": "scenario",
+    "why": "STS itself is normal, but an AIS gap plus STS is a classic sanctions red flag.",
+    "prompt": "A seller offers a cargo that was moved ship-to-ship after the vessel's AIS was off for two days. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Accept, STS is normal"
+     },
+     {
+      "key": "B",
+      "text": "Flag it to compliance for sanctions checks"
+     },
+     {
+      "key": "C",
+      "text": "Ask for a lower price"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4a-q8",
+    "type": "fill",
+    "why": "VEF adjusts the ship's figure before comparing it with the shore.",
+    "prompt": "A ship's historic gap between ship and shore figures is its vessel experience ____.",
+    "answer": "factor",
+    "rank": "ops",
+    "bank": [
+     "gap",
+     "index",
+     "margin",
+     "factor"
+    ]
+   },
+   {
+    "id": "6.4a-q9",
+    "type": "mc",
+    "why": "Boil-off is a known loss; the heel is LNG kept on board to keep tanks cold.",
+    "prompt": "LNG that evaporates during the voyage is called:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Heel"
+     },
+     {
+      "key": "B",
+      "text": "Boil-off"
+     },
+     {
+      "key": "C",
+      "text": "Ullage"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.4b",
+  "title": "Metals logistics",
+  "category": 6,
+  "keyPoints": [
+   "Concentrates need a **moisture certificate** below the **TML** (Transportable Moisture Limit), or the master can refuse the cargo.",
+   "Cancelling an **LME warrant** puts metal in the **load-out queue**. Rent is normally payable while it waits, though LME rules cap rent in very long queues.",
+   "Most physical metal sits in **private warehouses** and moves with a **warehouse receipt** and a **release order**. Fake receipts have caused major frauds, so check documents and the warehouse.",
+   "Containers have **free time**, then **demurrage and detention** charges, plus a **VGM** weight declaration."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.4b-q1",
+    "type": "scenario",
+    "why": "Cargo above the TML can liquefy at sea.",
+    "prompt": "A concentrate tests at 9.4% moisture and its TML is 9.0%. What happens?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Load anyway"
+     },
+     {
+      "key": "B",
+      "text": "The master can refuse; the cargo must be dried or re-tested"
+     },
+     {
+      "key": "C",
+      "text": "Lower the price"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4b-q2",
+    "type": "tf",
+    "why": "They are daily charges for the box, not the ship.",
+    "prompt": "Container demurrage and detention are the same as vessel demurrage.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4b-q3",
+    "type": "fill",
+    "why": "Rent is normally payable while metal waits.",
+    "prompt": "Cancelling an LME warrant puts the metal in the warehouse's load-out ____.",
+    "answer": "queue",
+    "rank": "ops",
+    "bank": [
+     "queue",
+     "ledger",
+     "window",
+     "list"
+    ]
+   },
+   {
+    "id": "6.4b-q4",
+    "type": "scenario",
+    "why": "Fake or misrepresented metal was behind the Qingdao (2014) and Trafigura nickel (2023) frauds.",
+    "prompt": "A new counterparty offers nickel backed by receipts from a warehouse you have never used, at a discount. What do you do first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pay quickly to secure the discount"
+     },
+     {
+      "key": "B",
+      "text": "Verify the receipts and the warehouse, and inspect the metal"
+     },
+     {
+      "key": "C",
+      "text": "Ask for more receipts"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.4b-q5",
+    "type": "mc",
+    "why": "The LME is a market of last resort; most metal trades off-exchange.",
+    "prompt": "Most physical refined metal changes hands through:",
+    "options": [
+     {
+      "key": "A",
+      "text": "LME warrants only"
+     },
+     {
+      "key": "B",
+      "text": "Private warehouse receipts and release orders"
+     },
+     {
+      "key": "C",
+      "text": "Futures contracts"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.5",
+  "title": "Pipelines and inland logistics",
+  "category": 6,
+  "keyPoints": [
+   "Products pipelines such as **Colonial** move batches in repeating **cycles**.",
+   "Crude pipelines take **monthly nominations** by a deadline; products lines such as Colonial take them per cycle. When demand exceeds capacity, the pipeline **prorates**.",
+   "US gas follows daily **NAESB nomination cycles**: Timely, Evening and intraday cycles.",
+   "Differences between nominated and actual flow create **imbalances** and penalties.",
+   "**Trucks, rail and barges** matter for US inland crude and for African copper and cobalt.",
+   "Gas nominations only flow once confirmed by the pipeline and the upstream and downstream parties. The US gas day runs 9 AM to 9 AM Central.",
+   "Book-outs: offsetting gas or power trades are not flowed, just settled in cash.",
+   "Power is scheduled with the grid operator; in North America each interchange between balancing areas carries a NERC e-Tag. Inside one ISO such as ERCOT, trades are submitted to the ISO instead.",
+   "In tank terminals, an in-tank transfer changes ownership without moving the product.",
+   "The European gas day runs 06:00 to 06:00 CET; nominations go to the TSO by 14:00 CET the day before and are confirmed by 16:00 CET.",
+   "US ISOs such as ERCOT run day-ahead and real-time power markets; ERCOT's day-ahead market closes at 10:00 Central.",
+   "European next-day power prices come from the SDAC day-ahead auction; bids are due by 12:00 CET the day before."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.5-q1",
+    "type": "mc",
+    "why": "Allocation shares limited line space.",
+    "prompt": "A pipeline cuts everyone's volume because nominations exceed capacity. This is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Prorationing"
+     },
+     {
+      "key": "B",
+      "text": "Demurrage"
+     },
+     {
+      "key": "C",
+      "text": "Blending"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q2",
+    "type": "tf",
+    "why": "NAESB has Timely, Evening and intraday cycles.",
+    "prompt": "US gas can only be nominated once a day.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q3",
+    "type": "scenario",
+    "why": "Imbalances must be fixed and can carry penalties.",
+    "prompt": "Your end-of-day check shows the pipeline flowed more gas for you than you nominated. What do you now have to fix?",
+    "options": [
+     {
+      "key": "A",
+      "text": "An imbalance"
+     },
+     {
+      "key": "B",
+      "text": "A book-out"
+     },
+     {
+      "key": "C",
+      "text": "A recap"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q4",
+    "type": "mc",
+    "why": "Both sides agree not to flow the volume.",
+    "prompt": "Two offsetting gas trades in a chain are settled in cash without flowing. This is a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Book-out"
+     },
+     {
+      "key": "B",
+      "text": "Imbalance"
+     },
+     {
+      "key": "C",
+      "text": "Prorationing"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q5",
+    "type": "tf",
+    "why": "Unconfirmed nominations are cut.",
+    "prompt": "A gas nomination flows as soon as it is sent, even before the other side confirms.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q6",
+    "type": "fill",
+    "why": "Between balancing areas, untagged power is not scheduled. Inside ERCOT, trades go to ERCOT instead.",
+    "prompt": "In North America each power interchange schedule carries a NERC ____.",
+    "answer": "e-Tag",
+    "rank": "ops",
+    "bank": [
+     "ID",
+     "e-Tag",
+     "code",
+     "ticket"
+    ]
+   },
+   {
+    "id": "6.5-q7",
+    "type": "mc",
+    "why": "The product stays in the same tank.",
+    "prompt": "An in-tank transfer changes the product's:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Location"
+     },
+     {
+      "key": "B",
+      "text": "Ownership"
+     },
+     {
+      "key": "C",
+      "text": "Quality"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q8",
+    "type": "fill",
+    "why": "European gas days run 06:00 to 06:00 CET instead.",
+    "prompt": "The US NAESB gas day runs from 9 AM to 9 AM ____ time.",
+    "answer": "Central",
+    "rank": "ops",
+    "bank": [
+     "Eastern",
+     "Mountain",
+     "Central",
+     "Pacific"
+    ]
+   },
+   {
+    "id": "6.5-q9",
+    "type": "mc",
+    "why": "Matching and confirmation follow by 16:00 CET.",
+    "prompt": "European gas nominations for tomorrow usually go to the TSO by:",
+    "options": [
+     {
+      "key": "A",
+      "text": "14:00 CET the day before"
+     },
+     {
+      "key": "B",
+      "text": "09:00 on the day"
+     },
+     {
+      "key": "C",
+      "text": "Month-end"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.5-q10",
+    "type": "mc",
+    "why": "Bids are due by 12:00 CET the day before delivery.",
+    "prompt": "Next-day power prices across EU bidding zones are set by:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The SDAC day-ahead auction"
+     },
+     {
+      "key": "B",
+      "text": "NAESB cycles"
+     },
+     {
+      "key": "C",
+      "text": "The LME Ring"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.6",
+  "title": "Getting paid",
+  "category": 6,
+  "keyPoints": [
+   "The contract says whether invoicing uses **B/L** (loaded) or **outturn** (discharged) quantity.",
+   "Many deals invoice **provisionally**, then **finally**.",
+   "**Payment terms** set the due date (such as 30 days after B/L) and the documents required.",
+   "**Debit and credit notes** adjust invoices afterwards.",
+   "Settlements can only invoice once Ops sends complete figures and documents.",
+   "Due dates follow the contract's day-count: often B/L date as day 0, with weekend and holiday rules.",
+   "If documents are late, the buyer may pay against the seller's payment LOI.",
+   "Gas and power settle monthly on actual flows, with statements and netting per counterparty.",
+   "Concentrate assays are exchanged; beyond the splitting limit, an umpire lab decides. Payment is on dry metric tonnes."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.6-q1",
+    "type": "mc",
+    "why": "Credit notes reduce an invoice.",
+    "prompt": "A price discount for off-spec cargo is settled with a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Credit note"
+     },
+     {
+      "key": "B",
+      "text": "New B/L"
+     },
+     {
+      "key": "C",
+      "text": "Vessel nomination"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.6-q2",
+    "type": "tf",
+    "why": "The contract decides between B/L and outturn quantity.",
+    "prompt": "The invoice always uses the quantity discharged.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.6-q3",
+    "type": "fill",
+    "why": "The B/L date often anchors payment.",
+    "prompt": "\"Payment 30 days after ____ date\" is a common payment term.",
+    "answer": "B/L",
+    "rank": "ops",
+    "bank": [
+     "NOR",
+     "invoice",
+     "laycan",
+     "B/L"
+    ]
+   },
+   {
+    "id": "6.6-q4",
+    "type": "scenario",
+    "why": "The gap of 0.30% is beyond the splitting limit.",
+    "prompt": "Your copper assay is 25.10%, the buyer's is 24.80%, and the splitting limit is 0.20%. What next?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Average them"
+     },
+     {
+      "key": "B",
+      "text": "Send the umpire sample to a third lab"
+     },
+     {
+      "key": "C",
+      "text": "Use your figure"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.6-q5",
+    "type": "mc",
+    "why": "Moisture is deducted before payment.",
+    "prompt": "Concentrates are paid on:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Wet tonnes"
+     },
+     {
+      "key": "B",
+      "text": "Dry metric tonnes"
+     },
+     {
+      "key": "C",
+      "text": "Container count"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.6-q6",
+    "type": "fill",
+    "why": "Actualised volumes drive the statement.",
+    "prompt": "Monthly gas settlement invoices ____ flows, not the original nominations.",
+    "answer": "actual",
+    "rank": "ops",
+    "bank": [
+     "nominated",
+     "estimated",
+     "actual",
+     "scheduled"
+    ]
+   },
+   {
+    "id": "6.6-q7",
+    "type": "tf",
+    "why": "One lets the buyer pay; the other lets the ship discharge.",
+    "prompt": "A payment LOI and a delivery LOI are the same document.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.6-q8",
+    "type": "scenario",
+    "why": "Contracts set whether payment moves to the previous or next business day.",
+    "prompt": "Payment is due 30 days after B/L and day 30 is a Saturday. What do you check?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nothing, pay Monday"
+     },
+     {
+      "key": "B",
+      "text": "The contract's weekend and holiday rule"
+     },
+     {
+      "key": "C",
+      "text": "The vessel's ETA"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.6-q9",
+    "type": "mc",
+    "why": "The final invoice follows once all figures are in.",
+    "prompt": "Why does a cargo often get a provisional invoice first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Final quantity, quality or price is not yet known"
+     },
+     {
+      "key": "B",
+      "text": "The buyer asked for a discount"
+     },
+     {
+      "key": "C",
+      "text": "The B/L was lost"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.7",
+  "title": "Claims",
+  "category": 6,
+  "keyPoints": [
+   "A **demurrage claim** is built from the NOR, SOF and timesheet.",
+   "The **time bar** is the deadline to claim with full documents. Missing it loses the claim.",
+   "**Quality** and **quantity** claims cover off-spec cargo and losses beyond the allowance.",
+   "In a chain, pass claims **back-to-back**, watching that each contract's time bar fits.",
+   "**Despatch** is paid for finishing early, usually at half the demurrage rate, where the contract allows it. Many oil charters have no despatch at all.",
+   "Under most oil contracts the load-port inspection is final and binding, so discharge results alone rarely support a quality claim."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.7-q1",
+    "type": "scenario",
+    "why": "Different time bars can break the back-to-back chain.",
+    "prompt": "Your supplier's contract has a time bar of 60 days from completion of discharge. Your buyer's claim arrives on day 80. What is the problem?",
+    "options": [
+     {
+      "key": "A",
+      "text": "None"
+     },
+     {
+      "key": "B",
+      "text": "You may not be able to pass the claim on"
+     },
+     {
+      "key": "C",
+      "text": "The claim is doubled"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.7-q2",
+    "type": "tf",
+    "why": "The contract, charter or insurance may set a tolerance for normal loss.",
+    "prompt": "Some cargo loss in transit is normal and may fall within an agreed tolerance.",
+    "answer": "True",
+    "rank": "ops"
+   },
+   {
+    "id": "6.7-q3",
+    "type": "mc",
+    "why": "Despatch is the opposite of demurrage.",
+    "prompt": "Money paid for finishing faster than laytime is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Demurrage"
+     },
+     {
+      "key": "B",
+      "text": "Despatch"
+     },
+     {
+      "key": "C",
+      "text": "Freight"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.7-q4",
+    "type": "mc",
+    "why": "They prove the timing of the port call.",
+    "prompt": "Which documents support a demurrage claim?",
+    "options": [
+     {
+      "key": "A",
+      "text": "NOR, SOF and timesheet"
+     },
+     {
+      "key": "B",
+      "text": "Recap only"
+     },
+     {
+      "key": "C",
+      "text": "Trade ticket"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.7-q5",
+    "type": "tf",
+    "why": "It is usually half the demurrage rate, if it applies at all.",
+    "prompt": "Despatch is usually paid at the full demurrage rate.",
+    "answer": "False",
+    "rank": "ops"
+   }
+  ]
+ },
+ {
+  "id": "6.8",
+  "title": "When things go wrong",
+  "category": 6,
+  "keyPoints": [
+   "**Delays** can break the laycan and give the other side cancellation rights.",
+   "**Off-spec cargo** can be discounted, blended or rejected.",
+   "Without original **B/Ls**, cargo is often released against an **LOI**.",
+   "A **change of destination** needs new documents and agreements.",
+   "**Force majeure** must be notified exactly as the contract says, and does not cover a deal that just became unprofitable.",
+   "**Escalate early** to the trader and legal.",
+   "Port congestion causes waiting. Who pays depends on the laytime terms and the charter wording."
+  ],
+  "rank": "ops",
+  "questions": [
+   {
+    "id": "6.8-q1",
+    "type": "tf",
+    "why": "Force majeure covers events beyond control that prevent performance.",
+    "prompt": "A price collapse that makes a deal unprofitable is force majeure.",
+    "answer": "False",
+    "rank": "ops"
+   },
+   {
+    "id": "6.8-q2",
+    "type": "scenario",
+    "why": "Early warning keeps more options open; changing B/L dates would be fraud.",
+    "prompt": "The ship will miss the laycan by two days. What do you do first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tell the trader and the counterparty early"
+     },
+     {
+      "key": "B",
+      "text": "Wait and hope"
+     },
+     {
+      "key": "C",
+      "text": "Change the B/L date"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.8-q3",
+    "type": "mc",
+    "why": "This delivery LOI protects the shipowner and carries risk for the issuer. A separate payment LOI lets the buyer pay before documents arrive.",
+    "prompt": "Cargo is discharged without original B/Ls, against a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Letter of indemnity"
+     },
+     {
+      "key": "B",
+      "text": "Credit note"
+     },
+     {
+      "key": "C",
+      "text": "Q88"
+     }
+    ],
+    "answer": "A",
+    "rank": "ops"
+   },
+   {
+    "id": "6.8-q4",
+    "type": "scenario",
+    "why": "Contract wording decides who carries port delays.",
+    "prompt": "Your ship waits 3 days at anchorage because the port is congested. Who pays for the waiting?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Always the shipowner"
+     },
+     {
+      "key": "B",
+      "text": "It depends on the laytime and charter terms"
+     },
+     {
+      "key": "C",
+      "text": "Always the trader"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   },
+   {
+    "id": "6.8-q5",
+    "type": "scenario",
+    "why": "A change of destination changes the voyage and the paperwork.",
+    "prompt": "The buyer wants to discharge at a different port than the one on the B/L. What is usually needed?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nothing"
+     },
+     {
+      "key": "B",
+      "text": "The owner's agreement, usually against an LOI, and updated documents"
+     },
+     {
+      "key": "C",
+      "text": "A new trade ticket only"
+     }
+    ],
+    "answer": "B",
+    "rank": "ops"
+   }
+  ]
+ }
+]
