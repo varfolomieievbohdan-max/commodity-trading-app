@@ -416,7 +416,7 @@
     }
    ],
    "answer": "A",
-   "why": "Argus mainly uses volume-weighted averages across the trading day."
+   "why": "For US crude, Argus uses volume-weighted averages across the trading day."
   },
   {
    "type": "tf",

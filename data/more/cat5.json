@@ -256,9 +256,9 @@
   },
   {
    "type": "tf",
-   "prompt": "Rolling a short futures hedge costs money when the market is in backwardation.",
+   "prompt": "When rolling a futures hedge, the new month should match the cargo's pricing.",
    "answer": "True",
-   "why": "You buy back the dearer near month and sell the cheaper next month."
+   "why": "The roll realises the spread; what matters is keeping the hedge in the month the cargo prices."
   },
   {
    "type": "mc",

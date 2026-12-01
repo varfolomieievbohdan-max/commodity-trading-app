@@ -15,7 +15,7 @@ export default function Profile() {
   const stats: [string, string | number][] = ready
     ? [
         ['XP', p.xp],
-        ['Streak', `${liveStreak(p)} days`],
+        ['Streak', `${liveStreak(p)} ${liveStreak(p) === 1 ? 'day' : 'days'}`],
         ['Lessons', `${done}/${LESSONS.length}`],
         ['To review', Object.keys(p.review).length],
       ]
@@ -34,7 +34,7 @@ export default function Profile() {
       <dl className="mt-8 grid grid-cols-2 border-t border-line">
         {stats.map(([k, v], i) => (
           <div key={k} className={`flex flex-col gap-1 border-b border-line py-4 ${i % 2 ? 'border-l pl-4' : ''}`}>
-            <dt className="text-[10px] tracking-[0.18em] text-muted uppercase">{k}</dt>
+            <dt className="text-[11.5px] tracking-[0.18em] text-muted uppercase">{k}</dt>
             <dd className="m-0 font-serif text-[28px]">{v}</dd>
           </div>
         ))}

@@ -11,6 +11,7 @@ import { RichText } from '@/components/RichText';
 import { extraFor } from '@/lib/extras';
 import { lessonOpen } from '@/lib/access';
 import { getLesson } from '@/lib/content';
+import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
 import { XP, finishLesson, liveStreak, useHydrated, useProgress } from '@/lib/progress';
 import { roomLessons, roomOfLesson } from '@/lib/rooms';
 
@@ -39,7 +40,8 @@ export function LessonView({ id }: { id: string }) {
   const finish = (r: PlayerResult) => {
     const ids = Object.keys(r.firstTry);
     const right = ids.filter((k) => r.firstTry[k]).length;
-    const xp = right * XP.firstTry + XP.lessonBonus;
+    // A replay still earns something, but far less than the first run, so XP can't be farmed.
+    const xp = p.completed[lesson.id] ? Math.round((right * XP.firstTry) / 4) : right * XP.firstTry + XP.lessonBonus;
     const missed = ids.filter((k) => !r.firstTry[k]);
     finishLesson(lesson.id, right / lesson.questions.length, xp, missed);
     setSummary({ right, total: lesson.questions.length, xp });
@@ -183,11 +185,32 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
           ['Streak', `${streak} day${streak === 1 ? '' : 's'}`],
         ].map(([k, v], i) => (
           <div key={i} className={`flex flex-col gap-1 py-4 ${i ? 'border-l border-line' : ''}`}>
-            <dt className="text-[10px] tracking-[0.18em] text-muted uppercase">{k}</dt>
+            <dt className="text-[11.5px] tracking-[0.18em] text-muted uppercase">{k}</dt>
             <dd className="m-0 font-serif text-[26px] text-cream">{v}</dd>
           </div>
         ))}
       </motion.dl>
+
+      {(() => {
+        const needs = nextRankNeeds(p);
+        const rank = earnedRank(p);
+        if (!needs.length || p.demo) return null;
+        return (
+          <motion.div className="mt-5 w-full text-left text-[13px] text-paper" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1 }}>
+            <span className="text-[12px] tracking-[0.14em] text-brass">NEXT RANK: {RANKS[rank].title.toUpperCase()}</span>
+            {needs.map((n) => (
+              <div key={n.label} className="mt-2 flex items-center gap-3">
+                <span className="h-1 grow bg-line">
+                  <span className="block h-1 bg-brass" style={{ width: `${(n.done / n.need) * 100}%` }} />
+                </span>
+                <span className="whitespace-nowrap tabular-nums">
+                  {n.done} of {n.need} {n.label}
+                </span>
+              </div>
+            ))}
+          </motion.div>
+        );
+      })()}
 
       <motion.div className="mt-auto flex w-full flex-col gap-3 pt-10" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2 }}>
         {next ? (
@@ -195,6 +218,11 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
             NEXT: LESSON {next.id}
           </Link>
         ) : null}
+        {summary.right < summary.total && (
+          <Link href="/review/" className="flex h-12 items-center justify-center rounded-[2px] border border-brass text-sm tracking-[0.08em] text-brass">
+            FIX {summary.total - summary.right} {summary.total - summary.right === 1 ? 'MISTAKE' : 'MISTAKES'} IN REVIEW
+          </Link>
+        )}
         <Link href={roomHref} className={`flex h-14 items-center justify-center rounded-[2px] text-sm tracking-[0.08em] ${next ? 'text-muted' : 'bg-cream font-semibold text-ink'}`}>
           BACK TO THE ROOM
         </Link>

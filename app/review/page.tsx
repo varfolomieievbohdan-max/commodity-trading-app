@@ -26,6 +26,7 @@ export default function Review() {
         questions={session}
         kicker="Review"
         closeHref="/review/"
+        onClose={() => setSession(null)}
         requeue={false}
         xpPerCorrect={XP.review}
         onAnswer={(q, ok, first) => first && reviewAnswer(q.id, ok)}
@@ -41,7 +42,7 @@ export default function Review() {
     <main className="flex min-h-dvh flex-col px-6 pb-28 pt-12">
       <span className="label text-brass">Spaced repetition</span>
       <h1 className="mb-1 mt-2 font-serif text-[38px] font-medium leading-none">Review</h1>
-      <p className="mb-8 text-[13px] text-muted">Questions you missed come back after 1, 3, 7 and 14 days until they stick.</p>
+      <p className="mb-8 text-[13px] text-muted">Questions you miss come back today, then after 1, 3, 7 and 14 days until they stick.</p>
 
       {done && (
         <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mb-6 flex items-center gap-4 border border-brass bg-panel2 p-4">
@@ -54,11 +55,11 @@ export default function Review() {
 
       <div className="grid grid-cols-2 border-y border-line">
         <div className="flex flex-col gap-1 py-4">
-          <span className="text-[10px] tracking-[0.18em] text-muted">DUE TODAY</span>
+          <span className="text-[11.5px] tracking-[0.18em] text-muted">DUE TODAY</span>
           <span className="font-serif text-[34px]">{due.length}</span>
         </div>
         <div className="flex flex-col gap-1 border-l border-line py-4 pl-4">
-          <span className="text-[10px] tracking-[0.18em] text-muted">IN THE PILE</span>
+          <span className="text-[11.5px] tracking-[0.18em] text-muted">IN THE PILE</span>
           <span className="font-serif text-[34px]">{pile}</span>
         </div>
       </div>

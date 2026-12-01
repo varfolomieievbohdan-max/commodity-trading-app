@@ -348,7 +348,7 @@
     }
    ],
    "answer": "A",
-   "why": "RightShip covers bulkers; SIRE covers tankers."
+   "why": "RightShip is the main dry bulk vetting tool; SIRE is the tanker inspection database."
   },
   {
    "type": "tf",
@@ -470,9 +470,9 @@
   },
   {
    "type": "tf",
-   "prompt": "RightShip ratings are used for dry bulk ships, not tankers.",
+   "prompt": "RightShip is mainly used for dry bulk ships, though it also rates tankers.",
    "answer": "True",
-   "why": "RightShip covers bulkers; SIRE covers tankers."
+   "why": "RightShip is the main dry bulk vetting tool and also scores tankers; SIRE is the tanker inspection database."
   }
  ],
  "6.4a": [

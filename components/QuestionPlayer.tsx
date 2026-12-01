@@ -24,6 +24,8 @@ interface Props {
   questions: Question[];
   kicker: string;
   closeHref: string;
+  /** When set, the close button calls this instead of navigating (e.g. to end a review session in place). */
+  onClose?: () => void;
   /** Put wrong answers back at the end of the queue, Duolingo style. */
   requeue?: boolean;
   xpPerCorrect?: number;
@@ -37,7 +39,7 @@ const buzz = (ms: number | number[]) => {
   } catch {}
 };
 
-export function QuestionPlayer({ questions, kicker, closeHref, requeue = true, xpPerCorrect = 10, onAnswer, onFinish }: Props) {
+export function QuestionPlayer({ questions, kicker, closeHref, onClose, requeue = true, xpPerCorrect = 10, onAnswer, onFinish }: Props) {
   const [queue, setQueue] = useState(() => questions.map((q) => q.id));
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -46,6 +48,21 @@ export function QuestionPlayer({ questions, kicker, closeHref, requeue = true, x
   const q = byId.get(queue[pos])!;
   const correct = picked !== null && picked === q.answer;
   const progress = (pos + (picked !== null ? 1 : 0)) / queue.length;
+  const base = questions.length;
+  const retries = queue.length - base;
+
+  // Options and word banks are shuffled every time a question is shown, so position never gives the answer away.
+  const shuffled = useMemo(() => {
+    const opts = [...(q.options ?? [])];
+    const bank = [...(q.bank ?? [])];
+    for (const a of [opts, bank] as unknown[][])
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+    return { opts, bank };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pos, q.id]);
 
   const pick = useCallback(
     (value: string) => {
@@ -83,13 +100,13 @@ export function QuestionPlayer({ questions, kicker, closeHref, requeue = true, x
         if (k === 'f' || k === '2') pick('False');
         return;
       }
-      const list = q.type === 'fill' ? q.bank ?? [] : (q.options ?? []).map((o) => o.key);
+      const list = q.type === 'fill' ? shuffled.bank : shuffled.opts.map((o) => o.key);
       const i = /^[1-9]$/.test(k) ? Number(k) - 1 : q.type !== 'fill' ? 'abcdef'.indexOf(k) : -1;
       if (i >= 0 && i < list.length) pick(list[i]);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [picked, q, pick, next]);
+  }, [picked, q, pick, next, shuffled]);
 
   const verdict = useMemo(() => {
     const list = correct ? RIGHT : WRONG;
@@ -102,14 +119,18 @@ export function QuestionPlayer({ questions, kicker, closeHref, requeue = true, x
   return (
     <main className="flex min-h-dvh flex-col px-5 pb-8 pt-12">
       <div className="flex items-center gap-3.5">
-        <Link href={closeHref} aria-label="Close" className="-ml-3 flex h-11 w-11 items-center justify-center">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A79F8F" strokeWidth="1.8" aria-hidden>
-            <path d="M6 6l12 12M18 6L6 18" />
-          </svg>
-        </Link>
+        {onClose ? (
+          <button type="button" onClick={onClose} aria-label="Close" className="-ml-3 flex h-11 w-11 items-center justify-center">
+            <CloseIcon />
+          </button>
+        ) : (
+          <Link href={closeHref} aria-label="Close" className="-ml-3 flex h-11 w-11 items-center justify-center">
+            <CloseIcon />
+          </Link>
+        )}
         <Bar value={progress} className="grow" />
-        <span className="w-14 whitespace-nowrap text-right text-xs tabular-nums text-muted">
-          {Math.min(pos + 1, queue.length)} / {queue.length}
+        <span className="min-w-14 whitespace-nowrap text-right text-xs tabular-nums text-muted">
+          {pos < base ? `${pos + 1} / ${base}` : `Fix ${pos - base + 1} / ${retries}`}
         </span>
       </div>
 
@@ -137,8 +158,8 @@ export function QuestionPlayer({ questions, kicker, closeHref, requeue = true, x
             {q.type === 'tf' &&
               ['True', 'False'].map((v, i) => <Choice key={v} hint={String(i + 1)} label={v} value={v} q={q} picked={picked} onPick={pick} center />)}
             {(q.type === 'mc' || q.type === 'scenario') &&
-              q.options!.map((o) => <Choice key={o.key} hint={o.key} label={o.text} value={o.key} q={q} picked={picked} onPick={pick} />)}
-            {q.type === 'fill' && q.bank!.map((w) => <Chip key={w} word={w} q={q} picked={picked} onPick={pick} />)}
+              shuffled.opts.map((o, i) => <Choice key={o.key} hint={'ABCDEF'[i]} label={o.text} value={o.key} q={q} picked={picked} onPick={pick} />)}
+            {q.type === 'fill' && shuffled.bank.map((w) => <Chip key={w} word={w} q={q} picked={picked} onPick={pick} />)}
           </div>
         </motion.section>
       </AnimatePresence>
@@ -220,7 +241,7 @@ function Choice({ hint, label, value, q, picked, onPick, center }: { hint: strin
     state === 'right'
       ? 'border-brass bg-[#1C1A12] text-cream'
       : state === 'wrong'
-        ? 'border-wrong bg-panel text-dim line-through decoration-hanko/60'
+        ? 'border-hanko/80 bg-[#2A1512] text-[#D9B3A8] line-through decoration-hanko/70'
         : picked !== null
           ? 'border-line3 bg-panel text-dim'
           : 'border-line3 bg-panel text-cream active:border-brass/60';
@@ -251,7 +272,7 @@ function Chip({ word, q, picked, onPick }: { word: string; q: Question; picked: 
       onClick={() => onPick(word)}
       disabled={picked !== null}
       className={`min-h-11 rounded-full border px-4 text-[15px] transition-colors ${
-        state === 'right' ? 'border-brass bg-[#1C1A12] text-cream' : state === 'wrong' ? 'border-wrong text-dim line-through' : picked ? 'border-line3 text-dim' : 'border-line3 bg-panel text-cream'
+        state === 'right' ? 'border-brass bg-[#1C1A12] text-cream' : state === 'wrong' ? 'border-hanko/80 bg-[#2A1512] text-[#D9B3A8] line-through' : picked ? 'border-line3 text-dim' : 'border-line3 bg-panel text-cream'
       }`}
     >
       {word}
@@ -275,3 +296,9 @@ function FillPrompt({ prompt, picked, correct }: { prompt: string; picked: strin
     </h1>
   );
 }
+
+const CloseIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A79F8F" strokeWidth="1.8" aria-hidden>
+    <path d="M6 6l12 12M18 6L6 18" />
+  </svg>
+);

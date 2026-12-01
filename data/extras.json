@@ -399,7 +399,7 @@
   "2": {
    "kind": "case",
    "title": "One typo, $225 million",
-   "body": "In 2005 a Mizuho Securities trader meant to sell 1 share at ¥610,000 and instead sold 610,000 shares at ¥1. It cost the firm about $225 million. A wrong field in an ETRM does not crash a stock market, but it spreads to risk, ops and invoicing just as fast.",
+   "body": "In 2005 a Mizuho Securities trader meant to sell 1 share at ¥610,000 and instead sold 610,000 shares at ¥1. The loss was about ¥40bn (around $340m). A wrong field in an ETRM does not crash a stock market, but it spreads to risk, ops and invoicing just as fast.",
    "source": "Reuters, December 2005"
   },
   "3": {
@@ -1136,8 +1136,8 @@
    "kind": "number",
    "value": "$0",
    "title": "the 2026 copper TC/RC benchmark",
-   "body": "In December 2025 Antofagasta agreed 2026 treatment and refining charges of $0/t and 0¢/lb with a Chinese smelter, down from $21.25/t and 2.125¢/lb for 2025. Concentrate was so scarce that smelters gave up their processing fee and relied on by-product income such as sulphuric acid. By mid-2026 some deals were moving to index-linked TC/RCs.",
-   "source": "Reuters, December 2025"
+   "body": "In December 2025 Antofagasta agreed 2026 treatment and refining charges of $0/t and 0¢/lb with a Chinese smelter, down from $21.25/t and 2.125¢/lb for 2025. Concentrate was so scarce that smelters gave up their processing fee and relied on by-product income such as sulphuric acid. By mid-2026 some deals were moving to index-linked TC/RCs. In October 2026 an Antofagasta spot auction cleared at TCs below −$300/t: smelters paid the miner to take its concentrate.",
+   "source": "Reuters, December 2025 and October 2026"
   },
   "6": {
    "kind": "table",
@@ -1737,7 +1737,7 @@
   },
   "6": {
    "kind": "math",
-   "title": "What a roll costs",
+   "title": "What a roll locks in",
    "rows": [
     [
      "Short hedge",
@@ -1752,11 +1752,11 @@
      "75.00"
     ],
     [
-     "Cost",
+     "Spread realised",
      "$0.50 × 100,000 bbl = $50,000"
     ]
    ],
-   "body": "Illustrative. Rolling a short hedge costs money in backwardation. Rolling a long hedge costs money in contango."
+   "body": "Illustrative. The spread was already in your P&L as the curve moved, so the roll realises it rather than creating a new cost. What matters is rolling into the month that matches the cargo's pricing."
   },
   "7": {
    "kind": "case",
@@ -2070,9 +2070,9 @@
   },
   "2": {
    "kind": "case",
-   "title": "One share for ¥1",
-   "body": "In 2005 a Mizuho trader meant to sell one J-Com share at ¥610,000. He typed 610,000 shares at ¥1. The order could not be stopped in time, and the loss was about ¥40bn (around $340m).",
-   "source": "Reuters, 2005"
+   "title": "$900m by mistake",
+   "body": "In August 2020 Citibank meant to pay about $8m of interest to Revlon's lenders. A confusing screen and a missed check sent around $900m of its own money instead. Recovering it took years of court fights. A second look before you press send is cheap.",
+   "source": "Reuters, 2020–2022"
   },
   "3": {
    "kind": "case",

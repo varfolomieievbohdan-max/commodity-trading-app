@@ -1383,7 +1383,7 @@
    "A **lifting** is a loading, often under a term contract.",
    "**Quantity tolerance** (such as plus or minus 5%) allows the final volume to vary, at the **buyer's or seller's option**.",
    "**Laycan** is the window in which the ship must arrive to load.",
-   "Oil is traded in barrels (bbl, kb, Mb), products and metals in tonnes, gas in MMBtu.",
+   "Oil is traded in barrels (bbl; kb = thousand, Mb = million on most desks). US paperwork writes MBbl for a thousand and MMbbl for a million. Products trade in tonnes in Europe and Asia but in barrels and cents per gallon in the US; metals in tonnes; gas in MMBtu.",
    "Power is priced per **MWh**, in shapes such as **baseload** (every hour) and **peakload** (busy daytime hours)."
   ],
   "rank": "intern",
@@ -1839,7 +1839,7 @@
    "The **Market on Close (MOC) window** is a short daily period, such as 16:00 to 16:30 London for Brent.",
    "Bids, offers and trades reported in it set the day's assessment.",
    "Because window trades move published prices, they are monitored for manipulation.",
-   "**Argus** mostly uses volume-weighted averages of the day's trades, not a closing window. Always check which PRA a contract uses."
+   "**Argus** uses volume-weighted averages of the day's trades for US crude and some other markets, while other assessments are timestamped at a close. Always check which PRA a contract uses."
   ],
   "rank": "intern",
   "questions": [
@@ -1876,7 +1876,7 @@
    {
     "id": "4.3-q3",
     "type": "tf",
-    "why": "Argus mostly uses volume-weighted averages of the day's trades.",
+    "why": "Argus uses volume-weighted averages for US crude, for example; methods differ by PRA and market.",
     "prompt": "Every PRA sets its prices from a closing window, like Platts.",
     "answer": "False",
     "rank": "intern"
@@ -2275,7 +2275,7 @@
    "The desk's numbers must match **risk's** official P&L. Explain any break quickly.",
    "Use the official **marks** (settlements or PRA assessments). **Month-end** deadlines are strict.",
    "Keep a pricing (QP) tracker: priced and unpriced days for every deal. A shifted B/L date changes it.",
-   "Roll hedges before futures expire, as the trader decides. Rolls cost money in backwardation or contango.",
+   "Roll hedges before futures expire, as the trader decides. A roll closes the expiring month and reopens the next at the current spread, so roll into the month that matches the cargo's pricing.",
    "Reconcile broker and clearer statements daily, and make sure margin calls are funded."
   ],
   "rank": "ta",
@@ -2950,7 +2950,7 @@
   "title": "Vetting and accepting ships",
   "category": 6,
   "keyPoints": [
-   "**Vetting** checks a ship's safety and inspection record (SIRE for tankers, RightShip for bulkers).",
+   "**Vetting** checks a ship's safety and inspection record (SIRE for tankers; RightShip mainly for bulkers, though it also rates tankers).",
    "**Terminal acceptance** checks the ship fits the port (length, draft, age, equipment).",
    "The **Q88** is the standard tanker questionnaire.",
    "**Sanctions screening** checks owner, manager, flag and AIS history.",
@@ -2962,7 +2962,7 @@
    {
     "id": "6.3-q1",
     "type": "mc",
-    "why": "RightShip is mainly for dry bulk; the Q88 is a questionnaire, not an inspection database.",
+    "why": "SIRE is OCIMF's tanker programme. RightShip is a separate platform, mostly for dry bulk; the Q88 is a questionnaire.",
     "prompt": "Which OCIMF inspection programme covers tankers?",
     "options": [
      {
