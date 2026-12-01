@@ -1,0 +1,1657 @@
+{
+ "1.1-q2": [
+  "Sell the cargo now and buy it back forward",
+  "Sell spot and lend the cash out",
+  "Buy forward and cancel the storage"
+ ],
+ "1.1-q5": [
+  "Freight is paid by the day, so the cargo price changes",
+  "The pricing window closes and the deal is void",
+  "The LC expires on the second day"
+ ],
+ "1.1-q6": [
+  "A tender",
+  "A tolling deal",
+  "An offtake swap"
+ ],
+ "1.1-q13": [
+  "To list the asset on an exchange",
+  "To avoid hedging the flat price",
+  "To earn a fixed dividend from the asset"
+ ],
+ "1.1-q15": [
+  "Banks stopped lending to oil producers",
+  "Exchanges began clearing physical cargoes",
+  "The majors sold their tanker fleets to traders"
+ ],
+ "1.2-q10": [
+  "Independent trading houses",
+  "Trading desks of oil majors",
+  "Specialist oil brokers"
+ ],
+ "1.3-q4": [
+  "Qatar",
+  "Australia",
+  "Russia"
+ ],
+ "1.3-q5": [
+  "Hedge the mine's output on the LME",
+  "Buy the mine's cathode at a fixed price",
+  "Lend the mine equipment for smelting"
+ ],
+ "1.4-q4": [
+  "Antwerp-Rotterdam-Augusta",
+  "Amsterdam-Rotterdam-Algeciras",
+  "Atlantic-Rhine-Alps"
+ ],
+ "1.4-q12": [
+  "Geneva",
+  "London",
+  "Singapore"
+ ],
+ "1.4-q16": [
+  "LNG and pipeline gas",
+  "Crude oil for Asian refiners",
+  "Copper cathode and aluminium"
+ ],
+ "1.5-q16": [
+  "PJM",
+  "CAISO",
+  "MISO"
+ ],
+ "1.6-q1": [
+  "Argus Media",
+  "ICE Futures Europe",
+  "The Energy Institute"
+ ],
+ "1.6-q8": [
+  "Which exchange contract settles against it",
+  "The margin traders must post on it",
+  "The freight added for each route"
+ ],
+ "1.6-q12": [
+  "The Dated Brent level on the B/L day",
+  "The Brent quote on the contract date",
+  "The PRA's assessment method"
+ ],
+ "1.6-q13": [
+  "It is when ICE sets the Brent futures settlement",
+  "Deals in it are cleared and margined by Platts",
+  "Only trades in it can be used in contracts"
+ ],
+ "1.6-q14": [
+  "The COMEX price plus freight",
+  "The LME price minus TC/RC",
+  "The Shanghai price plus a premium"
+ ],
+ "2.1-q15": [
+  "The trader alone, as it is their book",
+  "Operations, once the ship is nominated",
+  "The TA, once the recap is sent"
+ ],
+ "2.2-q7": [
+  "The cargo has been subleased to another buyer",
+  "The deal is binding but the price is still open",
+  "The deal is booked but not yet confirmed"
+ ],
+ "2.2-q11": [
+  "All at once on the first day of March",
+  "When the cargo is loaded",
+  "After the final invoice is issued"
+ ],
+ "2.2-q13": [
+  "Recap, negotiate, deal capture, invoice, operations, claims",
+  "Negotiate, deal capture, recap, invoice, operations, claims",
+  "Negotiate, recap, operations, deal capture, claims, invoice"
+ ],
+ "2.2-q14": [
+  "None, the two deals offset each other",
+  "You are long the March average until you hedge",
+  "You are short the flat price from today"
+ ],
+ "2.3-q4": [
+  "The ship is in a port with no AIS coverage",
+  "The crew is saving fuel on a long voyage",
+  "The ship is waiting for orders at anchorage"
+ ],
+ "2.3-q9": [
+  "The ETRM deal blotter",
+  "ICE and CME settlement pages",
+  "Q88 and the vetting system"
+ ],
+ "2.3-q14": [
+  "Ask the broker to send the invoice first",
+  "Wait for the counterparty's confirmation to book",
+  "Book it once the cargo has loaded"
+ ],
+ "2.3-q16": [
+  "SIRE",
+  "Q88",
+  "CDI"
+ ],
+ "2.4-q4": [
+  "P&L report",
+  "Credit report",
+  "Pricing tracker"
+ ],
+ "2.4-q10": [
+  "Handing the cargo to the buyer at the load port",
+  "Passing the book to risk for month-end",
+  "Giving the ship back to its owner"
+ ],
+ "2.4-q15": [
+  "Risk, to set the day's limits",
+  "Operations, to plan the ships",
+  "Finance, to pay the invoices"
+ ],
+ "3.1-q8": [
+  "The exchange will close it out at expiry",
+  "Physical shorts are limited by credit",
+  "Otherwise the hedge is not valid"
+ ],
+ "3.1-q10": [
+  "About +$1 million on the March leg",
+  "About −$1 million on the April leg",
+  "About +$2 million overall"
+ ],
+ "3.1-q11": [
+  "The list of contracts waiting to be signed",
+  "The desk's daily P&L report",
+  "The trader's personal limit"
+ ],
+ "3.1-q12": [
+  "The P&L the book made since month start",
+  "How much credit each counterparty uses",
+  "How many cargoes are still to be priced"
+ ],
+ "3.2-q1": [
+  "Hit the bid",
+  "Counter the offer",
+  "Work an order"
+ ],
+ "3.2-q3": [
+  "Binding now, but credit can cancel it later",
+  "Not binding until the recap is signed",
+  "Binding only once the ship is approved"
+ ],
+ "3.2-q10": [
+  "Accepts the last price as it stands",
+  "Withdraws the last price from the market",
+  "Asks the broker to show the price elsewhere"
+ ],
+ "3.2-q14": [
+  "Deal done at 70.30, as you accepted",
+  "Deal done at the current market price",
+  "Deal done, since the seller did not withdraw"
+ ],
+ "3.2-q16": [
+  "Yes, at 70.20, since you said mine",
+  "Yes, but only once the recap is sent",
+  "Yes, at the next firm offer"
+ ],
+ "3.3-q4": [
+  "A floating price for a different floating price",
+  "A fixed price for a fixed volume of cargo",
+  "One month's futures for the next month's"
+ ],
+ "3.3-q6": [
+  "Trading shipping documents such as B/Ls",
+  "Trading cargoes on paper contracts before loading",
+  "Trading physical deals booked in the ETRM"
+ ],
+ "3.3-q11": [
+  "Exchange for physical pricing",
+  "Estimated final price",
+  "Exchange forward position"
+ ],
+ "3.3-q13": [
+  "The buyer (holder)",
+  "The clearing house",
+  "Both sides equally"
+ ],
+ "3.4-q1": [
+  "Contango",
+  "Flat structure",
+  "A negative spread"
+ ],
+ "3.4-q11": [
+  "Buying now and storing for later",
+  "Selling forward and storing now",
+  "Delaying sales until prices rise"
+ ],
+ "3.4-q12": [
+  "Crude price minus freight",
+  "Product price minus refinery fees",
+  "Diesel price minus gasoline price"
+ ],
+ "3.5-q10": [
+  "The flat price fell and the hedge was too small",
+  "Freight was booked at the wrong rate",
+  "The hedge was in the wrong month"
+ ],
+ "3.5-q13": [
+  "P&L from cash paid to counterparties",
+  "P&L from the credit limits used",
+  "P&L from the open recaps"
+ ],
+ "3.6-q1": [
+  "Loading must be completed by 12 May",
+  "The ship must sail between 10 and 12 May",
+  "The B/L must be dated 10 to 12 May"
+ ],
+ "3.6-q14": [
+  "The laycan moves to 14 May automatically",
+  "The buyer pays demurrage from 12 May",
+  "The price is reset to the new arrival date"
+ ],
+ "3.7-q12": [
+  "Lifting the offer",
+  "A tender",
+  "A stop-loss"
+ ],
+ "3.7-q15": [
+  "A spread trade between two months",
+  "A trade done outside the window",
+  "A trade with no broker involved"
+ ],
+ "3.8-q3": [
+  "Each sale in the chain needs a new LC",
+  "Each party can change the price",
+  "The cargo must be inspected at each sale"
+ ],
+ "3.8-q7": [
+  "Longs cannot sell their contracts",
+  "The exchange raises margins sharply",
+  "Buyers cannot find ships for the cargo"
+ ],
+ "3.8-q9": [
+  "Is damaged or off-spec",
+  "Is stuck at a closed port",
+  "Is under sanctions review"
+ ],
+ "3.8-q13": [
+  "Pay a premium, as supply is tight",
+  "Offer the seller a forward swap",
+  "Bid at the market, as usual"
+ ],
+ "3.8-q14": [
+  "Raised margins and kept trading open",
+  "Set a fixed closing price by decree",
+  "Banned short selling for a month"
+ ],
+ "4.1-q3": [
+  "The flat price of Brent",
+  "Freight on Gulf to Asia routes",
+  "The Dubai futures price"
+ ],
+ "4.1-q7": [
+  "PJM",
+  "CAISO",
+  "MISO"
+ ],
+ "4.1-q11": [
+  "WTI Cushing only",
+  "LOOP and St. James",
+  "Corpus Christi and Beaumont"
+ ],
+ "4.1-q15": [
+  "COMEX plus a delivery premium",
+  "The Shanghai price plus freight",
+  "LME minus TC/RC"
+ ],
+ "4.1-q16": [
+  "NYMEX",
+  "The Dubai Mercantile Exchange",
+  "ICE Futures Europe"
+ ],
+ "4.1-q18": [
+  "ERCOT North Hub on ICE",
+  "PJM West Hub day-ahead",
+  "NBP day-ahead gas"
+ ],
+ "4.2-q4": [
+  "The buyer asked for a discount",
+  "The final invoice was rejected",
+  "The LC has not been opened yet"
+ ],
+ "4.2-q11": [
+  "The seller chooses when to fix the price",
+  "The price fixes when the ship arrives",
+  "The price fixes on the B/L date"
+ ],
+ "4.2-q13": [
+  "Total weight times the LME cathode price",
+  "Payable metal at the LME price, plus TC/RC",
+  "Contained metal at the cathode premium"
+ ],
+ "4.3-q1": [
+  "The day's futures settlement price",
+  "The day's freight assessment",
+  "The exchange's margin levels"
+ ],
+ "4.3-q7": [
+  "They are cleared by the exchange",
+  "They are always done at a loss",
+  "They count only for the next day"
+ ],
+ "4.3-q8": [
+  "Exchange settlement prices at the close",
+  "A 30-minute closing window like Platts",
+  "Broker quotes collected at noon"
+ ],
+ "4.3-q11": [
+  "Which exchange lists the benchmark",
+  "The payment terms in the contract",
+  "The pricing period length"
+ ],
+ "4.3-q14": [
+  "Only Platts editors until the close",
+  "Only the two sides of each trade",
+  "Only exchange members"
+ ],
+ "4.4-q1": [
+  "Wherever the delivered price is higher",
+  "Wherever freight is cheaper",
+  "To the buyer who pays fastest"
+ ],
+ "4.4-q2": [
+  "Freight to the buyer",
+  "Port and canal fees",
+  "Cargo insurance"
+ ],
+ "4.4-q4": [
+  "They become less attractive",
+  "They stay the same, as WTI is the benchmark",
+  "They move to the Pacific coast"
+ ],
+ "4.4-q7": [
+  "Different freight costs to each refinery",
+  "Different crude benchmarks used",
+  "Different payment terms"
+ ],
+ "4.4-q12": [
+  "Short-haul arbs tend to close",
+  "Long-haul arbs tend to widen",
+  "Only the futures spread changes"
+ ],
+ "4.4-q16": [
+  "The refinery's margin after costs",
+  "The crude's price at the load port",
+  "The value of the gasoline yield only"
+ ],
+ "4.5-q4": [
+  "A slope to Brent plus a constant",
+  "TTF minus freight",
+  "JKM plus a fixed fee"
+ ],
+ "4.5-q5": [
+  "ICE gasoil futures plus freight",
+  "Dated Brent plus a crack",
+  "Argus Singapore plus a fee"
+ ],
+ "4.5-q11": [
+  "Henry Hub times 115% plus a fee",
+  "TTF plus a fixed premium",
+  "JKM minus freight to Japan"
+ ],
+ "4.5-q15": [
+  "The first days of the month, when this month's gas is traded",
+  "The week NYMEX gas futures expire",
+  "The week pipelines publish their capacity"
+ ],
+ "5.1-q2": [
+  "All 40, in order of time",
+  "The ones about the biggest price moves",
+  "The ones with the best headlines"
+ ],
+ "5.1-q8": [
+  "After the European close",
+  "At lunchtime",
+  "Before the Platts window"
+ ],
+ "5.1-q12": [
+  "Check the flat price move against the futures",
+  "Ask a broker where spreads are now",
+  "Look at today's settlement only"
+ ],
+ "5.1-q13": [
+  "Last month's P&L and positions",
+  "The vessel's Q88 and vetting",
+  "The latest EIA inventory report"
+ ],
+ "5.2-q1": [
+  "March only",
+  "April only",
+  "March and May"
+ ],
+ "5.2-q2": [
+  "Book a hedge yourself to close the gap",
+  "Leave it until the month-end reconciliation",
+  "Ask risk to remove it from the report"
+ ],
+ "5.2-q5": [
+  "Let them expire and rehedge after pricing",
+  "Take delivery at Cushing",
+  "Close them and keep the cargo unhedged"
+ ],
+ "5.2-q7": [
+  "Book 5 more lots yourself to match",
+  "Ask the clearer to cancel 5 lots",
+  "Wait for next month's statement"
+ ],
+ "5.2-q9": [
+  "Each hedge has been paid on time",
+  "Each deal has a signed confirmation",
+  "Each hedge is within the trader's limit"
+ ],
+ "5.2-q12": [
+  "When the trader agrees to delay it",
+  "When the numbers need more checking",
+  "When month-end falls on a weekend"
+ ],
+ "5.2-q14": [
+  "Only the invoice and payment dates change",
+  "Nothing, the pricing days are fixed at signing",
+  "The whole pricing period moves to April"
+ ],
+ "5.2-q16": [
+  "Or the trader's limit is cut the next day",
+  "Or the hedge stops counting as a hedge",
+  "Or interest is charged at month-end"
+ ],
+ "5.3-q1": [
+  "Accept theirs, as they sent the confirmation",
+  "Change your booking to match theirs",
+  "Wait for the invoice to settle it"
+ ],
+ "5.3-q3": [
+  "The payment terms",
+  "The pricing period",
+  "The laycan and load port"
+ ],
+ "5.3-q4": [
+  "A lower price for the cargo",
+  "A shorter laycan",
+  "A bigger quantity tolerance"
+ ],
+ "5.3-q9": [
+  "'About 30 kt', as agreed on the phone",
+  "30,000 t exactly, with no tolerance",
+  "30 kt ±10% at the buyer's option"
+ ],
+ "5.3-q12": [
+  "The old deal is deleted and a new one booked",
+  "The change is noted in the chat only",
+  "The deal is cancelled and recapped again"
+ ],
+ "5.3-q13": [
+  "So the exchange knows which cargo it covers",
+  "So the clearer can charge less margin",
+  "So the invoice shows the hedge price"
+ ],
+ "5.3-q14": [
+  "Trade now and onboard them afterwards",
+  "Trade if the broker vouches for them",
+  "Trade with a smaller cargo for now"
+ ],
+ "5.4-q3": [
+  "More crude arriving in Europe, weaker European differentials",
+  "Higher freight from Europe to Asia only",
+  "Weaker Asian demand for Middle East crude"
+ ],
+ "5.4-q6": [
+  "More crude demand and weaker local products",
+  "Lower freight in Northwest Europe only",
+  "Higher Brent flat price worldwide"
+ ],
+ "5.4-q8": [
+  "LME stocks",
+  "Gasoline exports",
+  "Steel output"
+ ],
+ "5.4-q14": [
+  "India's demand fell, so Russia sent less crude",
+  "European refiners switched to Russian products",
+  "Freight costs fell on the Europe route"
+ ],
+ "5.4-q15": [
+  "Each covers a different region",
+  "Only the IEA covers supply",
+  "They are used to check each other's prices"
+ ],
+ "5.5-q2": [
+  "The arb may look shut when it is open",
+  "The margin on the sheet stays right",
+  "Only the P&L for yesterday changes"
+ ],
+ "5.5-q3": [
+  "Wider than storage costs alone",
+  "Any size, as long as it is positive",
+  "Narrower than the cost of financing"
+ ],
+ "5.5-q4": [
+  "Freight is the input that matters least",
+  "The arb is open whatever freight does",
+  "The price inputs can be ignored"
+ ],
+ "5.5-q14": [
+  "To keep the file size small",
+  "So the trader can't change it later",
+  "Because risk owns each version"
+ ],
+ "5.6-q1": [
+  "Fix it quietly before risk notices",
+  "Wait until the end of the day to fix it",
+  "Ask the back office to fix it"
+ ],
+ "5.6-q2": [
+  "\"Done 500 Apr at minus 0.35\"",
+  "\"Done 500 kb at minus 0.35, confirming\"",
+  "\"Done some Apr barrels, details to follow\""
+ ],
+ "5.6-q4": [
+  "\"Customer may call about a fixation tomorrow\"",
+  "\"Fixation pending, see the email chain\"",
+  "\"Busy day, fixation still open, all else fine\""
+ ],
+ "5.6-q7": [
+  "Placing trades before the trader asks",
+  "Forecasting where prices will go next",
+  "Answering the trader's calls for them"
+ ],
+ "5.6-q9": [
+  "A rough range, without the exact level",
+  "The price, since the broker saw the market",
+  "Whatever the trader has said publicly"
+ ],
+ "5.6-q11": [
+  "Check with a broker that it is allowed",
+  "Buy them, as long as it is a small amount",
+  "Tell your trader after you buy them"
+ ],
+ "5.6-q16": [
+  "Pending actions and owners",
+  "Deadlines for each cargo",
+  "Open questions for the trader"
+ ],
+ "6.1-q1": [
+  "None, the laytime differences cancel out",
+  "You may pay extra freight to the shipowner",
+  "Your buyer may pay you demurrage you owe nobody"
+ ],
+ "6.1-q6": [
+  "Use 48 hours, as the trader agreed it",
+  "Use 42 hours, the average of the two",
+  "Use the charter party's laytime instead"
+ ],
+ "6.1-q8": [
+  "You may pay interest on the cargo for longer",
+  "You may need two separate inspectors",
+  "Your buyer can change the price later"
+ ],
+ "6.1-q10": [
+  "Ask for the B/L to be dated 10 March",
+  "Load anyway, as the bank will still pay",
+  "Ask the buyer to pay cash instead"
+ ],
+ "6.1-q12": [
+  "Pick a QP for them that suits the desk",
+  "Cancel the shipment until they declare",
+  "Wait for them to call before loading"
+ ],
+ "6.1-q13": [
+  "A laycan of 3 days",
+  "Payment 30 days after B/L",
+  "Demurrage at the charter party rate"
+ ],
+ "6.2-q1": [
+  "Its name and flag together",
+  "Its call sign",
+  "Its P&I club entry"
+ ],
+ "6.2-q3": [
+  "Wait until the supplier asks for it",
+  "Check it with the buyer again first",
+  "Keep it until the ship arrives"
+ ],
+ "6.2-q7": [
+  "Only on arrival at the load port",
+  "Before the deal is recapped",
+  "Once the laycan is narrowed"
+ ],
+ "6.2-q8": [
+  "Always the buyer, as it charters the ship",
+  "The terminal, from its berth schedule",
+  "Always the seller, as it loads the cargo"
+ ],
+ "6.2-q9": [
+  "Send a similar ship and tell them on arrival",
+  "Cancel the deal under force majeure",
+  "Wait for the ship to be repaired"
+ ],
+ "6.2-q12": [
+  "The B/L names the buyer and cannot change",
+  "The cargo can be released to anyone holding a copy",
+  "The shipowner decides who receives the cargo"
+ ],
+ "6.3-q2": [
+  "None, vetting is the buyer's risk",
+  "Rejection is fine if done before arrival",
+  "The buyer must accept a lower price"
+ ],
+ "6.3-q6": [
+  "SIRE",
+  "Q88",
+  "CDI"
+ ],
+ "6.3-q8": [
+  "Accept it, since vetting passed",
+  "Ask for a discount to cover the risk",
+  "Ask the terminal for a one-off waiver"
+ ],
+ "6.3-q9": [
+  "Crew names and certificates only",
+  "Cargo origin and grade only",
+  "Charter rate and route only"
+ ],
+ "6.3-q10": [
+  "Accept it, AIS gaps are normal at sea",
+  "Ask the owner for a written explanation only",
+  "Accept it at a discount"
+ ],
+ "6.3-q12": [
+  "Names are not shown on AIS",
+  "The IMO number shows the owner",
+  "Names are only in the local language"
+ ],
+ "6.3-q13": [
+  "It loads, as vetting overrides the terminal",
+  "Only the freight rate changes",
+  "The buyer pays a terminal surcharge"
+ ],
+ "6.4a-q4": [
+  "The ship's chief officer",
+  "The terminal's own staff",
+  "The ship's agent"
+ ],
+ "6.4a-q7": [
+  "Ask for a second inspector",
+  "Accept it, as STS is common",
+  "Ask the seller for a lower price"
+ ],
+ "6.4a-q9": [
+  "Heel",
+  "Ullage",
+  "Flash gas"
+ ],
+ "6.4a-q11": [
+  "Free time at berth",
+  "A waiver of port dues",
+  "Customs clearance of the cargo"
+ ],
+ "6.4a-q13": [
+  "Certainly a sanctions breach",
+  "An LNG heel transfer",
+  "A shadow fleet transfer"
+ ],
+ "6.4a-q14": [
+  "Price, P&L and hedge for each deal",
+  "Counterparty, credit limit and LC status",
+  "Vessel name, flag and owner only"
+ ],
+ "6.4b-q1": [
+  "Load anyway, with the master's letter",
+  "Lower the price for the extra moisture",
+  "Load it but deduct the water weight"
+ ],
+ "6.4b-q4": [
+  "Pay quickly to secure the discount",
+  "Ask the seller for more receipts",
+  "Ask a broker if the warehouse is known"
+ ],
+ "6.4b-q5": [
+  "LME warrants only",
+  "Futures contracts at expiry",
+  "Bills of lading"
+ ],
+ "6.4b-q8": [
+  "It slows discharge at the port",
+  "It changes the assay of the cargo",
+  "It adds water weight to the invoice"
+ ],
+ "6.4b-q10": [
+  "Releases the cargo from customs",
+  "Releases the LC payment to the seller",
+  "Cancels the warehouse receipt"
+ ],
+ "6.4b-q11": [
+  "It loads using the booking weight",
+  "The ship waits until it is sent",
+  "It loads with a late fee"
+ ],
+ "6.4b-q15": [
+  "Vessel demurrage for the extra days",
+  "No charges, as the cargo has arrived",
+  "Detention only after it leaves the port"
+ ],
+ "6.5-q1": [
+  "Allocation by first come, first served",
+  "Batching",
+  "Line pack"
+ ],
+ "6.5-q9": [
+  "09:00 CET on the day",
+  "18:00 CET two days before",
+  "Month-end"
+ ],
+ "6.5-q10": [
+  "The EEX futures settlement",
+  "The intraday continuous market",
+  "Each TSO's balancing auction"
+ ],
+ "6.5-q12": [
+  "About 120 kb/d",
+  "About 80 kb/d",
+  "About 60 kb/d"
+ ],
+ "6.6-q4": [
+  "Average them to 24.95%",
+  "Use the load-port figure",
+  "Use the buyer's figure"
+ ],
+ "6.6-q8": [
+  "Nothing, just pay on Monday",
+  "The B/L date on the documents",
+  "The LC's expiry date"
+ ],
+ "6.6-q9": [
+  "The buyer asked for a discount",
+  "The LC needs a provisional invoice",
+  "The ship has not sailed yet"
+ ],
+ "6.7-q1": [
+  "None, time bars are the same in both",
+  "Your buyer's claim is automatically void",
+  "You can pass it on any time within a year"
+ ],
+ "6.7-q4": [
+  "Recap and trade ticket",
+  "B/L and certificate of origin",
+  "Invoice and LC"
+ ],
+ "6.7-q9": [
+  "Yes, for the full 0.4%",
+  "Yes, for 0.1% over the allowance",
+  "Yes, as any loss can be claimed"
+ ],
+ "6.7-q14": [
+  "The buyer is paid for the off-spec part",
+  "A new joint inspection decides it",
+  "The claim goes to the shipowner instead"
+ ],
+ "6.8-q2": [
+  "Wait to see if the ship catches up",
+  "Ask the owner to change the B/L date",
+  "Tell the counterparty only once it is late"
+ ],
+ "6.8-q3": [
+  "A credit note",
+  "A bank guarantee only",
+  "A copy B/L"
+ ],
+ "6.8-q4": [
+  "Always the shipowner",
+  "Always the receiver",
+  "Always the port authority"
+ ],
+ "6.8-q5": [
+  "A new trade ticket only",
+  "Nothing, the buyer can choose",
+  "Only the port agent's agreement"
+ ],
+ "6.8-q7": [
+  "Blend it with other cargo",
+  "Discount the price",
+  "Sell it to another buyer"
+ ],
+ "6.8-q9": [
+  "The ship always waits until the originals arrive",
+  "The cargo is discharged against copy B/Ls",
+  "The bank releases the cargo by phone"
+ ],
+ "6.8-q10": [
+  "The cargo inspector",
+  "The port agent",
+  "The receiver's bank"
+ ],
+ "6.8-q12": [
+  "Wait until the strike ends, then tell them",
+  "Declare force majeure yourself by phone",
+  "Cancel the cargo straight away"
+ ],
+ "1.1-q1": [
+  "Time",
+  "Form",
+  "Quality"
+ ],
+ "1.1-q8": [
+  "Form",
+  "Space",
+  "Credit"
+ ],
+ "1.2-q1": [
+  "Vitol",
+  "Trafigura",
+  "Mercuria"
+ ],
+ "1.2-q3": [
+  "Saudi Aramco",
+  "PetroChina",
+  "CNOOC"
+ ],
+ "1.2-q4": [
+  "Vitol",
+  "Mercuria",
+  "Trafigura"
+ ],
+ "1.2-q9": [
+  "Hartree",
+  "Castleton (CCI)",
+  "Vitol"
+ ],
+ "1.2-q12": [
+  "Most of the physical cargoes they trade",
+  "Ships and storage on long charters",
+  "Price assessments and market data"
+ ],
+ "1.2-q15": [
+  "ICE",
+  "Argus",
+  "Cheniere"
+ ],
+ "1.3-q1": [
+  "Upstream",
+  "Downstream",
+  "Trading"
+ ],
+ "1.3-q7": [
+  "Downstream",
+  "Midstream",
+  "Trading"
+ ],
+ "1.3-q8": [
+  "Midstream",
+  "Upstream",
+  "Trading"
+ ],
+ "1.3-q11": [
+  "Ore, blister, concentrate, cathode, anode",
+  "Concentrate, ore, anode, blister, cathode",
+  "Ore, concentrate, anode, blister, cathode"
+ ],
+ "1.3-q13": [
+  "To raise its energy content per tonne",
+  "To remove sulphur before it is sold",
+  "So it can be stored in pipelines"
+ ],
+ "1.3-q15": [
+  "Refuse, as only big mines can supply smelters",
+  "Ship each one to a different smelter",
+  "Sell each one at a discount for arsenic"
+ ],
+ "1.3-q16": [
+  "Grid rules require monthly balancing only",
+  "It is always priced day-ahead",
+  "Plants cannot change their output"
+ ],
+ "1.4-q1": [
+  "Geneva",
+  "Singapore",
+  "London"
+ ],
+ "1.4-q2": [
+  "Geneva",
+  "Chicago",
+  "New York"
+ ],
+ "1.4-q8": [
+  "Geneva",
+  "Houston",
+  "New York"
+ ],
+ "1.4-q10": [
+  "Baar",
+  "Houston",
+  "Geneva"
+ ],
+ "1.4-q14": [
+  "Singapore",
+  "Geneva",
+  "London"
+ ],
+ "1.5-q1": [
+  "CME",
+  "LME",
+  "EEX"
+ ],
+ "1.5-q4": [
+  "Nothing until expiry",
+  "A margin refund",
+  "A credit limit cut"
+ ],
+ "1.5-q5": [
+  "NYMEX WTI",
+  "LME copper",
+  "COMEX copper"
+ ],
+ "1.5-q6": [
+  "Chartering ships",
+  "Moving most physical cargoes",
+  "Financing cargoes"
+ ],
+ "1.5-q8": [
+  "EPEX SPOT",
+  "ICE",
+  "NYMEX"
+ ],
+ "1.5-q10": [
+  "Copper futures",
+  "Henry Hub gas",
+  "Iron ore futures"
+ ],
+ "1.5-q13": [
+  "Nothing, as the hedge is matched",
+  "A new bill of lading",
+  "A higher credit limit"
+ ],
+ "1.5-q14": [
+  "The price reporting agency",
+  "The broker",
+  "The exchange's market maker"
+ ],
+ "1.6-q3": [
+  "Argus",
+  "Bloomberg",
+  "Platts"
+ ],
+ "1.6-q7": [
+  "Monthly",
+  "Weekly",
+  "Once a year"
+ ],
+ "1.6-q11": [
+  "Platts",
+  "Fastmarkets",
+  "OPIS"
+ ],
+ "2.1-q1": [
+  "Risk",
+  "Compliance",
+  "The trader"
+ ],
+ "2.1-q2": [
+  "Operator",
+  "Trader Assistant",
+  "Settlements"
+ ],
+ "2.1-q6": [
+  "The settlements team",
+  "The originator",
+  "Risk"
+ ],
+ "2.1-q8": [
+  "The trader",
+  "Compliance",
+  "The trader assistant"
+ ],
+ "2.1-q10": [
+  "Risk",
+  "Operations",
+  "Credit"
+ ],
+ "2.1-q12": [
+  "Chartering",
+  "Credit",
+  "Settlements"
+ ],
+ "2.1-q17": [
+  "Risk",
+  "Settlements",
+  "Operations"
+ ],
+ "2.2-q1": [
+  "Nomination",
+  "Invoicing",
+  "Deal capture"
+ ],
+ "2.2-q3": [
+  "Only the TA who booked it",
+  "Only the trader's book",
+  "Only risk, at month-end"
+ ],
+ "2.2-q5": [
+  "After the long-form contract is signed",
+  "When the cargo loads",
+  "After discharge"
+ ],
+ "2.2-q10": [
+  "Agreeing the deal on chat",
+  "Sending the recap",
+  "Loading the cargo"
+ ],
+ "2.2-q16": [
+  "Subject to final pricing",
+  "Subject to freight",
+  "Subject to the B/L date"
+ ],
+ "2.3-q1": [
+  "ICE Chat",
+  "Excel",
+  "The recap email"
+ ],
+ "2.3-q3": [
+  "Recap",
+  "SOF",
+  "NOR"
+ ],
+ "2.3-q8": [
+  "The ETRM",
+  "The PRA's website",
+  "Bloomberg chat"
+ ],
+ "2.3-q11": [
+  "Endur",
+  "Q88",
+  "RightShip"
+ ],
+ "2.3-q12": [
+  "Publish benchmark prices",
+  "Book deals",
+  "Vet ships"
+ ],
+ "2.4-q1": [
+  "Settlements",
+  "Risk",
+  "Operations"
+ ],
+ "2.4-q6": [
+  "When Asia opens",
+  "At the London close",
+  "At noon"
+ ],
+ "2.4-q7": [
+  "To catch the Asian close",
+  "Because NYMEX opens at 4 AM",
+  "To beat the Platts window"
+ ],
+ "2.4-q11": [
+  "Tell the trader to cancel the deal",
+  "Leave it until tomorrow morning",
+  "Email the shipowner and log off"
+ ],
+ "2.4-q13": [
+  "Singapore is in the middle of its night",
+  "Singapore has not opened yet",
+  "Singapore is in its morning session"
+ ],
+ "2.4-q16": [
+  "Flat May",
+  "Long May",
+  "Over-hedged May"
+ ],
+ "3.1-q1": [
+  "Long",
+  "Flat",
+  "Hedged"
+ ],
+ "3.1-q4": [
+  "Flat",
+  "Short",
+  "Hedged"
+ ],
+ "3.1-q9": [
+  "Prompt",
+  "Tight",
+  "Even"
+ ],
+ "3.1-q14": [
+  "Long 2 Mb",
+  "Short 1 Mb",
+  "Long 1 Mb"
+ ],
+ "3.2-q5": [
+  "Lift the offer",
+  "Counter",
+  "Work an order"
+ ],
+ "3.2-q6": [
+  "Spot deal",
+  "Tender",
+  "Swap"
+ ],
+ "3.2-q9": [
+  "A buyer pays 70.10 to lift the offer",
+  "A seller gets 70.30 to hit the bid",
+  "A buyer pays 70.20, the mid"
+ ],
+ "3.2-q11": [
+  "Book-out",
+  "Swap",
+  "Term deal"
+ ],
+ "3.2-q15": [
+  "Discharge",
+  "The invoice",
+  "The nomination"
+ ],
+ "3.3-q3": [
+  "To avoid shipping cargoes",
+  "To skip documents",
+  "To earn the exchange fees"
+ ],
+ "3.3-q9": [
+  "A call option",
+  "A March futures contract bought on 1 March",
+  "A physical cargo for June"
+ ],
+ "3.3-q14": [
+  "5,000",
+  "500,000",
+  "50,000,000"
+ ],
+ "3.3-q15": [
+  "Sell a swap",
+  "Sell a put option",
+  "Buy a put option"
+ ],
+ "3.4-q2": [
+  "Backwardation",
+  "A flat curve",
+  "A steep backwardation"
+ ],
+ "3.4-q5": [
+  "An EFP",
+  "A book-out",
+  "A spread trade"
+ ],
+ "3.4-q6": [
+  "Crack spread",
+  "Time spread",
+  "Dark spread"
+ ],
+ "3.4-q9": [
+  "Backwardation",
+  "Neither",
+  "A crack"
+ ],
+ "3.4-q13": [
+  "No, it loses $15/t",
+  "Yes, by about $45/t",
+  "Yes, by about $75/t"
+ ],
+ "3.4-q15": [
+  "The month a ship arrives",
+  "The first month of the year",
+  "The most traded contract"
+ ],
+ "3.5-q1": [
+  "Premium",
+  "Flat price",
+  "Spread"
+ ],
+ "3.5-q6": [
+  "Unrealised",
+  "Neither",
+  "Both"
+ ],
+ "3.5-q7": [
+  "Flat price",
+  "Discount",
+  "Spread"
+ ],
+ "3.5-q9": [
+  "On the flat price",
+  "On exchange fees",
+  "On freight alone"
+ ],
+ "3.5-q14": [
+  "+$10,000",
+  "−$100,000",
+  "+$1,000,000"
+ ],
+ "3.6-q4": [
+  "Daytime hours only",
+  "Weekends only",
+  "Weekdays only"
+ ],
+ "3.6-q5": [
+  "Lifting",
+  "Cargo",
+  "Batch"
+ ],
+ "3.6-q9": [
+  "Kilobyte",
+  "Thousand tonnes",
+  "Kilo-barrel per day"
+ ],
+ "3.6-q10": [
+  "Barrels",
+  "Tonnes",
+  "Megawatt hours"
+ ],
+ "3.6-q12": [
+  "Every hour of every day",
+  "Only weekends",
+  "The night hours"
+ ],
+ "3.7-q1": [
+  "Sold",
+  "Asked a question",
+  "Countered"
+ ],
+ "3.7-q2": [
+  "The offer",
+  "The mid",
+  "A firm offer"
+ ],
+ "3.7-q4": [
+  "Cancelled your price",
+  "Bought at the offer",
+  "Countered the bid"
+ ],
+ "3.7-q7": [
+  "The mid-price",
+  "The bid",
+  "The settlement"
+ ],
+ "3.7-q8": [
+  "Mine",
+  "Paid",
+  "Yours"
+ ],
+ "3.7-q10": [
+  "The ship's length",
+  "The price",
+  "The tolerance"
+ ],
+ "3.7-q14": [
+  "'Yours at 0.30'",
+  "'Off'",
+  "'Mine at 0.30'"
+ ],
+ "3.8-q2": [
+  "Copper",
+  "Zinc",
+  "Aluminium"
+ ],
+ "3.8-q4": [
+  "Co-load",
+  "Distressed cargo",
+  "EFP"
+ ],
+ "3.8-q5": [
+  "Too much supply",
+  "No buyers",
+  "Weak spreads"
+ ],
+ "3.8-q11": [
+  "Two ships loading at once",
+  "A loan secured on cargo",
+  "Two buyers for one parcel"
+ ],
+ "3.8-q16": [
+  "Nothing, only the first seller is affected",
+  "The cargo price resets",
+  "The buyer's LC is cancelled"
+ ],
+ "4.1-q1": [
+  "WTI",
+  "Henry Hub",
+  "Dated Brent"
+ ],
+ "4.1-q4": [
+  "US crude",
+  "European power",
+  "European gas"
+ ],
+ "4.1-q6": [
+  "RBOB",
+  "TTF",
+  "Brent"
+ ],
+ "4.1-q8": [
+  "JKM",
+  "Dubai/Oman",
+  "Dated Brent"
+ ],
+ "4.1-q13": [
+  "JKM",
+  "Henry Hub",
+  "Waha"
+ ],
+ "4.1-q19": [
+  "WTI Cushing",
+  "Dubai",
+  "Murban"
+ ],
+ "4.2-q1": [
+  "The Dated average",
+  "Both",
+  "Neither"
+ ],
+ "4.2-q7": [
+  "The differential changes",
+  "Nothing, the price is already fixed",
+  "The invoice currency changes"
+ ],
+ "4.2-q9": [
+  "April",
+  "May",
+  "July"
+ ],
+ "4.2-q15": [
+  "6 to 10 March",
+  "10 to 14 March",
+  "9 to 13 March"
+ ],
+ "4.3-q4": [
+  "All day",
+  "About 4 hours",
+  "About 5 minutes"
+ ],
+ "4.3-q10": [
+  "Nothing, the window does not affect physical deals",
+  "Your deal is cancelled",
+  "Your differential widens"
+ ],
+ "4.4-q5": [
+  "Brent-WTI",
+  "LME cash-to-3s",
+  "Henry Hub vs NBP"
+ ],
+ "4.4-q9": [
+  "$79",
+  "$82",
+  "$77"
+ ],
+ "4.4-q11": [
+  "Storing crude for six months",
+  "Moving diesel from Europe to Africa",
+  "Buying a cargo for one month and selling it for another"
+ ],
+ "4.4-q14": [
+  "China exports more copper",
+  "Nothing changes",
+  "LME stocks rise"
+ ],
+ "4.5-q1": [
+  "Henry Hub futures",
+  "TC/RC",
+  "LME cash-to-3s"
+ ],
+ "4.5-q8": [
+  "NBP",
+  "TTF",
+  "Henry Hub"
+ ],
+ "4.5-q12": [
+  "$5.50",
+  "$6.45",
+  "$3.45"
+ ],
+ "4.5-q13": [
+  "A well-supplied market",
+  "Low freight rates",
+  "A contango market"
+ ],
+ "4.5-q17": [
+  "$80.50",
+  "$75.40",
+  "$78.10"
+ ],
+ "5.1-q1": [
+  "API on Tuesday",
+  "Broker estimates",
+  "EIA on Friday"
+ ],
+ "5.1-q6": [
+  "Closing price",
+  "Opening price",
+  "3-month price"
+ ],
+ "5.1-q11": [
+  "Yesterday's settlement",
+  "A broker's lunch invite",
+  "Last week's P&L"
+ ],
+ "5.1-q16": [
+  "Hedging",
+  "Netting",
+  "Front-running"
+ ],
+ "5.2-q6": [
+  "New deals",
+  "Costs",
+  "Flat price"
+ ],
+ "5.2-q11": [
+  "Costs",
+  "New deals",
+  "Spreads"
+ ],
+ "5.3-q6": [
+  "Ship the metal",
+  "Send the final invoice",
+  "Open an LC"
+ ],
+ "5.3-q8": [
+  "Chartering",
+  "Marketing",
+  "Settlements"
+ ],
+ "5.4-q1": [
+  "STEO",
+  "OMR",
+  "WPSR"
+ ],
+ "5.4-q5": [
+  "Arbitrage Information Sheet",
+  "Average Index Spread",
+  "Automated Inspection Survey"
+ ],
+ "5.4-q11": [
+  "Tell another client it came from that broker's client",
+  "Ignore it, broker colour is useless",
+  "Trade on it before telling the trader"
+ ],
+ "5.4-q13": [
+  "Gasoline",
+  "Natural gas",
+  "Aluminium"
+ ],
+ "5.5-q6": [
+  "The trader's memory",
+  "Exchange settlements",
+  "The PRA's freight assessment only"
+ ],
+ "5.5-q7": [
+  "$60/t",
+  "$20/t",
+  "$8/t"
+ ],
+ "5.5-q9": [
+  "Yes, at +$30/t",
+  "No, it loses $27/t",
+  "Yes, at +$8/t"
+ ],
+ "5.5-q10": [
+  "The port distance",
+  "The barrels-per-tonne factor",
+  "The insurance rate"
+ ],
+ "5.5-q11": [
+  "+$4.00/bbl",
+  "−$1.00/bbl",
+  "+$1.60/bbl"
+ ],
+ "5.5-q15": [
+  "Leave it, as the trader likes the number",
+  "Fix it quietly so nobody notices",
+  "Fix it and keep the old number on file"
+ ],
+ "5.6-q5": [
+  "The broker",
+  "Chartering",
+  "Settlements"
+ ],
+ "5.6-q12": [
+  "The broker",
+  "Chartering",
+  "Operations"
+ ],
+ "5.6-q13": [
+  "Python",
+  "Bloomberg chat",
+  "SQL"
+ ],
+ "6.1-q14": [
+  "$0",
+  "$50,000",
+  "$100,000"
+ ],
+ "6.1-q15": [
+  "The port agent",
+  "The ship's master",
+  "The inspector"
+ ],
+ "6.2-q5": [
+  "SOF",
+  "COT",
+  "QP"
+ ],
+ "6.2-q10": [
+  "To be negotiated",
+  "Tonnes by number",
+  "Time before nomination"
+ ],
+ "6.2-q14": [
+  "It moves to next year",
+  "It is refunded automatically",
+  "It passes to the seller"
+ ],
+ "6.3-q1": [
+  "RightShip",
+  "Q88",
+  "CDI"
+ ],
+ "6.3-q4": [
+  "SOF",
+  "NOR",
+  "SIRE report"
+ ],
+ "6.4a-q1": [
+  "B/L",
+  "Invoice",
+  "ETA notice"
+ ],
+ "6.4a-q5": [
+  "The ship's figure",
+  "The outturn figure at discharge",
+  "The average of ship and shore"
+ ],
+ "6.4b-q7": [
+  "$5,000",
+  "$500",
+  "$500,000"
+ ],
+ "6.4b-q13": [
+  "Vessel general manifest",
+  "Variable grade metal",
+  "Verified gross measurement"
+ ],
+ "6.5-q3": [
+  "A book-out",
+  "A recap",
+  "Prorationing"
+ ],
+ "6.5-q4": [
+  "Imbalance",
+  "Prorationing",
+  "An EFP"
+ ],
+ "6.5-q7": [
+  "Location",
+  "Quality",
+  "Tank"
+ ],
+ "6.5-q13": [
+  "Evening",
+  "Intraday 3",
+  "Intraday 1"
+ ],
+ "6.6-q1": [
+  "New B/L",
+  "Vessel nomination",
+  "Provisional invoice"
+ ],
+ "6.6-q5": [
+  "Wet tonnes",
+  "Container count",
+  "Gross tonnes"
+ ],
+ "6.6-q10": [
+  "$2,100,000",
+  "$21,000",
+  "$231,000"
+ ],
+ "6.6-q11": [
+  "The inspector directly to the buyer",
+  "The broker",
+  "The trader"
+ ],
+ "6.6-q12": [
+  "1,000,000 × $75",
+  "The average of the two",
+  "998,500 × $75"
+ ],
+ "6.6-q14": [
+  "10 April",
+  "8 April",
+  "11 April"
+ ],
+ "6.6-q15": [
+  "10,800 dmt",
+  "10,000 dmt",
+  "8,000 dmt"
+ ],
+ "6.7-q3": [
+  "Demurrage",
+  "Freight",
+  "Detention"
+ ],
+ "6.7-q7": [
+  "$60,000",
+  "$140,000",
+  "$48,000"
+ ],
+ "6.7-q10": [
+  "On day 59, to keep it simple",
+  "After you settle with the buyer",
+  "Once the buyer's lawyer confirms it"
+ ],
+ "6.7-q12": [
+  "$20,000",
+  "$40,000",
+  "$5,000"
+ ],
+ "6.8-q13": [
+  "They cancelled all contracts",
+  "They accepted it at once",
+  "They took it to the LNG regulator"
+ ],
+ "6.8-q14": [
+  "Chartering",
+  "The broker",
+  "The owner"
+ ]
+}

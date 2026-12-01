@@ -62,6 +62,20 @@ for f in sorted(glob.glob('data/more/cat*.json')):
                 q['options'] = [{'key': k, 'text': o['text']} for k, o in zip('ABCDE', opts)]
                 q['answer'] = next(o['key'] for o in q['options'] if o['text'] == right)
             l['questions'].append(q)
+# Fixes keyed by question id (data/fixes): believable wrong options, and True/False statements flipped to False.
+OPT_FIX = json.load(open('data/fixes/options.json'))
+TF_FIX = json.load(open('data/fixes/tf.json'))
+ANS_FIX = json.load(open('data/fixes/answers.json'))
+for l in src:
+    for q in l['questions']:
+        if q['id'] in OPT_FIX and q.get('options'):
+            right = ANS_FIX.get(q['id']) or next(o['text'] for o in q['options'] if o['key'] == q['answer'])
+            opts = [right] + OPT_FIX[q['id']]
+            random.Random('opt' + q['id']).shuffle(opts)
+            q['options'] = [{'key': k, 'text': t} for k, t in zip('ABCDE', opts)]
+            q['answer'] = 'ABCDE'[opts.index(right)]
+        if q['id'] in TF_FIX and q['type'] == 'tf':
+            q.update(TF_FIX[q['id']], answer='False')
 fills = [q for l in src for q in l['questions'] if q['type'] == 'fill']
 for q in fills:
     q['answer'] = CLEAN.get(q['answer'], q['answer'])

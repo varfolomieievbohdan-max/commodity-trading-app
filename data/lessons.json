@@ -22,18 +22,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Time"
-     },
-     {
-      "key": "B",
       "text": "Space"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Form"
+     },
+     {
+      "key": "C",
+      "text": "Quality"
+     },
+     {
+      "key": "D",
+      "text": "Time"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 0
    },
@@ -45,18 +49,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Store the cargo and sell forward"
+      "text": "Sell spot and lend the cash out"
      },
      {
       "key": "B",
-      "text": "Sell immediately"
+      "text": "Store the cargo and sell forward"
      },
      {
       "key": "C",
-      "text": "Blend it"
+      "text": "Sell the cargo now and buy it back forward"
+     },
+     {
+      "key": "D",
+      "text": "Buy forward and cancel the storage"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 1
    },
@@ -92,18 +100,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Margins are thin and demurrage eats them"
+      "text": "Freight is paid by the day, so the cargo price changes"
      },
      {
       "key": "B",
-      "text": "Ships are illegal to delay"
+      "text": "Margins are thin and demurrage eats them"
      },
      {
       "key": "C",
-      "text": "Prices always fall"
+      "text": "The pricing window closes and the deal is void"
+     },
+     {
+      "key": "D",
+      "text": "The LC expires on the second day"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 3
    },
@@ -115,18 +127,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A prepayment"
+      "text": "An offtake swap"
      },
      {
       "key": "B",
-      "text": "A tender"
+      "text": "A tolling deal"
      },
      {
       "key": "C",
-      "text": "A swap"
+      "text": "A tender"
+     },
+     {
+      "key": "D",
+      "text": "A prepayment"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 6
    },
@@ -145,18 +161,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Form"
+      "text": "Time"
      },
      {
       "key": "B",
-      "text": "Time"
+      "text": "Credit"
      },
      {
       "key": "C",
       "text": "Space"
+     },
+     {
+      "key": "D",
+      "text": "Form"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "Holding a product until it is worth more is transformation in time.",
     "id": "1.1-q8",
     "rank": "intern",
@@ -250,11 +270,15 @@
      },
      {
       "key": "B",
-      "text": "To list on an exchange"
+      "text": "To avoid hedging the flat price"
      },
      {
       "key": "C",
-      "text": "To avoid needing a hedge"
+      "text": "To list the asset on an exchange"
+     },
+     {
+      "key": "D",
+      "text": "To earn a fixed dividend from the asset"
      }
     ],
     "answer": "A",
@@ -278,18 +302,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nationalisations and OPEC broke up the majors' integrated chains"
+      "text": "The majors sold their tanker fleets to traders"
      },
      {
       "key": "B",
-      "text": "Banks stopped lending to producers"
+      "text": "Banks stopped lending to oil producers"
      },
      {
       "key": "C",
-      "text": "Exchanges banned the majors from trading"
+      "text": "Exchanges began clearing physical cargoes"
+     },
+     {
+      "key": "D",
+      "text": "OPEC and nationalisations broke up the majors' chains"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Producers took control of their oil, so a spot market opened between them and refiners. Traders filled it.",
     "id": "1.1-q15",
     "rank": "intern",
@@ -338,18 +366,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Vitol"
+      "text": "Trafigura"
      },
      {
       "key": "B",
-      "text": "Glencore"
+      "text": "Mercuria"
      },
      {
       "key": "C",
-      "text": "Trafigura"
+      "text": "Vitol"
+     },
+     {
+      "key": "D",
+      "text": "Glencore"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 0
    },
@@ -370,18 +402,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Saudi Aramco"
+      "text": "CNOOC"
      },
      {
       "key": "B",
-      "text": "Sinopec"
+      "text": "PetroChina"
      },
      {
       "key": "C",
-      "text": "Petrobras"
+      "text": "Saudi Aramco"
+     },
+     {
+      "key": "D",
+      "text": "Sinopec"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 3
    },
@@ -397,14 +433,18 @@
      },
      {
       "key": "B",
-      "text": "Glencore"
+      "text": "Mercuria"
      },
      {
       "key": "C",
-      "text": "Mercuria"
+      "text": "Glencore"
+     },
+     {
+      "key": "D",
+      "text": "Trafigura"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "intern",
     "point": 0
    },
@@ -461,9 +501,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria are owned mainly by their employees or partners.",
-    "answer": "True",
-    "why": "These houses are private. Glencore is the exception: it is listed.",
+    "prompt": "Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria are all listed on stock exchanges.",
+    "answer": "False",
+    "why": "They are private, owned mainly by employees or partners. Glencore is the exception: it is listed.",
     "id": "1.2-q8",
     "rank": "intern",
     "point": 0
@@ -483,6 +523,10 @@
      {
       "key": "C",
       "text": "Castleton (CCI)"
+     },
+     {
+      "key": "D",
+      "text": "Vitol"
      }
     ],
     "answer": "A",
@@ -497,19 +541,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Brokers"
+      "text": "Specialist oil brokers"
      },
      {
       "key": "B",
-      "text": "Price reporting agencies"
+      "text": "Independent trading houses"
      },
      {
       "key": "C",
-      "text": "Trading arms of national oil companies"
+      "text": "National oil company trading arms"
      },
      {
       "key": "D",
-      "text": "Oil majors"
+      "text": "Trading desks of oil majors"
      }
     ],
     "answer": "C",
@@ -533,18 +577,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Ships and storage tanks"
+      "text": "Price assessments and market data"
      },
      {
       "key": "B",
-      "text": "Most of the world's physical cargoes"
+      "text": "Ships and storage on long charters"
      },
      {
       "key": "C",
+      "text": "Most of the physical cargoes they trade"
+     },
+     {
+      "key": "D",
       "text": "Credit and hedging lines"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Most banks left physical trading but still finance traders and offer hedging.",
     "id": "1.2-q12",
     "rank": "intern",
@@ -596,14 +644,18 @@
      },
      {
       "key": "B",
-      "text": "JERA"
+      "text": "Argus"
      },
      {
       "key": "C",
-      "text": "Argus"
+      "text": "JERA"
+     },
+     {
+      "key": "D",
+      "text": "Cheniere"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "JERA, a Japanese utility, is one of the world's largest LNG buyers.",
     "id": "1.2-q15",
     "rank": "intern",
@@ -643,18 +695,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Upstream"
+      "text": "Midstream"
      },
      {
       "key": "B",
-      "text": "Midstream"
+      "text": "Upstream"
      },
      {
       "key": "C",
       "text": "Downstream"
+     },
+     {
+      "key": "D",
+      "text": "Trading"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 0
    },
@@ -698,10 +754,14 @@
      },
      {
       "key": "C",
+      "text": "Russia"
+     },
+     {
+      "key": "D",
       "text": "United States"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "rank": "intern",
     "point": 4
    },
@@ -713,18 +773,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Aggregate and blend their concentrate to smelter specs"
+      "text": "Hedge the mine's output on the LME"
      },
      {
       "key": "B",
-      "text": "Set the LME price"
+      "text": "Blend their concentrate to smelter specs"
      },
      {
       "key": "C",
-      "text": "Run the smelters"
+      "text": "Lend the mine equipment for smelting"
+     },
+     {
+      "key": "D",
+      "text": "Buy the mine's cathode at a fixed price"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 5
    },
@@ -743,18 +807,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Upstream"
+      "text": "Trading"
      },
      {
       "key": "B",
-      "text": "Downstream"
+      "text": "Upstream"
      },
      {
       "key": "C",
+      "text": "Downstream"
+     },
+     {
+      "key": "D",
       "text": "Midstream"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Upstream finds and produces the raw commodity.",
     "id": "1.3-q7",
     "rank": "intern",
@@ -766,7 +834,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Midstream"
+      "text": "Downstream"
      },
      {
       "key": "B",
@@ -774,10 +842,14 @@
      },
      {
       "key": "C",
-      "text": "Downstream"
+      "text": "Trading"
+     },
+     {
+      "key": "D",
+      "text": "Midstream"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Downstream processes and sells to end users.",
     "id": "1.3-q8",
     "rank": "intern",
@@ -785,8 +857,8 @@
    },
    {
     "type": "tf",
-    "prompt": "Diesel is a secondary commodity.",
-    "answer": "True",
+    "prompt": "Diesel is a primary commodity.",
+    "answer": "False",
     "why": "Diesel is made by refining crude, so it is processed: a secondary commodity.",
     "id": "1.3-q9",
     "rank": "intern",
@@ -813,7 +885,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Ore, concentrate, blister, anode, cathode"
+      "text": "Ore, concentrate, anode, blister, cathode"
      },
      {
       "key": "B",
@@ -821,10 +893,14 @@
      },
      {
       "key": "C",
+      "text": "Ore, concentrate, blister, anode, cathode"
+     },
+     {
+      "key": "D",
       "text": "Concentrate, ore, anode, blister, cathode"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Ore (under 2%), concentrate (20 to 30%), blister (98 to 99%), anode (about 99.5%), cathode (99.99%).",
     "id": "1.3-q11",
     "rank": "intern",
@@ -851,18 +927,22 @@
     "options": [
      {
       "key": "A",
-      "text": "To make it safe to store in homes"
+      "text": "So it can be stored in pipelines"
      },
      {
       "key": "B",
-      "text": "To raise its energy content"
+      "text": "To raise its energy content per tonne"
      },
      {
       "key": "C",
+      "text": "To remove sulphur before it is sold"
+     },
+     {
+      "key": "D",
       "text": "So it can be shipped across oceans"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Cooling gas to liquid shrinks it by about 600 times, so tankers can carry it where pipelines cannot reach.",
     "id": "1.3-q13",
     "rank": "intern",
@@ -883,18 +963,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Refuse the deal, because only big mines can supply smelters"
-     },
-     {
-      "key": "B",
       "text": "Blend the concentrates to meet the smelter's spec"
      },
      {
+      "key": "B",
+      "text": "Ship each one to a different smelter"
+     },
+     {
       "key": "C",
-      "text": "Ship each one to a different smelter at a loss"
+      "text": "Refuse, as only big mines can supply smelters"
+     },
+     {
+      "key": "D",
+      "text": "Sell each one at a discount for arsenic"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "Aggregating and blending small mines' output to suit a smelter is a core metals trading service.",
     "id": "1.3-q15",
     "rank": "intern",
@@ -910,11 +994,15 @@
      },
      {
       "key": "B",
-      "text": "Exchanges require it"
+      "text": "Plants cannot change their output"
      },
      {
       "key": "C",
-      "text": "Power is always priced monthly"
+      "text": "Grid rules require monthly balancing only"
+     },
+     {
+      "key": "D",
+      "text": "It is always priced day-ahead"
      }
     ],
     "answer": "A",
@@ -955,18 +1043,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Geneva"
+      "text": "Houston"
      },
      {
       "key": "B",
-      "text": "Houston"
+      "text": "London"
      },
      {
       "key": "C",
       "text": "Singapore"
+     },
+     {
+      "key": "D",
+      "text": "Geneva"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 1
    },
@@ -978,18 +1070,22 @@
     "options": [
      {
       "key": "A",
-      "text": "London"
+      "text": "Chicago"
      },
      {
       "key": "B",
-      "text": "Geneva"
+      "text": "New York"
      },
      {
       "key": "C",
-      "text": "Chicago"
+      "text": "London"
+     },
+     {
+      "key": "D",
+      "text": "Geneva"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "rank": "intern",
     "point": 2
    },
@@ -1014,11 +1110,15 @@
      },
      {
       "key": "B",
-      "text": "A US pipeline"
+      "text": "Antwerp-Rotterdam-Augusta"
      },
      {
       "key": "C",
-      "text": "An Asian benchmark"
+      "text": "Atlantic-Rhine-Alps"
+     },
+     {
+      "key": "D",
+      "text": "Amsterdam-Rotterdam-Algeciras"
      }
     ],
     "answer": "A",
@@ -1082,18 +1182,22 @@
     "options": [
      {
       "key": "A",
-      "text": "London"
-     },
-     {
-      "key": "B",
       "text": "Geneva"
      },
      {
+      "key": "B",
+      "text": "London"
+     },
+     {
       "key": "C",
+      "text": "New York"
+     },
+     {
+      "key": "D",
       "text": "Houston"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "ICE Futures Europe, home of Brent futures, is based in London.",
     "id": "1.4-q8",
     "rank": "intern",
@@ -1114,18 +1218,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Baar"
+      "text": "Houston"
      },
      {
       "key": "B",
-      "text": "London"
+      "text": "Geneva"
      },
      {
       "key": "C",
-      "text": "Houston"
+      "text": "Baar"
+     },
+     {
+      "key": "D",
+      "text": "London"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Glencore is headquartered in Baar, but its oil desk is in London.",
     "id": "1.4-q10",
     "rank": "intern",
@@ -1156,11 +1264,15 @@
      },
      {
       "key": "B",
-      "text": "London"
+      "text": "Singapore"
      },
      {
       "key": "C",
       "text": "Fujairah"
+     },
+     {
+      "key": "D",
+      "text": "London"
      }
     ],
     "answer": "C",
@@ -1188,14 +1300,18 @@
      },
      {
       "key": "B",
-      "text": "Houston"
+      "text": "London"
      },
      {
       "key": "C",
       "text": "Geneva"
+     },
+     {
+      "key": "D",
+      "text": "Houston"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "That mix of US crude, gas and power is the classic Houston book.",
     "id": "1.4-q14",
     "rank": "intern",
@@ -1216,18 +1332,22 @@
     "options": [
      {
       "key": "A",
-      "text": "LNG only"
+      "text": "Crude oil for Asian refiners"
      },
      {
       "key": "B",
-      "text": "Copper cathode"
+      "text": "Oil products such as diesel"
      },
      {
       "key": "C",
-      "text": "Oil products such as diesel and gasoline"
+      "text": "Copper cathode and aluminium"
+     },
+     {
+      "key": "D",
+      "text": "LNG and pipeline gas"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Amsterdam-Rotterdam-Antwerp is the main storage and trading hub for European oil products.",
     "id": "1.4-q16",
     "rank": "intern",
@@ -1257,18 +1377,22 @@
     "options": [
      {
       "key": "A",
-      "text": "CME"
+      "text": "ICE"
      },
      {
       "key": "B",
-      "text": "ICE"
+      "text": "CME"
      },
      {
       "key": "C",
       "text": "LME"
+     },
+     {
+      "key": "D",
+      "text": "EEX"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 0
    },
@@ -1304,18 +1428,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A margin call"
+      "text": "A credit limit cut"
      },
      {
       "key": "B",
-      "text": "Nothing until expiry"
+      "text": "A margin refund"
      },
      {
       "key": "C",
-      "text": "The cargo is cancelled"
+      "text": "A margin call"
+     },
+     {
+      "key": "D",
+      "text": "Nothing until expiry"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "rank": "intern",
     "point": 3
    },
@@ -1331,10 +1459,14 @@
      },
      {
       "key": "B",
-      "text": "NYMEX WTI"
+      "text": "COMEX copper"
      },
      {
       "key": "C",
+      "text": "NYMEX WTI"
+     },
+     {
+      "key": "D",
       "text": "LME copper"
      }
     ],
@@ -1348,18 +1480,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Price discovery and hedging"
+      "text": "Chartering ships"
      },
      {
       "key": "B",
-      "text": "Chartering ships"
+      "text": "Financing cargoes"
      },
      {
       "key": "C",
       "text": "Moving most physical cargoes"
+     },
+     {
+      "key": "D",
+      "text": "Price discovery and hedging"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Futures set a transparent price and let traders hedge. Most cargoes move under bilateral contracts.",
     "id": "1.5-q6",
     "rank": "intern",
@@ -1386,18 +1522,22 @@
     "options": [
      {
       "key": "A",
-      "text": "EPEX SPOT"
+      "text": "NYMEX"
      },
      {
       "key": "B",
-      "text": "COMEX"
+      "text": "ICE"
      },
      {
       "key": "C",
-      "text": "ICE"
+      "text": "EPEX SPOT"
+     },
+     {
+      "key": "D",
+      "text": "COMEX"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "COMEX, part of CME Group, lists US copper futures.",
     "id": "1.5-q8",
     "rank": "intern",
@@ -1418,18 +1558,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Brent options only"
-     },
-     {
-      "key": "B",
       "text": "Crude oil futures"
      },
      {
+      "key": "B",
+      "text": "Iron ore futures"
+     },
+     {
       "key": "C",
+      "text": "Copper futures"
+     },
+     {
+      "key": "D",
       "text": "Henry Hub gas"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "INE, part of the Shanghai Futures Exchange group, lists China's crude oil futures.",
     "id": "1.5-q10",
     "rank": "intern",
@@ -1465,18 +1609,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nothing, because the hedge is matched"
+      "text": "A higher credit limit"
      },
      {
       "key": "B",
-      "text": "Cash to pay the margin call"
+      "text": "Nothing, as the hedge is matched"
      },
      {
       "key": "C",
       "text": "A new bill of lading"
+     },
+     {
+      "key": "D",
+      "text": "Cash to pay the margin call"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "The futures loss is paid in cash now, while the physical gain only turns into cash later. That is a liquidity squeeze.",
     "id": "1.5-q13",
     "rank": "intern",
@@ -1488,7 +1636,7 @@
     "options": [
      {
       "key": "A",
-      "text": "The clearing house"
+      "text": "The broker"
      },
      {
       "key": "B",
@@ -1496,10 +1644,14 @@
      },
      {
       "key": "C",
-      "text": "The broker"
+      "text": "The exchange's market maker"
+     },
+     {
+      "key": "D",
+      "text": "The clearing house"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "The clearing house (CCP) becomes buyer to every seller and seller to every buyer.",
     "id": "1.5-q14",
     "rank": "intern",
@@ -1507,12 +1659,12 @@
    },
    {
     "type": "tf",
-    "prompt": "NYMEX WTI futures can end in physical delivery.",
-    "answer": "True",
-    "why": "WTI futures that are held to expiry are delivered at Cushing, Oklahoma.",
+    "prompt": "NYMEX WTI futures are always cash settled, with no physical delivery.",
+    "answer": "False",
+    "why": "WTI futures held to expiry are delivered physically at Cushing, Oklahoma.",
     "id": "1.5-q15",
     "rank": "intern",
-    "point": 2
+    "point": 4
    },
    {
     "type": "mc",
@@ -1520,18 +1672,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ERCOT"
+      "text": "PJM"
      },
      {
       "key": "B",
-      "text": "EEX"
+      "text": "ERCOT"
      },
      {
       "key": "C",
-      "text": "PJM"
+      "text": "CAISO"
+     },
+     {
+      "key": "D",
+      "text": "MISO"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "ERCOT runs the Texas grid. PJM covers part of the US Mid-Atlantic and Midwest.",
     "id": "1.5-q16",
     "rank": "intern",
@@ -1559,18 +1715,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ICE"
+      "text": "The Energy Institute"
      },
      {
       "key": "B",
-      "text": "S&P Global Platts"
+      "text": "ICE Futures Europe"
      },
      {
       "key": "C",
-      "text": "LME"
+      "text": "S&P Global Platts"
+     },
+     {
+      "key": "D",
+      "text": "Argus Media"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "intern",
     "point": 0
    },
@@ -1591,18 +1751,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Fastmarkets"
-     },
-     {
-      "key": "B",
       "text": "Argus"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Bloomberg"
+     },
+     {
+      "key": "C",
+      "text": "Platts"
+     },
+     {
+      "key": "D",
+      "text": "Fastmarkets"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 3
    },
@@ -1663,18 +1827,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Once a year"
+      "text": "Daily"
      },
      {
       "key": "B",
-      "text": "Monthly"
+      "text": "Once a year"
      },
      {
       "key": "C",
-      "text": "Daily"
+      "text": "Weekly"
+     },
+     {
+      "key": "D",
+      "text": "Monthly"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "PRAs assess prices every trading day.",
     "id": "1.6-q7",
     "rank": "intern",
@@ -1686,15 +1854,19 @@
     "options": [
      {
       "key": "A",
-      "text": "The margin a trader must post"
+      "text": "The freight added for each route"
      },
      {
       "key": "B",
-      "text": "The freight rate on each route"
+      "text": "The margin traders must post on it"
      },
      {
       "key": "C",
       "text": "Which deals, bids and offers count toward the price"
+     },
+     {
+      "key": "D",
+      "text": "Which exchange contract settles against it"
      }
     ],
     "answer": "C",
@@ -1733,18 +1905,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Argus"
+      "text": "Platts"
      },
      {
       "key": "B",
-      "text": "Fastmarkets"
+      "text": "Argus"
      },
      {
       "key": "C",
-      "text": "LME"
+      "text": "Fastmarkets"
+     },
+     {
+      "key": "D",
+      "text": "OPIS"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Argus is the main reference for many US crude grades.",
     "id": "1.6-q11",
     "rank": "intern",
@@ -1756,18 +1932,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The level of Dated Brent"
+      "text": "The Dated Brent level on the B/L day"
      },
      {
       "key": "B",
-      "text": "The $0.80 differential and the pricing period"
+      "text": "The Brent quote on the contract date"
      },
      {
       "key": "C",
-      "text": "The PRA's methodology"
+      "text": "The PRA's assessment method"
+     },
+     {
+      "key": "D",
+      "text": "The $0.80 differential and the pricing period"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "The benchmark comes from the PRA. The parties agree the differential and which days to average.",
     "id": "1.6-q12",
     "rank": "intern",
@@ -1779,18 +1959,22 @@
     "options": [
      {
       "key": "A",
-      "text": "It is when the exchange opens"
+      "text": "It is when ICE sets the Brent futures settlement"
      },
      {
       "key": "B",
-      "text": "Bids, offers and deals in it feed the day's assessment"
+      "text": "Only trades in it can be used in contracts"
      },
      {
       "key": "C",
-      "text": "It is when ships are allowed to load"
+      "text": "Bids, offers and deals in it feed the day's assessment"
+     },
+     {
+      "key": "D",
+      "text": "Deals in it are cleared and margined by Platts"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Activity in the window sets the assessment that many physical contracts price from.",
     "id": "1.6-q13",
     "rank": "intern",
@@ -1802,18 +1986,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The LME official price plus a premium"
+      "text": "The LME price minus TC/RC"
      },
      {
       "key": "B",
-      "text": "Dated Brent"
+      "text": "The Shanghai price plus a premium"
      },
      {
       "key": "C",
-      "text": "Henry Hub"
+      "text": "The LME official price plus a premium"
+     },
+     {
+      "key": "D",
+      "text": "The COMEX price plus freight"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Metals usually price off the LME plus a physical premium, which PRAs such as Fastmarkets assess.",
     "id": "1.6-q14",
     "rank": "intern",
@@ -1821,9 +2009,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Since 2023, a US crude grade can set the Dated Brent price.",
-    "answer": "True",
-    "why": "Platts added WTI Midland to the Dated Brent basket in 2023, and it is often the cheapest grade that sets the price.",
+    "prompt": "Dated Brent is always set by a North Sea crude grade.",
+    "answer": "False",
+    "why": "Since 2023 WTI Midland is in the Dated Brent basket, and it is often the cheapest grade that sets the price.",
     "id": "1.6-q15",
     "rank": "intern",
     "point": 3
@@ -1852,7 +2040,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Risk"
+      "text": "The trader"
      },
      {
       "key": "B",
@@ -1860,7 +2048,11 @@
      },
      {
       "key": "C",
-      "text": "Chartering"
+      "text": "Risk"
+     },
+     {
+      "key": "D",
+      "text": "Compliance"
      }
     ],
     "answer": "B",
@@ -1875,18 +2067,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Originator"
+      "text": "Settlements"
      },
      {
       "key": "B",
-      "text": "Operator"
+      "text": "Originator"
      },
      {
       "key": "C",
-      "text": "Settlements"
+      "text": "Operator"
+     },
+     {
+      "key": "D",
+      "text": "Trader Assistant"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 1
    },
@@ -1935,18 +2131,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The settlements team"
+      "text": "The originator"
      },
      {
       "key": "B",
-      "text": "The trader"
+      "text": "Risk"
      },
      {
       "key": "C",
-      "text": "The originator"
+      "text": "The settlements team"
+     },
+     {
+      "key": "D",
+      "text": "The trader"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "The trader manages the book's positions and P&L every day.",
     "id": "2.1-q6",
     "rank": "intern",
@@ -1954,9 +2154,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Trader Assistants are part of the front office.",
-    "answer": "True",
-    "why": "Front office covers traders, originators, TAs and analysts: the people who make and manage deals.",
+    "prompt": "Trader Assistants are part of the back office.",
+    "answer": "False",
+    "why": "TAs sit in the front office with traders, originators and analysts: the people who make and manage deals.",
     "id": "2.1-q7",
     "rank": "intern",
     "point": 0
@@ -1967,18 +2167,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The operator"
-     },
-     {
-      "key": "B",
       "text": "The trader"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Compliance"
+     },
+     {
+      "key": "C",
+      "text": "The trader assistant"
+     },
+     {
+      "key": "D",
+      "text": "The operator"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "The operator turns the agreed deal into a real movement of product.",
     "id": "2.1-q8",
     "rank": "intern",
@@ -2005,18 +2209,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Risk"
+      "text": "Credit"
      },
      {
       "key": "B",
-      "text": "Settlements"
+      "text": "Operations"
      },
      {
       "key": "C",
-      "text": "Originators"
+      "text": "Settlements"
+     },
+     {
+      "key": "D",
+      "text": "Risk"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Settlements issues invoices and makes sure the money arrives.",
     "id": "2.1-q10",
     "rank": "intern",
@@ -2037,15 +2245,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Chartering"
+      "text": "Settlements"
      },
      {
       "key": "B",
-      "text": "Credit"
+      "text": "Chartering"
      },
      {
       "key": "C",
       "text": "Claims"
+     },
+     {
+      "key": "D",
+      "text": "Credit"
      }
     ],
     "answer": "C",
@@ -2084,18 +2296,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Credit, and compliance for KYC"
+      "text": "Operations, once the ship is nominated"
      },
      {
       "key": "B",
-      "text": "Only the TA"
+      "text": "The trader alone, as it is their book"
      },
      {
       "key": "C",
-      "text": "Only the operator"
+      "text": "Credit, and compliance for KYC"
+     },
+     {
+      "key": "D",
+      "text": "The TA, once the recap is sent"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Credit must approve the limit and compliance must clear the new counterparty before any deal.",
     "id": "2.1-q15",
     "rank": "intern",
@@ -2116,7 +2332,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Risk"
+      "text": "Settlements"
      },
      {
       "key": "B",
@@ -2124,7 +2340,11 @@
      },
      {
       "key": "C",
-      "text": "Settlements"
+      "text": "Operations"
+     },
+     {
+      "key": "D",
+      "text": "Risk"
      }
     ],
     "answer": "B",
@@ -2157,7 +2377,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Nomination"
+      "text": "Deal capture"
      },
      {
       "key": "B",
@@ -2166,6 +2386,10 @@
      {
       "key": "C",
       "text": "Invoicing"
+     },
+     {
+      "key": "D",
+      "text": "Nomination"
      }
     ],
     "answer": "B",
@@ -2189,7 +2413,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Only the TA"
+      "text": "Only the TA who booked it"
      },
      {
       "key": "B",
@@ -2197,7 +2421,11 @@
      },
      {
       "key": "C",
-      "text": "Nobody until year-end"
+      "text": "Only risk, at month-end"
+     },
+     {
+      "key": "D",
+      "text": "Only the trader's book"
      }
     ],
     "answer": "B",
@@ -2227,18 +2455,22 @@
     "options": [
      {
       "key": "A",
-      "text": "As soon as price exposure starts"
+      "text": "After discharge"
      },
      {
       "key": "B",
-      "text": "After the long-form contract is signed"
+      "text": "As soon as price exposure starts"
      },
      {
       "key": "C",
-      "text": "After discharge"
+      "text": "After the long-form contract is signed"
+     },
+     {
+      "key": "D",
+      "text": "When the cargo loads"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 5
    },
@@ -2257,18 +2489,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The cargo is being substituted"
+      "text": "The cargo has been subleased to another buyer"
      },
      {
       "key": "B",
-      "text": "The deal is agreed but not binding until conditions clear"
+      "text": "The deal is booked but not yet confirmed"
      },
      {
       "key": "C",
-      "text": "The deal is cancelled"
+      "text": "The deal is agreed but not binding until conditions clear"
+     },
+     {
+      "key": "D",
+      "text": "The deal is binding but the price is still open"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Subjects are conditions, such as vessel acceptance or credit approval, that must clear before the deal binds.",
     "id": "2.2-q7",
     "rank": "intern",
@@ -2304,18 +2540,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Winning a deal from a competitor"
+      "text": "Agreeing the deal on chat"
      },
      {
       "key": "B",
-      "text": "Loading the cargo"
+      "text": "Booking the deal in the ETRM"
      },
      {
       "key": "C",
-      "text": "Booking the deal in the ETRM"
+      "text": "Loading the cargo"
+     },
+     {
+      "key": "D",
+      "text": "Sending the recap"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Deal capture is entering the trade into the ETRM, which feeds risk, ops and invoicing.",
     "id": "2.2-q10",
     "rank": "intern",
@@ -2327,18 +2567,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Across March, in line with the pricing days"
+      "text": "After the final invoice is issued"
      },
      {
       "key": "B",
-      "text": "After the invoice is paid"
+      "text": "Across March, in line with the pricing days"
      },
      {
       "key": "C",
-      "text": "All on 1 January"
+      "text": "All at once on the first day of March"
+     },
+     {
+      "key": "D",
+      "text": "When the cargo is loaded"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "The hedge must match the pricing period so the physical price and the hedge move together.",
     "id": "2.2-q11",
     "rank": "intern",
@@ -2365,18 +2609,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Negotiate, recap, deal capture, operations, invoice, claims"
+      "text": "Negotiate, recap, operations, deal capture, claims, invoice"
      },
      {
       "key": "B",
-      "text": "Invoice, recap, negotiate, claims"
+      "text": "Negotiate, deal capture, recap, invoice, operations, claims"
      },
      {
       "key": "C",
-      "text": "Operations, negotiate, recap, deal capture"
+      "text": "Negotiate, recap, deal capture, operations, invoice, claims"
+     },
+     {
+      "key": "D",
+      "text": "Recap, negotiate, deal capture, invoice, operations, claims"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "That is the basic life of a trade, from talking to the counterparty to closing the last claim.",
     "id": "2.2-q13",
     "rank": "intern",
@@ -2388,7 +2636,7 @@
     "options": [
      {
       "key": "A",
-      "text": "None, the deals offset"
+      "text": "You are short the flat price from today"
      },
      {
       "key": "B",
@@ -2396,7 +2644,11 @@
      },
      {
       "key": "C",
-      "text": "You are long the flat price today"
+      "text": "You are long the March average until you hedge"
+     },
+     {
+      "key": "D",
+      "text": "None, the two deals offset each other"
      }
     ],
     "answer": "B",
@@ -2420,18 +2672,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Subject to vessel acceptance"
+      "text": "Subject to the B/L date"
      },
      {
       "key": "B",
-      "text": "Subject to the weather"
+      "text": "Subject to freight"
      },
      {
       "key": "C",
-      "text": "Subject to the trader's mood"
+      "text": "Subject to vessel acceptance"
+     },
+     {
+      "key": "D",
+      "text": "Subject to final pricing"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Vessel acceptance, credit and management approval are common subjects.",
     "id": "2.2-q16",
     "rank": "intern",
@@ -2469,18 +2725,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ICE Chat"
+      "text": "Excel"
      },
      {
       "key": "B",
-      "text": "The ETRM"
+      "text": "ICE Chat"
      },
      {
       "key": "C",
-      "text": "Excel"
+      "text": "The ETRM"
+     },
+     {
+      "key": "D",
+      "text": "The recap email"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "intern",
     "point": 0
    },
@@ -2505,11 +2765,15 @@
      },
      {
       "key": "B",
-      "text": "Recap"
+      "text": "SOF"
      },
      {
       "key": "C",
-      "text": "Invoice"
+      "text": "NOR"
+     },
+     {
+      "key": "D",
+      "text": "Recap"
      }
     ],
     "answer": "A",
@@ -2524,18 +2788,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Normal maintenance"
-     },
-     {
-      "key": "B",
       "text": "A possible sanctions red flag"
      },
      {
+      "key": "B",
+      "text": "The ship is waiting for orders at anchorage"
+     },
+     {
       "key": "C",
-      "text": "Better fuel efficiency"
+      "text": "The crew is saving fuel on a long voyage"
+     },
+     {
+      "key": "D",
+      "text": "The ship is in a port with no AIS coverage"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 4
    },
@@ -2596,18 +2864,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Excel or Python"
-     },
-     {
-      "key": "B",
       "text": "The PRA's website"
      },
      {
+      "key": "B",
+      "text": "Bloomberg chat"
+     },
+     {
       "key": "C",
-      "text": "The bill of lading"
+      "text": "Excel or Python"
+     },
+     {
+      "key": "D",
+      "text": "The ETRM"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Arb and economics sheets are spreadsheet or Python models fed by prices.",
     "id": "2.3-q8",
     "rank": "intern",
@@ -2623,11 +2895,15 @@
      },
      {
       "key": "B",
-      "text": "The ETRM only"
+      "text": "Q88 and the vetting system"
      },
      {
       "key": "C",
-      "text": "Q88"
+      "text": "The ETRM deal blotter"
+     },
+     {
+      "key": "D",
+      "text": "ICE and CME settlement pages"
      }
     ],
     "answer": "A",
@@ -2661,11 +2937,15 @@
      },
      {
       "key": "B",
-      "text": "Endur"
+      "text": "RightShip"
      },
      {
       "key": "C",
-      "text": "Bloomberg"
+      "text": "Endur"
+     },
+     {
+      "key": "D",
+      "text": "Q88"
      }
     ],
     "answer": "A",
@@ -2680,18 +2960,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Publish benchmark prices"
+      "text": "Track cargo flows and ships"
      },
      {
       "key": "B",
-      "text": "Track cargo flows and ships"
+      "text": "Publish benchmark prices"
      },
      {
       "key": "C",
       "text": "Book deals"
+     },
+     {
+      "key": "D",
+      "text": "Vet ships"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "They combine AIS and other data to track where cargoes are going.",
     "id": "2.3-q12",
     "rank": "intern",
@@ -2712,18 +2996,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Wait for the invoice"
+      "text": "Book it once the cargo has loaded"
      },
      {
       "key": "B",
-      "text": "Delete the chat for privacy"
+      "text": "Ask the broker to send the invoice first"
      },
      {
       "key": "C",
+      "text": "Wait for the counterparty's confirmation to book"
+     },
+     {
+      "key": "D",
       "text": "Send or check the recap and book the deal in the ETRM"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Chat 'done' is a deal. The TA makes sure it is recapped and booked straight away.",
     "id": "2.3-q14",
     "rank": "intern",
@@ -2744,7 +3032,7 @@
     "options": [
      {
       "key": "A",
-      "text": "SIRE"
+      "text": "CDI"
      },
      {
       "key": "B",
@@ -2752,7 +3040,11 @@
      },
      {
       "key": "C",
-      "text": "Allegro"
+      "text": "Q88"
+     },
+     {
+      "key": "D",
+      "text": "SIRE"
      }
     ],
     "answer": "B",
@@ -2793,7 +3085,7 @@
     "options": [
      {
       "key": "A",
-      "text": "The TA"
+      "text": "Risk"
      },
      {
       "key": "B",
@@ -2801,10 +3093,14 @@
      },
      {
       "key": "C",
-      "text": "The broker"
+      "text": "Operations"
+     },
+     {
+      "key": "D",
+      "text": "The TA"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 0
    },
@@ -2844,11 +3140,15 @@
      },
      {
       "key": "B",
-      "text": "Recap"
+      "text": "Pricing tracker"
      },
      {
       "key": "C",
-      "text": "Q88"
+      "text": "Credit report"
+     },
+     {
+      "key": "D",
+      "text": "P&L report"
      }
     ],
     "answer": "A",
@@ -2870,18 +3170,22 @@
     "options": [
      {
       "key": "A",
-      "text": "When Asia opens"
-     },
-     {
-      "key": "B",
       "text": "At noon"
      },
      {
+      "key": "B",
+      "text": "At the London close"
+     },
+     {
       "key": "C",
+      "text": "When Asia opens"
+     },
+     {
+      "key": "D",
       "text": "As the US opens"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Geneva starts with Asia's close and ends as the US market opens.",
     "id": "2.4-q6",
     "rank": "intern",
@@ -2897,11 +3201,15 @@
      },
      {
       "key": "B",
-      "text": "Because NYMEX opens at 4 AM"
+      "text": "To beat the Platts window"
      },
      {
       "key": "C",
       "text": "To overlap with Europe"
+     },
+     {
+      "key": "D",
+      "text": "Because NYMEX opens at 4 AM"
      }
     ],
     "answer": "C",
@@ -2940,18 +3248,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Passing open issues to the next time zone's desk"
+      "text": "Handing the cargo to the buyer at the load port"
      },
      {
       "key": "B",
-      "text": "Giving the ship to the charterer"
+      "text": "Giving the ship back to its owner"
      },
      {
       "key": "C",
-      "text": "Transferring title to the buyer"
+      "text": "Passing open issues to the next time zone's desk"
+     },
+     {
+      "key": "D",
+      "text": "Passing the book to risk for month-end"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Handovers keep issues moving around the clock as Asia, Europe and the US take turns.",
     "id": "2.4-q10",
     "rank": "intern",
@@ -2963,18 +3275,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Tell the trader to cancel the deal"
+      "text": "Email the shipowner and log off"
      },
      {
       "key": "B",
-      "text": "Write a clear handover to the Houston team"
+      "text": "Leave it until tomorrow morning"
      },
      {
       "key": "C",
-      "text": "Leave it until tomorrow morning"
+      "text": "Tell the trader to cancel the deal"
+     },
+     {
+      "key": "D",
+      "text": "Write a clear handover to the Houston team"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Houston is awake and nearer the problem. A good handover lets them act tonight.",
     "id": "2.4-q11",
     "rank": "intern",
@@ -2999,14 +3315,18 @@
      },
      {
       "key": "B",
-      "text": "Singapore has not opened yet"
+      "text": "Singapore is in its morning session"
      },
      {
       "key": "C",
+      "text": "Singapore has not opened yet"
+     },
+     {
+      "key": "D",
       "text": "Singapore is in its afternoon, near its close"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Geneva's morning is Singapore's afternoon, so Singapore hands over open issues as its day ends.",
     "id": "2.4-q13",
     "rank": "intern",
@@ -3027,18 +3347,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The ship's captain"
+      "text": "Risk, to set the day's limits"
      },
      {
       "key": "B",
-      "text": "The PRA"
+      "text": "The trader, to plan the day"
      },
      {
       "key": "C",
-      "text": "The trader, to plan the day"
+      "text": "Operations, to plan the ships"
+     },
+     {
+      "key": "D",
+      "text": "Finance, to pay the invoices"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Traders use the morning numbers to decide what to do that day.",
     "id": "2.4-q15",
     "rank": "intern",
@@ -3050,18 +3374,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Short May"
+      "text": "Long May"
      },
      {
       "key": "B",
-      "text": "Flat May"
+      "text": "Over-hedged May"
      },
      {
       "key": "C",
-      "text": "Long May"
+      "text": "Flat May"
+     },
+     {
+      "key": "D",
+      "text": "Short May"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Below zero is net sold for that month.",
     "id": "2.4-q16",
     "rank": "intern",
@@ -3069,9 +3397,9 @@
    },
    {
     "type": "tf",
-    "prompt": "End-of-day marks usually come from official settlement or PRA prices.",
-    "answer": "True",
-    "why": "Using official prices makes the P&L objective and checkable by risk.",
+    "prompt": "End-of-day marks are usually set from the trader's own view of the market.",
+    "answer": "False",
+    "why": "Marks come from official settlement or PRA prices, so the P&L is objective and risk can check it.",
     "id": "2.4-q17",
     "rank": "intern",
     "point": 2
@@ -3098,7 +3426,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Long"
+      "text": "Flat"
      },
      {
       "key": "B",
@@ -3106,7 +3434,11 @@
      },
      {
       "key": "C",
-      "text": "Flat"
+      "text": "Long"
+     },
+     {
+      "key": "D",
+      "text": "Hedged"
      }
     ],
     "answer": "B",
@@ -3116,9 +3448,9 @@
    {
     "id": "3.1-q2",
     "type": "tf",
-    "why": "Flat price neutral does not mean flat on spreads.",
-    "prompt": "A trader who is flat price can still lose money on a spread move.",
-    "answer": "True",
+    "why": "Flat price neutral does not mean flat on spreads or differentials. Those can still move against you.",
+    "prompt": "A trader who is flat price cannot lose money on the book.",
+    "answer": "False",
     "rank": "intern",
     "point": 2
    },
@@ -3143,7 +3475,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Long"
+      "text": "Hedged"
      },
      {
       "key": "B",
@@ -3151,10 +3483,14 @@
      },
      {
       "key": "C",
+      "text": "Long"
+     },
+     {
+      "key": "D",
       "text": "Short"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "You own more than you have sold, so you gain if prices rise.",
     "id": "3.1-q4",
     "rank": "intern",
@@ -3199,18 +3535,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Shorts are illegal"
+      "text": "The exchange will close it out at expiry"
      },
      {
       "key": "B",
-      "text": "You promised to deliver a real cargo"
+      "text": "Otherwise the hedge is not valid"
      },
      {
       "key": "C",
-      "text": "The exchange requires it"
+      "text": "You promised to deliver a real cargo"
+     },
+     {
+      "key": "D",
+      "text": "Physical shorts are limited by credit"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "A physical sale is a promise to deliver. You need to buy or produce the barrels to fill it.",
     "id": "3.1-q8",
     "rank": "intern",
@@ -3222,18 +3562,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Prompt"
+      "text": "Square"
      },
      {
       "key": "B",
-      "text": "Tight"
+      "text": "Prompt"
      },
      {
       "key": "C",
-      "text": "Square"
+      "text": "Tight"
+     },
+     {
+      "key": "D",
+      "text": "Even"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Flat and square both mean no net exposure.",
     "id": "3.1-q9",
     "rank": "intern",
@@ -3245,18 +3589,22 @@
     "options": [
      {
       "key": "A",
-      "text": "+$1 million"
+      "text": "Roughly nothing: the legs offset"
      },
      {
       "key": "B",
-      "text": "−$1 million"
+      "text": "About +$1 million on the March leg"
      },
      {
       "key": "C",
-      "text": "Roughly nothing: the legs offset"
+      "text": "About +$2 million overall"
+     },
+     {
+      "key": "D",
+      "text": "About −$1 million on the April leg"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "You are flat price overall. Only a change in the March/April spread moves your P&L.",
     "id": "3.1-q10",
     "rank": "intern",
@@ -3268,18 +3616,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The ship's log"
+      "text": "The list of contracts waiting to be signed"
      },
      {
       "key": "B",
-      "text": "The set of positions a desk manages"
+      "text": "The trader's personal limit"
      },
      {
       "key": "C",
-      "text": "The contract template"
+      "text": "The desk's daily P&L report"
+     },
+     {
+      "key": "D",
+      "text": "The set of positions a desk manages"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "A book holds all of a desk's positions in one view.",
     "id": "3.1-q11",
     "rank": "intern",
@@ -3291,18 +3643,22 @@
     "options": [
      {
       "key": "A",
-      "text": "How much the book gains or loses on a price move"
+      "text": "How many cargoes are still to be priced"
      },
      {
       "key": "B",
-      "text": "How many ships are at sea"
+      "text": "The P&L the book made since month start"
      },
      {
       "key": "C",
-      "text": "The firm's credit rating"
+      "text": "How much credit each counterparty uses"
+     },
+     {
+      "key": "D",
+      "text": "How much the book gains or loses on a price move"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Exposure measures sensitivity to price moves, usually shown by month.",
     "id": "3.1-q12",
     "rank": "intern",
@@ -3329,15 +3685,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Long 2 Mb"
+      "text": "Short 1 Mb"
      },
      {
       "key": "B",
-      "text": "Short 1 Mb"
+      "text": "Long 2 Mb"
      },
      {
       "key": "C",
       "text": "Flat"
+     },
+     {
+      "key": "D",
+      "text": "Long 1 Mb"
      }
     ],
     "answer": "C",
@@ -3387,7 +3747,11 @@
      },
      {
       "key": "C",
-      "text": "Counter"
+      "text": "Counter the offer"
+     },
+     {
+      "key": "D",
+      "text": "Work an order"
      }
     ],
     "answer": "B",
@@ -3411,7 +3775,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Fully binding"
+      "text": "Binding only once the ship is approved"
      },
      {
       "key": "B",
@@ -3419,7 +3783,11 @@
      },
      {
       "key": "C",
-      "text": "Cancelled"
+      "text": "Not binding until the recap is signed"
+     },
+     {
+      "key": "D",
+      "text": "Binding now, but credit can cancel it later"
      }
     ],
     "answer": "B",
@@ -3449,18 +3817,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Hit the bid"
-     },
-     {
-      "key": "B",
       "text": "Lift the offer"
      },
      {
+      "key": "B",
+      "text": "Hit the bid"
+     },
+     {
       "key": "C",
+      "text": "Work an order"
+     },
+     {
+      "key": "D",
       "text": "Counter"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 3
    },
@@ -3476,14 +3848,18 @@
      },
      {
       "key": "B",
-      "text": "Term deal"
+      "text": "Swap"
      },
      {
       "key": "C",
+      "text": "Term deal"
+     },
+     {
+      "key": "D",
       "text": "Tender"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "intern",
     "point": 5
    },
@@ -3517,18 +3893,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A buyer pays 70.10 to lift the offer"
+      "text": "A buyer pays 70.20, the mid"
      },
      {
       "key": "B",
-      "text": "A seller gets 70.30 to hit the bid"
+      "text": "A buyer pays 70.30 to lift the offer"
      },
      {
       "key": "C",
-      "text": "A buyer pays 70.30 to lift the offer"
+      "text": "A buyer pays 70.10 to lift the offer"
+     },
+     {
+      "key": "D",
+      "text": "A seller gets 70.30 to hit the bid"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Lifting the offer means buying at the seller's price, 70.30. Hitting the bid sells at 70.10.",
     "id": "3.2-q9",
     "rank": "intern",
@@ -3540,18 +3920,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Cancels the deal"
-     },
-     {
-      "key": "B",
       "text": "Replaces the last price with a new one"
      },
      {
+      "key": "B",
+      "text": "Asks the broker to show the price elsewhere"
+     },
+     {
       "key": "C",
-      "text": "Confirms the deal"
+      "text": "Withdraws the last price from the market"
+     },
+     {
+      "key": "D",
+      "text": "Accepts the last price as it stands"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "A counter is a new price that replaces the previous bid or offer.",
     "id": "3.2-q10",
     "rank": "intern",
@@ -3563,18 +3947,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Tender"
+      "text": "Swap"
      },
      {
       "key": "B",
-      "text": "Book-out"
+      "text": "Term deal"
      },
      {
       "key": "C",
-      "text": "Swap"
+      "text": "Book-out"
+     },
+     {
+      "key": "D",
+      "text": "Tender"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Tenders are a common way for NOCs and utilities to buy or sell.",
     "id": "3.2-q11",
     "rank": "intern",
@@ -3610,15 +3998,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Deal done at 70.30"
+      "text": "Deal done at the current market price"
      },
      {
       "key": "B",
-      "text": "Deal done at the bid"
+      "text": "Deal done at 70.30, as you accepted"
      },
      {
       "key": "C",
       "text": "No deal unless the seller re-confirms"
+     },
+     {
+      "key": "D",
+      "text": "Deal done, since the seller did not withdraw"
      }
     ],
     "answer": "C",
@@ -3633,15 +4025,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Discharge"
+      "text": "The nomination"
      },
      {
       "key": "B",
-      "text": "The invoice"
+      "text": "Discharge"
      },
      {
       "key": "C",
       "text": "A recap"
+     },
+     {
+      "key": "D",
+      "text": "The invoice"
      }
     ],
     "answer": "C",
@@ -3656,18 +4052,22 @@
     "options": [
      {
       "key": "A",
-      "text": "No, an indicative price is not firm, so ask for a firm price"
+      "text": "Yes, at 70.20, since you said mine"
      },
      {
       "key": "B",
-      "text": "Yes at the bid"
+      "text": "Yes, but only once the recap is sent"
      },
      {
       "key": "C",
-      "text": "Yes at 70.20"
+      "text": "No, an indicative price is not firm"
+     },
+     {
+      "key": "D",
+      "text": "Yes, at the next firm offer"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Indicative prices cannot be lifted. Ask the broker to firm it up.",
     "id": "3.2-q16",
     "rank": "intern",
@@ -3724,11 +4124,15 @@
      },
      {
       "key": "B",
-      "text": "To avoid shipping"
+      "text": "To skip documents"
      },
      {
       "key": "C",
-      "text": "To skip documents"
+      "text": "To avoid shipping cargoes"
+     },
+     {
+      "key": "D",
+      "text": "To earn the exchange fees"
      }
     ],
     "answer": "A",
@@ -3747,11 +4151,15 @@
      },
      {
       "key": "B",
-      "text": "A cargo for cash"
+      "text": "A floating price for a different floating price"
      },
      {
       "key": "C",
-      "text": "Oil for gas"
+      "text": "One month's futures for the next month's"
+     },
+     {
+      "key": "D",
+      "text": "A fixed price for a fixed volume of cargo"
      }
     ],
     "answer": "A",
@@ -3773,18 +4181,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Trading financial contracts on a commodity's price"
+      "text": "Trading shipping documents such as B/Ls"
      },
      {
       "key": "B",
-      "text": "Trading pulp and paper"
+      "text": "Trading financial contracts on a commodity's price"
      },
      {
       "key": "C",
-      "text": "Trading shipping documents"
+      "text": "Trading cargoes on paper contracts before loading"
+     },
+     {
+      "key": "D",
+      "text": "Trading physical deals booked in the ETRM"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Paper is a financial contract on the price, usually settled in cash.",
     "id": "3.3-q6",
     "rank": "intern",
@@ -3820,7 +4232,7 @@
     "options": [
      {
       "key": "A",
-      "text": "A March average swap"
+      "text": "A physical cargo for June"
      },
      {
       "key": "B",
@@ -3828,10 +4240,14 @@
      },
      {
       "key": "C",
-      "text": "A physical cargo for June"
+      "text": "A March futures contract bought on 1 March"
+     },
+     {
+      "key": "D",
+      "text": "A March average swap"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "A swap exchanges the floating March average for a fixed price, matching the exposure.",
     "id": "3.3-q9",
     "rank": "intern",
@@ -3866,7 +4282,11 @@
      },
      {
       "key": "C",
-      "text": "Export freight premium"
+      "text": "Exchange forward position"
+     },
+     {
+      "key": "D",
+      "text": "Exchange for physical pricing"
      }
     ],
     "answer": "A",
@@ -3877,8 +4297,8 @@
    },
    {
     "type": "tf",
-    "prompt": "A put option gives the buyer the right to sell.",
-    "answer": "True",
+    "prompt": "A put option gives the buyer the right to buy.",
+    "answer": "False",
     "why": "A put is the right to sell at the strike; a call is the right to buy.",
     "id": "3.3-q12",
     "rank": "intern",
@@ -3890,18 +4310,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The seller (writer)"
+      "text": "The buyer (holder)"
      },
      {
       "key": "B",
-      "text": "The exchange"
+      "text": "The seller (writer)"
      },
      {
       "key": "C",
-      "text": "The buyer"
+      "text": "The clearing house"
+     },
+     {
+      "key": "D",
+      "text": "Both sides equally"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "The buyer has the right; the seller must perform if the buyer exercises.",
     "id": "3.3-q13",
     "rank": "intern",
@@ -3913,18 +4337,22 @@
     "options": [
      {
       "key": "A",
-      "text": "5,000"
-     },
-     {
-      "key": "B",
       "text": "50,000"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "500,000"
+     },
+     {
+      "key": "C",
+      "text": "5,000"
+     },
+     {
+      "key": "D",
+      "text": "50,000,000"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "50 lots × 1,000 barrels = 50,000 barrels.",
     "id": "3.3-q14",
     "rank": "intern",
@@ -3936,15 +4364,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Sell a swap"
+      "text": "Sell a put option"
      },
      {
       "key": "B",
-      "text": "Sell a put option"
+      "text": "Buy a put option"
      },
      {
       "key": "C",
       "text": "Buy a call option"
+     },
+     {
+      "key": "D",
+      "text": "Sell a swap"
      }
     ],
     "answer": "C",
@@ -3978,18 +4410,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Contango"
-     },
-     {
-      "key": "B",
       "text": "Backwardation"
      },
      {
+      "key": "B",
+      "text": "Contango"
+     },
+     {
       "key": "C",
-      "text": "Neither"
+      "text": "A negative spread"
+     },
+     {
+      "key": "D",
+      "text": "Flat structure"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 1
    },
@@ -4001,14 +4437,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Contango"
+      "text": "A flat curve"
      },
      {
       "key": "B",
       "text": "Backwardation"
+     },
+     {
+      "key": "C",
+      "text": "A steep backwardation"
+     },
+     {
+      "key": "D",
+      "text": "Contango"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 2
    },
@@ -4038,18 +4482,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A roll"
+      "text": "A spread trade"
      },
      {
       "key": "B",
-      "text": "An EFP"
+      "text": "A roll"
      },
      {
       "key": "C",
       "text": "A book-out"
+     },
+     {
+      "key": "D",
+      "text": "An EFP"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 5
    },
@@ -4061,7 +4509,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Crack spread"
+      "text": "Time spread"
      },
      {
       "key": "B",
@@ -4069,7 +4517,11 @@
      },
      {
       "key": "C",
-      "text": "Time spread"
+      "text": "Crack spread"
+     },
+     {
+      "key": "D",
+      "text": "Dark spread"
      }
     ],
     "answer": "B",
@@ -4106,18 +4558,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Backwardation"
+      "text": "Neither"
      },
      {
       "key": "B",
-      "text": "Contango"
+      "text": "A crack"
      },
      {
       "key": "C",
-      "text": "Neither"
+      "text": "Backwardation"
+     },
+     {
+      "key": "D",
+      "text": "Contango"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Later months above prompt is contango.",
     "id": "3.4-q9",
     "rank": "intern",
@@ -4144,18 +4600,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Selling now rather than storing"
+      "text": "Buying now and storing for later"
      },
      {
       "key": "B",
-      "text": "Delaying all sales"
+      "text": "Selling forward and storing now"
      },
      {
       "key": "C",
-      "text": "Buying and storing"
+      "text": "Delaying sales until prices rise"
+     },
+     {
+      "key": "D",
+      "text": "Selling now rather than storing"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Today's price is higher than later, so storing loses money.",
     "id": "3.4-q11",
     "rank": "intern",
@@ -4171,11 +4631,15 @@
      },
      {
       "key": "B",
-      "text": "Freight minus insurance"
+      "text": "Crude price minus freight"
      },
      {
       "key": "C",
-      "text": "Bid minus offer"
+      "text": "Diesel price minus gasoline price"
+     },
+     {
+      "key": "D",
+      "text": "Product price minus refinery fees"
      }
     ],
     "answer": "A",
@@ -4194,11 +4658,15 @@
      },
      {
       "key": "B",
-      "text": "No, it loses $15/t"
+      "text": "Yes, by about $45/t"
      },
      {
       "key": "C",
-      "text": "It depends only on the flat price"
+      "text": "No, it loses $15/t"
+     },
+     {
+      "key": "D",
+      "text": "Yes, by about $75/t"
      }
     ],
     "answer": "A",
@@ -4232,11 +4700,15 @@
      },
      {
       "key": "B",
-      "text": "The month a ship arrives"
+      "text": "The first month of the year"
      },
      {
       "key": "C",
-      "text": "The first month of the year"
+      "text": "The month a ship arrives"
+     },
+     {
+      "key": "D",
+      "text": "The most traded contract"
      }
     ],
     "answer": "A",
@@ -4287,14 +4759,18 @@
      },
      {
       "key": "B",
-      "text": "Discount"
+      "text": "Flat price"
      },
      {
       "key": "C",
-      "text": "Flat price"
+      "text": "Discount"
+     },
+     {
+      "key": "D",
+      "text": "Spread"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "intern",
     "point": 2
    },
@@ -4352,18 +4828,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Realised"
+      "text": "Neither"
      },
      {
       "key": "B",
-      "text": "Unrealised"
+      "text": "Realised"
      },
      {
       "key": "C",
-      "text": "Neither"
+      "text": "Unrealised"
+     },
+     {
+      "key": "D",
+      "text": "Both"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Realised P&L comes from closed positions; unrealised can still change.",
     "id": "3.5-q6",
     "rank": "intern",
@@ -4375,18 +4855,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Flat price"
+      "text": "Spread"
      },
      {
       "key": "B",
-      "text": "Premium"
+      "text": "Discount"
      },
      {
       "key": "C",
-      "text": "Discount"
+      "text": "Flat price"
+     },
+     {
+      "key": "D",
+      "text": "Premium"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Plus means above the benchmark: a premium.",
     "id": "3.5-q7",
     "rank": "intern",
@@ -4407,7 +4891,7 @@
     "options": [
      {
       "key": "A",
-      "text": "On the flat price"
+      "text": "On freight alone"
      },
      {
       "key": "B",
@@ -4415,10 +4899,14 @@
      },
      {
       "key": "C",
+      "text": "On the flat price"
+     },
+     {
+      "key": "D",
       "text": "On differentials"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "They hedge flat price and earn on premiums and discounts to benchmarks.",
     "id": "3.5-q9",
     "rank": "intern",
@@ -4430,7 +4918,7 @@
     "options": [
      {
       "key": "A",
-      "text": "The flat price fell"
+      "text": "The hedge was in the wrong month"
      },
      {
       "key": "B",
@@ -4438,7 +4926,11 @@
      },
      {
       "key": "C",
-      "text": "The recap was sent late"
+      "text": "The flat price fell and the hedge was too small"
+     },
+     {
+      "key": "D",
+      "text": "Freight was booked at the wrong rate"
      }
     ],
     "answer": "B",
@@ -4477,7 +4969,7 @@
     "options": [
      {
       "key": "A",
-      "text": "The weather in Geneva"
+      "text": "P&L from the open recaps"
      },
      {
       "key": "B",
@@ -4485,7 +4977,11 @@
      },
      {
       "key": "C",
-      "text": "The ship's speed"
+      "text": "P&L from cash paid to counterparties"
+     },
+     {
+      "key": "D",
+      "text": "P&L from the credit limits used"
      }
     ],
     "answer": "B",
@@ -4500,18 +4996,22 @@
     "options": [
      {
       "key": "A",
-      "text": "+$100,000"
+      "text": "−$100,000"
      },
      {
       "key": "B",
-      "text": "+$10,000"
+      "text": "+$100,000"
      },
      {
       "key": "C",
-      "text": "−$100,000"
+      "text": "+$10,000"
+     },
+     {
+      "key": "D",
+      "text": "+$1,000,000"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "200,000 × $0.50 = $100,000 gain on a long position.",
     "id": "3.5-q14",
     "rank": "intern",
@@ -4535,7 +5035,7 @@
   "keyPoints": [
    "A **cargo** is a full ship; a **parcel** is part of one.",
    "A **lifting** is a loading, often under a term contract.",
-   "**Quantity tolerance** (such as plus or minus 5%) allows the final volume to vary, at the **buyer's or seller's option**.",
+   "**Quantity tolerance** (such as plus or minus 5%) allows the final volume to vary, usually at the **seller's option** (sometimes the buyer's, or the vessel's for loading).",
    "**Laycan** is the window in which the ship must arrive to load.",
    "Oil is traded in barrels (bbl; kb = thousand, Mb = million on most desks). US paperwork writes MBbl for a thousand and MMbbl for a million. Products trade in tonnes in Europe and Asia but in barrels and cents per gallon in the US; metals in tonnes; gas in MMBtu.",
    "Power is priced per **MWh**, in shapes such as **baseload** (every hour) and **peakload** (busy daytime hours)."
@@ -4550,18 +5050,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Loading must finish by 12 May"
-     },
-     {
-      "key": "B",
       "text": "The ship must arrive between 10 and 12 May"
      },
      {
+      "key": "B",
+      "text": "The ship must sail between 10 and 12 May"
+     },
+     {
       "key": "C",
-      "text": "Payment is due"
+      "text": "Loading must be completed by 12 May"
+     },
+     {
+      "key": "D",
+      "text": "The B/L must be dated 10 to 12 May"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 3
    },
@@ -4606,6 +5110,10 @@
      {
       "key": "C",
       "text": "Weekends only"
+     },
+     {
+      "key": "D",
+      "text": "Weekdays only"
      }
     ],
     "answer": "A",
@@ -4618,18 +5126,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Lifting"
+      "text": "Cargo"
      },
      {
       "key": "B",
-      "text": "Parcel"
+      "text": "Lifting"
      },
      {
       "key": "C",
-      "text": "Cargo"
+      "text": "Batch"
+     },
+     {
+      "key": "D",
+      "text": "Parcel"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "A parcel is part of a ship; a cargo is a full ship.",
     "id": "3.6-q5",
     "rank": "intern",
@@ -4680,7 +5192,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Kilobyte"
+      "text": "Thousand barrels"
      },
      {
       "key": "B",
@@ -4688,10 +5200,14 @@
      },
      {
       "key": "C",
-      "text": "Thousand barrels"
+      "text": "Kilobyte"
+     },
+     {
+      "key": "D",
+      "text": "Kilo-barrel per day"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "kb is a thousand barrels; Mb is a million. In US paperwork the same million is written MMbbl.",
     "id": "3.6-q9",
     "rank": "intern",
@@ -4707,14 +5223,18 @@
      },
      {
       "key": "B",
-      "text": "Tonnes"
+      "text": "Megawatt hours"
      },
      {
       "key": "C",
+      "text": "Tonnes"
+     },
+     {
+      "key": "D",
       "text": "MMBtu"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Henry Hub gas is priced in dollars per million British thermal units.",
     "id": "3.6-q10",
     "rank": "intern",
@@ -4722,9 +5242,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Diesel cargoes in Europe are usually traded in tonnes.",
-    "answer": "True",
-    "why": "European oil products are mostly priced per metric tonne.",
+    "prompt": "Diesel cargoes in Europe are usually traded in barrels.",
+    "answer": "False",
+    "why": "European oil products are mostly traded and priced per metric tonne. Barrels and cents per gallon are the US habit.",
     "id": "3.6-q11",
     "rank": "intern",
     "point": 4
@@ -4735,18 +5255,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Every hour of every day"
+      "text": "The busy daytime hours"
      },
      {
       "key": "B",
-      "text": "Only weekends"
+      "text": "The night hours"
      },
      {
       "key": "C",
-      "text": "The busy daytime hours"
+      "text": "Every hour of every day"
+     },
+     {
+      "key": "D",
+      "text": "Only weekends"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Peakload covers busy weekday hours; baseload covers every hour.",
     "id": "3.6-q12",
     "rank": "intern",
@@ -4773,18 +5297,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The seller may cancel or claim, as the ship missed laycan"
+      "text": "The laycan moves to 14 May automatically"
      },
      {
       "key": "B",
-      "text": "The price resets automatically"
+      "text": "The buyer pays demurrage from 12 May"
      },
      {
       "key": "C",
-      "text": "Nothing changes"
+      "text": "The seller may cancel or claim"
+     },
+     {
+      "key": "D",
+      "text": "The price is reset to the new arrival date"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "On FOB the buyer sends the ship. Missing laycan gives the seller rights under the contract, often to cancel or claim costs.",
     "id": "3.6-q14",
     "rank": "intern",
@@ -4792,9 +5320,9 @@
    },
    {
     "type": "tf",
-    "prompt": "In US paperwork, 1 MBbl means one thousand barrels, not one million.",
-    "answer": "True",
-    "why": "The Roman M is a thousand, so MBbl = 1,000 bbl and MMbbl = 1,000,000 bbl. Always check which convention a document uses.",
+    "prompt": "In US oil paperwork, 1 MBbl means one million barrels.",
+    "answer": "False",
+    "why": "In the oil convention the Roman M is a thousand, so MBbl = 1,000 bbl and MMbbl = 1,000,000 bbl. Always check which convention a document uses.",
     "id": "3.6-q15",
     "rank": "intern",
     "point": 4
@@ -4822,18 +5350,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Sold"
+      "text": "Asked a question"
      },
      {
       "key": "B",
-      "text": "Bought"
+      "text": "Sold"
      },
      {
       "key": "C",
-      "text": "Asked a question"
+      "text": "Countered"
+     },
+     {
+      "key": "D",
+      "text": "Bought"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 0
    },
@@ -4845,14 +5377,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The bid"
+      "text": "The offer"
      },
      {
       "key": "B",
-      "text": "The offer"
+      "text": "The mid"
+     },
+     {
+      "key": "C",
+      "text": "A firm offer"
+     },
+     {
+      "key": "D",
+      "text": "The bid"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 1
    },
@@ -4871,18 +5411,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Cancelled your price"
-     },
-     {
-      "key": "B",
       "text": "Bought at the offer"
      },
      {
+      "key": "B",
+      "text": "Cancelled your price"
+     },
+     {
       "key": "C",
+      "text": "Countered the bid"
+     },
+     {
+      "key": "D",
       "text": "Sold at the bid"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "'Yours' means I sell to you at your bid.",
     "id": "3.7-q4",
     "rank": "intern",
@@ -4918,18 +5462,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The offer"
+      "text": "The bid"
      },
      {
       "key": "B",
-      "text": "The mid-price"
+      "text": "The offer"
      },
      {
       "key": "C",
-      "text": "The bid"
+      "text": "The settlement"
+     },
+     {
+      "key": "D",
+      "text": "The mid-price"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Paid means someone lifted the offer.",
     "id": "3.7-q7",
     "rank": "intern",
@@ -4941,18 +5489,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Mine"
-     },
-     {
-      "key": "B",
       "text": "Off"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Paid"
+     },
+     {
+      "key": "C",
+      "text": "Mine"
+     },
+     {
+      "key": "D",
+      "text": "Yours"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "'Off' pulls your bid or offer.",
     "id": "3.7-q8",
     "rank": "intern",
@@ -4983,11 +5535,15 @@
      },
      {
       "key": "B",
-      "text": "The ship's length"
+      "text": "The tolerance"
      },
      {
       "key": "C",
       "text": "The price"
+     },
+     {
+      "key": "D",
+      "text": "The ship's length"
      }
     ],
     "answer": "A",
@@ -5011,18 +5567,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A tender"
+      "text": "Lifting the offer"
      },
      {
       "key": "B",
-      "text": "Working an order"
+      "text": "A tender"
      },
      {
       "key": "C",
-      "text": "A book-out"
+      "text": "A stop-loss"
+     },
+     {
+      "key": "D",
+      "text": "Working an order"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "The broker works the order until it fills or you cancel it.",
     "id": "3.7-q12",
     "rank": "intern",
@@ -5043,18 +5603,22 @@
     "options": [
      {
       "key": "A",
-      "text": "'Yours at 0.30'"
+      "text": "'Off'"
      },
      {
       "key": "B",
-      "text": "'Mine at 0.40'"
+      "text": "'Yours at 0.30'"
      },
      {
       "key": "C",
-      "text": "'Off'"
+      "text": "'Mine at 0.30'"
+     },
+     {
+      "key": "D",
+      "text": "'Mine at 0.40'"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Buying now means lifting the offer, 0.40.",
     "id": "3.7-q14",
     "rank": "intern",
@@ -5066,18 +5630,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A cancelled trade"
+      "text": "A trade done outside the window"
      },
      {
       "key": "B",
-      "text": "A single price trade with no second leg"
+      "text": "A trade with no broker involved"
      },
      {
       "key": "C",
-      "text": "A trade outside market hours"
+      "text": "A spread trade between two months"
+     },
+     {
+      "key": "D",
+      "text": "A single price trade with no second leg"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Outright is one price; a spread is two legs.",
     "id": "3.7-q15",
     "rank": "intern",
@@ -5123,18 +5691,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Copper"
+      "text": "Aluminium"
      },
      {
       "key": "B",
-      "text": "Nickel"
+      "text": "Copper"
      },
      {
       "key": "C",
+      "text": "Nickel"
+     },
+     {
+      "key": "D",
       "text": "Zinc"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "intern",
     "point": 1
    },
@@ -5146,15 +5718,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Every party must pass on nominations and documents on time"
+      "text": "Each party must pass on nominations and documents on time"
      },
      {
       "key": "B",
-      "text": "Chains are illegal"
+      "text": "The cargo must be inspected at each sale"
      },
      {
       "key": "C",
-      "text": "Prices are fixed"
+      "text": "Each party can change the price"
+     },
+     {
+      "key": "D",
+      "text": "Each sale in the chain needs a new LC"
      }
     ],
     "answer": "A",
@@ -5169,7 +5745,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Book-out"
+      "text": "EFP"
      },
      {
       "key": "B",
@@ -5177,10 +5753,14 @@
      },
      {
       "key": "C",
+      "text": "Book-out"
+     },
+     {
+      "key": "D",
       "text": "Distressed cargo"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "rank": "intern",
     "point": 3
    },
@@ -5194,11 +5774,15 @@
      },
      {
       "key": "B",
-      "text": "Too much supply"
+      "text": "Weak spreads"
      },
      {
       "key": "C",
       "text": "No buyers"
+     },
+     {
+      "key": "D",
+      "text": "Too much supply"
      }
     ],
     "answer": "A",
@@ -5228,18 +5812,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Shorts cannot find supply to deliver"
+      "text": "Buyers cannot find ships for the cargo"
      },
      {
       "key": "B",
-      "text": "The exchange closes early"
+      "text": "Longs cannot sell their contracts"
      },
      {
       "key": "C",
-      "text": "Buyers cannot find ships"
+      "text": "Shorts cannot find supply to deliver"
+     },
+     {
+      "key": "D",
+      "text": "The exchange raises margins sharply"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Shorts must buy at any price to cover, which drives prices up.",
     "id": "3.8-q7",
     "rank": "intern",
@@ -5260,15 +5848,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Is damaged"
+      "text": "Is under sanctions review"
      },
      {
       "key": "B",
-      "text": "Is under sanctions"
+      "text": "Is damaged or off-spec"
      },
      {
       "key": "C",
       "text": "Must be sold fast, often cheap"
+     },
+     {
+      "key": "D",
+      "text": "Is stuck at a closed port"
      }
     ],
     "answer": "C",
@@ -5298,18 +5890,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Two ships loading at once"
+      "text": "A loan secured on cargo"
      },
      {
       "key": "B",
-      "text": "Several parcels on one ship"
+      "text": "Two buyers for one parcel"
      },
      {
       "key": "C",
-      "text": "A loan secured on cargo"
+      "text": "Two ships loading at once"
+     },
+     {
+      "key": "D",
+      "text": "Several parcels on one ship"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Co-loading shares one ship among several parcels, often for different owners or grades.",
     "id": "3.8-q11",
     "rank": "intern",
@@ -5330,15 +5926,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Pay a big premium"
+      "text": "Offer the seller a forward swap"
      },
      {
       "key": "B",
-      "text": "Ignore it completely"
+      "text": "Pay a premium, as supply is tight"
      },
      {
       "key": "C",
       "text": "Bid low, because the cargo is distressed"
+     },
+     {
+      "key": "D",
+      "text": "Bid at the market, as usual"
      }
     ],
     "answer": "C",
@@ -5353,18 +5953,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Suspended trading and cancelled trades"
+      "text": "Raised margins and kept trading open"
      },
      {
       "key": "B",
-      "text": "Closed permanently"
+      "text": "Banned short selling for a month"
      },
      {
       "key": "C",
-      "text": "Raised prices by decree"
+      "text": "Suspended trading and cancelled trades"
+     },
+     {
+      "key": "D",
+      "text": "Set a fixed closing price by decree"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "The LME halted nickel trading on 8 March 2022 and cancelled that morning's trades.",
     "id": "3.8-q14",
     "rank": "intern",
@@ -5372,9 +5976,9 @@
    },
    {
     "type": "tf",
-    "prompt": "A long market usually shows contango and weak differentials.",
-    "answer": "True",
-    "why": "Too much supply pushes prompt prices and premiums down.",
+    "prompt": "A long (oversupplied) market usually shows backwardation and strong differentials.",
+    "answer": "False",
+    "why": "Too much supply pushes prompt prices and premiums down, which gives contango and weak differentials.",
     "id": "3.8-q15",
     "rank": "intern",
     "point": 0
@@ -5389,11 +5993,15 @@
      },
      {
       "key": "B",
-      "text": "The cargo price resets"
+      "text": "The buyer's LC is cancelled"
      },
      {
       "key": "C",
       "text": "You cannot pass documents to your buyer on time"
+     },
+     {
+      "key": "D",
+      "text": "The cargo price resets"
      }
     ],
     "answer": "C",
@@ -5414,7 +6022,7 @@
    "**WTI** futures deliver at Cushing; Gulf Coast physical trades at WTI Houston and Midland.",
    "NOCs publish monthly **OSPs**, differentials to a benchmark for their grades.",
    "Gas: **Henry Hub** (US), **TTF** (Europe), **NBP** (UK), **JKM** (Asian LNG).",
-   "Metals: **LME** official prices, plus regional **physical premiums** and the annual **TC/RC benchmark** for copper concentrate.",
+   "Metals: **LME** official prices, plus regional **physical premiums** and the annual **TC/RC benchmark** for copper concentrate, now used increasingly alongside index prices.",
    "Products price off **NYMEX RBOB and ULSD**, **ICE gasoil** and regional assessments such as **CIF NWE**.",
    "Middle East crude also uses **Oman** futures (GME) and **Murban** (IFAD). Houston prices imported sour crude off **ASCI**.",
    "Power benchmarks: **ERCOT** hubs, **PJM West** and **German baseload** on EEX."
@@ -5429,7 +6037,7 @@
     "options": [
      {
       "key": "A",
-      "text": "WTI"
+      "text": "Henry Hub"
      },
      {
       "key": "B",
@@ -5437,7 +6045,11 @@
      },
      {
       "key": "C",
-      "text": "Henry Hub"
+      "text": "Dated Brent"
+     },
+     {
+      "key": "D",
+      "text": "WTI"
      }
     ],
     "answer": "B",
@@ -5461,7 +6073,7 @@
     "options": [
      {
       "key": "A",
-      "text": "The flat price of Brent"
+      "text": "Freight on Gulf to Asia routes"
      },
      {
       "key": "B",
@@ -5469,7 +6081,11 @@
      },
      {
       "key": "C",
-      "text": "Freight rates"
+      "text": "The Dubai futures price"
+     },
+     {
+      "key": "D",
+      "text": "The flat price of Brent"
      }
     ],
     "answer": "B",
@@ -5484,27 +6100,31 @@
     "options": [
      {
       "key": "A",
-      "text": "Asian LNG"
-     },
-     {
-      "key": "B",
       "text": "US crude"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "European power"
+     },
+     {
+      "key": "C",
+      "text": "European gas"
+     },
+     {
+      "key": "D",
+      "text": "Asian LNG"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 4
    },
    {
     "id": "4.1-q5",
     "type": "tf",
-    "why": "Smelters accept lower charges when concentrate is hard to get.",
-    "prompt": "A very low TC/RC means copper concentrate is scarce.",
-    "answer": "True",
+    "why": "Smelters accept lower charges when concentrate is scarce, so a very low TC/RC means tight supply.",
+    "prompt": "A very low TC/RC means copper concentrate is plentiful.",
+    "answer": "False",
     "rank": "intern",
     "point": 5
    },
@@ -5516,18 +6136,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ULSD"
+      "text": "Brent"
      },
      {
       "key": "B",
-      "text": "RBOB"
+      "text": "TTF"
      },
      {
       "key": "C",
-      "text": "TTF"
+      "text": "RBOB"
+     },
+     {
+      "key": "D",
+      "text": "ULSD"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 6
    },
@@ -5539,18 +6163,22 @@
     "options": [
      {
       "key": "A",
-      "text": "PJM"
+      "text": "MISO"
      },
      {
       "key": "B",
-      "text": "ERCOT"
+      "text": "CAISO"
      },
      {
       "key": "C",
-      "text": "EEX"
+      "text": "PJM"
+     },
+     {
+      "key": "D",
+      "text": "ERCOT"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 8
    },
@@ -5569,6 +6197,10 @@
      {
       "key": "C",
       "text": "Dubai/Oman"
+     },
+     {
+      "key": "D",
+      "text": "Dated Brent"
      }
     ],
     "answer": "A",
@@ -5607,18 +6239,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ARA"
+      "text": "WTI Houston and WTI Midland"
      },
      {
       "key": "B",
-      "text": "Fujairah"
+      "text": "WTI Cushing only"
      },
      {
       "key": "C",
-      "text": "WTI Houston and WTI Midland"
+      "text": "Corpus Christi and Beaumont"
+     },
+     {
+      "key": "D",
+      "text": "LOOP and St. James"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "WTI Midland in the Permian and WTI Houston on the coast are the main physical US crude hubs.",
     "id": "4.1-q11",
     "rank": "intern",
@@ -5645,18 +6281,22 @@
     "options": [
      {
       "key": "A",
-      "text": "TTF"
-     },
-     {
-      "key": "B",
       "text": "JKM"
      },
      {
+      "key": "B",
+      "text": "TTF"
+     },
+     {
       "key": "C",
+      "text": "Waha"
+     },
+     {
+      "key": "D",
       "text": "Henry Hub"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "TTF, the Dutch hub, is Europe's main gas benchmark. NBP is the UK one.",
     "id": "4.1-q13",
     "rank": "intern",
@@ -5677,15 +6317,19 @@
     "options": [
      {
       "key": "A",
-      "text": "TC/RC only"
+      "text": "COMEX plus a delivery premium"
      },
      {
       "key": "B",
-      "text": "Dated Brent plus a premium"
+      "text": "The Shanghai price plus freight"
      },
      {
       "key": "C",
       "text": "LME plus a regional physical premium"
+     },
+     {
+      "key": "D",
+      "text": "LME minus TC/RC"
      }
     ],
     "answer": "C",
@@ -5700,18 +6344,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ICE Futures Abu Dhabi (IFAD)"
+      "text": "NYMEX"
      },
      {
       "key": "B",
-      "text": "The LME"
+      "text": "ICE Futures Europe"
      },
      {
       "key": "C",
-      "text": "NYMEX"
+      "text": "ICE Futures Abu Dhabi (IFAD)"
+     },
+     {
+      "key": "D",
+      "text": "The Dubai Mercantile Exchange"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Murban futures launched on IFAD in 2021.",
     "id": "4.1-q16",
     "rank": "intern",
@@ -5738,18 +6386,22 @@
     "options": [
      {
       "key": "A",
-      "text": "German baseload on EEX"
+      "text": "ERCOT North Hub on ICE"
      },
      {
       "key": "B",
-      "text": "ERCOT North"
+      "text": "PJM West Hub day-ahead"
      },
      {
       "key": "C",
-      "text": "PJM West"
+      "text": "German baseload on EEX"
+     },
+     {
+      "key": "D",
+      "text": "NBP day-ahead gas"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "German baseload is Europe's most watched power price. PJM and ERCOT are US.",
     "id": "4.1-q18",
     "rank": "intern",
@@ -5761,18 +6413,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Dated Brent"
-     },
-     {
-      "key": "B",
       "text": "WTI Cushing"
      },
      {
+      "key": "B",
+      "text": "Dated Brent"
+     },
+     {
       "key": "C",
+      "text": "Murban"
+     },
+     {
+      "key": "D",
       "text": "Dubai"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "West African crude into Europe prices off Dated Brent.",
     "id": "4.1-q19",
     "rank": "intern",
@@ -5803,18 +6459,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The Dated average"
+      "text": "Both"
      },
      {
       "key": "B",
-      "text": "The plus 1.20"
+      "text": "Neither"
      },
      {
       "key": "C",
-      "text": "Both"
+      "text": "The Dated average"
+     },
+     {
+      "key": "D",
+      "text": "The plus 1.20"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 1
    },
@@ -5850,18 +6510,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The final price and assays are not known yet"
-     },
-     {
-      "key": "B",
       "text": "The buyer asked for a discount"
      },
      {
+      "key": "B",
+      "text": "The final price and assays are not known"
+     },
+     {
       "key": "C",
-      "text": "It replaces the contract"
+      "text": "The LC has not been opened yet"
+     },
+     {
+      "key": "D",
+      "text": "The final invoice was rejected"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 3
    },
@@ -5889,18 +6553,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The differential changes"
+      "text": "The hedge pricing days must move too"
      },
      {
       "key": "B",
-      "text": "Nothing, the price is already fixed"
+      "text": "The invoice currency changes"
      },
      {
       "key": "C",
-      "text": "The hedge pricing days must move too"
+      "text": "Nothing, the price is already fixed"
+     },
+     {
+      "key": "D",
+      "text": "The differential changes"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "The pricing days follow the B/L date, so the hedge must follow them too.",
     "id": "4.2-q7",
     "rank": "intern",
@@ -5931,14 +6599,18 @@
      },
      {
       "key": "B",
-      "text": "June"
+      "text": "May"
      },
      {
       "key": "C",
-      "text": "May"
+      "text": "July"
+     },
+     {
+      "key": "D",
+      "text": "June"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "M+1 is the month after the shipment month.",
     "id": "4.2-q9",
     "rank": "intern",
@@ -5963,11 +6635,15 @@
      },
      {
       "key": "B",
-      "text": "The ship can arrive late"
+      "text": "The seller chooses when to fix the price"
      },
      {
       "key": "C",
-      "text": "The seller can cancel"
+      "text": "The price fixes on the B/L date"
+     },
+     {
+      "key": "D",
+      "text": "The price fixes when the ship arrives"
      }
     ],
     "answer": "A",
@@ -5991,18 +6667,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Payable metal at the LME price, minus TC/RC and penalties"
+      "text": "Payable metal at the LME price, plus TC/RC"
      },
      {
       "key": "B",
-      "text": "Total weight times the cathode price"
+      "text": "Total weight times the LME cathode price"
      },
      {
       "key": "C",
-      "text": "The mine's cost plus a margin"
+      "text": "Contained metal at the cathode premium"
+     },
+     {
+      "key": "D",
+      "text": "Payable metal at the LME price, minus TC/RC"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "The smelter pays for the payable metal and deducts its processing charges and any penalties.",
     "id": "4.2-q13",
     "rank": "intern",
@@ -6038,6 +6718,10 @@
      {
       "key": "C",
       "text": "10 to 14 March"
+     },
+     {
+      "key": "D",
+      "text": "9 to 13 March"
      }
     ],
     "answer": "A",
@@ -6077,18 +6761,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Freight rates"
+      "text": "The exchange's margin levels"
      },
      {
       "key": "B",
-      "text": "The day's price assessment"
+      "text": "The day's futures settlement price"
      },
      {
       "key": "C",
-      "text": "Exchange margins"
+      "text": "The day's freight assessment"
+     },
+     {
+      "key": "D",
+      "text": "The day's price assessment"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 3
    },
@@ -6116,18 +6804,22 @@
     "options": [
      {
       "key": "A",
-      "text": "All day"
+      "text": "About 5 minutes"
      },
      {
       "key": "B",
-      "text": "About 30 minutes"
+      "text": "About 4 hours"
      },
      {
       "key": "C",
-      "text": "About 4 hours"
+      "text": "About 30 minutes"
+     },
+     {
+      "key": "D",
+      "text": "All day"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "For Brent it runs from 16:00 to 16:30 London time.",
     "id": "4.3-q4",
     "rank": "intern",
@@ -6163,15 +6855,19 @@
     "options": [
      {
       "key": "A",
-      "text": "They are always loss-making"
+      "text": "They count only for the next day"
      },
      {
       "key": "B",
-      "text": "They happen at night"
+      "text": "They are cleared by the exchange"
      },
      {
       "key": "C",
-      "text": "They move published prices that many contracts use"
+      "text": "They move prices that many contracts use"
+     },
+     {
+      "key": "D",
+      "text": "They are always done at a loss"
      }
     ],
     "answer": "C",
@@ -6186,18 +6882,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Exchange settlement prices"
-     },
-     {
-      "key": "B",
       "text": "Volume-weighted averages of the day's trades"
      },
      {
+      "key": "B",
+      "text": "Exchange settlement prices at the close"
+     },
+     {
       "key": "C",
-      "text": "A 30-minute closing window"
+      "text": "Broker quotes collected at noon"
+     },
+     {
+      "key": "D",
+      "text": "A 30-minute closing window like Platts"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "For US crude, Argus uses volume-weighted averages across the trading day.",
     "id": "4.3-q8",
     "rank": "intern",
@@ -6222,10 +6922,14 @@
      },
      {
       "key": "B",
-      "text": "Nothing, the window does not affect physical deals"
+      "text": "Your differential widens"
      },
      {
       "key": "C",
+      "text": "Nothing, the window does not affect physical deals"
+     },
+     {
+      "key": "D",
       "text": "Your deal is cancelled"
      }
     ],
@@ -6241,18 +6945,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Which PRA and which assessment it names"
+      "text": "The pricing period length"
      },
      {
       "key": "B",
-      "text": "The weather at the load port"
+      "text": "Which exchange lists the benchmark"
      },
      {
       "key": "C",
-      "text": "The ship's flag"
+      "text": "Which PRA and which assessment it names"
+     },
+     {
+      "key": "D",
+      "text": "The payment terms in the contract"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "The PRA and assessment decide exactly which number the deal prices on.",
     "id": "4.3-q11",
     "rank": "intern",
@@ -6288,18 +6996,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Only the exchange"
+      "text": "Anyone watching the Platts screens"
      },
      {
       "key": "B",
-      "text": "Market participants watching the Platts screens"
+      "text": "Only exchange members"
      },
      {
       "key": "C",
-      "text": "Nobody until the next day"
+      "text": "Only Platts editors until the close"
+     },
+     {
+      "key": "D",
+      "text": "Only the two sides of each trade"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "The window is transparent: bids, offers and trades are published live.",
     "id": "4.3-q14",
     "rank": "intern",
@@ -6340,18 +7052,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Always Asia"
-     },
-     {
-      "key": "B",
       "text": "Wherever the netback is higher"
      },
      {
+      "key": "B",
+      "text": "To the buyer who pays fastest"
+     },
+     {
       "key": "C",
-      "text": "Always Europe"
+      "text": "Wherever the delivered price is higher"
+     },
+     {
+      "key": "D",
+      "text": "Wherever freight is cheaper"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "intern",
     "point": 0
    },
@@ -6363,31 +7079,31 @@
     "options": [
      {
       "key": "A",
-      "text": "Freight"
+      "text": "Freight to the buyer"
      },
      {
       "key": "B",
-      "text": "Port fees"
-     },
-     {
-      "key": "C",
       "text": "The destination price"
      },
      {
+      "key": "C",
+      "text": "Port and canal fees"
+     },
+     {
       "key": "D",
-      "text": "Insurance"
+      "text": "Cargo insurance"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "rank": "intern",
     "point": 0
    },
    {
     "id": "4.4-q3",
     "type": "tf",
-    "why": "Flows narrow the price gap and push up freight.",
-    "prompt": "When many traders exploit an arb, it tends to close.",
-    "answer": "True",
+    "why": "Flows narrow the price gap and push up freight, so the arb tends to close.",
+    "prompt": "When many traders exploit the same arb, it tends to widen.",
+    "answer": "False",
     "rank": "intern",
     "point": 2
    },
@@ -6399,18 +7115,22 @@
     "options": [
      {
       "key": "A",
-      "text": "They become more attractive"
+      "text": "They move to the Pacific coast"
      },
      {
       "key": "B",
-      "text": "They stop"
+      "text": "They become less attractive"
      },
      {
       "key": "C",
-      "text": "No effect"
+      "text": "They become more attractive"
+     },
+     {
+      "key": "D",
+      "text": "They stay the same, as WTI is the benchmark"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "rank": "intern",
     "point": 4
    },
@@ -6426,14 +7146,18 @@
      },
      {
       "key": "B",
-      "text": "TTF vs JKM"
+      "text": "Henry Hub vs NBP"
      },
      {
       "key": "C",
       "text": "LME cash-to-3s"
+     },
+     {
+      "key": "D",
+      "text": "TTF vs JKM"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 4
    },
@@ -6454,18 +7178,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Different product yields and values"
+      "text": "Different crude benchmarks used"
      },
      {
       "key": "B",
-      "text": "Different flag states"
+      "text": "Different freight costs to each refinery"
      },
      {
       "key": "C",
-      "text": "Different brokers"
+      "text": "Different payment terms"
+     },
+     {
+      "key": "D",
+      "text": "Different product yields and values"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "intern",
     "point": 7
    },
@@ -6490,7 +7218,7 @@
     "options": [
      {
       "key": "A",
-      "text": "$79"
+      "text": "$77"
      },
      {
       "key": "B",
@@ -6498,10 +7226,14 @@
      },
      {
       "key": "C",
+      "text": "$79"
+     },
+     {
+      "key": "D",
       "text": "$78"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "82 − 3 − 0.40 − 0.60 = $78.",
     "id": "4.4-q9",
     "rank": "intern",
@@ -6522,7 +7254,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Blending two grades into one worth more"
+      "text": "Moving diesel from Europe to Africa"
      },
      {
       "key": "B",
@@ -6530,10 +7262,14 @@
      },
      {
       "key": "C",
-      "text": "Moving diesel from Europe to Africa"
+      "text": "Buying a cargo for one month and selling it for another"
+     },
+     {
+      "key": "D",
+      "text": "Blending two grades into one worth more"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "A quality arb earns from differences in specification.",
     "id": "4.4-q11",
     "rank": "intern",
@@ -6545,18 +7281,22 @@
     "options": [
      {
       "key": "A",
-      "text": "No effect"
+      "text": "Short-haul arbs tend to close"
      },
      {
       "key": "B",
-      "text": "Long-haul arbs tend to close"
+      "text": "Only the futures spread changes"
      },
      {
       "key": "C",
-      "text": "All arbs widen"
+      "text": "Long-haul arbs tend to close"
+     },
+     {
+      "key": "D",
+      "text": "Long-haul arbs tend to widen"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Higher freight eats the price gap, especially on long voyages.",
     "id": "4.4-q12",
     "rank": "intern",
@@ -6583,7 +7323,7 @@
     "options": [
      {
       "key": "A",
-      "text": "More copper flows into China"
+      "text": "LME stocks rise"
      },
      {
       "key": "B",
@@ -6592,9 +7332,13 @@
      {
       "key": "C",
       "text": "Nothing changes"
+     },
+     {
+      "key": "D",
+      "text": "More copper flows into China"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "A strong SHFE premium opens the import arb into China.",
     "id": "4.4-q14",
     "rank": "intern",
@@ -6615,18 +7359,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The freight rate"
+      "text": "The value of all products a crude yields"
      },
      {
       "key": "B",
-      "text": "The weight of the cargo"
+      "text": "The refinery's margin after costs"
      },
      {
       "key": "C",
-      "text": "The value of all products a crude yields"
+      "text": "The value of the gasoline yield only"
+     },
+     {
+      "key": "D",
+      "text": "The crude's price at the load port"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Gross product worth tells a refiner what a crude is worth to it.",
     "id": "4.4-q16",
     "rank": "intern",
@@ -6676,6 +7424,10 @@
      {
       "key": "C",
       "text": "TC/RC"
+     },
+     {
+      "key": "D",
+      "text": "LME cash-to-3s"
      }
     ],
     "answer": "A",
@@ -6714,18 +7466,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A slope to Brent"
+      "text": "A slope to Brent plus a constant"
      },
      {
       "key": "B",
-      "text": "About 115% of Henry Hub plus a fee"
+      "text": "JKM plus a fixed fee"
      },
      {
       "key": "C",
-      "text": "LME plus premium"
+      "text": "TTF minus freight"
+     },
+     {
+      "key": "D",
+      "text": "About 115% of Henry Hub plus a fee"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "intern",
     "point": 3
    },
@@ -6737,18 +7493,22 @@
     "options": [
      {
       "key": "A",
-      "text": "MOPS plus a differential"
+      "text": "Dated Brent plus a crack"
      },
      {
       "key": "B",
-      "text": "Henry Hub"
+      "text": "MOPS plus a differential"
      },
      {
       "key": "C",
-      "text": "LME cash"
+      "text": "ICE gasoil futures plus freight"
+     },
+     {
+      "key": "D",
+      "text": "Argus Singapore plus a fee"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "intern",
     "point": 5
    },
@@ -6786,14 +7546,18 @@
      },
      {
       "key": "B",
-      "text": "TTF"
+      "text": "JKM"
      },
      {
       "key": "C",
-      "text": "JKM"
+      "text": "Henry Hub"
+     },
+     {
+      "key": "D",
+      "text": "TTF"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Platts JKM is the main spot LNG benchmark for Japan, Korea, China and Taiwan.",
     "id": "4.5-q8",
     "rank": "intern",
@@ -6816,9 +7580,9 @@
    },
    {
     "type": "tf",
-    "prompt": "On the LME, 'cash' means delivery two business days after the trade.",
-    "answer": "True",
-    "why": "LME cash is the T+2 prompt date; 3-month is the most liquid date.",
+    "prompt": "On the LME, 'cash' means delivery on the same day as the trade.",
+    "answer": "False",
+    "why": "LME cash is the T+2 prompt date, two business days after the trade; 3-month is the most liquid date.",
     "id": "4.5-q10",
     "rank": "intern",
     "point": 4
@@ -6829,18 +7593,22 @@
     "options": [
      {
       "key": "A",
-      "text": "TTF minus freight"
+      "text": "A slope times an oil price, plus a constant"
      },
      {
       "key": "B",
-      "text": "Henry Hub plus a fee"
+      "text": "Henry Hub times 115% plus a fee"
      },
      {
       "key": "C",
-      "text": "A slope times an oil price (often JCC or Brent), plus a constant"
+      "text": "TTF plus a fixed premium"
+     },
+     {
+      "key": "D",
+      "text": "JKM minus freight to Japan"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Oil-indexed LNG uses a percentage of an oil price, the slope, plus a fixed constant.",
     "id": "4.5-q11",
     "rank": "intern",
@@ -6852,18 +7620,22 @@
     "options": [
      {
       "key": "A",
-      "text": "$5.50"
-     },
-     {
-      "key": "B",
       "text": "$6.45"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "$5.95"
+     },
+     {
+      "key": "C",
+      "text": "$5.50"
+     },
+     {
+      "key": "D",
+      "text": "$3.45"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "1.15 × 3.00 = 3.45, plus 2.50 = $5.95.",
     "id": "4.5-q12",
     "rank": "intern",
@@ -6875,7 +7647,7 @@
     "options": [
      {
       "key": "A",
-      "text": "A well-supplied market"
+      "text": "A contango market"
      },
      {
       "key": "B",
@@ -6884,6 +7656,10 @@
      {
       "key": "C",
       "text": "Low freight rates"
+     },
+     {
+      "key": "D",
+      "text": "A well-supplied market"
      }
     ],
     "answer": "B",
@@ -6913,18 +7689,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The last days of the month, when next month's gas is traded"
+      "text": "The first days of the month, when this month's gas is traded"
      },
      {
       "key": "B",
-      "text": "A week of tenders by NOCs"
+      "text": "The week NYMEX gas futures expire"
      },
      {
       "key": "C",
-      "text": "The first week of a ship's voyage"
+      "text": "The last days of the month, when next month's gas is traded"
+     },
+     {
+      "key": "D",
+      "text": "The week pipelines publish their capacity"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Bidweek sets monthly index prices for the coming month.",
     "id": "4.5-q15",
     "rank": "intern",
@@ -6945,7 +7725,7 @@
     "options": [
      {
       "key": "A",
-      "text": "$80.60"
+      "text": "$75.40"
      },
      {
       "key": "B",
@@ -6953,10 +7733,14 @@
      },
      {
       "key": "C",
-      "text": "$75.40"
+      "text": "$78.10"
+     },
+     {
+      "key": "D",
+      "text": "$80.60"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "CIF = FOB + freight + insurance = 78 + 2.50 + 0.10.",
     "id": "4.5-q17",
     "rank": "intern",
@@ -6989,18 +7773,22 @@
     "options": [
      {
       "key": "A",
-      "text": "API on Tuesday"
-     },
-     {
-      "key": "B",
       "text": "EIA on Wednesday"
      },
      {
+      "key": "B",
+      "text": "EIA on Friday"
+     },
+     {
       "key": "C",
+      "text": "API on Tuesday"
+     },
+     {
+      "key": "D",
       "text": "Broker estimates"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ta",
     "point": 2
    },
@@ -7012,18 +7800,22 @@
     "options": [
      {
       "key": "A",
-      "text": "All 40"
-     },
-     {
-      "key": "B",
       "text": "The few that affect the book's positions"
      },
      {
+      "key": "B",
+      "text": "All 40, in order of time"
+     },
+     {
       "key": "C",
-      "text": "Only price moves"
+      "text": "The ones about the biggest price moves"
+     },
+     {
+      "key": "D",
+      "text": "The ones with the best headlines"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ta",
     "point": 1
    },
@@ -7070,6 +7862,10 @@
      },
      {
       "key": "C",
+      "text": "3-month price"
+     },
+     {
+      "key": "D",
       "text": "Opening price"
      }
     ],
@@ -7096,11 +7892,15 @@
      },
      {
       "key": "B",
-      "text": "After the close"
+      "text": "At lunchtime"
      },
      {
       "key": "C",
-      "text": "Once a week"
+      "text": "Before the Platts window"
+     },
+     {
+      "key": "D",
+      "text": "After the European close"
      }
     ],
     "answer": "A",
@@ -7145,18 +7945,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Yesterday's settlement"
-     },
-     {
-      "key": "B",
       "text": "An OPEC+ meeting"
      },
      {
+      "key": "B",
+      "text": "A broker's lunch invite"
+     },
+     {
       "key": "C",
-      "text": "The trader's lunch order"
+      "text": "Last week's P&L"
+     },
+     {
+      "key": "D",
+      "text": "Yesterday's settlement"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "OPEC+ meetings, OSPs, expiries and holidays are dated events that can move the book.",
     "id": "5.1-q11",
     "rank": "ta",
@@ -7168,18 +7972,22 @@
     "options": [
      {
       "key": "A",
-      "text": "You cannot know"
+      "text": "Look at today's settlement only"
      },
      {
       "key": "B",
-      "text": "Ask a broker if it feels steeper"
+      "text": "Compare today's spreads with yesterday's saved curve"
      },
      {
       "key": "C",
-      "text": "Compare today's spreads with yesterday's saved curve snapshot"
+      "text": "Ask a broker where spreads are now"
+     },
+     {
+      "key": "D",
+      "text": "Check the flat price move against the futures"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "A snapshot at the close is the baseline for every 'what changed' line.",
     "id": "5.1-q12",
     "rank": "ta",
@@ -7191,18 +7999,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Current levels, open pricing days and the planned offer"
+      "text": "The vessel's Q88 and vetting"
      },
      {
       "key": "B",
-      "text": "Last month's P&L"
+      "text": "Last month's P&L and positions"
      },
      {
       "key": "C",
-      "text": "The vessel's crew list"
+      "text": "Current levels, open pricing days and the offer"
+     },
+     {
+      "key": "D",
+      "text": "The latest EIA inventory report"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Window prep means levels, exposure and the plan, ready before the window opens.",
     "id": "5.1-q13",
     "rank": "ta",
@@ -7238,7 +8050,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Hedging"
+      "text": "Front-running"
      },
      {
       "key": "B",
@@ -7246,6 +8058,10 @@
      },
      {
       "key": "C",
+      "text": "Hedging"
+     },
+     {
+      "key": "D",
       "text": "Netting"
      }
     ],
@@ -7281,18 +8097,22 @@
     "options": [
      {
       "key": "A",
-      "text": "March only"
-     },
-     {
-      "key": "B",
       "text": "March and April"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "April only"
+     },
+     {
+      "key": "C",
+      "text": "March and May"
+     },
+     {
+      "key": "D",
+      "text": "March only"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ta",
     "point": 5
    },
@@ -7304,18 +8124,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Ignore it"
+      "text": "Ask risk to remove it from the report"
      },
      {
       "key": "B",
-      "text": "Flag it to the trader as unhedged"
+      "text": "Book a hedge yourself to close the gap"
      },
      {
       "key": "C",
-      "text": "Book a hedge yourself"
+      "text": "Leave it until the month-end reconciliation"
+     },
+     {
+      "key": "D",
+      "text": "Flag it to the trader as unhedged"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ta",
     "point": 6
    },
@@ -7351,18 +8175,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nothing"
+      "text": "Roll them to the next month, as the trader decides"
      },
      {
       "key": "B",
-      "text": "Roll the hedges to the next month, as the trader decides"
+      "text": "Take delivery at Cushing"
      },
      {
       "key": "C",
-      "text": "Take delivery at Cushing"
+      "text": "Close them and keep the cargo unhedged"
+     },
+     {
+      "key": "D",
+      "text": "Let them expire and rehedge after pricing"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ta",
     "point": 6
    },
@@ -7374,18 +8202,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Spreads"
+      "text": "New deals"
      },
      {
       "key": "B",
-      "text": "New deals"
+      "text": "Spreads"
      },
      {
       "key": "C",
       "text": "Costs"
+     },
+     {
+      "key": "D",
+      "text": "Flat price"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ta",
     "point": 2
    },
@@ -7397,18 +8229,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Ignore it"
+      "text": "Find the gap with the broker and tell the trader"
      },
      {
       "key": "B",
-      "text": "Find the gap with the broker and tell the trader today"
+      "text": "Book 5 more lots yourself to match"
      },
      {
       "key": "C",
-      "text": "Book 5 more lots yourself"
+      "text": "Wait for next month's statement"
+     },
+     {
+      "key": "D",
+      "text": "Ask the clearer to cancel 5 lots"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ta",
     "point": 7
    },
@@ -7427,18 +8263,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The vessel's speed"
+      "text": "Each hedge is within the trader's limit"
      },
      {
       "key": "B",
-      "text": "Each physical deal has a hedge in the right month and size"
+      "text": "Each deal has a signed confirmation"
      },
      {
       "key": "C",
-      "text": "The counterparty's credit rating"
+      "text": "Each deal has a hedge in the right month and size"
+     },
+     {
+      "key": "D",
+      "text": "Each hedge has been paid on time"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Month and size must match, or the book carries price risk nobody chose.",
     "id": "5.2-q9",
     "rank": "ta",
@@ -7465,18 +8305,22 @@
     "options": [
      {
       "key": "A",
-      "text": "FX"
+      "text": "Spreads"
      },
      {
       "key": "B",
-      "text": "Costs"
+      "text": "New deals"
      },
      {
       "key": "C",
-      "text": "New deals"
+      "text": "Costs"
+     },
+     {
+      "key": "D",
+      "text": "FX"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Currency moves on non-dollar deals show up under FX.",
     "id": "5.2-q11",
     "rank": "ta",
@@ -7488,18 +8332,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Never; month-end deadlines are strict"
+      "text": "When the trader agrees to delay it"
      },
      {
       "key": "B",
-      "text": "If the numbers look bad"
+      "text": "Never; month-end deadlines are strict"
      },
      {
       "key": "C",
-      "text": "Whenever the trader is busy"
+      "text": "When month-end falls on a weekend"
+     },
+     {
+      "key": "D",
+      "text": "When the numbers need more checking"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Month-end deadlines feed the firm's official accounts.",
     "id": "5.2-q12",
     "rank": "ta",
@@ -7526,15 +8374,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Some pricing days move into April, so the tracker and hedge need updating"
+      "text": "Some pricing days move into April, so the hedge must too"
      },
      {
       "key": "B",
-      "text": "Only the invoice date"
+      "text": "Only the invoice and payment dates change"
      },
      {
       "key": "C",
-      "text": "Nothing"
+      "text": "Nothing, the pricing days are fixed at signing"
+     },
+     {
+      "key": "D",
+      "text": "The whole pricing period moves to April"
      }
     ],
     "answer": "A",
@@ -7558,18 +8410,22 @@
     "options": [
      {
       "key": "A",
-      "text": "They only matter at month-end"
+      "text": "Or the trader's limit is cut the next day"
      },
      {
       "key": "B",
-      "text": "They are optional"
+      "text": "Or the hedge stops counting as a hedge"
      },
      {
       "key": "C",
+      "text": "Or interest is charged at month-end"
+     },
+     {
+      "key": "D",
       "text": "Otherwise the clearer can close out positions"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Unfunded margin lets the clearer liquidate the hedge.",
     "id": "5.2-q16",
     "rank": "ta",
@@ -7600,18 +8456,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Accept theirs"
+      "text": "Accept theirs, as they sent the confirmation"
      },
      {
       "key": "B",
-      "text": "Flag the difference at once and check the recap"
+      "text": "Wait for the invoice to settle it"
      },
      {
       "key": "C",
-      "text": "Wait for the invoice"
+      "text": "Change your booking to match theirs"
+     },
+     {
+      "key": "D",
+      "text": "Flag the difference at once and check the recap"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ta",
     "point": 2
    },
@@ -7632,18 +8492,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Laycan"
+      "text": "The pricing period"
      },
      {
       "key": "B",
-      "text": "Payment terms"
+      "text": "The vessel's last three cargoes"
      },
      {
       "key": "C",
-      "text": "The vessel's last three cargoes"
+      "text": "The laycan and load port"
+     },
+     {
+      "key": "D",
+      "text": "The payment terms"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "rank": "ta",
     "point": 0
    },
@@ -7655,18 +8519,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nothing"
+      "text": "A shorter laycan"
      },
      {
       "key": "B",
-      "text": "Security such as an LC or guarantee"
+      "text": "A bigger quantity tolerance"
      },
      {
       "key": "C",
-      "text": "A lower price"
+      "text": "Security such as an LC"
+     },
+     {
+      "key": "D",
+      "text": "A lower price for the cargo"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ta",
     "point": 5
    },
@@ -7687,18 +8555,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Hedge the fixation"
+      "text": "Send the final invoice"
      },
      {
       "key": "B",
-      "text": "Ship the metal"
+      "text": "Hedge the fixation"
      },
      {
       "key": "C",
-      "text": "Send the final invoice"
+      "text": "Ship the metal"
+     },
+     {
+      "key": "D",
+      "text": "Open an LC"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ta",
     "point": 6
    },
@@ -7717,18 +8589,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Chartering"
+      "text": "Settlements"
      },
      {
       "key": "B",
-      "text": "Marketing"
+      "text": "Chartering"
      },
      {
       "key": "C",
+      "text": "Marketing"
+     },
+     {
+      "key": "D",
       "text": "Credit"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Credit checks limits against what is booked, so late booking hides exposure.",
     "id": "5.3-q8",
     "rank": "ta",
@@ -7740,18 +8616,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nothing until loading"
+      "text": "30,000 t exactly, with no tolerance"
      },
      {
       "key": "B",
-      "text": "'About 30 kt'"
+      "text": "'About 30 kt', as agreed on the phone"
      },
      {
       "key": "C",
-      "text": "An exact quantity with tolerance, such as 30,000 t ±5% seller's option"
+      "text": "30 kt ±10% at the buyer's option"
+     },
+     {
+      "key": "D",
+      "text": "30,000 t ±5% at the seller's option"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Loose words become disputes; the recap fixes them.",
     "id": "5.3-q9",
     "rank": "ta",
@@ -7774,9 +8654,9 @@
    },
    {
     "type": "tf",
-    "prompt": "If a wrong confirmation arrives and nobody replies, it can count as accepted.",
-    "answer": "True",
-    "why": "Silence can bind the desk to the wrong terms.",
+    "prompt": "A wrong confirmation that nobody replies to can safely be ignored.",
+    "answer": "False",
+    "why": "Silence can count as acceptance and bind the desk to the wrong terms, so always reply and dispute it.",
     "id": "5.3-q11",
     "rank": "ta",
     "point": 3
@@ -7787,18 +8667,22 @@
     "options": [
      {
       "key": "A",
-      "text": "A new version of the deal is saved with the change and its reason"
+      "text": "The change is noted in the chat only"
      },
      {
       "key": "B",
-      "text": "The old deal is deleted"
+      "text": "A new version is saved with the change and reason"
      },
      {
       "key": "C",
-      "text": "Nothing, the chat is enough"
+      "text": "The old deal is deleted and a new one booked"
+     },
+     {
+      "key": "D",
+      "text": "The deal is cancelled and recapped again"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Amendments are versioned so the audit trail is complete.",
     "id": "5.3-q12",
     "rank": "ta",
@@ -7810,15 +8694,19 @@
     "options": [
      {
       "key": "A",
-      "text": "To save typing"
+      "text": "So the invoice shows the hedge price"
      },
      {
       "key": "B",
-      "text": "So risk sees what each hedge covers and the P&L is right"
+      "text": "So risk sees what each hedge covers"
      },
      {
       "key": "C",
-      "text": "Because the exchange asks"
+      "text": "So the exchange knows which cargo it covers"
+     },
+     {
+      "key": "D",
+      "text": "So the clearer can charge less margin"
      }
     ],
     "answer": "B",
@@ -7833,18 +8721,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Wait for KYC and credit approval before trading"
+      "text": "Trade if the broker vouches for them"
      },
      {
       "key": "B",
-      "text": "Ask the broker to vouch for them"
+      "text": "Trade with a smaller cargo for now"
      },
      {
       "key": "C",
-      "text": "Trade now and onboard later"
+      "text": "Trade now and onboard them afterwards"
+     },
+     {
+      "key": "D",
+      "text": "Wait for KYC and credit approval"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "No trade without KYC and a credit limit or security.",
     "id": "5.3-q14",
     "rank": "ta",
@@ -7903,18 +8795,22 @@
     "options": [
      {
       "key": "A",
-      "text": "STEO"
+      "text": "WPSR"
      },
      {
       "key": "B",
-      "text": "MOMR"
+      "text": "STEO"
      },
      {
       "key": "C",
       "text": "OMR"
+     },
+     {
+      "key": "D",
+      "text": "MOMR"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ta",
     "point": 2
    },
@@ -7935,18 +8831,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Less crude arriving in Europe, possibly stronger European differentials"
+      "text": "More crude arriving in Europe, weaker European differentials"
      },
      {
       "key": "B",
-      "text": "Nothing"
+      "text": "Weaker Asian demand for Middle East crude"
      },
      {
       "key": "C",
-      "text": "Lower freight everywhere"
+      "text": "Higher freight from Europe to Asia only"
+     },
+     {
+      "key": "D",
+      "text": "Less crude arriving in Europe, possibly stronger European differentials"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ta",
     "point": 0
    },
@@ -7965,18 +8865,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Automatic Identification System"
-     },
-     {
-      "key": "B",
       "text": "Arbitrage Information Sheet"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Average Index Spread"
+     },
+     {
+      "key": "C",
+      "text": "Automatic Identification System"
+     },
+     {
+      "key": "D",
+      "text": "Automated Inspection Survey"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Ships broadcast their position via AIS, which trackers collect.",
     "id": "5.4-q5",
     "rank": "ta",
@@ -7988,18 +8892,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Only freight changes"
+      "text": "Lower freight in Northwest Europe only"
      },
      {
       "key": "B",
-      "text": "Less crude demand and tighter local products, so differentials may move"
+      "text": "Higher Brent flat price worldwide"
      },
      {
       "key": "C",
-      "text": "Nothing"
+      "text": "More crude demand and weaker local products"
+     },
+     {
+      "key": "D",
+      "text": "Less crude demand and tighter local products"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Outages shift both feedstock demand and product supply.",
     "id": "5.4-q6",
     "rank": "ta",
@@ -8030,11 +8938,15 @@
      },
      {
       "key": "B",
-      "text": "LME stocks"
+      "text": "Steel output"
      },
      {
       "key": "C",
-      "text": "Henry Hub"
+      "text": "Gasoline exports"
+     },
+     {
+      "key": "D",
+      "text": "LME stocks"
      }
     ],
     "answer": "A",
@@ -8073,18 +8985,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Pass it to the trader as market colour"
+      "text": "Trade on it before telling the trader"
      },
      {
       "key": "B",
-      "text": "Tell another counterparty it came from that broker's client"
+      "text": "Pass it to the trader as market colour"
      },
      {
       "key": "C",
+      "text": "Tell another client it came from that broker's client"
+     },
+     {
+      "key": "D",
       "text": "Ignore it, broker colour is useless"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "General colour is useful; names and confidential details are not passed on.",
     "id": "5.4-q11",
     "rank": "ta",
@@ -8109,11 +9025,15 @@
      },
      {
       "key": "B",
-      "text": "Gasoline"
+      "text": "Natural gas"
      },
      {
       "key": "C",
-      "text": "Natural gas"
+      "text": "Aluminium"
+     },
+     {
+      "key": "D",
+      "text": "Gasoline"
      }
     ],
     "answer": "A",
@@ -8128,18 +9048,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Freight fell everywhere"
+      "text": "India's demand fell, so Russia sent less crude"
      },
      {
       "key": "B",
-      "text": "Trade flows shifted, so European buyers need other crude"
+      "text": "European refiners switched to Russian products"
      },
      {
       "key": "C",
-      "text": "Nothing changed"
+      "text": "Trade flows shifted, so European buyers need other crude"
+     },
+     {
+      "key": "D",
+      "text": "Freight costs fell on the Europe route"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Ship data shows flow shifts before official statistics.",
     "id": "5.4-q14",
     "rank": "ta",
@@ -8151,18 +9075,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Only one of them is legal"
+      "text": "Only the IEA covers supply"
      },
      {
       "key": "B",
-      "text": "They always say the same thing"
+      "text": "They are used to check each other's prices"
      },
      {
       "key": "C",
+      "text": "Each covers a different region"
+     },
+     {
+      "key": "D",
       "text": "They often disagree on demand, and the gap matters"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Different forecasts shape different market views.",
     "id": "5.4-q15",
     "rank": "ta",
@@ -8200,18 +9128,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The arb may look open when it is shut"
+      "text": "The arb may look shut when it is open"
      },
      {
       "key": "B",
-      "text": "Nothing"
+      "text": "The arb may look open when it is shut"
      },
      {
       "key": "C",
-      "text": "Prices adjust automatically"
+      "text": "The margin on the sheet stays right"
+     },
+     {
+      "key": "D",
+      "text": "Only the P&L for yesterday changes"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ta",
     "point": 0
    },
@@ -8223,15 +9155,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Wider than storage, financing and insurance costs"
+      "text": "Wider than storage, financing and insurance"
      },
      {
       "key": "B",
-      "text": "Any size"
+      "text": "Wider than storage costs alone"
      },
      {
       "key": "C",
-      "text": "Negative"
+      "text": "Narrower than the cost of financing"
+     },
+     {
+      "key": "D",
+      "text": "Any size, as long as it is positive"
      }
     ],
     "answer": "A",
@@ -8250,11 +9186,15 @@
      },
      {
       "key": "B",
-      "text": "Freight does not matter"
+      "text": "Freight is the input that matters least"
      },
      {
       "key": "C",
-      "text": "The arb is always open"
+      "text": "The arb is open whatever freight does"
+     },
+     {
+      "key": "D",
+      "text": "The price inputs can be ignored"
      }
     ],
     "answer": "A",
@@ -8282,7 +9222,7 @@
     "options": [
      {
       "key": "A",
-      "text": "The trader's memory"
+      "text": "Chartering or shipbrokers"
      },
      {
       "key": "B",
@@ -8290,10 +9230,14 @@
      },
      {
       "key": "C",
-      "text": "Chartering or shipbrokers"
+      "text": "The trader's memory"
+     },
+     {
+      "key": "D",
+      "text": "The PRA's freight assessment only"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Freight is quoted by chartering and brokers, often in Worldscale.",
     "id": "5.5-q6",
     "rank": "ta",
@@ -8305,18 +9249,22 @@
     "options": [
      {
       "key": "A",
-      "text": "$12/t"
-     },
-     {
-      "key": "B",
       "text": "$60/t"
      },
      {
+      "key": "B",
+      "text": "$8/t"
+     },
+     {
       "key": "C",
+      "text": "$12/t"
+     },
+     {
+      "key": "D",
       "text": "$20/t"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "WS 60 is 60% of the flat rate: 0.6 × $20 = $12.",
     "id": "5.5-q7",
     "rank": "ta",
@@ -8324,9 +9272,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Worldscale flat rates are updated once a year.",
-    "answer": "True",
-    "why": "The Worldscale Association publishes new flat rates each 1 January.",
+    "prompt": "Worldscale flat rates are updated every month.",
+    "answer": "False",
+    "why": "The Worldscale Association publishes new flat rates once a year, on 1 January.",
     "id": "5.5-q8",
     "rank": "ta",
     "point": 1
@@ -8337,18 +9285,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Yes, at +$30/t"
-     },
-     {
-      "key": "B",
       "text": "Yes, barely, at +$3/t"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "No, it loses $27/t"
+     },
+     {
+      "key": "C",
+      "text": "Yes, at +$30/t"
+     },
+     {
+      "key": "D",
+      "text": "Yes, at +$8/t"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "720 − 690 − 22 − 5 = +$3/t.",
     "id": "5.5-q9",
     "rank": "ta",
@@ -8360,15 +9312,19 @@
     "options": [
      {
       "key": "A",
-      "text": "The port distance"
+      "text": "The insurance rate"
      },
      {
       "key": "B",
-      "text": "The barrels-per-tonne factor"
+      "text": "The port distance"
      },
      {
       "key": "C",
       "text": "A freight quote"
+     },
+     {
+      "key": "D",
+      "text": "The barrels-per-tonne factor"
      }
     ],
     "answer": "C",
@@ -8383,18 +9339,22 @@
     "options": [
      {
       "key": "A",
-      "text": "+$4.00/bbl"
+      "text": "−$1.00/bbl"
      },
      {
       "key": "B",
-      "text": "+$0.60/bbl"
+      "text": "+$1.60/bbl"
      },
      {
       "key": "C",
-      "text": "−$1.00/bbl"
+      "text": "+$0.60/bbl"
+     },
+     {
+      "key": "D",
+      "text": "+$4.00/bbl"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "4.00 − 2.40 − 0.80 − 0.20 = +$0.60.",
     "id": "5.5-q11",
     "rank": "ta",
@@ -8436,15 +9396,19 @@
     "options": [
      {
       "key": "A",
-      "text": "To fill the disk"
+      "text": "To keep the file size small"
      },
      {
       "key": "B",
-      "text": "So you can see what changed and why a decision was made"
+      "text": "To see what changed and why a call was made"
      },
      {
       "key": "C",
-      "text": "Because Excel requires it"
+      "text": "Because risk owns each version"
+     },
+     {
+      "key": "D",
+      "text": "So the trader can't change it later"
      }
     ],
     "answer": "B",
@@ -8463,11 +9427,15 @@
      },
      {
       "key": "B",
-      "text": "Leave it, the trader likes the number"
+      "text": "Fix it quietly so nobody notices"
      },
      {
       "key": "C",
-      "text": "Delete the sheet"
+      "text": "Fix it and keep the old number on file"
+     },
+     {
+      "key": "D",
+      "text": "Leave it, as the trader likes the number"
      }
     ],
     "answer": "A",
@@ -8511,18 +9479,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Fix it quietly"
+      "text": "Ask the back office to fix it"
      },
      {
       "key": "B",
-      "text": "Tell the trader now with the correction"
+      "text": "Fix it quietly before risk notices"
      },
      {
       "key": "C",
-      "text": "Wait to see if risk notices"
+      "text": "Wait until the end of the day to fix it"
+     },
+     {
+      "key": "D",
+      "text": "Tell the trader now with the correction"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ta",
     "point": 6
    },
@@ -8534,18 +9506,22 @@
     "options": [
      {
       "key": "A",
-      "text": "\"Done some barrels, decent level\""
+      "text": "\"Done 500 Apr at minus 0.35\""
      },
      {
       "key": "B",
-      "text": "\"Done 500 kb Apr at minus 0.35, confirming\""
+      "text": "\"Done 500 kb at minus 0.35, confirming\""
      },
      {
       "key": "C",
-      "text": "\"Done 500 Apr, details later\""
+      "text": "\"Done 500 kb Apr at minus 0.35, confirming\""
+     },
+     {
+      "key": "D",
+      "text": "\"Done some Apr barrels, details to follow\""
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ta",
     "point": 0
    },
@@ -8566,18 +9542,22 @@
     "options": [
      {
       "key": "A",
-      "text": "\"Busy day, all fine\""
+      "text": "\"Customer may call about a fixation tomorrow\""
      },
      {
       "key": "B",
-      "text": "\"Fixation for 500t pending, customer calls at 9:00 Houston time\""
+      "text": "\"Busy day, fixation still open, all else fine\""
      },
      {
       "key": "C",
-      "text": "\"See emails\""
+      "text": "\"500t fixation pending, customer calls 9:00 Houston\""
+     },
+     {
+      "key": "D",
+      "text": "\"Fixation pending, see the email chain\""
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ta",
     "point": 7
    },
@@ -8587,18 +9567,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The broker"
+      "text": "Chartering"
      },
      {
       "key": "B",
-      "text": "Risk"
+      "text": "The broker"
      },
      {
       "key": "C",
-      "text": "Chartering"
+      "text": "Settlements"
+     },
+     {
+      "key": "D",
+      "text": "Risk"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Risk owns the official P&L and marks.",
     "id": "5.6-q5",
     "rank": "ta",
@@ -8619,18 +9603,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Having sheets, window prep and reminders ready before being asked"
+      "text": "Answering the trader's calls for them"
      },
      {
       "key": "B",
-      "text": "Trading before the trader"
+      "text": "Forecasting where prices will go next"
      },
      {
       "key": "C",
-      "text": "Guessing market direction"
+      "text": "Having sheets and reminders ready before being asked"
+     },
+     {
+      "key": "D",
+      "text": "Placing trades before the trader asks"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "The best TAs prepare what the trader will need next.",
     "id": "5.6-q7",
     "rank": "ta",
@@ -8657,15 +9645,19 @@
     "options": [
      {
       "key": "A",
-      "text": "A rough range"
+      "text": "A rough range, without the exact level"
      },
      {
       "key": "B",
-      "text": "The exact price"
+      "text": "The price, since the broker saw the market"
      },
      {
       "key": "C",
       "text": "Nothing; deal terms are confidential"
+     },
+     {
+      "key": "D",
+      "text": "Whatever the trader has said publicly"
      }
     ],
     "answer": "C",
@@ -8695,18 +9687,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Get pre-approval under the firm's personal trading policy"
+      "text": "Check with a broker that it is allowed"
      },
      {
       "key": "B",
-      "text": "Ask a broker friend"
+      "text": "Tell your trader after you buy them"
      },
      {
       "key": "C",
-      "text": "Just buy them"
+      "text": "Get pre-approval under the trading policy"
+     },
+     {
+      "key": "D",
+      "text": "Buy them, as long as it is a small amount"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Personal trading needs approval to avoid conflicts and insider dealing.",
     "id": "5.6-q11",
     "rank": "ta",
@@ -8718,18 +9714,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Credit"
+      "text": "The broker"
      },
      {
       "key": "B",
-      "text": "The broker"
+      "text": "Operations"
      },
      {
       "key": "C",
       "text": "Chartering"
+     },
+     {
+      "key": "D",
+      "text": "Credit"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Credit owns limits and security such as LCs.",
     "id": "5.6-q12",
     "rank": "ta",
@@ -8741,15 +9741,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Mandarin"
+      "text": "Python"
      },
      {
       "key": "B",
-      "text": "Video editing"
+      "text": "Bloomberg chat"
      },
      {
       "key": "C",
       "text": "Excel"
+     },
+     {
+      "key": "D",
+      "text": "SQL"
      }
     ],
     "answer": "C",
@@ -8788,18 +9792,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Pending actions"
+      "text": "Pending actions and owners"
      },
      {
       "key": "B",
-      "text": "Your opinion of the counterparty's trader"
+      "text": "Deadlines for each cargo"
      },
      {
       "key": "C",
-      "text": "Owners and deadlines"
+      "text": "Your opinion of the counterparty's trader"
+     },
+     {
+      "key": "D",
+      "text": "Open questions for the trader"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Handovers are actions, owners and times.",
     "id": "5.6-q16",
     "rank": "ta",
@@ -8829,18 +9837,22 @@
     "options": [
      {
       "key": "A",
-      "text": "None"
+      "text": "None, the laytime differences cancel out"
      },
      {
       "key": "B",
-      "text": "You may pay demurrage to your seller that you cannot recover from your buyer"
+      "text": "Your buyer may pay you demurrage you owe nobody"
      },
      {
       "key": "C",
-      "text": "Higher freight"
+      "text": "You may pay extra freight to the shipowner"
+     },
+     {
+      "key": "D",
+      "text": "Demurrage to your seller you cannot pass on"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ops",
     "point": 2
    },
@@ -8898,18 +9910,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Use 48 hours"
+      "text": "Use the charter party's laytime instead"
      },
      {
       "key": "B",
-      "text": "Use the average"
+      "text": "Work from the written recap and ask to fix it"
      },
      {
       "key": "C",
-      "text": "Ask the trader to correct the recap if needed, and work from the written terms"
+      "text": "Use 48 hours, as the trader agreed it"
+     },
+     {
+      "key": "D",
+      "text": "Use 42 hours, the average of the two"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Ops works from the written terms; any change goes into the recap.",
     "id": "6.1-q6",
     "rank": "ops",
@@ -8930,18 +9946,22 @@
     "options": [
      {
       "key": "A",
-      "text": "None"
+      "text": "You may pay interest on the cargo for longer"
      },
      {
       "key": "B",
-      "text": "Higher interest costs"
+      "text": "Your buyer can change the price later"
      },
      {
       "key": "C",
-      "text": "You may not know the discharge port when you must nominate the ship"
+      "text": "You may need two separate inspectors"
+     },
+     {
+      "key": "D",
+      "text": "You may not know the discharge port in time"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "In a back-to-back deal the two sets of deadlines must fit together.",
     "id": "6.1-q8",
     "rank": "ops",
@@ -8968,15 +9988,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Change the B/L date"
+      "text": "Ask the buyer to pay cash instead"
      },
      {
       "key": "B",
-      "text": "Nothing, the bank will pay anyway"
+      "text": "Ask for the B/L to be dated 10 March"
      },
      {
       "key": "C",
       "text": "Ask for the LC to be extended before loading"
+     },
+     {
+      "key": "D",
+      "text": "Load anyway, as the bank will still pay"
      }
     ],
     "answer": "C",
@@ -9000,18 +10024,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Ignore it"
+      "text": "Cancel the shipment until they declare"
      },
      {
       "key": "B",
-      "text": "Pick a QP for them"
+      "text": "Remind them and record what is declared"
      },
      {
       "key": "C",
-      "text": "Remind them before the deadline and record what is declared or defaulted"
+      "text": "Pick a QP for them that suits the desk"
+     },
+     {
+      "key": "D",
+      "text": "Wait for them to call before loading"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Missed declarations trigger the contract default, which changes pricing and hedging.",
     "id": "6.1-q12",
     "rank": "ops",
@@ -9023,18 +10051,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Laycan of 3 days"
+      "text": "NOR can only be tendered in office hours"
      },
      {
       "key": "B",
-      "text": "NOR can only be tendered in office hours"
+      "text": "Demurrage at the charter party rate"
      },
      {
       "key": "C",
       "text": "Payment 30 days after B/L"
+     },
+     {
+      "key": "D",
+      "text": "A laycan of 3 days"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "Office-hours NOR delays laytime and is worth a flag.",
     "id": "6.1-q13",
     "rank": "ops",
@@ -9046,18 +10078,22 @@
     "options": [
      {
       "key": "A",
-      "text": "$25,000"
+      "text": "$50,000"
      },
      {
       "key": "B",
-      "text": "$0"
+      "text": "$100,000"
      },
      {
       "key": "C",
-      "text": "$50,000"
+      "text": "$25,000"
+     },
+     {
+      "key": "D",
+      "text": "$0"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "You pay 36 h to your seller and recover 24 h from your buyer: 12 h = half a day = $25,000.",
     "id": "6.1-q14",
     "rank": "ops",
@@ -9069,18 +10105,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The hedge desk"
+      "text": "The port agent"
      },
      {
       "key": "B",
-      "text": "The port agent"
+      "text": "The inspector"
      },
      {
       "key": "C",
       "text": "The ship's master"
+     },
+     {
+      "key": "D",
+      "text": "The hedge desk"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "The QP decides which month prices, so the hedge must follow.",
     "id": "6.1-q15",
     "rank": "ops",
@@ -9110,18 +10150,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Its name"
-     },
-     {
-      "key": "B",
       "text": "Its IMO number"
      },
      {
+      "key": "B",
+      "text": "Its call sign"
+     },
+     {
       "key": "C",
-      "text": "Its flag"
+      "text": "Its name and flag together"
+     },
+     {
+      "key": "D",
+      "text": "Its P&I club entry"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ops",
     "point": 0
    },
@@ -9142,18 +10186,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Pass it to the supplier promptly"
+      "text": "Wait until the supplier asks for it"
      },
      {
       "key": "B",
-      "text": "Wait until loading"
+      "text": "Keep it until the ship arrives"
      },
      {
       "key": "C",
-      "text": "Ignore it"
+      "text": "Check it with the buyer again first"
+     },
+     {
+      "key": "D",
+      "text": "Pass it to the supplier promptly"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ops",
     "point": 4
    },
@@ -9180,18 +10228,22 @@
     "options": [
      {
       "key": "A",
-      "text": "ADP"
-     },
-     {
-      "key": "B",
       "text": "SOF"
      },
      {
+      "key": "B",
+      "text": "ADP"
+     },
+     {
       "key": "C",
+      "text": "QP"
+     },
+     {
+      "key": "D",
       "text": "COT"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ops",
     "point": 5
    },
@@ -9216,18 +10268,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Only on arrival"
+      "text": "Only on arrival at the load port"
      },
      {
       "key": "B",
-      "text": "By the deadline in the contract"
+      "text": "Once the laycan is narrowed"
      },
      {
       "key": "C",
-      "text": "Never"
+      "text": "By the deadline in the contract"
+     },
+     {
+      "key": "D",
+      "text": "Before the deal is recapped"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "TBN must be replaced by a named ship within the contract's deadline.",
     "id": "6.2-q7",
     "rank": "ops",
@@ -9239,18 +10295,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The inspector decides"
+      "text": "Always the buyer, as it charters the ship"
      },
      {
       "key": "B",
-      "text": "The contract says; often the seller, from the terminal programme"
+      "text": "Always the seller, as it loads the cargo"
      },
      {
       "key": "C",
-      "text": "Always the buyer"
+      "text": "The contract says; often the seller"
+     },
+     {
+      "key": "D",
+      "text": "The terminal, from its berth schedule"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Narrowing rights are contractual and vary by grade and GT&C.",
     "id": "6.2-q8",
     "rank": "ops",
@@ -9262,18 +10322,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Send any ship without telling them"
+      "text": "Cancel the deal under force majeure"
      },
      {
       "key": "B",
-      "text": "Nominate a similar ship and ask the other side to accept it"
+      "text": "Wait for the ship to be repaired"
      },
      {
       "key": "C",
-      "text": "Cancel the deal"
+      "text": "Nominate a similar ship and ask for acceptance"
+     },
+     {
+      "key": "D",
+      "text": "Send a similar ship and tell them on arrival"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Substitution needs a similar ship and normally the other side's acceptance.",
     "id": "6.2-q9",
     "rank": "ops",
@@ -9285,7 +10349,7 @@
     "options": [
      {
       "key": "A",
-      "text": "To be negotiated"
+      "text": "To be nominated"
      },
      {
       "key": "B",
@@ -9293,10 +10357,14 @@
      },
      {
       "key": "C",
-      "text": "To be nominated"
+      "text": "To be negotiated"
+     },
+     {
+      "key": "D",
+      "text": "Time before nomination"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "The ship will be named later.",
     "id": "6.2-q10",
     "rank": "ops",
@@ -9323,18 +10391,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The buyer is unknown forever"
-     },
-     {
-      "key": "B",
       "text": "The B/L can be transferred by endorsement"
      },
      {
+      "key": "B",
+      "text": "The shipowner decides who receives the cargo"
+     },
+     {
       "key": "C",
-      "text": "The cargo goes to the shipowner"
+      "text": "The B/L names the buyer and cannot change"
+     },
+     {
+      "key": "D",
+      "text": "The cargo can be released to anyone holding a copy"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "An order B/L lets title pass down the chain.",
     "id": "6.2-q12",
     "rank": "ops",
@@ -9355,7 +10427,7 @@
     "options": [
      {
       "key": "A",
-      "text": "It moves to next year"
+      "text": "It passes to the seller"
      },
      {
       "key": "B",
@@ -9364,6 +10436,10 @@
      {
       "key": "C",
       "text": "It is refunded automatically"
+     },
+     {
+      "key": "D",
+      "text": "It moves to next year"
      }
     ],
     "answer": "B",
@@ -9405,18 +10481,22 @@
     "options": [
      {
       "key": "A",
-      "text": "SIRE"
+      "text": "RightShip"
      },
      {
       "key": "B",
-      "text": "RightShip"
+      "text": "CDI"
      },
      {
       "key": "C",
       "text": "Q88"
+     },
+     {
+      "key": "D",
+      "text": "SIRE"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ops",
     "point": 0
    },
@@ -9428,18 +10508,22 @@
     "options": [
      {
       "key": "A",
-      "text": "None"
+      "text": "Rejection is fine if done before arrival"
      },
      {
       "key": "B",
-      "text": "Rejecting without a good reason can be a breach"
+      "text": "None, vetting is the buyer's risk"
      },
      {
       "key": "C",
-      "text": "Freight is refunded"
+      "text": "The buyer must accept a lower price"
+     },
+     {
+      "key": "D",
+      "text": "Rejecting without a good reason can be a breach"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ops",
     "point": 4
    },
@@ -9464,11 +10548,15 @@
      },
      {
       "key": "B",
-      "text": "SOF"
+      "text": "NOR"
      },
      {
       "key": "C",
-      "text": "NOR"
+      "text": "SIRE report"
+     },
+     {
+      "key": "D",
+      "text": "SOF"
      }
     ],
     "answer": "A",
@@ -9490,7 +10578,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Q88"
+      "text": "RightShip"
      },
      {
       "key": "B",
@@ -9498,10 +10586,14 @@
      },
      {
       "key": "C",
-      "text": "RightShip"
+      "text": "Q88"
+     },
+     {
+      "key": "D",
+      "text": "CDI"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "RightShip is the main dry bulk vetting tool; SIRE is the tanker inspection database.",
     "id": "6.3-q6",
     "rank": "ops",
@@ -9522,18 +10614,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Reject it for the berth and ask for another ship"
+      "text": "Ask the terminal for a one-off waiver"
      },
      {
       "key": "B",
-      "text": "Ask for a discount"
+      "text": "Ask for a discount to cover the risk"
      },
      {
       "key": "C",
-      "text": "Accept it, vetting passed"
+      "text": "Reject it and ask for another ship"
+     },
+     {
+      "key": "D",
+      "text": "Accept it, since vetting passed"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Terminal limits are physical; a ship that does not fit cannot berth.",
     "id": "6.3-q8",
     "rank": "ops",
@@ -9545,18 +10641,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Crew names only"
+      "text": "Cargo origin and grade only"
      },
      {
       "key": "B",
-      "text": "Owner, manager, flag and AIS history"
+      "text": "Crew names and certificates only"
      },
      {
       "key": "C",
-      "text": "The cargo's colour"
+      "text": "Owner, manager, flag and AIS history"
+     },
+     {
+      "key": "D",
+      "text": "Charter rate and route only"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Screening looks at who controls the ship and where it has been.",
     "id": "6.3-q9",
     "rank": "ops",
@@ -9568,18 +10668,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Accept, AIS gaps are normal"
+      "text": "Ask the owner for a written explanation only"
      },
      {
       "key": "B",
-      "text": "Ask for a discount"
+      "text": "Accept it at a discount"
      },
      {
       "key": "C",
+      "text": "Accept it, AIS gaps are normal at sea"
+     },
+     {
+      "key": "D",
       "text": "Escalate to compliance before accepting"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Unexplained AIS gaps are a sanctions red flag.",
     "id": "6.3-q10",
     "rank": "ops",
@@ -9600,18 +10704,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Names change; the IMO number stays for life"
+      "text": "The IMO number shows the owner"
      },
      {
       "key": "B",
-      "text": "Names are secret"
+      "text": "Names are only in the local language"
      },
      {
       "key": "C",
-      "text": "IMO numbers show the cargo"
+      "text": "Names are not shown on AIS"
+     },
+     {
+      "key": "D",
+      "text": "Names change; the IMO number stays for life"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Ships are renamed often, especially in the shadow fleet.",
     "id": "6.3-q12",
     "rank": "ops",
@@ -9623,18 +10731,22 @@
     "options": [
      {
       "key": "A",
-      "text": "It loads anyway"
+      "text": "It loads, as vetting overrides the terminal"
      },
      {
       "key": "B",
-      "text": "The terminal can refuse it, so a substitute is needed"
+      "text": "The buyer pays a terminal surcharge"
      },
      {
       "key": "C",
-      "text": "Only the freight changes"
+      "text": "Only the freight rate changes"
+     },
+     {
+      "key": "D",
+      "text": "The terminal can refuse it, so a substitute is needed"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "Age limits are part of terminal acceptance.",
     "id": "6.3-q13",
     "rank": "ops",
@@ -9667,9 +10779,9 @@
   "keyPoints": [
    "The **ship's agent** handles the port call and is the operator's main contact.",
    "**Inspectors** (SGS, Saybolt, Intertek) sample and measure. Their figures go on the documents.",
-   "**A valid NOR (ship arrived and truly ready) triggers laytime, usually after a 6-hour notice period or at all fast, as the contract says**.",
+   "A valid **NOR** (ship arrived and truly ready) triggers **laytime**, usually after a 6-hour notice period or at all fast, as the contract says.",
    "The **SOF** is the timed log of the port call and the key evidence for demurrage.",
-   "Send **ETA notices** on time** (usually 72, 48 and 24 hours before arrival) and handle customs. STS transfers have normal uses, such as lightering or combining cargoes, but get extra sanctions scrutiny**.",
+   "Send **ETA notices** on time (usually 72, 48 and 24 hours before arrival) and handle customs. **STS transfers** have normal uses, such as lightering or combining cargoes, but get extra sanctions scrutiny.",
    "Voyage orders tell the ship where to load and discharge, what quantity, and which notices to send.",
    "Ship and shore figures are compared using the vessel experience factor (VEF). The B/L usually shows the shore figure.",
    "Keep a daily ops line-up of every live cargo: position, ETA, next deadline and open issues.",
@@ -9685,18 +10797,22 @@
     "options": [
      {
       "key": "A",
-      "text": "B/L"
+      "text": "Invoice"
      },
      {
       "key": "B",
-      "text": "NOR"
+      "text": "B/L"
      },
      {
       "key": "C",
-      "text": "Invoice"
+      "text": "ETA notice"
+     },
+     {
+      "key": "D",
+      "text": "NOR"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ops",
     "point": 2
    },
@@ -9732,18 +10848,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The trader"
+      "text": "The terminal's own staff"
      },
      {
       "key": "B",
-      "text": "An independent inspector"
+      "text": "The ship's chief officer"
      },
      {
       "key": "C",
+      "text": "An independent inspector"
+     },
+     {
+      "key": "D",
       "text": "The ship's agent"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ops",
     "point": 1
    },
@@ -9759,14 +10879,18 @@
      },
      {
       "key": "B",
-      "text": "The shore tank figure at load"
+      "text": "The average of ship and shore"
      },
      {
       "key": "C",
+      "text": "The shore tank figure at load"
+     },
+     {
+      "key": "D",
       "text": "The outturn figure at discharge"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ops",
     "point": 6
    },
@@ -9787,18 +10911,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Accept, STS is normal"
-     },
-     {
-      "key": "B",
       "text": "Flag it to compliance for sanctions checks"
      },
      {
+      "key": "B",
+      "text": "Ask the seller for a lower price"
+     },
+     {
       "key": "C",
-      "text": "Ask for a lower price"
+      "text": "Ask for a second inspector"
+     },
+     {
+      "key": "D",
+      "text": "Accept it, as STS is common"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ops",
     "point": 4
    },
@@ -9829,14 +10957,18 @@
      },
      {
       "key": "B",
-      "text": "Boil-off"
+      "text": "Flash gas"
      },
      {
       "key": "C",
+      "text": "Boil-off"
+     },
+     {
+      "key": "D",
       "text": "Ullage"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ops",
     "point": 8
    },
@@ -9861,18 +10993,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Free berth time"
+      "text": "Health clearance from the port"
      },
      {
       "key": "B",
-      "text": "A waived freight cost"
+      "text": "Customs clearance of the cargo"
      },
      {
       "key": "C",
-      "text": "Health clearance from the port"
+      "text": "A waiver of port dues"
+     },
+     {
+      "key": "D",
+      "text": "Free time at berth"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Some contracts require it before NOR is valid.",
     "id": "6.4a-q11",
     "rank": "ops",
@@ -9893,7 +11029,7 @@
     "options": [
      {
       "key": "A",
-      "text": "An LNG heel"
+      "text": "A shadow fleet transfer"
      },
      {
       "key": "B",
@@ -9901,10 +11037,14 @@
      },
      {
       "key": "C",
+      "text": "An LNG heel transfer"
+     },
+     {
+      "key": "D",
       "text": "A normal STS, though still screened"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "STS has normal uses, such as lightering, but it is always screened.",
     "id": "6.4a-q13",
     "rank": "ops",
@@ -9916,18 +11056,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Position, ETA, next deadline and open issues"
+      "text": "Vessel name, flag and owner only"
      },
      {
       "key": "B",
-      "text": "Only the counterparty"
+      "text": "Price, P&L and hedge for each deal"
      },
      {
       "key": "C",
-      "text": "Only the price"
+      "text": "Position, ETA, next deadline and open issues"
+     },
+     {
+      "key": "D",
+      "text": "Counterparty, credit limit and LC status"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "The line-up shows where every cargo is and what comes next.",
     "id": "6.4a-q14",
     "rank": "ops",
@@ -9970,18 +11114,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Load anyway"
+      "text": "Load anyway, with the master's letter"
      },
      {
       "key": "B",
-      "text": "The master can refuse; the cargo must be dried or re-tested"
+      "text": "Load it but deduct the water weight"
      },
      {
       "key": "C",
-      "text": "Lower the price"
+      "text": "Lower the price for the extra moisture"
+     },
+     {
+      "key": "D",
+      "text": "The master can refuse to load it"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ops",
     "point": 0
    },
@@ -10017,18 +11165,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Pay quickly to secure the discount"
+      "text": "Ask a broker if the warehouse is known"
      },
      {
       "key": "B",
-      "text": "Verify the receipts and the warehouse, and inspect the metal"
+      "text": "Ask the seller for more receipts"
      },
      {
       "key": "C",
-      "text": "Ask for more receipts"
+      "text": "Verify the receipts and inspect the metal"
+     },
+     {
+      "key": "D",
+      "text": "Pay quickly to secure the discount"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ops",
     "point": 2
    },
@@ -10040,18 +11192,22 @@
     "options": [
      {
       "key": "A",
-      "text": "LME warrants only"
+      "text": "Private warehouse receipts"
      },
      {
       "key": "B",
-      "text": "Private warehouse receipts and release orders"
+      "text": "Bills of lading"
      },
      {
       "key": "C",
-      "text": "Futures contracts"
+      "text": "LME warrants only"
+     },
+     {
+      "key": "D",
+      "text": "Futures contracts at expiry"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ops",
     "point": 2
    },
@@ -10080,11 +11236,15 @@
      },
      {
       "key": "B",
-      "text": "$500"
+      "text": "$500,000"
      },
      {
       "key": "C",
       "text": "$50,000"
+     },
+     {
+      "key": "D",
+      "text": "$500"
      }
     ],
     "answer": "C",
@@ -10099,15 +11259,19 @@
     "options": [
      {
       "key": "A",
-      "text": "It slows unloading"
+      "text": "It adds water weight to the invoice"
      },
      {
       "key": "B",
-      "text": "It changes the price"
+      "text": "It changes the assay of the cargo"
      },
      {
       "key": "C",
       "text": "The cargo can shift and capsize the ship"
+     },
+     {
+      "key": "D",
+      "text": "It slows discharge at the port"
      }
     ],
     "answer": "C",
@@ -10131,15 +11295,19 @@
     "options": [
      {
       "key": "A",
-      "text": "Tells the warehouse to release metal to a named party"
+      "text": "Releases metal to a named party"
      },
      {
       "key": "B",
-      "text": "Releases the price"
+      "text": "Cancels the warehouse receipt"
      },
      {
       "key": "C",
-      "text": "Cancels the trade"
+      "text": "Releases the LC payment to the seller"
+     },
+     {
+      "key": "D",
+      "text": "Releases the cargo from customs"
      }
     ],
     "answer": "A",
@@ -10154,18 +11322,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The box is not loaded on the ship"
+      "text": "The ship waits until it is sent"
      },
      {
       "key": "B",
-      "text": "It loads with an estimate"
+      "text": "It loads with a late fee"
      },
      {
       "key": "C",
-      "text": "The ship waits for it"
+      "text": "The box is not loaded on the ship"
+     },
+     {
+      "key": "D",
+      "text": "It loads using the booking weight"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "No VGM, no loading under SOLAS.",
     "id": "6.4b-q11",
     "rank": "ops",
@@ -10192,18 +11364,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Vessel general manifest"
+      "text": "Verified gross mass"
      },
      {
       "key": "B",
-      "text": "Verified gross mass"
+      "text": "Vessel general manifest"
      },
      {
       "key": "C",
       "text": "Variable grade metal"
+     },
+     {
+      "key": "D",
+      "text": "Verified gross measurement"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "why": "VGM is the container's verified weight, required before loading.",
     "id": "6.4b-q13",
     "rank": "ops",
@@ -10211,9 +11387,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Container detention is charged for keeping a container outside the terminal too long.",
-    "answer": "True",
-    "why": "Demurrage is inside the terminal; detention is outside.",
+    "prompt": "Container detention is charged for keeping a container inside the terminal too long.",
+    "answer": "False",
+    "why": "That is container demurrage. Detention is for keeping the box outside the terminal too long.",
     "id": "6.4b-q14",
     "rank": "ops",
     "point": 3
@@ -10228,11 +11404,15 @@
      },
      {
       "key": "B",
-      "text": "No charges"
+      "text": "Vessel demurrage for the extra days"
      },
      {
       "key": "C",
-      "text": "Vessel demurrage"
+      "text": "Detention only after it leaves the port"
+     },
+     {
+      "key": "D",
+      "text": "No charges, as the cargo has arrived"
      }
     ],
     "answer": "A",
@@ -10271,18 +11451,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Prorationing"
+      "text": "Batching"
      },
      {
       "key": "B",
-      "text": "Demurrage"
+      "text": "Line pack"
      },
      {
       "key": "C",
-      "text": "Blending"
+      "text": "Allocation by first come, first served"
+     },
+     {
+      "key": "D",
+      "text": "Prorationing"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ops",
     "point": 1
    },
@@ -10307,11 +11491,15 @@
      },
      {
       "key": "B",
-      "text": "A book-out"
+      "text": "A recap"
      },
      {
       "key": "C",
-      "text": "A recap"
+      "text": "A book-out"
+     },
+     {
+      "key": "D",
+      "text": "Prorationing"
      }
     ],
     "answer": "A",
@@ -10330,11 +11518,15 @@
      },
      {
       "key": "B",
-      "text": "Imbalance"
+      "text": "An EFP"
      },
      {
       "key": "C",
       "text": "Prorationing"
+     },
+     {
+      "key": "D",
+      "text": "Imbalance"
      }
     ],
     "answer": "A",
@@ -10381,6 +11573,10 @@
      },
      {
       "key": "C",
+      "text": "Tank"
+     },
+     {
+      "key": "D",
       "text": "Quality"
      }
     ],
@@ -10411,18 +11607,22 @@
     "options": [
      {
       "key": "A",
-      "text": "14:00 CET the day before"
+      "text": "Month-end"
      },
      {
       "key": "B",
-      "text": "09:00 on the day"
+      "text": "18:00 CET two days before"
      },
      {
       "key": "C",
-      "text": "Month-end"
+      "text": "09:00 CET on the day"
+     },
+     {
+      "key": "D",
+      "text": "14:00 CET the day before"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ops",
     "point": 9
    },
@@ -10434,18 +11634,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The SDAC day-ahead auction"
+      "text": "The intraday continuous market"
      },
      {
       "key": "B",
-      "text": "NAESB cycles"
+      "text": "The EEX futures settlement"
      },
      {
       "key": "C",
-      "text": "The LME Ring"
+      "text": "Each TSO's balancing auction"
+     },
+     {
+      "key": "D",
+      "text": "The SDAC day-ahead auction"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ops",
     "point": 11
    },
@@ -10464,7 +11668,7 @@
     "options": [
      {
       "key": "A",
-      "text": "60 kb/d"
+      "text": "About 60 kb/d"
      },
      {
       "key": "B",
@@ -10472,7 +11676,11 @@
      },
      {
       "key": "C",
-      "text": "120 kb/d"
+      "text": "About 120 kb/d"
+     },
+     {
+      "key": "D",
+      "text": "About 80 kb/d"
      }
     ],
     "answer": "B",
@@ -10487,18 +11695,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Timely"
+      "text": "Intraday 3"
      },
      {
       "key": "B",
-      "text": "Evening"
+      "text": "Timely"
      },
      {
       "key": "C",
-      "text": "Intraday 3"
+      "text": "Evening"
+     },
+     {
+      "key": "D",
+      "text": "Intraday 1"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Timely is due at 13:00 Central the day before.",
     "id": "6.5-q13",
     "rank": "ops",
@@ -10555,18 +11767,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Credit note"
+      "text": "Provisional invoice"
      },
      {
       "key": "B",
-      "text": "New B/L"
+      "text": "Credit note"
      },
      {
       "key": "C",
       "text": "Vessel nomination"
+     },
+     {
+      "key": "D",
+      "text": "New B/L"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ops",
     "point": 3
    },
@@ -10602,18 +11818,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Average them"
-     },
-     {
-      "key": "B",
       "text": "Send the umpire sample to a third lab"
      },
      {
+      "key": "B",
+      "text": "Use the load-port figure"
+     },
+     {
       "key": "C",
-      "text": "Use your figure"
+      "text": "Use the buyer's figure"
+     },
+     {
+      "key": "D",
+      "text": "Average them to 24.95%"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ops",
     "point": 8
    },
@@ -10625,18 +11845,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Wet tonnes"
+      "text": "Container count"
      },
      {
       "key": "B",
-      "text": "Dry metric tonnes"
+      "text": "Gross tonnes"
      },
      {
       "key": "C",
-      "text": "Container count"
+      "text": "Wet tonnes"
+     },
+     {
+      "key": "D",
+      "text": "Dry metric tonnes"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ops",
     "point": 8
    },
@@ -10672,18 +11896,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nothing, pay Monday"
+      "text": "Nothing, just pay on Monday"
      },
      {
       "key": "B",
-      "text": "The contract's weekend and holiday rule"
+      "text": "The B/L date on the documents"
      },
      {
       "key": "C",
-      "text": "The vessel's ETA"
+      "text": "The contract's weekend and holiday rule"
+     },
+     {
+      "key": "D",
+      "text": "The LC's expiry date"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ops",
     "point": 5
    },
@@ -10695,18 +11923,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Final quantity, quality or price is not yet known"
-     },
-     {
-      "key": "B",
       "text": "The buyer asked for a discount"
      },
      {
+      "key": "B",
+      "text": "Final figures are not yet known"
+     },
+     {
       "key": "C",
-      "text": "The B/L was lost"
+      "text": "The LC needs a provisional invoice"
+     },
+     {
+      "key": "D",
+      "text": "The ship has not sailed yet"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ops",
     "point": 1
    },
@@ -10716,7 +11948,7 @@
     "options": [
      {
       "key": "A",
-      "text": "$2,100,000"
+      "text": "$231,000"
      },
      {
       "key": "B",
@@ -10724,10 +11956,14 @@
      },
      {
       "key": "C",
+      "text": "$2,100,000"
+     },
+     {
+      "key": "D",
       "text": "$210,000"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "0.30 × 700,000 = $210,000.",
     "id": "6.6-q10",
     "rank": "ops",
@@ -10743,11 +11979,15 @@
      },
      {
       "key": "B",
-      "text": "The inspector directly to the buyer"
+      "text": "The trader"
      },
      {
       "key": "C",
       "text": "The broker"
+     },
+     {
+      "key": "D",
+      "text": "The inspector directly to the buyer"
      }
     ],
     "answer": "A",
@@ -10762,18 +12002,22 @@
     "options": [
      {
       "key": "A",
-      "text": "1,000,000 × $75"
-     },
-     {
-      "key": "B",
       "text": "The average of the two"
      },
      {
+      "key": "B",
+      "text": "998,500 × $75"
+     },
+     {
       "key": "C",
+      "text": "1,000,000 × $75"
+     },
+     {
+      "key": "D",
       "text": "997,000 × $75"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "The contract decides; here it is outturn.",
     "id": "6.6-q12",
     "rank": "ops",
@@ -10800,18 +12044,22 @@
     "options": [
      {
       "key": "A",
-      "text": "9 April"
+      "text": "11 April"
      },
      {
       "key": "B",
-      "text": "10 April"
+      "text": "9 April"
      },
      {
       "key": "C",
       "text": "8 April"
+     },
+     {
+      "key": "D",
+      "text": "10 April"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Counting 30 days from 10 March as day 0 gives 9 April.",
     "id": "6.6-q14",
     "rank": "ops",
@@ -10823,18 +12071,22 @@
     "options": [
      {
       "key": "A",
-      "text": "10,800 dmt"
+      "text": "10,000 dmt"
      },
      {
       "key": "B",
-      "text": "9,200 dmt"
+      "text": "8,000 dmt"
      },
      {
       "key": "C",
-      "text": "10,000 dmt"
+      "text": "10,800 dmt"
+     },
+     {
+      "key": "D",
+      "text": "9,200 dmt"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "10,000 × (1 − 0.08) = 9,200.",
     "id": "6.6-q15",
     "rank": "ops",
@@ -10864,18 +12116,22 @@
     "options": [
      {
       "key": "A",
-      "text": "None"
+      "text": "You can pass it on any time within a year"
      },
      {
       "key": "B",
-      "text": "You may not be able to pass the claim on"
+      "text": "None, time bars are the same in both"
      },
      {
       "key": "C",
-      "text": "The claim is doubled"
+      "text": "Your buyer's claim is automatically void"
+     },
+     {
+      "key": "D",
+      "text": "You may not be able to pass the claim on"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "rank": "ops",
     "point": 3
    },
@@ -10896,18 +12152,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Demurrage"
-     },
-     {
-      "key": "B",
       "text": "Despatch"
      },
      {
+      "key": "B",
+      "text": "Demurrage"
+     },
+     {
       "key": "C",
+      "text": "Detention"
+     },
+     {
+      "key": "D",
       "text": "Freight"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ops",
     "point": 4
    },
@@ -10919,18 +12179,22 @@
     "options": [
      {
       "key": "A",
-      "text": "NOR, SOF and timesheet"
+      "text": "Invoice and LC"
      },
      {
       "key": "B",
-      "text": "Recap only"
+      "text": "B/L and certificate of origin"
      },
      {
       "key": "C",
-      "text": "Trade ticket"
+      "text": "Recap and trade ticket"
+     },
+     {
+      "key": "D",
+      "text": "NOR, SOF and timesheet"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "rank": "ops",
     "point": 0
    },
@@ -10964,18 +12228,22 @@
     "options": [
      {
       "key": "A",
-      "text": "$60,000"
-     },
-     {
-      "key": "B",
       "text": "$140,000"
      },
      {
+      "key": "B",
+      "text": "$48,000"
+     },
+     {
       "key": "C",
+      "text": "$60,000"
+     },
+     {
+      "key": "D",
       "text": "$80,000"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "48 excess hours = 2 days × $40,000.",
     "id": "6.7-q7",
     "rank": "ops",
@@ -10996,18 +12264,22 @@
     "options": [
      {
       "key": "A",
-      "text": "No, it is within the allowance"
+      "text": "Yes, for the full 0.4%"
      },
      {
       "key": "B",
-      "text": "Yes, for 0.4%"
+      "text": "Yes, as any loss can be claimed"
      },
      {
       "key": "C",
-      "text": "Yes, for 0.9%"
+      "text": "No, it is within the allowance"
+     },
+     {
+      "key": "D",
+      "text": "Yes, for 0.1% over the allowance"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Only losses above the allowance can be claimed.",
     "id": "6.7-q9",
     "rank": "ops",
@@ -11019,18 +12291,22 @@
     "options": [
      {
       "key": "A",
-      "text": "On day 59"
+      "text": "At once, with all documents"
      },
      {
       "key": "B",
-      "text": "After you settle with the buyer"
+      "text": "On day 59, to keep it simple"
      },
      {
       "key": "C",
-      "text": "At once, with all documents"
+      "text": "Once the buyer's lawyer confirms it"
+     },
+     {
+      "key": "D",
+      "text": "After you settle with the buyer"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Pass claims on quickly so the time bar does not run out.",
     "id": "6.7-q10",
     "rank": "ops",
@@ -11057,7 +12333,7 @@
     "options": [
      {
       "key": "A",
-      "text": "$20,000"
+      "text": "$5,000"
      },
      {
       "key": "B",
@@ -11065,10 +12341,14 @@
      },
      {
       "key": "C",
+      "text": "$20,000"
+     },
+     {
+      "key": "D",
       "text": "$10,000"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "12 h = 0.5 day × $20,000 = $10,000.",
     "id": "6.7-q12",
     "rank": "ops",
@@ -11089,15 +12369,19 @@
     "options": [
      {
       "key": "A",
-      "text": "The claim usually fails unless fraud or manifest error is shown"
+      "text": "It usually fails, barring fraud or manifest error"
      },
      {
       "key": "B",
-      "text": "The buyer is paid in full"
+      "text": "The claim goes to the shipowner instead"
      },
      {
       "key": "C",
-      "text": "The cargo is returned"
+      "text": "A new joint inspection decides it"
+     },
+     {
+      "key": "D",
+      "text": "The buyer is paid for the off-spec part"
      }
     ],
     "answer": "A",
@@ -11108,9 +12392,9 @@
    },
    {
     "type": "tf",
-    "prompt": "Under 'final and binding' load-port terms, a discharge-port test alone rarely wins a quality claim.",
-    "answer": "True",
-    "why": "Load results normally decide quality.",
+    "prompt": "Under 'final and binding' load-port terms, a discharge-port test usually decides a quality claim.",
+    "answer": "False",
+    "why": "Load-port results normally decide quality, so a discharge test alone rarely wins the claim.",
     "id": "6.7-q15",
     "rank": "ops",
     "point": 5
@@ -11149,18 +12433,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Tell the trader and the counterparty early"
+      "text": "Ask the owner to change the B/L date"
      },
      {
       "key": "B",
-      "text": "Wait and hope"
+      "text": "Tell the counterparty only once it is late"
      },
      {
       "key": "C",
-      "text": "Change the B/L date"
+      "text": "Tell the trader and the counterparty early"
+     },
+     {
+      "key": "D",
+      "text": "Wait to see if the ship catches up"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "rank": "ops",
     "point": 0
    },
@@ -11172,18 +12460,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Letter of indemnity"
+      "text": "A credit note"
      },
      {
       "key": "B",
-      "text": "Credit note"
+      "text": "Letter of indemnity"
      },
      {
       "key": "C",
-      "text": "Q88"
+      "text": "A bank guarantee only"
+     },
+     {
+      "key": "D",
+      "text": "A copy B/L"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "rank": "ops",
     "point": 2
    },
@@ -11199,14 +12491,18 @@
      },
      {
       "key": "B",
-      "text": "It depends on the laytime and charter terms"
+      "text": "Always the receiver"
      },
      {
       "key": "C",
-      "text": "Always the trader"
+      "text": "It depends on the laytime and charter terms"
+     },
+     {
+      "key": "D",
+      "text": "Always the port authority"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "rank": "ops",
     "point": 6
    },
@@ -11218,18 +12514,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Nothing"
+      "text": "The owner's agreement, usually against an LOI"
      },
      {
       "key": "B",
-      "text": "The owner's agreement, usually against an LOI, and updated documents"
+      "text": "A new trade ticket only"
      },
      {
       "key": "C",
-      "text": "A new trade ticket only"
+      "text": "Only the port agent's agreement"
+     },
+     {
+      "key": "D",
+      "text": "Nothing, the buyer can choose"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "rank": "ops",
     "point": 3
    },
@@ -11248,7 +12548,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Blend it"
+      "text": "Blend it with other cargo"
      },
      {
       "key": "B",
@@ -11256,10 +12556,14 @@
      },
      {
       "key": "C",
+      "text": "Sell it to another buyer"
+     },
+     {
+      "key": "D",
       "text": "Change the B/L to show on-spec"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "Falsifying documents is fraud; discount, blend or reject are the options.",
     "id": "6.8-q7",
     "rank": "ops",
@@ -11286,18 +12590,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The ship waits until the originals arrive, always"
+      "text": "The cargo is discharged against copy B/Ls"
      },
      {
       "key": "B",
-      "text": "The cargo is sold again"
+      "text": "The bank releases the cargo by phone"
      },
      {
       "key": "C",
-      "text": "Discharge against a delivery LOI from the charterer to the owner, as the contracts allow"
+      "text": "The ship always waits until the originals arrive"
+     },
+     {
+      "key": "D",
+      "text": "Discharge against a delivery LOI"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "why": "The delivery LOI protects the owner who releases without B/Ls.",
     "id": "6.8-q9",
     "rank": "ops",
@@ -11309,18 +12617,22 @@
     "options": [
      {
       "key": "A",
-      "text": "The port agent alone"
+      "text": "The shipowner"
      },
      {
       "key": "B",
-      "text": "The inspector"
+      "text": "The port agent"
      },
      {
       "key": "C",
-      "text": "The shipowner, under the charter"
+      "text": "The cargo inspector"
+     },
+     {
+      "key": "D",
+      "text": "The receiver's bank"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "The owner agrees, often against an LOI.",
     "id": "6.8-q10",
     "rank": "ops",
@@ -11341,18 +12653,22 @@
     "options": [
      {
       "key": "A",
-      "text": "Wait until the strike ends"
+      "text": "Cancel the cargo straight away"
      },
      {
       "key": "B",
-      "text": "Declare force majeure yourself by phone"
+      "text": "Tell the trader and legal, check notice rules"
      },
      {
       "key": "C",
-      "text": "Tell the trader and legal, and check the notice rules"
+      "text": "Declare force majeure yourself by phone"
+     },
+     {
+      "key": "D",
+      "text": "Wait until the strike ends, then tell them"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Escalate early and follow the contract's notice steps.",
     "id": "6.8-q12",
     "rank": "ops",
@@ -11364,7 +12680,7 @@
     "options": [
      {
       "key": "A",
-      "text": "They cancelled all contracts"
+      "text": "They accepted it at once"
      },
      {
       "key": "B",
@@ -11372,7 +12688,11 @@
      },
      {
       "key": "C",
-      "text": "They accepted it at once"
+      "text": "They took it to the LNG regulator"
+     },
+     {
+      "key": "D",
+      "text": "They cancelled all contracts"
      }
     ],
     "answer": "B",
@@ -11391,14 +12711,18 @@
      },
      {
       "key": "B",
-      "text": "The broker"
+      "text": "Compliance"
      },
      {
       "key": "C",
-      "text": "Compliance"
+      "text": "The broker"
+     },
+     {
+      "key": "D",
+      "text": "The owner"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "why": "Sanctions questions go to compliance.",
     "id": "6.8-q14",
     "rank": "ops",

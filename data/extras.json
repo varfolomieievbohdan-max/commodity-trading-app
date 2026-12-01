@@ -64,7 +64,7 @@
    "kind": "figure",
    "figure": "founding-timeline",
    "title": "Fifty years of the big independents",
-   "body": "Glencore began in 1974 as Marc Rich + Co. In 1993 a group of former Marc Rich traders led by Claude Dauphin left to found Trafigura. In 2026 Gunvor renamed itself Centalion after a change of ownership."
+   "body": "Glencore began in 1974 as Marc Rich + Co. In 1993 a group of former Marc Rich traders led by Claude Dauphin left to found Trafigura. In October 2026 Gunvor renamed itself Centalion after a change of ownership, and plans to move its legal home from Cyprus to Singapore."
   },
   "1": {
    "kind": "case",
@@ -398,7 +398,7 @@
   },
   "2": {
    "kind": "case",
-   "title": "One typo, $225 million",
+   "title": "One typo, about $340 million",
    "body": "In 2005 a Mizuho Securities trader meant to sell 1 share at ¥610,000 and instead sold 610,000 shares at ¥1. The loss was about ¥40bn (around $340m). A wrong field in an ETRM does not crash a stock market, but it spreads to risk, ops and invoicing just as fast.",
    "source": "Reuters, December 2005"
   },

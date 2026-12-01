@@ -1381,7 +1381,7 @@
   "keyPoints": [
    "A **cargo** is a full ship; a **parcel** is part of one.",
    "A **lifting** is a loading, often under a term contract.",
-   "**Quantity tolerance** (such as plus or minus 5%) allows the final volume to vary, at the **buyer's or seller's option**.",
+   "**Quantity tolerance** (such as plus or minus 5%) allows the final volume to vary, usually at the **seller's option** (sometimes the buyer's, or the vessel's for loading).",
    "**Laycan** is the window in which the ship must arrive to load.",
    "Oil is traded in barrels (bbl; kb = thousand, Mb = million on most desks). US paperwork writes MBbl for a thousand and MMbbl for a million. Products trade in tonnes in Europe and Asia but in barrels and cents per gallon in the US; metals in tonnes; gas in MMBtu.",
    "Power is priced per **MWh**, in shapes such as **baseload** (every hour) and **peakload** (busy daytime hours)."
@@ -1611,7 +1611,7 @@
    "**WTI** futures deliver at Cushing; Gulf Coast physical trades at WTI Houston and Midland.",
    "NOCs publish monthly **OSPs**, differentials to a benchmark for their grades.",
    "Gas: **Henry Hub** (US), **TTF** (Europe), **NBP** (UK), **JKM** (Asian LNG).",
-   "Metals: **LME** official prices, plus regional **physical premiums** and the annual **TC/RC benchmark** for copper concentrate.",
+   "Metals: **LME** official prices, plus regional **physical premiums** and the annual **TC/RC benchmark** for copper concentrate, now used increasingly alongside index prices.",
    "Products price off **NYMEX RBOB and ULSD**, **ICE gasoil** and regional assessments such as **CIF NWE**.",
    "Middle East crude also uses **Oman** futures (GME) and **Murban** (IFAD). Houston prices imported sour crude off **ASCI**.",
    "Power benchmarks: **ERCOT** hubs, **PJM West** and **German baseload** on EEX."
@@ -3042,9 +3042,9 @@
   "keyPoints": [
    "The **ship's agent** handles the port call and is the operator's main contact.",
    "**Inspectors** (SGS, Saybolt, Intertek) sample and measure. Their figures go on the documents.",
-   "**A valid NOR (ship arrived and truly ready) triggers laytime, usually after a 6-hour notice period or at all fast, as the contract says**.",
+   "A valid **NOR** (ship arrived and truly ready) triggers **laytime**, usually after a 6-hour notice period or at all fast, as the contract says.",
    "The **SOF** is the timed log of the port call and the key evidence for demurrage.",
-   "Send **ETA notices** on time** (usually 72, 48 and 24 hours before arrival) and handle customs. STS transfers have normal uses, such as lightering or combining cargoes, but get extra sanctions scrutiny**.",
+   "Send **ETA notices** on time (usually 72, 48 and 24 hours before arrival) and handle customs. **STS transfers** have normal uses, such as lightering or combining cargoes, but get extra sanctions scrutiny.",
    "Voyage orders tell the ship where to load and discharge, what quantity, and which notices to send.",
    "Ship and shore figures are compared using the vessel experience factor (VEF). The B/L usually shows the shore figure.",
    "Keep a daily ops line-up of every live cargo: position, ETA, next deadline and open issues.",

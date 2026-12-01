@@ -1,0 +1,20 @@
+{
+ "1.2-q8": {"prompt": "Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria are all listed on stock exchanges.", "why": "They are private, owned mainly by employees or partners. Glencore is the exception: it is listed."},
+ "1.3-q9": {"prompt": "Diesel is a primary commodity.", "why": "Diesel is made by refining crude, so it is processed: a secondary commodity."},
+ "1.5-q15": {"prompt": "NYMEX WTI futures are always cash settled, with no physical delivery.", "why": "WTI futures held to expiry are delivered physically at Cushing, Oklahoma."},
+ "1.6-q15": {"prompt": "Dated Brent is always set by a North Sea crude grade.", "why": "Since 2023 WTI Midland is in the Dated Brent basket, and it is often the cheapest grade that sets the price."},
+ "2.1-q7": {"prompt": "Trader Assistants are part of the back office.", "why": "TAs sit in the front office with traders, originators and analysts: the people who make and manage deals."},
+ "2.4-q17": {"prompt": "End-of-day marks are usually set from the trader's own view of the market.", "why": "Marks come from official settlement or PRA prices, so the P&L is objective and risk can check it."},
+ "3.1-q2": {"prompt": "A trader who is flat price cannot lose money on the book.", "why": "Flat price neutral does not mean flat on spreads or differentials. Those can still move against you."},
+ "3.3-q12": {"prompt": "A put option gives the buyer the right to buy.", "why": "A put is the right to sell at the strike; a call is the right to buy."},
+ "3.6-q11": {"prompt": "Diesel cargoes in Europe are usually traded in barrels.", "why": "European oil products are mostly traded and priced per metric tonne. Barrels and cents per gallon are the US habit."},
+ "3.6-q15": {"prompt": "In US oil paperwork, 1 MBbl means one million barrels.", "why": "In the oil convention the Roman M is a thousand, so MBbl = 1,000 bbl and MMbbl = 1,000,000 bbl. Always check which convention a document uses."},
+ "3.8-q15": {"prompt": "A long (oversupplied) market usually shows backwardation and strong differentials.", "why": "Too much supply pushes prompt prices and premiums down, which gives contango and weak differentials."},
+ "4.1-q5": {"prompt": "A very low TC/RC means copper concentrate is plentiful.", "why": "Smelters accept lower charges when concentrate is scarce, so a very low TC/RC means tight supply."},
+ "4.4-q3": {"prompt": "When many traders exploit the same arb, it tends to widen.", "why": "Flows narrow the price gap and push up freight, so the arb tends to close."},
+ "4.5-q10": {"prompt": "On the LME, 'cash' means delivery on the same day as the trade.", "why": "LME cash is the T+2 prompt date, two business days after the trade; 3-month is the most liquid date."},
+ "5.3-q11": {"prompt": "A wrong confirmation that nobody replies to can safely be ignored.", "why": "Silence can count as acceptance and bind the desk to the wrong terms, so always reply and dispute it."},
+ "5.5-q8": {"prompt": "Worldscale flat rates are updated every month.", "why": "The Worldscale Association publishes new flat rates once a year, on 1 January."},
+ "6.4b-q14": {"prompt": "Container detention is charged for keeping a container inside the terminal too long.", "why": "That is container demurrage. Detention is for keeping the box outside the terminal too long."},
+ "6.7-q15": {"prompt": "Under 'final and binding' load-port terms, a discharge-port test usually decides a quality claim.", "why": "Load-port results normally decide quality, so a discharge test alone rarely wins the claim."}
+}
