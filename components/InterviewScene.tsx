@@ -10,10 +10,10 @@ export type Mood = 'idle' | 'talking' | 'nod' | 'shake';
 
 const B = '#C9A961';
 const C = '#F2EBDD';
-const SKIN = '#C99B78';
-const SKIN_D = '#A97C5C';
-const SUIT = '#1E2531';
-const SUIT_D = '#161B24';
+const SKIN = '#C08E6A';
+const SKIN_D = '#9E7050';
+const SUIT = '#252A33';
+const SUIT_D = '#1A1E26';
 
 const loop = (duration: number, extra: object = {}) => ({ duration, repeat: Infinity, ease: 'linear' as const, ...extra });
 const sway = (duration: number, delay = 0) => ({ duration, repeat: Infinity, repeatType: 'mirror' as const, ease: 'easeInOut' as const, delay });
@@ -213,74 +213,102 @@ export function InterviewScene({ mood = 'idle' }: { mood?: Mood }) {
         ))}
       </g>
 
-      {/* chair back */}
-      <rect x={168} y={100} width={64} height={110} rx={10} fill="#1A1410" stroke="#2E241A" />
-
-      {/* the interviewer */}
-      <motion.g animate={a({ y: [0, -1, 0] })} transition={sway(2.2)}>
-        {/* torso */}
-        <path d="M156 196 Q158 160 178 152 L200 148 L222 152 Q242 160 244 196 Z" fill={SUIT} />
-        <path d="M190 151 L200 176 L210 151 L205 148 L195 148 Z" fill="#E8E2D4" />
-        <path d="M198 156 L202 156 L204 176 L200 182 L196 176 Z" fill="#7A2E26" />
-        <path d="M178 152 L194 178 L188 154 Z" fill={SUIT_D} />
-        <path d="M222 152 L206 178 L212 154 Z" fill={SUIT_D} />
-        <rect x={224} y={162} width={8} height={2} fill="#E8E2D4" opacity="0.8" transform="rotate(-8 228 163)" />
-        {/* neck */}
-        <rect x={194} y={136} width={12} height={14} fill={SKIN_D} />
-        {/* head */}
-        <motion.g animate={a(head)} transition={headT} style={{ originX: '200px', originY: '142px' }}>
-          <ellipse cx={200} cy={124} rx={14.5} ry={17.5} fill={SKIN} />
-          <ellipse cx={185.5} cy={126} rx={2.5} ry={4} fill={SKIN_D} />
-          <ellipse cx={214.5} cy={126} rx={2.5} ry={4} fill={SKIN_D} />
-          <path d="M185 120 Q184 104 200 104 Q217 104 215 120 Q214 112 206 110 Q196 114 186 112 Z" fill="#3A3530" />
-          <path d="M185.5 118 L186 124 M214.5 118 L214 124" stroke="#8A847A" strokeWidth="1.6" />
-          {/* brows */}
-          <motion.g animate={a(mood === 'shake' ? { y: [0, 1, 0] } : { y: 0 })} transition={{ duration: 0.6 }}>
-            <path d="M190 118 L197 117.5 M203 117.5 L210 118" stroke="#2E2A26" strokeWidth="1.2" strokeLinecap="round" />
-          </motion.g>
-          {/* eyes, blinking */}
-          <motion.g animate={a({ scaleY: [1, 1, 0.1, 1] })} transition={{ duration: 4.2, repeat: Infinity, times: [0, 0.92, 0.96, 1] }} style={{ originY: '123px' }}>
-            <ellipse cx={194} cy={123} rx={1.5} ry={1.6} fill="#1E1A16" />
-            <ellipse cx={206} cy={123} rx={1.5} ry={1.6} fill="#1E1A16" />
-          </motion.g>
-          {/* glasses */}
-          <g fill="none" stroke="#2A241C" strokeWidth="0.8">
-            <rect x={189} y={119.5} width={9.5} height={7} rx={2} />
-            <rect x={201.5} y={119.5} width={9.5} height={7} rx={2} />
-            <path d="M198.5 122 L201.5 122" />
-          </g>
-          <path d="M200 125 L198.6 131 L201 131.4" stroke={SKIN_D} strokeWidth="0.9" fill="none" />
-          {/* mouth */}
-          <motion.ellipse
-            cx={200}
-            cy={135.5}
-            rx={3.6}
-            initial={{ ry: 0.5 }}
-            fill="#5A2A22"
-            animate={mood === 'talking' && !still ? { ry: [0.5, 1.8, 0.7, 1.4, 0.5] } : { ry: mood === 'nod' ? 0.8 : 0.5 }}
-            transition={mood === 'talking' ? { duration: 0.55, repeat: Infinity } : { duration: 0.3 }}
-          />
-          {mood === 'nod' && <path d="M195.5 134.5 Q200 137.5 204.5 134.5" stroke="#5A2A22" strokeWidth="0.9" fill="none" />}
-        </motion.g>
-        {/* arms and clasped hands on the desk */}
-        <path d="M160 190 Q168 176 186 178 L196 184 L192 192 Z" fill={SUIT} />
-        <path d="M240 190 Q232 176 214 178 L204 184 L208 192 Z" fill={SUIT} />
-        <motion.g animate={a(mood === 'talking' ? { y: [0, -2, 0, -1, 0], rotate: [0, -4, 2, 0] } : { y: 0, rotate: 0 })} transition={mood === 'talking' ? { duration: 1.6, repeat: Infinity } : { duration: 0.4 }} style={{ originX: '200px', originY: '186px' }}>
-          <ellipse cx={196} cy={185} rx={6} ry={4.2} fill={SKIN} />
-          <ellipse cx={204} cy={185.5} rx={6} ry={4.2} fill={SKIN_D} />
-        </motion.g>
-      </motion.g>
-
       {/* lamp light */}
       <rect x={60} y={150} width={300} height={100} fill="url(#iv-lamp)" />
+
+      {/* oxblood leather wingback with brass studs */}
+      <path d="M160 206 L160 112 Q160 92 200 90 Q240 92 240 112 L240 206 Z" fill="#3E1714" stroke="#2A0F0C" />
+      <path d="M160 112 Q150 116 150 140 L152 206 L162 206 Z M240 112 Q250 116 250 140 L248 206 L238 206 Z" fill="#33120F" />
+      {Array.from({ length: 13 }, (_, i) => {
+        const t = i / 12;
+        const x = 163 + t * 74;
+        const y = 104 - Math.sin(t * Math.PI) * 9;
+        return <circle key={i} cx={x} cy={y} r={0.75} fill={B} opacity="0.8" />;
+      })}
+
+      {/* the interviewer: leaning back, shoulders square, fingers steepled */}
+      <g transform="translate(200 200) scale(1.1) translate(-200 -200)">
+        <motion.g animate={a({ y: [0, -0.9, 0] })} transition={sway(2.6)}>
+          {/* jacket: charcoal pinstripe */}
+          <path d="M146 200 Q146 158 172 149 L200 145 L228 149 Q254 158 254 200 Z" fill={SUIT} />
+          <g stroke="#8A8F9A" strokeWidth="0.35" opacity="0.28">
+            {[156, 164, 172, 180, 220, 228, 236, 244].map((x) => <line key={x} x1={x} y1={154} x2={x + (x < 200 ? -2 : 2)} y2={200} />)}
+          </g>
+          {/* waistcoat */}
+          <path d="M184 152 L200 186 L216 152 L216 200 L184 200 Z" fill="#191D24" />
+          {[188, 194].map((y) => <circle key={y} cx={200} cy={y} r={0.9} fill={B} />)}
+          {/* shirt and silk tie */}
+          <path d="M189 149 L200 172 L211 149 L206 145 L194 145 Z" fill="#F4F0E6" />
+          <path d="M194 145 L191 153 L198 150 Z M206 145 L209 153 L202 150 Z" fill="#E4DED0" />
+          <path d="M197.2 150 L202.8 150 L201.8 154 L198.2 154 Z" fill="#5E1A1E" />
+          <path d="M198.2 154 L201.8 154 L203.2 176 L200 181 L196.8 176 Z" fill="#6E1F24" />
+          {[158, 164, 170, 176].map((y) => <line key={y} x1={197.3} y1={y + 1.5} x2={202.7} y2={y - 1} stroke={B} strokeWidth="0.5" opacity="0.7" />)}
+          {/* peaked lapels */}
+          <path d="M172 149 L194 147 L186 158 L195 182 L178 160 L170 152 Z" fill={SUIT_D} />
+          <path d="M228 149 L206 147 L214 158 L205 182 L222 160 L230 152 Z" fill={SUIT_D} />
+          <circle cx={177} cy={156} r={1} fill={B} />
+          {/* silk pocket square */}
+          <path d="M219 165 L227 163 L226 167 L224 165.5 L222 167.5 L220.5 166 Z" fill="#E2C98A" />
+          <rect x={218.5} y={166.5} width={10} height={1} fill="#141820" transform="rotate(-6 223 167)" />
+          {/* neck */}
+          <path d="M193 133 L207 133 L208 146 L192 146 Z" fill={SKIN_D} />
+          {/* head, chin up */}
+          <motion.g animate={a(head)} transition={headT} style={{ originX: '200px', originY: '142px' }}>
+            <path d="M185.5 118 Q185 102 200 101 Q215 102 214.5 118 L214 130 Q212 140 200 142 Q188 140 186 130 Z" fill={SKIN} />
+            <path d="M188 132 Q192 141 200 142 Q208 141 212 132 Q208 138 200 139 Q192 138 188 132 Z" fill={SKIN_D} opacity="0.55" />
+            <ellipse cx={185} cy={123} rx={2.4} ry={3.8} fill={SKIN_D} />
+            <ellipse cx={215} cy={123} rx={2.4} ry={3.8} fill={SKIN_D} />
+            {/* swept-back silver hair */}
+            <path d="M184.5 120 Q182 100 200 97.5 Q219 99 215.5 120 Q214.5 108 207 105 Q198 103 190 107 Q186 111 184.5 120 Z" fill="#B9B4AA" />
+            <path d="M188 106 Q198 99 212 105 M187 110 Q199 103 213 109" stroke="#8E897F" strokeWidth="0.6" fill="none" />
+            {/* brows: one slightly raised, sure of himself */}
+            <motion.g animate={a(mood === 'shake' ? { y: [0, 1, 0] } : { y: 0 })} transition={{ duration: 0.6 }}>
+              <path d="M189.5 116.5 L197 116.8 M203 116 L210.5 114.6" stroke="#5E5850" strokeWidth="1.3" strokeLinecap="round" />
+            </motion.g>
+            <motion.g animate={a({ scaleY: [1, 1, 0.1, 1] })} transition={{ duration: 4.6, repeat: Infinity, times: [0, 0.92, 0.96, 1] }} style={{ originY: '121px' }}>
+              <ellipse cx={193.5} cy={121} rx={1.6} ry={1.3} fill="#1E1A16" />
+              <ellipse cx={206.5} cy={121} rx={1.6} ry={1.3} fill="#1E1A16" />
+            </motion.g>
+            <path d="M200 122 L198.4 129 L201.2 129.5" stroke={SKIN_D} strokeWidth="0.9" fill="none" />
+            {/* mouth: a half smile at rest */}
+            {mood === 'talking' ? (
+              <motion.ellipse cx={200} cy={134} rx={3.6} initial={{ ry: 0.5 }} fill="#5A2A22" animate={still ? { ry: 0.8 } : { ry: [0.5, 1.7, 0.7, 1.3, 0.5] }} transition={{ duration: 0.55, repeat: Infinity }} />
+            ) : (
+              <path d={mood === 'shake' ? 'M196 134.8 L204 134.8' : 'M195.5 133.6 Q199 135.4 204.8 132.6'} stroke="#5A2A22" strokeWidth="1.1" strokeLinecap="round" fill="none" />
+            )}
+          </motion.g>
+          {/* forearms on the desk, fingers steepled */}
+          <path d="M150 198 Q156 178 182 176 L192 182 L186 196 Z" fill={SUIT} />
+          <path d="M250 198 Q244 178 218 176 L208 182 L214 196 Z" fill={SUIT} />
+          <rect x={186} y={177} width={5} height={3.4} fill="#F4F0E6" transform="rotate(30 188 178)" />
+          <rect x={209} y={177} width={5} height={3.4} fill="#F4F0E6" transform="rotate(-30 212 178)" />
+          <circle cx={189} cy={180.5} r={0.9} fill={B} />
+          <circle cx={211} cy={180.5} r={0.9} fill={B} />
+          {/* gold watch */}
+          <rect x={212.5} y={175} width={4.5} height={4.5} rx={1} fill={B} transform="rotate(-30 214.7 177.2)" />
+          <motion.g
+            animate={a(mood === 'talking' ? { y: [0, -1.5, 0, -0.8, 0], rotate: [0, -3, 2, 0] } : { y: 0, rotate: 0 })}
+            transition={mood === 'talking' ? { duration: 1.8, repeat: Infinity } : { duration: 0.4 }}
+            style={{ originX: '200px', originY: '182px' }}
+          >
+            <path d="M191 183 Q192 174 199.5 166 L200.5 167 Q196 176 197 184 Z" fill={SKIN} />
+            <path d="M209 183 Q208 174 200.5 166 L199.5 167 Q204 176 203 184 Z" fill={SKIN_D} />
+            <path d="M191 182 Q193 186 197 184.5 M209 182 Q207 186 203 184.5" stroke={SKIN_D} strokeWidth="1.4" fill="none" strokeLinecap="round" />
+            <circle cx={195.6} cy={178} r={0.8} fill={B} />
+          </motion.g>
+        </motion.g>
+      </g>
 
       {/* desk */}
       <rect x={34} y={190} width={292} height={60} fill="url(#iv-desk)" />
       <rect x={34} y={189} width={292} height={2.2} fill={B} opacity="0.55" />
-      <rect x={170} y={214} width={60} height={14} fill="#16120C" stroke={B} strokeWidth="0.6" />
-      <text x={200} y={223.5} textAnchor="middle" fontSize="5.4" letterSpacing="1.4" fill={B} fontFamily="var(--font-sans), sans-serif">
+      <rect x={40} y={196} width={280} height={50} fill="none" stroke="#5A4026" strokeWidth="0.8" />
+      <rect x={168} y={212} width={64} height={15} fill="#B8975A" stroke="#E2C98A" strokeWidth="0.6" />
+      <text x={200} y={222.2} textAnchor="middle" fontSize="5.4" letterSpacing="1.4" fill="#2A1F12" fontWeight="600" fontFamily="var(--font-sans), sans-serif">
         HEAD OF DESK
       </text>
+
+      <path d="M150 191 L250 191 L246 195 L154 195 Z" fill="#24402E" />
 
       {/* papers, the top one lifting in the air from the vent */}
       <g>
@@ -290,8 +318,8 @@ export function InterviewScene({ mood = 'idle' }: { mood?: Mood }) {
           <rect x={84} y={172} width={40} height={15} fill="#EFE8D8" transform="rotate(-2 104 180)" />
           {[176, 179, 182].map((y) => <line key={y} x1={88} y1={y} x2={118} y2={y - 1} stroke="#9C9381" strokeWidth="0.6" />)}
         </motion.g>
-        <rect x={128} y={182} width={26} height={2} fill="#2A241C" transform="rotate(-18 141 183)" />
-        <rect x={128} y={182} width={4} height={2} fill={B} transform="rotate(-18 141 183)" />
+        <rect x={114} y={185} width={24} height={2} fill="#141414" transform="rotate(-14 126 186)" />
+        <rect x={130} y={185} width={8} height={2} fill={B} transform="rotate(-14 126 186)" />
       </g>
 
       {/* family photo */}
@@ -325,12 +353,24 @@ export function InterviewScene({ mood = 'idle' }: { mood?: Mood }) {
         ))}
       </g>
 
-      {/* desk phone with a blinking line light */}
+      {/* crystal decanter and a tumbler, catching the light */}
       <g>
-        <path d="M222 186 L248 186 L246 178 L224 178 Z" fill="#1A1A1A" />
-        <rect x={226} y={174} width={18} height={4} rx={2} fill="#222" />
-        <motion.circle cx={244} cy={182} r={1} fill="#C9A961" animate={a({ opacity: [1, 0.1, 1] })} transition={loop(1.1)} />
+        <path d="M44 189 L44 172 Q44 166 50 164 L50 158 L56 158 L56 164 Q62 166 62 172 L62 189 Z" fill="#9C7A4A" opacity="0.35" stroke="#D9D0BF" strokeWidth="0.6" />
+        <path d="M45 189 L45 178 L61 178 L61 189 Z" fill="#8A5A26" opacity="0.6" />
+        <rect x={49.5} y={154} width={7} height={4} rx={1.5} fill="#D9D0BF" opacity="0.7" />
+        <path d="M66 189 L67 179 L76 179 L77 189 Z" fill="#9C7A4A" opacity="0.3" stroke="#D9D0BF" strokeWidth="0.6" />
+        <rect x={67} y={184} width={9} height={4.5} fill="#8A5A26" opacity="0.6" />
+        <motion.rect x={47} y={167} width={1.6} height={16} fill="#FFFFFF" animate={a({ opacity: [0, 0.7, 0] })} transition={{ duration: 3.5, repeat: Infinity, repeatDelay: 2 }} />
       </g>
+
+      {/* brass sconces either side of the window */}
+      {[58, 344].map((x, i) => (
+        <g key={x}>
+          <motion.circle cx={x} cy={58} r={16} fill="url(#iv-sun)" opacity="0.35" animate={a({ opacity: [0.3, 0.42, 0.3] })} transition={sway(3, i)} />
+          <path d={`M${x - 4} 66 L${x + 4} 66 L${x + 3} 56 L${x - 3} 56 Z`} fill="#E2C98A" opacity="0.85" />
+          <rect x={x - 1} y={66} width={2} height={6} fill={B} />
+        </g>
+      ))}
     </svg>
   );
 }
