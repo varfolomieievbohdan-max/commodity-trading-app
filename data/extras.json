@@ -1,37 +1,544 @@
 {
   "1.1": {
-    "0": { "kind": "figure", "figure": "two-contracts", "title": "One cargo, two private contracts", "body": "The trader buys from a producer and sells to a refinery. Both deals are agreed directly between the two sides, by chat or phone, then confirmed in writing. No exchange sits in the middle." },
-    "1": { "kind": "figure", "figure": "three-transformations", "title": "Space, time, form", "body": "Real life: in April 2020 demand collapsed and the contango got so steep that traders chartered tankers just to store crude at sea and sell it months later. That is a pure time trade." },
-    "2": { "kind": "case", "title": "Making money while prices crash", "body": "2020 was the year oil briefly went below zero. Trafigura called it the best trading year in its 27-year history, and Vitol also posted a record. Hedged traders earned on volatility and contango, not on the price going up.", "source": "Trafigura 2020 annual results; Vitol 2020 results" },
-    "3": { "kind": "math", "title": "How thin is thin?", "rows": [["Cargo", "2,000,000 bbl"], ["Margin", "$0.20 / bbl"], ["Deal profit", "$400,000"], ["4 days demurrage at $50,000", "−$200,000"]], "body": "Four days of waiting at the port and half the profit is gone. That is why operators chase every hour of laytime." },
-    "4": { "kind": "case", "title": "Owning the asset", "body": "In 2019 Trafigura took control of Nyrstar, which runs zinc smelters in Europe and Australia. Owning the smelter gives the trader a steady home for the concentrate it buys from mines." },
-    "5": { "kind": "number", "value": "≈ 8%", "title": "of the world's oil, through one firm", "body": "World oil demand is a little over 100 million barrels a day. Vitol's 8 mb/d of crude and products means roughly one barrel in twelve passes through a single trading house." },
-    "6": { "kind": "case", "title": "When a prepay goes wrong", "body": "In 2014 Glencore lent the government of Chad more than $1 billion, to be repaid in crude. When oil prices fell, Chad could not keep up and the loan had to be restructured twice, the second time in 2018. Prepays win supply, but they carry country and credit risk.", "source": "Reuters, 2018" }
+    "0": {
+      "kind": "figure",
+      "figure": "two-contracts",
+      "title": "One cargo, two private contracts",
+      "body": "The trader buys from a producer and sells to a refinery. Both deals are agreed directly between the two sides, by chat or phone, then confirmed in writing. No exchange sits in the middle."
+    },
+    "1": {
+      "kind": "figure",
+      "figure": "three-transformations",
+      "title": "Space, time, form",
+      "body": "Real life: in April 2020 demand collapsed and the contango got so steep that traders chartered tankers just to store crude at sea and sell it months later. That is a pure time trade."
+    },
+    "2": {
+      "kind": "case",
+      "title": "Making money while prices crash",
+      "body": "2020 was the year oil briefly went below zero. Trafigura called it the best trading year in its 27-year history, and Vitol also posted a record. Hedged traders earned on volatility and contango, not on the price going up.",
+      "source": "Trafigura 2020 annual results; Vitol 2020 results"
+    },
+    "3": {
+      "kind": "math",
+      "title": "How thin is thin?",
+      "rows": [
+        [
+          "Cargo",
+          "2,000,000 bbl"
+        ],
+        [
+          "Margin",
+          "$0.20 / bbl"
+        ],
+        [
+          "Deal profit",
+          "$400,000"
+        ],
+        [
+          "4 days demurrage at $50,000",
+          "−$200,000"
+        ]
+      ],
+      "body": "Four days of waiting at the port and half the profit is gone. That is why operators chase every hour of laytime."
+    },
+    "4": {
+      "kind": "case",
+      "title": "Owning the asset",
+      "body": "In 2019 Trafigura took control of Nyrstar, which runs zinc smelters in Europe and Australia. Owning the smelter gives the trader a steady home for the concentrate it buys from mines."
+    },
+    "5": {
+      "kind": "number",
+      "value": "≈ 8%",
+      "title": "of the world's oil, through one firm",
+      "body": "World oil demand is a little over 100 million barrels a day. Vitol's 8 mb/d of crude and products means roughly one barrel in twelve passes through a single trading house."
+    },
+    "6": {
+      "kind": "case",
+      "title": "When a prepay goes wrong",
+      "body": "In 2014 Glencore lent Chad and its state oil company more than $1 billion, to be repaid in crude. When oil prices fell, Chad could not keep up: the deal was reworked in 2015, 2018 and again in 2022. Prepays win supply, but they carry country and credit risk.",
+      "source": "Reuters 2018; Cleary Gottlieb 2022"
+    }
   },
   "1.2": {
-    "0": { "kind": "figure", "figure": "founding-timeline", "title": "Fifty years of the big independents", "body": "Glencore began in 1974 as Marc Rich + Co. In 1993 a group of former Marc Rich traders led by Claude Dauphin left to found Trafigura." },
-    "1": { "kind": "case", "title": "The one that went public", "body": "Glencore listed in London and Hong Kong in May 2011, one of the largest stock market debuts of its time. In 2013 it merged with the miner Xstrata, which made it a miner and a trader in one." },
-    "4": { "kind": "case", "title": "Banks leave the physical game", "body": "After tighter rules following the 2008 crisis, banks sold their physical desks to traders: JPMorgan sold its physical commodities business to Mercuria in 2014 for $3.5 billion, and Morgan Stanley sold its oil merchanting business to Castleton Commodities in 2015.", "source": "JPMorgan and Morgan Stanley press releases" },
-    "6": { "kind": "case", "title": "A buyer the size of a country", "body": "JERA, a Japanese utility set up by TEPCO and Chubu Electric, is one of the world's largest LNG buyers. When a seller has a spare cargo, JERA's desk is one of the first calls." }
+    "0": {
+      "kind": "figure",
+      "figure": "founding-timeline",
+      "title": "Fifty years of the big independents",
+      "body": "Glencore began in 1974 as Marc Rich + Co. In 1993 a group of former Marc Rich traders led by Claude Dauphin left to found Trafigura. In 2026 Gunvor renamed itself Centalion after a change of ownership."
+    },
+    "1": {
+      "kind": "case",
+      "title": "The one that went public",
+      "body": "Glencore listed in London and Hong Kong in May 2011, one of the largest stock market debuts of its time. In 2013 it merged with the miner Xstrata, which made it a miner and a trader in one."
+    },
+    "4": {
+      "kind": "case",
+      "title": "Banks leave the physical game",
+      "body": "After tighter rules following the 2008 crisis, banks sold their physical desks to traders. JPMorgan sold its physical commodities business to Mercuria in 2014: announced at $3.5 billion, the final price was about $800 million after the deal was cut back. Morgan Stanley sold its oil merchanting business to Castleton Commodities in 2015.",
+      "source": "JPMorgan and Morgan Stanley press releases; Argus"
+    },
+    "6": {
+      "kind": "case",
+      "title": "A buyer the size of a country",
+      "body": "JERA, a Japanese utility set up by TEPCO and Chubu Electric, is one of the world's largest LNG buyers. When a seller has a spare cargo, JERA's desk is one of the first calls."
+    },
+    "2": {
+      "kind": "case",
+      "title": "The bank that never left",
+      "body": "Macquarie, an Australian bank, still runs one of the largest physical gas marketing businesses in North America, moving gas through pipelines and storage every day. Most other banks quit physical trading after 2008."
+    },
+    "3": {
+      "kind": "case",
+      "title": "A buyer behind a country's refineries",
+      "body": "Unipec buys crude for Sinopec, China's largest refiner. That makes it one of the biggest crude buyers in the world: when Unipec books tankers, freight rates notice."
+    },
+    "5": {
+      "kind": "figure",
+      "figure": "hedger-speculator",
+      "title": "Two sides of one trade",
+      "body": "A producer sells futures to lock in its price. Someone has to buy them: often a speculator taking a view. Without speculators, hedgers would struggle to find a partner."
+    }
   },
   "1.3": {
-    "0": { "kind": "figure", "figure": "value-chain", "title": "Where the trader sits", "body": "The trader connects the stages: buys from the well or mine, ships and stores, and sells to the refinery or smelter." },
-    "2": { "kind": "figure", "figure": "distillation", "title": "Inside a refinery", "body": "Crude is heated and split in a column. Light products rise to the top, heavy ones stay at the bottom. Other units then convert and clean each cut." },
-    "3": { "kind": "figure", "figure": "copper-purity", "title": "Copper gets purer at every step", "body": "Each step adds value, and each one has its own traded product, price and contract terms." },
-    "4": { "kind": "figure", "figure": "lng-chain", "title": "How gas crosses an ocean", "body": "Gas is cooled to about −162 °C, which shrinks it to around 1/600 of its volume. A tanker carries it as liquid and a terminal turns it back into gas at the other end." },
-    "6": { "kind": "case", "title": "Texas, February 2021", "body": "Winter Storm Uri knocked out power plants across Texas while demand for heating jumped. ERCOT wholesale prices sat at the $9,000/MWh cap for days. With no way to store power, supply and demand had to meet right then, at any price." }
+    "0": {
+      "kind": "figure",
+      "figure": "value-chain",
+      "title": "Where the trader sits",
+      "body": "The trader connects the stages: buys from the well or mine, ships and stores, and sells to the refinery or smelter."
+    },
+    "2": {
+      "kind": "figure",
+      "figure": "distillation",
+      "title": "Inside a refinery",
+      "body": "Crude is heated and split in a column. Light products rise to the top, heavy ones stay at the bottom. Other units then convert and clean each cut."
+    },
+    "3": {
+      "kind": "figure",
+      "figure": "copper-purity",
+      "title": "Copper gets purer at every step",
+      "body": "Each step adds value, and each one has its own traded product, price and contract terms."
+    },
+    "4": {
+      "kind": "figure",
+      "figure": "lng-chain",
+      "title": "How gas crosses an ocean",
+      "body": "Gas is cooled to about −162 °C, which shrinks it to around 1/600 of its volume. A tanker carries it as liquid and a terminal turns it back into gas at the other end."
+    },
+    "6": {
+      "kind": "case",
+      "title": "Texas, February 2021",
+      "body": "Winter Storm Uri knocked out power plants across Texas while demand for heating jumped. ERCOT wholesale prices sat at the $9,000/MWh cap for days. With no way to store power, supply and demand had to meet right then, at any price."
+    },
+    "1": {
+      "kind": "figure",
+      "figure": "primary-secondary",
+      "title": "Primary in, secondary out",
+      "body": "The raw material comes from the ground. The plant turns it into something a customer can use, and each side has its own market and price."
+    },
+    "5": {
+      "kind": "case",
+      "title": "Blending around a rule",
+      "body": "China has long capped arsenic in imported copper concentrate at 0.5%. A high-arsenic concentrate from one mine can be blended with clean material from another until it fits under the cap. Traders earn on exactly that service.",
+      "source": "Fastmarkets"
+    }
   },
   "1.4": {
-    "0": { "kind": "figure", "figure": "hub-map", "title": "Where the desks are", "body": "Most deals for a cargo in West Africa are struck in Geneva or London, and most US Gulf deals in Houston. The desk sits where the people, banks and time zone fit." },
-    "1": { "kind": "case", "title": "Houston becomes an export hub", "body": "In December 2015 the US lifted its 40-year ban on crude exports. Shale barrels began flowing out of Houston and Corpus Christi, and Houston desks became global, not just domestic." },
-    "4": { "kind": "figure", "figure": "storage-hubs", "title": "Where the oil sits", "body": "Physical hubs have tanks, pipelines and docks. Prices are often quoted at these points, such as Cushing for WTI or ARA for European diesel." }
+    "0": {
+      "kind": "figure",
+      "figure": "hub-map",
+      "title": "Where the desks are",
+      "body": "Most deals for a cargo in West Africa are struck in Geneva or London, and most US Gulf deals in Houston. The desk sits where the people, banks and time zone fit."
+    },
+    "1": {
+      "kind": "case",
+      "title": "Houston becomes an export hub",
+      "body": "In December 2015 the US lifted its 40-year ban on crude exports. Shale barrels began flowing out of Houston and Corpus Christi, and Houston desks became global, not just domestic."
+    },
+    "4": {
+      "kind": "figure",
+      "figure": "storage-hubs",
+      "title": "Where the oil sits",
+      "body": "Physical hubs have tanks, pipelines and docks. Prices are often quoted at these points, such as Cushing for WTI or ARA for European diesel."
+    },
+    "2": {
+      "kind": "number",
+      "value": "1877",
+      "title": "The year the LME was founded",
+      "body": "The London Metal Exchange is almost 150 years old. It still runs the Ring, an open-outcry trading floor where traders shout prices on red sofas, the last of its kind in Europe."
+    },
+    "3": {
+      "kind": "case",
+      "title": "Why a small Swiss town",
+      "body": "Zug has some of the lowest company taxes in Switzerland. That is a big reason why Glencore settled nearby in Baar, along with many other commodity firms."
+    }
   },
   "1.5": {
-    "2": { "kind": "number", "value": "−$37.63", "title": "WTI on 20 April 2020", "body": "The May WTI contract settled below zero the day before expiry. Holders who could not take delivery at Cushing, where tanks were filling up, paid others to take their contracts." },
-    "3": { "kind": "figure", "figure": "clearing", "title": "The clearing house in the middle", "body": "Real life: in March 2022 LME nickel more than doubled in hours to above $100,000 a tonne. Margin calls hit short holders, Tsingshan above all, and the LME halted trading and cancelled that morning's trades." }
+    "2": {
+      "kind": "number",
+      "value": "−$37.63",
+      "title": "WTI on 20 April 2020",
+      "body": "The May WTI contract settled below zero the day before expiry. Holders who could not take delivery at Cushing, where tanks were filling up, paid others to take their contracts."
+    },
+    "3": {
+      "kind": "figure",
+      "figure": "clearing",
+      "title": "The clearing house in the middle",
+      "body": "Real life: in March 2022 LME nickel more than doubled in hours to above $100,000 a tonne. Margin calls hit short holders, Tsingshan above all, and the LME halted trading and cancelled that morning's trades."
+    },
+    "0": {
+      "kind": "number",
+      "value": "1 billion+",
+      "title": "barrels of Brent futures on record days",
+      "body": "On its busiest days ICE Brent futures trade over a billion barrels, about ten days of the world's oil demand, while physical Brent-linked crude moves only a fraction of that. Futures are mostly for hedging and price discovery.",
+      "source": "ICE"
+    },
+    "1": {
+      "kind": "table",
+      "title": "Who trades what, where",
+      "rows": [
+        [
+          "ICE",
+          "Brent, gasoil, TTF"
+        ],
+        [
+          "NYMEX",
+          "WTI, Henry Hub, RBOB, ULSD"
+        ],
+        [
+          "COMEX",
+          "US copper"
+        ],
+        [
+          "LME",
+          "Base metals"
+        ],
+        [
+          "SHFE / INE",
+          "Chinese metals, crude"
+        ]
+      ],
+      "body": "Learn this table and half the morning meeting makes sense."
+    },
+    "4": {
+      "kind": "case",
+      "title": "How Brent futures end",
+      "body": "At expiry ICE Brent futures do not deliver oil. They settle in cash against the ICE Brent Index. NYMEX WTI and LME contracts, by contrast, can end in real barrels or real metal."
+    },
+    "5": {
+      "kind": "case",
+      "title": "Europe's daily power auction",
+      "body": "Every day at noon Central European Time, the day-ahead auction matches bids and offers for every period of tomorrow across most of Europe. EPEX SPOT is one of the exchanges that runs it. Within minutes, tomorrow's power price is known."
+    }
   },
   "1.6": {
-    "0": { "kind": "figure", "figure": "platts-window", "title": "The Platts window", "body": "For about half an hour before the close, traders post bids and offers on Platts' screen. The deals done in that window feed the day's assessment, which millions of barrels of contracts then price from." },
-    "1": { "kind": "math", "title": "A typical price clause", "rows": [["Basis", "Dated Brent (Platts)"], ["Pricing", "average of 5 days around B/L"], ["Differential", "+ $1.20 / bbl"]], "body": "The trader negotiates only the differential. The rest of the price comes from the PRA assessment on the pricing days." }
+    "0": {
+      "kind": "figure",
+      "figure": "platts-window",
+      "title": "The Platts window",
+      "body": "For about half an hour before the close, traders post bids and offers on Platts' screen. The deals done in that window feed the day's assessment, which millions of barrels of contracts then price from."
+    },
+    "1": {
+      "kind": "math",
+      "title": "A typical price clause",
+      "rows": [
+        [
+          "Basis",
+          "Dated Brent (Platts)"
+        ],
+        [
+          "Pricing",
+          "average of 5 days around B/L"
+        ],
+        [
+          "Differential",
+          "+ $1.20 / bbl"
+        ]
+      ],
+      "body": "The trader negotiates only the differential. The rest of the price comes from the PRA assessment on the pricing days."
+    },
+    "2": {
+      "kind": "case",
+      "title": "When US oil joined Brent",
+      "body": "In 2023 Platts added WTI Midland, a US crude, to the Dated Brent basket because North Sea output was shrinking. So the world's main oil benchmark is now often set by a cargo from Texas."
+    },
+    "3": {
+      "kind": "table",
+      "title": "Which PRA for what",
+      "rows": [
+        [
+          "Platts",
+          "Dated Brent, many oil products"
+        ],
+        [
+          "Argus",
+          "US crude, e.g. WTI Houston"
+        ],
+        [
+          "Fastmarkets",
+          "Metals premiums, concentrates"
+        ]
+      ],
+      "body": "Contracts name the PRA, so the desk knows exactly which screen to watch."
+    }
+  },
+  "2.1": {
+    "0": {
+      "kind": "figure",
+      "figure": "office-map",
+      "title": "Front, middle, back",
+      "body": "Front office makes the money, middle office checks it, back office makes the deal happen and gets paid. A TA sits in the front but talks to all three every day."
+    },
+    "1": {
+      "kind": "table",
+      "title": "Trader or originator?",
+      "rows": [
+        [
+          "Time horizon",
+          "days to weeks  |  years"
+        ],
+        [
+          "Typical deal",
+          "spot cargoes  |  offtakes, prepays"
+        ],
+        [
+          "Judged on",
+          "daily P&L  |  value over the deal's life"
+        ]
+      ],
+      "body": "Left of the bar is the trader, right is the originator. Many originators started as traders."
+    },
+    "2": {
+      "kind": "math",
+      "title": "What an operator looks after",
+      "rows": [
+        [
+          "One VLCC",
+          "2,000,000 bbl"
+        ],
+        [
+          "Crude at",
+          "$70 / bbl"
+        ],
+        [
+          "Cargo value",
+          "$140,000,000"
+        ]
+      ],
+      "body": "Operators are sometimes seen as back office, but one tanker they run can be worth more than many companies. A wrong date on one document can delay payment of the whole sum."
+    },
+    "3": {
+      "kind": "number",
+      "value": "1744",
+      "title": "Roots of the Baltic Exchange",
+      "body": "Shipping freight is still priced in London by the Baltic Exchange, whose story began in 1744 at the Virginia and Baltick Coffee House. Chartering teams watch its freight indices every day.",
+      "source": "Baltic Exchange"
+    },
+    "4": {
+      "kind": "case",
+      "title": "Why compliance has teeth",
+      "body": "In 2022 Glencore pleaded guilty in the US and UK to bribery and, in the US, market manipulation, and agreed to pay about $1.5 billion across the US, UK and Brazil. Vitol and Trafigura have also settled bribery cases. Compliance checks exist to stop this.",
+      "source": "US Department of Justice, 2022"
+    },
+    "5": {
+      "kind": "case",
+      "title": "What middle office is there to catch",
+      "body": "In 2008 a Société Générale trader hid huge unauthorised positions behind fake hedges, and the bank lost about €4.9 billion unwinding them. Independent confirmations and reconciliations, run by middle office, are how firms catch this early."
+    }
+  },
+  "2.2": {
+    "0": {
+      "kind": "table",
+      "title": "Common subjects",
+      "rows": [
+        [
+          "Sub vessel",
+          "buyer must accept the ship"
+        ],
+        [
+          "Sub credit",
+          "limit or LC must clear"
+        ],
+        [
+          "Sub management",
+          "internal sign-off"
+        ],
+        [
+          "Sub terminal",
+          "terminal must accept the ship"
+        ]
+      ],
+      "body": "Until every subject is lifted, either side can still walk away."
+    },
+    "1": {
+      "kind": "example",
+      "title": "A recap, short version",
+      "rows": [
+        [
+          "Product",
+          "ULSD 10 ppm"
+        ],
+        [
+          "Quantity",
+          "30,000 t ±10% buyer's option"
+        ],
+        [
+          "Laycan",
+          "12–14 March"
+        ],
+        [
+          "Price",
+          "ICE gasoil, March average + $15/t"
+        ],
+        [
+          "Terms",
+          "FOB Rotterdam"
+        ]
+      ],
+      "body": "Short, exact and sent straight after the deal. If the recap is wrong, every system downstream is wrong too."
+    },
+    "2": {
+      "kind": "case",
+      "title": "One typo, $225 million",
+      "body": "In 2005 a Mizuho Securities trader meant to sell 1 share at ¥610,000 and instead sold 610,000 shares at ¥1. It cost the firm about $225 million. A wrong field in an ETRM does not crash a stock market, but it spreads to risk, ops and invoicing just as fast.",
+      "source": "Reuters, December 2005"
+    },
+    "3": {
+      "kind": "example",
+      "title": "Matching the hedge to pricing",
+      "rows": [
+        [
+          "Physical",
+          "bought, priced on March average"
+        ],
+        [
+          "Hedge",
+          "sell futures evenly over March"
+        ],
+        [
+          "Result",
+          "both legs price on the same days"
+        ]
+      ],
+      "body": "If the hedge is done on different days from the pricing, the book carries price risk it did not mean to take."
+    },
+    "4": {
+      "kind": "number",
+      "value": "60–90 days",
+      "title": "a common deadline to file a claim",
+      "body": "Many contracts give the claimant about 60 to 90 days after discharge to submit a demurrage claim with full documents. Miss it and the claim can be lost, so the deal cannot be called closed until claims are done."
+    },
+    "5": {
+      "kind": "figure",
+      "figure": "trade-lifecycle",
+      "title": "The life of a trade",
+      "body": "Two things start early: counterparty checks before you negotiate, and the hedge as soon as the price is fixed. Everything else follows the cargo."
+    }
+  },
+  "2.3": {
+    "0": {
+      "kind": "case",
+      "title": "Who owns the systems",
+      "body": "Endur was built by Openlink, which the ION group bought in 2018. Many trading houses run their books on it, while others build their own ETRM in-house.",
+      "source": "ION, 2018"
+    },
+    "1": {
+      "kind": "example",
+      "title": "A three-line arb check",
+      "rows": [
+        [
+          "Diesel in Rotterdam",
+          "$700 / t"
+        ],
+        [
+          "Freight + costs to New York",
+          "$30 / t"
+        ],
+        [
+          "Diesel in New York",
+          "$745 / t"
+        ],
+        [
+          "Arb margin",
+          "+$15 / t: open"
+        ]
+      ],
+      "body": "Real arb sheets add many more lines, but they all start here: buy price, costs, sell price."
+    },
+    "2": {
+      "kind": "case",
+      "title": "Chats become evidence",
+      "body": "In the foreign exchange scandal of the 2010s, regulators built their cases from traders' chat-room messages, and banks paid billions in fines. Every desk chat is recorded and kept, so write as if it will be read out in court."
+    },
+    "3": {
+      "kind": "case",
+      "title": "The screen behind the window",
+      "body": "Bids and offers in the Platts window are entered on Platts' own eWindow system. Traders watch the screen as the close nears, because those last minutes set the price for millions of barrels."
+    },
+    "4": {
+      "kind": "case",
+      "title": "Ships that go dark",
+      "body": "Since 2022 a 'shadow fleet' of hundreds of older tankers has carried sanctioned oil, often switching off AIS to hide their routes. That is why vetting tools and compliance checks look closely at gaps in a ship's tracking history."
+    }
+  },
+  "2.4": {
+    "0": {
+      "kind": "table",
+      "title": "A typical morning meeting",
+      "rows": [
+        [
+          "1",
+          "Overnight moves and news"
+        ],
+        [
+          "2",
+          "Positions and P&L"
+        ],
+        [
+          "3",
+          "Ships and ops issues"
+        ],
+        [
+          "4",
+          "Today's plan and trades"
+        ]
+      ],
+      "body": "Fifteen minutes, numbers on the screen, and the TA's sheet is usually what everyone is looking at."
+    },
+    "1": {
+      "kind": "figure",
+      "figure": "time-zones",
+      "title": "Follow the sun",
+      "body": "Singapore hands to Geneva and London, which hand to Houston. With good handovers, a book is watched for most of the 24 hours."
+    },
+    "2": {
+      "kind": "example",
+      "title": "End-of-day marks",
+      "rows": [
+        [
+          "Position",
+          "long 500,000 bbl"
+        ],
+        [
+          "Market move today",
+          "+$1.20 / bbl"
+        ],
+        [
+          "Unrealised P&L",
+          "+$600,000"
+        ]
+      ],
+      "body": "The P&L is only on paper until the barrels are sold, and tomorrow it can go the other way."
+    },
+    "3": {
+      "kind": "case",
+      "title": "A handover that saves a cargo",
+      "body": "A late-night problem at a US port is morning for nobody in Geneva, but mid-afternoon for Houston. A clear handover, with the ship, the issue and who to call, lets the next desk fix it before Europe wakes up."
+    },
+    "4": {
+      "kind": "figure",
+      "figure": "position-report",
+      "title": "Reading a position report",
+      "body": "Bars above the line are long, below are short. Here the book is long March, nearly flat April and short May: a spread position, not a bet on the flat price."
+    }
   }
 }

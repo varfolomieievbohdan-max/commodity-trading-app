@@ -125,7 +125,7 @@
   "title": "Who's who",
   "category": 1,
   "keyPoints": [
-   "The big independents: Vitol (1966), Glencore (1974, as Marc Rich + Co), Trafigura (1993), Gunvor (2000) and Mercuria (2004).",
+   "The big independents: Vitol (1966), Glencore (1974, as Marc Rich + Co), Trafigura (1993), Gunvor (2000, renamed Centalion in 2026) and Mercuria (2004).",
    "Glencore is now a listed miner with a marketing arm. The others are privately owned by their employees or partners.",
    "Mid-size and US players such as CCI, Hartree, Freepoint and Macquarie are strong in energy, especially in Houston. IXM, Concord, Traxys and Ocean Partners trade metals.",
    "Oil majors (Shell, BP, TotalEnergies, Equinor) and NOC trading arms (Aramco Trading, ADNOC Global Trading, Unipec) trade too.",
@@ -190,7 +190,7 @@
    {
     "id": "1.2-q4",
     "type": "mc",
-    "why": "Vitol, Trafigura, Mercuria and Gunvor are private.",
+    "why": "Vitol, Trafigura, Mercuria and Gunvor (now Centalion) are private.",
     "prompt": "Which is publicly listed?",
     "options": [
      {
@@ -331,7 +331,7 @@
   "title": "Trading hubs",
   "category": 1,
   "keyPoints": [
-   "**Geneva:** the main hub for Vitol, Trafigura, Gunvor and Mercuria oil books, covering Europe, Africa and the Middle East.",
+   "**Geneva:** the main hub for Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria oil books, covering Europe, Africa and the Middle East.",
    "**Houston:** US crude, products, gas, LNG and power, next to Gulf Coast refining and export terminals.",
    "**London** hosts ICE Brent and the LME. **Singapore** is Asia's hub. **Dubai** grew fast after 2022.",
    "Glencore is based in Baar (Zug), with its oil desk in London.",
@@ -519,7 +519,7 @@
   "category": 1,
   "keyPoints": [
    "PRAs (S&P Global Platts, Argus, Fastmarkets) publish daily assessments of physical prices.",
-   "Most physical contracts price off a PRA assessment, not an exchange settlement.",
+   "Most physical oil contracts price off a PRA assessment, not an exchange settlement. Metals often price off the LME official price plus a premium.",
    "Each PRA follows a published methodology that defines which deals count.",
    "Platts leads in Dated Brent; Argus in US crude (such as WTI Houston); Fastmarkets in metals premiums and concentrates."
   ],

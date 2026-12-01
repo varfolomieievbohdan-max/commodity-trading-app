@@ -4,7 +4,9 @@ export type Extra =
   | { kind: 'figure'; figure: string; title: string; body: string; source?: string }
   | { kind: 'case'; title: string; body: string; source?: string }
   | { kind: 'number'; value: string; title: string; body: string; source?: string }
-  | { kind: 'math'; title: string; rows: [string, string][]; body: string; source?: string };
+  | { kind: 'math'; title: string; rows: [string, string][]; body: string; source?: string }
+  | { kind: 'example'; title: string; rows: [string, string][]; body: string; source?: string }
+  | { kind: 'table'; title: string; rows: [string, string][]; body: string; source?: string };
 
 const data = raw as unknown as Record<string, Record<string, Extra>>;
 

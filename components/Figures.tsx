@@ -85,7 +85,7 @@ function ThreeTransformations() {
 }
 
 function FoundingTimeline() {
-  const firms: [string, number][] = [['Vitol', 1966], ['Glencore', 1974], ['Trafigura', 1993], ['Gunvor', 2000], ['Mercuria', 2004]];
+  const firms: [string, number][] = [['Vitol', 1966], ['Glencore', 1974], ['Trafigura', 1993], ['Centalion', 2000], ['Mercuria', 2004]];
   const x = (y: number) => 24 + ((y - 1960) / (2010 - 1960)) * 252;
   return (
     <svg viewBox="0 0 300 104">
@@ -263,6 +263,131 @@ function PlattsWindow() {
   );
 }
 
+function HedgerSpeculator() {
+  return (
+    <svg viewBox="0 0 300 100">
+      <Box x={4} y={30} w={92} h={36} label="Producer" sub="hedger: sells" />
+      <Box x={204} y={30} w={92} h={36} label="Hedge fund" sub="speculator: buys" />
+      <Box x={118} y={36} w={64} h={24} label="Futures" hi />
+      <Arrow x1={98} y1={48} x2={116} y2={48} />
+      <Arrow x1={202} y1={48} x2={184} y2={48} />
+      <T x={50} y={84} size={8}>locks in a price</T>
+      <T x={250} y={84} size={8}>takes the price risk</T>
+    </svg>
+  );
+}
+
+function PrimarySecondary() {
+  const rows: [string, string, string][] = [['Crude oil', 'Refinery', 'Diesel, jet'], ['Concentrate', 'Smelter', 'Cathode']];
+  return (
+    <svg viewBox="0 0 300 100">
+      <T x={45} y={12} size={8} fill={B}>PRIMARY</T>
+      <T x={255} y={12} size={8} fill={B}>SECONDARY</T>
+      {rows.map(([a, p, c], i) => {
+        const y = 22 + i * 40;
+        return (
+          <g key={a}>
+            <Box x={4} y={y} w={82} h={28} label={a} />
+            <Box x={118} y={y} w={64} h={28} label={p} hi />
+            <Box x={214} y={y} w={82} h={28} label={c} />
+            <Arrow x1={88} y1={y + 14} x2={116} y2={y + 14} />
+            <Arrow x1={184} y1={y + 14} x2={212} y2={y + 14} />
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+function OfficeMap() {
+  const cols: [string, string[], boolean][] = [
+    ['Front', ['Traders', 'Originators', 'TAs, analysts'], true],
+    ['Middle', ['Risk', 'Product control', 'Confirmations'], false],
+    ['Back', ['Operations', 'Settlements', 'Claims'], false],
+  ];
+  return (
+    <svg viewBox="0 0 300 110">
+      {cols.map(([h, items, hi], i) => {
+        const x = 4 + i * 100;
+        return (
+          <g key={h}>
+            <rect x={x} y={6} width="92" height="98" fill={hi ? '#1C1A12' : 'none'} stroke={hi ? B : D} strokeWidth="1.2" />
+            <T x={x + 46} y={24} fill={hi ? B : C} size={10} weight={600}>{h.toUpperCase()}</T>
+            {items.map((it, j) => (
+              <T key={it} x={x + 46} y={48 + j * 18} fill={C} size={9}>{it}</T>
+            ))}
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+function TradeLifecycle() {
+  const steps = ['KYC', 'Negotiate', 'Recap', 'Book', 'Operate', 'Invoice', 'Claims'];
+  return (
+    <svg viewBox="0 0 300 100">
+      <line x1="12" y1="44" x2="290" y2="44" stroke={D} strokeWidth="1.2" />
+      {steps.map((s, i) => {
+        const x = 18 + i * 44;
+        return (
+          <g key={s}>
+            <circle cx={x} cy={44} r="4" fill={i === 0 ? B : C} />
+            <T x={x} y={i % 2 ? 66 : 30} fill={C} size={8.5}>{s}</T>
+          </g>
+        );
+      })}
+      <rect x={62} y={78} width={222} height={6} fill="none" stroke={B} />
+      <rect x={62} y={78} width={222} height={6} fill={B} opacity="0.25" />
+      <T x={62} y={96} anchor="start" size={8} fill={B}>hedge from the moment the price is fixed</T>
+    </svg>
+  );
+}
+
+function TimeZones() {
+  // working hours in UTC (winter)
+  const rows: [string, number, number][] = [['Singapore', 0, 10], ['Geneva', 7, 17], ['Houston', 13, 23]];
+  const x = (h: number) => 70 + (h / 24) * 222;
+  return (
+    <svg viewBox="0 0 300 104">
+      {[0, 6, 12, 18, 24].map((h) => (
+        <g key={h}>
+          <line x1={x(h)} y1={8} x2={x(h)} y2={80} stroke="#2A2824" />
+          <T x={x(h)} y={94} size={8} fill={D}>{`${h}:00`}</T>
+        </g>
+      ))}
+      {rows.map(([n, a, b], i) => (
+        <g key={n}>
+          <T x={64} y={24 + i * 24} anchor="end" fill={C} size={9}>{n}</T>
+          <rect x={x(a)} y={14 + i * 24} width={x(b) - x(a)} height={14} fill={i === 1 ? '#1C1A12' : 'none'} stroke={i === 1 ? B : M} />
+        </g>
+      ))}
+      <T x={292} y={104} anchor="end" size={7.5} fill={D}>desk hours, UTC, winter</T>
+    </svg>
+  );
+}
+
+function PositionReport() {
+  const bars: [string, number][] = [['Mar', 600], ['Apr', 50], ['May', -550], ['Jun', -100]];
+  const y0 = 52;
+  return (
+    <svg viewBox="0 0 300 110">
+      <line x1="20" y1={y0} x2="290" y2={y0} stroke={D} strokeWidth="1.2" />
+      {bars.map(([m, v], i) => {
+        const x = 40 + i * 64;
+        const h = (Math.abs(v) / 600) * 38;
+        return (
+          <g key={m}>
+            <rect x={x} y={v >= 0 ? y0 - h : y0} width="34" height={Math.max(h, 1)} fill={v >= 0 ? '#1C1A12' : 'none'} stroke={v >= 0 ? B : R} strokeWidth="1.2" />
+            <T x={x + 17} y={v >= 0 ? y0 - h - 4 : y0 + h + 10} size={8} fill={v >= 0 ? B : R}>{`${v > 0 ? '+' : ''}${v} kb`}</T>
+            <T x={x + 17} y={106} size={8.5} fill={C}>{m}</T>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
 export const FIGURES: Record<string, () => React.ReactElement> = {
   'two-contracts': TwoContracts,
   'three-transformations': ThreeTransformations,
@@ -275,4 +400,10 @@ export const FIGURES: Record<string, () => React.ReactElement> = {
   'storage-hubs': StorageHubs,
   clearing: Clearing,
   'platts-window': PlattsWindow,
+  'hedger-speculator': HedgerSpeculator,
+  'primary-secondary': PrimarySecondary,
+  'office-map': OfficeMap,
+  'trade-lifecycle': TradeLifecycle,
+  'time-zones': TimeZones,
+  'position-report': PositionReport,
 };

@@ -1,0 +1,1014 @@
+{
+ "1.1": [
+  {
+   "type": "tf",
+   "prompt": "Most physical cargo deals are agreed directly between two companies, not on an exchange.",
+   "answer": "True",
+   "why": "Physical deals are bilateral and over the counter. Exchanges are used mainly to hedge the price."
+  },
+  {
+   "type": "mc",
+   "prompt": "A trader stores diesel in tanks for six months because the forward price is much higher than today's. Which transformation is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Space"
+    },
+    {
+     "key": "B",
+     "text": "Time"
+    },
+    {
+     "key": "C",
+     "text": "Form"
+    }
+   ],
+   "answer": "B",
+   "why": "Holding a product until it is worth more is transformation in time."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a trader usually hedge away?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The freight rate only"
+    },
+    {
+     "key": "B",
+     "text": "The flat price"
+    },
+    {
+     "key": "C",
+     "text": "The differential"
+    },
+    {
+     "key": "D",
+     "text": "The quality premium"
+    }
+   ],
+   "answer": "B",
+   "why": "Traders hedge flat price with futures or swaps and keep the differential, where their edge is."
+  },
+  {
+   "type": "fill",
+   "prompt": "Traders hedge the flat price and earn mainly on ____.",
+   "answer": "differentials",
+   "bank": [
+    "differentials",
+    "flat price",
+    "interest",
+    "commissions"
+   ],
+   "why": "The margin sits in differentials: location, time and quality spreads."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your deal makes $0.25/bbl on a 1 Mb cargo. The ship waits 3 extra days at $40,000 a day in demurrage. Roughly what is left?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$130,000"
+    },
+    {
+     "key": "B",
+     "text": "$250,000"
+    },
+    {
+     "key": "C",
+     "text": "$370,000"
+    },
+    {
+     "key": "D",
+     "text": "Nothing"
+    }
+   ],
+   "answer": "A",
+   "why": "Profit is $250,000. Demurrage is 3 × $40,000 = $120,000, which leaves about $130,000."
+  },
+  {
+   "type": "tf",
+   "prompt": "Because margins per barrel are thin, trading houses rely on very large volumes.",
+   "answer": "True",
+   "why": "Thin margins times huge volumes is the business model."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why might a trading house buy a share of a refinery or a terminal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To secure flows and optionality"
+    },
+    {
+     "key": "B",
+     "text": "To avoid needing a hedge"
+    },
+    {
+     "key": "C",
+     "text": "To list on an exchange"
+    }
+   ],
+   "answer": "A",
+   "why": "Assets lock in supply or outlets and give the trader options on how to use them."
+  },
+  {
+   "type": "tf",
+   "prompt": "An asset-light trader owns mines and refineries.",
+   "answer": "False",
+   "why": "Asset-light means owning few physical assets and relying on contracts, chartered ships and leased tanks."
+  },
+  {
+   "type": "mc",
+   "prompt": "What helped independent traders grow after the 1970s?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nationalisations and OPEC broke up the majors' integrated chains"
+    },
+    {
+     "key": "B",
+     "text": "Exchanges banned the majors from trading"
+    },
+    {
+     "key": "C",
+     "text": "Banks stopped lending to producers"
+    }
+   ],
+   "answer": "A",
+   "why": "Producers took control of their oil, so a spot market opened between them and refiners. Traders filled it."
+  },
+  {
+   "type": "tf",
+   "prompt": "A prepay has no risk for the trader, because it is repaid in oil.",
+   "answer": "False",
+   "why": "If the producer cannot deliver, or prices fall, the trader is exposed to credit and country risk."
+  },
+  {
+   "type": "tf",
+   "prompt": "Thin margins mean small costs, such as a few days of demurrage, can wipe out a deal's profit.",
+   "answer": "True",
+   "why": "With cents per barrel of margin, extra costs eat profit fast."
+  }
+ ],
+ "1.2": [
+  {
+   "type": "mc",
+   "prompt": "Which is the oldest of the big independent trading houses?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vitol"
+    },
+    {
+     "key": "B",
+     "text": "Trafigura"
+    },
+    {
+     "key": "C",
+     "text": "Centalion (formerly Gunvor)"
+    },
+    {
+     "key": "D",
+     "text": "Mercuria"
+    }
+   ],
+   "answer": "A",
+   "why": "Vitol was founded in 1966. Glencore followed in 1974, Trafigura in 1993, Gunvor (now Centalion) in 2000 and Mercuria in 2004."
+  },
+  {
+   "type": "fill",
+   "prompt": "Trafigura was founded in ____.",
+   "answer": "1993",
+   "bank": [
+    "1993",
+    "1966",
+    "2004",
+    "1974"
+   ],
+   "why": "Trafigura was founded in 1993 by former Marc Rich traders."
+  },
+  {
+   "type": "tf",
+   "prompt": "Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria are owned mainly by their employees or partners.",
+   "answer": "True",
+   "why": "These houses are private. Glencore is the exception: it is listed."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which firm is a big name in metals trading rather than energy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hartree"
+    },
+    {
+     "key": "B",
+     "text": "IXM"
+    },
+    {
+     "key": "C",
+     "text": "Castleton (CCI)"
+    }
+   ],
+   "answer": "B",
+   "why": "IXM is a metals trader. Hartree and Castleton are mainly energy traders."
+  },
+  {
+   "type": "mc",
+   "prompt": "ADNOC Global Trading and Aramco Trading are examples of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oil majors"
+    },
+    {
+     "key": "B",
+     "text": "Trading arms of national oil companies"
+    },
+    {
+     "key": "C",
+     "text": "Price reporting agencies"
+    },
+    {
+     "key": "D",
+     "text": "Brokers"
+    }
+   ],
+   "answer": "B",
+   "why": "Both are trading arms of state-owned national oil companies (NOCs)."
+  },
+  {
+   "type": "tf",
+   "prompt": "Oil majors such as Shell and BP also run large trading desks.",
+   "answer": "True",
+   "why": "Majors trade their own output and third-party barrels, and compete with the independents."
+  },
+  {
+   "type": "mc",
+   "prompt": "What do banks mainly provide to trading houses today?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Credit and hedging lines"
+    },
+    {
+     "key": "B",
+     "text": "Most of the world's physical cargoes"
+    },
+    {
+     "key": "C",
+     "text": "Ships and storage tanks"
+    }
+   ],
+   "answer": "A",
+   "why": "Most banks left physical trading but still finance traders and offer hedging."
+  },
+  {
+   "type": "scenario",
+   "prompt": "An airline buys jet fuel swaps to fix its fuel cost for next year. It is acting as a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Speculator"
+    },
+    {
+     "key": "B",
+     "text": "Hedger"
+    },
+    {
+     "key": "C",
+     "text": "Broker"
+    },
+    {
+     "key": "D",
+     "text": "Market maker"
+    }
+   ],
+   "answer": "B",
+   "why": "It offsets a real price risk in its business. That is hedging."
+  },
+  {
+   "type": "tf",
+   "prompt": "A hedge fund that buys copper futures because it expects prices to rise is a hedger.",
+   "answer": "False",
+   "why": "It is taking a price view with no physical exposure to offset, so it is a speculator."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is a core LNG buyer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "JERA"
+    },
+    {
+     "key": "B",
+     "text": "Argus"
+    },
+    {
+     "key": "C",
+     "text": "ICE"
+    }
+   ],
+   "answer": "A",
+   "why": "JERA, a Japanese utility, is one of the world's largest LNG buyers."
+  },
+  {
+   "type": "tf",
+   "prompt": "Gunvor (renamed Centalion in 2026) is older than Glencore.",
+   "answer": "False",
+   "why": "Gunvor was founded in 2000; Glencore began as Marc Rich + Co in 1974."
+  }
+ ],
+ "1.3": [
+  {
+   "type": "mc",
+   "prompt": "An oil field operator is part of which segment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Upstream"
+    },
+    {
+     "key": "B",
+     "text": "Midstream"
+    },
+    {
+     "key": "C",
+     "text": "Downstream"
+    }
+   ],
+   "answer": "A",
+   "why": "Upstream finds and produces the raw commodity."
+  },
+  {
+   "type": "mc",
+   "prompt": "A refinery that sells gasoline to retailers sits in which segment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Upstream"
+    },
+    {
+     "key": "B",
+     "text": "Midstream"
+    },
+    {
+     "key": "C",
+     "text": "Downstream"
+    }
+   ],
+   "answer": "C",
+   "why": "Downstream processes and sells to end users."
+  },
+  {
+   "type": "tf",
+   "prompt": "Diesel is a secondary commodity.",
+   "answer": "True",
+   "why": "Diesel is made by refining crude, so it is processed: a secondary commodity."
+  },
+  {
+   "type": "fill",
+   "prompt": "Refining separates, converts and ____ crude into products.",
+   "answer": "purifies",
+   "bank": [
+    "purifies",
+    "mines",
+    "liquefies",
+    "smelts"
+   ],
+   "why": "Refining has three jobs: separate (distil), convert (crack) and purify (remove sulphur and other impurities)."
+  },
+  {
+   "type": "mc",
+   "prompt": "Put copper in order from least to most pure.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ore, concentrate, blister, anode, cathode"
+    },
+    {
+     "key": "B",
+     "text": "Concentrate, ore, anode, blister, cathode"
+    },
+    {
+     "key": "C",
+     "text": "Ore, blister, concentrate, cathode, anode"
+    }
+   ],
+   "answer": "A",
+   "why": "Ore (under 2%), concentrate (20 to 30%), blister (98 to 99%), anode (about 99.5%), cathode (99.99%)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Copper cathode is about ____ % pure.",
+   "answer": "99.99",
+   "bank": [
+    "99.99",
+    "98",
+    "30",
+    "2"
+   ],
+   "why": "Cathode is the refined end product, about 99.99% copper."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why is gas turned into LNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So it can be shipped across oceans"
+    },
+    {
+     "key": "B",
+     "text": "To raise its energy content"
+    },
+    {
+     "key": "C",
+     "text": "To make it safe to store in homes"
+    }
+   ],
+   "answer": "A",
+   "why": "Cooling gas to liquid shrinks it by about 600 times, so tankers can carry it where pipelines cannot reach."
+  },
+  {
+   "type": "tf",
+   "prompt": "Global LNG trade hit a record of about 437 Mt in 2025.",
+   "answer": "True",
+   "why": "LNG trade reached a record of about 437 million tonnes in 2025, led by the US, Qatar and Australia."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A smelter needs concentrate with low arsenic. Three small mines each produce a slightly different grade. What can a trader do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blend the concentrates to meet the smelter's spec"
+    },
+    {
+     "key": "B",
+     "text": "Refuse the deal, because only big mines can supply smelters"
+    },
+    {
+     "key": "C",
+     "text": "Ship each one to a different smelter at a loss"
+    }
+   ],
+   "answer": "A",
+   "why": "Aggregating and blending small mines' output to suit a smelter is a core metals trading service."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does power need supply to match demand every moment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is hard and expensive to store"
+    },
+    {
+     "key": "B",
+     "text": "Exchanges require it"
+    },
+    {
+     "key": "C",
+     "text": "Power is always priced monthly"
+    }
+   ],
+   "answer": "A",
+   "why": "Electricity is hard to store at scale, so the grid must balance in real time, which makes prices spiky."
+  },
+  {
+   "type": "tf",
+   "prompt": "Crude oil is a secondary commodity.",
+   "answer": "False",
+   "why": "Crude comes straight from the well, so it is a primary commodity."
+  }
+ ],
+ "1.4": [
+  {
+   "type": "mc",
+   "prompt": "Which city is the main hub for the oil books of Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Geneva"
+    },
+    {
+     "key": "B",
+     "text": "Houston"
+    },
+    {
+     "key": "C",
+     "text": "Singapore"
+    },
+    {
+     "key": "D",
+     "text": "Dubai"
+    }
+   ],
+   "answer": "A",
+   "why": "Geneva hosts the oil books for Europe, Africa and the Middle East."
+  },
+  {
+   "type": "tf",
+   "prompt": "Houston desks trade US crude, products, gas, LNG and power.",
+   "answer": "True",
+   "why": "Houston sits next to Gulf Coast refining and export terminals, so it covers the whole US energy complex."
+  },
+  {
+   "type": "fill",
+   "prompt": "Asia's main trading hub is ____.",
+   "answer": "Singapore",
+   "bank": [
+    "Singapore",
+    "Tokyo",
+    "Mumbai",
+    "Shanghai"
+   ],
+   "why": "Singapore hosts the Asian desks of most trading houses."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where are ICE Brent futures mainly traded?",
+   "options": [
+    {
+     "key": "A",
+     "text": "London"
+    },
+    {
+     "key": "B",
+     "text": "Geneva"
+    },
+    {
+     "key": "C",
+     "text": "Houston"
+    }
+   ],
+   "answer": "A",
+   "why": "ICE Futures Europe, home of Brent futures, is based in London."
+  },
+  {
+   "type": "tf",
+   "prompt": "Dubai grew fast as a trading hub after 2022.",
+   "answer": "True",
+   "why": "Many desks moved to or expanded in Dubai after 2022."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where is Glencore's oil desk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "London"
+    },
+    {
+     "key": "B",
+     "text": "Baar"
+    },
+    {
+     "key": "C",
+     "text": "Houston"
+    }
+   ],
+   "answer": "A",
+   "why": "Glencore is headquartered in Baar, but its oil desk is in London."
+  },
+  {
+   "type": "fill",
+   "prompt": "Glencore's headquarters is in Baar, in the Swiss canton of ____.",
+   "answer": "Zug",
+   "bank": [
+    "Zug",
+    "Geneva",
+    "Zurich",
+    "Vaud"
+   ],
+   "why": "Glencore is based in Baar, canton of Zug."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is a physical hub, not a desk city?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fujairah"
+    },
+    {
+     "key": "B",
+     "text": "Geneva"
+    },
+    {
+     "key": "C",
+     "text": "London"
+    }
+   ],
+   "answer": "A",
+   "why": "Fujairah is a storage and bunkering hub. Desks sit in cities like Geneva and London."
+  },
+  {
+   "type": "tf",
+   "prompt": "A trader sitting in Geneva can buy diesel stored in ARA tanks.",
+   "answer": "True",
+   "why": "Desks and physical hubs are separate. The desk trades oil that sits wherever it is stored."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You join a desk that trades WTI barrels at Cushing and the Gulf Coast, US natural gas and Texas power. Where are you most likely based?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Houston"
+    },
+    {
+     "key": "B",
+     "text": "Geneva"
+    },
+    {
+     "key": "C",
+     "text": "Singapore"
+    }
+   ],
+   "answer": "A",
+   "why": "That mix of US crude, gas and power is the classic Houston book."
+  },
+  {
+   "type": "tf",
+   "prompt": "Most physical oil is stored in the same city where it is traded.",
+   "answer": "False",
+   "why": "Oil sits at physical hubs like ARA, Cushing or Fujairah. The desks are elsewhere."
+  },
+  {
+   "type": "mc",
+   "prompt": "ARA is Europe's main hub for which products?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oil products such as diesel and gasoline"
+    },
+    {
+     "key": "B",
+     "text": "Copper cathode"
+    },
+    {
+     "key": "C",
+     "text": "LNG only"
+    }
+   ],
+   "answer": "A",
+   "why": "Amsterdam-Rotterdam-Antwerp is the main storage and trading hub for European oil products."
+  }
+ ],
+ "1.5": [
+  {
+   "type": "mc",
+   "prompt": "What are futures exchanges mainly used for in physical trading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Price discovery and hedging"
+    },
+    {
+     "key": "B",
+     "text": "Moving most physical cargoes"
+    },
+    {
+     "key": "C",
+     "text": "Chartering ships"
+    }
+   ],
+   "answer": "A",
+   "why": "Futures set a transparent price and let traders hedge. Most cargoes move under bilateral contracts."
+  },
+  {
+   "type": "fill",
+   "prompt": "The benchmark Henry Hub gas futures contract trades on ____.",
+   "answer": "NYMEX",
+   "bank": [
+    "NYMEX",
+    "LME",
+    "EEX",
+    "SHFE"
+   ],
+   "why": "Henry Hub natural gas futures are listed on CME's NYMEX."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where does copper trade in the US?",
+   "options": [
+    {
+     "key": "A",
+     "text": "COMEX"
+    },
+    {
+     "key": "B",
+     "text": "ICE"
+    },
+    {
+     "key": "C",
+     "text": "EPEX SPOT"
+    }
+   ],
+   "answer": "A",
+   "why": "COMEX, part of CME Group, lists US copper futures."
+  },
+  {
+   "type": "tf",
+   "prompt": "The LME trades base metals such as copper, aluminium and zinc.",
+   "answer": "True",
+   "why": "The London Metal Exchange is the main global exchange for base metals."
+  },
+  {
+   "type": "mc",
+   "prompt": "INE in Shanghai is known for which contract?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Crude oil futures"
+    },
+    {
+     "key": "B",
+     "text": "Henry Hub gas"
+    },
+    {
+     "key": "C",
+     "text": "Brent options only"
+    }
+   ],
+   "answer": "A",
+   "why": "INE, part of the Shanghai Futures Exchange group, lists China's crude oil futures."
+  },
+  {
+   "type": "tf",
+   "prompt": "Most WTI futures contracts end in physical delivery at Cushing.",
+   "answer": "False",
+   "why": "Most positions are closed or rolled before expiry. Only a small share goes to delivery."
+  },
+  {
+   "type": "fill",
+   "prompt": "Daily payments to cover price moves on futures are called ____ margin.",
+   "answer": "variation",
+   "bank": [
+    "variation",
+    "initial",
+    "profit",
+    "credit"
+   ],
+   "why": "Initial margin is posted upfront; variation margin moves cash each day as prices move."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You hold a large short futures hedge and prices jump 10% in a day. Your physical cargo gains value, but the cargo is not sold yet. What does treasury need today?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cash to pay the margin call"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, because the hedge is matched"
+    },
+    {
+     "key": "C",
+     "text": "A new bill of lading"
+    }
+   ],
+   "answer": "A",
+   "why": "The futures loss is paid in cash now, while the physical gain only turns into cash later. That is a liquidity squeeze."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who stands between buyer and seller on an exchange trade?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The clearing house"
+    },
+    {
+     "key": "B",
+     "text": "The broker"
+    },
+    {
+     "key": "C",
+     "text": "The price reporting agency"
+    }
+   ],
+   "answer": "A",
+   "why": "The clearing house (CCP) becomes buyer to every seller and seller to every buyer."
+  },
+  {
+   "type": "tf",
+   "prompt": "NYMEX WTI futures can end in physical delivery.",
+   "answer": "True",
+   "why": "WTI futures that are held to expiry are delivered at Cushing, Oklahoma."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is the main grid operator for most of Texas?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ERCOT"
+    },
+    {
+     "key": "B",
+     "text": "PJM"
+    },
+    {
+     "key": "C",
+     "text": "EEX"
+    }
+   ],
+   "answer": "A",
+   "why": "ERCOT runs the Texas grid. PJM covers part of the US Mid-Atlantic and Midwest."
+  }
+ ],
+ "1.6": [
+  {
+   "type": "fill",
+   "prompt": "PRA stands for price ____ agency.",
+   "answer": "reporting",
+   "bank": [
+    "reporting",
+    "regulation",
+    "risk",
+    "range"
+   ],
+   "why": "Price reporting agencies publish assessments of physical prices."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is a PRA?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Argus"
+    },
+    {
+     "key": "B",
+     "text": "ICE"
+    },
+    {
+     "key": "C",
+     "text": "ERCOT"
+    },
+    {
+     "key": "D",
+     "text": "Centalion"
+    }
+   ],
+   "answer": "A",
+   "why": "Argus is a price reporting agency. ICE is an exchange, ERCOT a grid operator, Centalion (formerly Gunvor) a trader."
+  },
+  {
+   "type": "tf",
+   "prompt": "Most physical oil contracts price off a PRA assessment.",
+   "answer": "True",
+   "why": "Physical oil deals usually reference a Platts or Argus price plus a differential. Copper and other metals often price off the LME official price instead."
+  },
+  {
+   "type": "mc",
+   "prompt": "How often do PRAs publish their main assessments?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Daily"
+    },
+    {
+     "key": "B",
+     "text": "Monthly"
+    },
+    {
+     "key": "C",
+     "text": "Once a year"
+    }
+   ],
+   "answer": "A",
+   "why": "PRAs assess prices every trading day."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a PRA's methodology define?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Which deals, bids and offers count toward the price"
+    },
+    {
+     "key": "B",
+     "text": "The margin a trader must post"
+    },
+    {
+     "key": "C",
+     "text": "The freight rate on each route"
+    }
+   ],
+   "answer": "A",
+   "why": "The published methodology sets the rules for what goes into each assessment."
+  },
+  {
+   "type": "tf",
+   "prompt": "A PRA can use any deal it likes, whatever its methodology says.",
+   "answer": "False",
+   "why": "Assessments must follow the published methodology, so the market can trust and check them."
+  },
+  {
+   "type": "fill",
+   "prompt": "Platts leads in ____ Brent.",
+   "answer": "Dated",
+   "bank": [
+    "Dated",
+    "Heavy",
+    "Sour",
+    "Future"
+   ],
+   "why": "Platts publishes Dated Brent, the main physical crude benchmark."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which PRA leads for US crude grades such as WTI Houston?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Argus"
+    },
+    {
+     "key": "B",
+     "text": "Fastmarkets"
+    },
+    {
+     "key": "C",
+     "text": "LME"
+    }
+   ],
+   "answer": "A",
+   "why": "Argus is the main reference for many US crude grades."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A contract says: 'Price: Dated Brent, average of 5 quotes around B/L, plus $0.80/bbl'. What did the trader actually negotiate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The $0.80 differential and the pricing period"
+    },
+    {
+     "key": "B",
+     "text": "The level of Dated Brent"
+    },
+    {
+     "key": "C",
+     "text": "The PRA's methodology"
+    }
+   ],
+   "answer": "A",
+   "why": "The benchmark comes from the PRA. The parties agree the differential and which days to average."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why do traders watch the Platts window closely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bids, offers and deals in it feed the day's assessment"
+    },
+    {
+     "key": "B",
+     "text": "It is when the exchange opens"
+    },
+    {
+     "key": "C",
+     "text": "It is when ships are allowed to load"
+    }
+   ],
+   "answer": "A",
+   "why": "Activity in the window sets the assessment that many physical contracts price from."
+  },
+  {
+   "type": "mc",
+   "prompt": "A copper cathode contract usually prices off:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The LME official price plus a premium"
+    },
+    {
+     "key": "B",
+     "text": "Dated Brent"
+    },
+    {
+     "key": "C",
+     "text": "Henry Hub"
+    }
+   ],
+   "answer": "A",
+   "why": "Metals usually price off the LME plus a physical premium, which PRAs such as Fastmarkets assess."
+  },
+  {
+   "type": "tf",
+   "prompt": "Since 2023, a US crude grade can set the Dated Brent price.",
+   "answer": "True",
+   "why": "Platts added WTI Midland to the Dated Brent basket in 2023, and it is often the cheapest grade that sets the price."
+  }
+ ]
+}

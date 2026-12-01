@@ -44,6 +44,16 @@ CURATED = {
 }
 
 src = json.load(open(sys.argv[1]))
+
+# Extra questions written straight for the app live in data/more/cat*.json, keyed by lesson id.
+import glob
+RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops'}
+for f in sorted(glob.glob('data/more/cat*.json')):
+    more = json.load(open(f))
+    for l in src:
+        for q in more.get(l['id'], []):
+            n = len(l['questions']) + 1
+            l['questions'].append({**q, 'id': f"{l['id']}-q{n}", 'rank': RANK[l['category']], '_curated_bank': 'bank' in q})
 fills = [q for l in src for q in l['questions'] if q['type'] == 'fill']
 for q in fills:
     q['answer'] = CLEAN.get(q['answer'], q['answer'])
@@ -53,6 +63,8 @@ rng = random.Random(42)
 for l in src:
     for q in l['questions']:
         q.pop('_bad', None)
+        if q.pop('_curated_bank', False):
+            continue
         if q['type'] != 'fill':
             continue
         same_cat = [f['answer'] for f in fills if f['answer'] != q['answer'] and f['id'].split('.')[0] == q['id'].split('.')[0]]

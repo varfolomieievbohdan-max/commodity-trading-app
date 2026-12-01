@@ -9,6 +9,8 @@ const LABEL: Record<Extra['kind'], string> = {
   case: 'Real world',
   number: 'By the numbers',
   math: 'Desk math',
+  table: 'Cheat sheet',
+  example: 'On the desk',
 };
 
 /** The companion card under a briefing point: a picture, a real case, a number or some desk math. */
@@ -30,7 +32,7 @@ export function RealWorldCard({ extra }: { extra: Extra }) {
           <Fig />
         </motion.div>
       )}
-      {extra.kind === 'math' && (
+      {(extra.kind === 'math' || extra.kind === 'table' || extra.kind === 'example') && (
         <dl className="m-0 flex flex-col">
           {extra.rows.map(([k, v], i) => (
             <div key={k} className={`flex justify-between gap-4 py-1.5 text-sm ${i ? 'border-t border-line' : ''}`}>

@@ -74,9 +74,9 @@
     "answer": "form",
     "rank": "intern",
     "bank": [
-     "space",
-     "form",
      "time",
+     "form",
+     "space",
      "value"
     ]
    },
@@ -123,6 +123,178 @@
     ],
     "answer": "A",
     "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Most physical cargo deals are agreed directly between two companies, not on an exchange.",
+    "answer": "True",
+    "why": "Physical deals are bilateral and over the counter. Exchanges are used mainly to hedge the price.",
+    "id": "1.1-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A trader stores diesel in tanks for six months because the forward price is much higher than today's. Which transformation is this?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Space"
+     },
+     {
+      "key": "B",
+      "text": "Time"
+     },
+     {
+      "key": "C",
+      "text": "Form"
+     }
+    ],
+    "answer": "B",
+    "why": "Holding a product until it is worth more is transformation in time.",
+    "id": "1.1-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What does a trader usually hedge away?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The freight rate only"
+     },
+     {
+      "key": "B",
+      "text": "The flat price"
+     },
+     {
+      "key": "C",
+      "text": "The differential"
+     },
+     {
+      "key": "D",
+      "text": "The quality premium"
+     }
+    ],
+    "answer": "B",
+    "why": "Traders hedge flat price with futures or swaps and keep the differential, where their edge is.",
+    "id": "1.1-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Traders hedge the flat price and earn mainly on ____.",
+    "answer": "differentials",
+    "bank": [
+     "differentials",
+     "flat price",
+     "interest",
+     "commissions"
+    ],
+    "why": "The margin sits in differentials: location, time and quality spreads.",
+    "id": "1.1-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your deal makes $0.25/bbl on a 1 Mb cargo. The ship waits 3 extra days at $40,000 a day in demurrage. Roughly what is left?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$130,000"
+     },
+     {
+      "key": "B",
+      "text": "$250,000"
+     },
+     {
+      "key": "C",
+      "text": "$370,000"
+     },
+     {
+      "key": "D",
+      "text": "Nothing"
+     }
+    ],
+    "answer": "A",
+    "why": "Profit is $250,000. Demurrage is 3 × $40,000 = $120,000, which leaves about $130,000.",
+    "id": "1.1-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Because margins per barrel are thin, trading houses rely on very large volumes.",
+    "answer": "True",
+    "why": "Thin margins times huge volumes is the business model.",
+    "id": "1.1-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why might a trading house buy a share of a refinery or a terminal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "To secure flows and optionality"
+     },
+     {
+      "key": "B",
+      "text": "To avoid needing a hedge"
+     },
+     {
+      "key": "C",
+      "text": "To list on an exchange"
+     }
+    ],
+    "answer": "A",
+    "why": "Assets lock in supply or outlets and give the trader options on how to use them.",
+    "id": "1.1-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "An asset-light trader owns mines and refineries.",
+    "answer": "False",
+    "why": "Asset-light means owning few physical assets and relying on contracts, chartered ships and leased tanks.",
+    "id": "1.1-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What helped independent traders grow after the 1970s?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nationalisations and OPEC broke up the majors' integrated chains"
+     },
+     {
+      "key": "B",
+      "text": "Exchanges banned the majors from trading"
+     },
+     {
+      "key": "C",
+      "text": "Banks stopped lending to producers"
+     }
+    ],
+    "answer": "A",
+    "why": "Producers took control of their oil, so a spot market opened between them and refiners. Traders filled it.",
+    "id": "1.1-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A prepay has no risk for the trader, because it is repaid in oil.",
+    "answer": "False",
+    "why": "If the producer cannot deliver, or prices fall, the trader is exposed to credit and country risk.",
+    "id": "1.1-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Thin margins mean small costs, such as a few days of demurrage, can wipe out a deal's profit.",
+    "answer": "True",
+    "why": "With cents per barrel of margin, extra costs eat profit fast.",
+    "id": "1.1-q17",
+    "rank": "intern"
    }
   ]
  },
@@ -131,7 +303,7 @@
   "title": "Who's who",
   "category": 1,
   "keyPoints": [
-   "The big independents: Vitol (1966), Glencore (1974, as Marc Rich + Co), Trafigura (1993), Gunvor (2000) and Mercuria (2004).",
+   "The big independents: Vitol (1966), Glencore (1974, as Marc Rich + Co), Trafigura (1993), Gunvor (2000, renamed Centalion in 2026) and Mercuria (2004).",
    "Glencore is now a listed miner with a marketing arm. The others are privately owned by their employees or partners.",
    "Mid-size and US players such as CCI, Hartree, Freepoint and Macquarie are strong in energy, especially in Houston. IXM, Concord, Traxys and Ocean Partners trade metals.",
    "Oil majors (Shell, BP, TotalEnergies, Equinor) and NOC trading arms (Aramco Trading, ADNOC Global Trading, Unipec) trade too.",
@@ -196,7 +368,7 @@
    {
     "id": "1.2-q4",
     "type": "mc",
-    "why": "Vitol, Trafigura, Mercuria and Gunvor are private.",
+    "why": "Vitol, Trafigura, Mercuria and Gunvor (now Centalion) are private.",
     "prompt": "Which is publicly listed?",
     "options": [
      {
@@ -221,6 +393,196 @@
     "why": "Hedgers need someone to take the other side.",
     "prompt": "Speculators such as hedge funds add liquidity that hedgers rely on.",
     "answer": "True",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which is the oldest of the big independent trading houses?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vitol"
+     },
+     {
+      "key": "B",
+      "text": "Trafigura"
+     },
+     {
+      "key": "C",
+      "text": "Centalion (formerly Gunvor)"
+     },
+     {
+      "key": "D",
+      "text": "Mercuria"
+     }
+    ],
+    "answer": "A",
+    "why": "Vitol was founded in 1966. Glencore followed in 1974, Trafigura in 1993, Gunvor (now Centalion) in 2000 and Mercuria in 2004.",
+    "id": "1.2-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Trafigura was founded in ____.",
+    "answer": "1993",
+    "bank": [
+     "1993",
+     "1966",
+     "2004",
+     "1974"
+    ],
+    "why": "Trafigura was founded in 1993 by former Marc Rich traders.",
+    "id": "1.2-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria are owned mainly by their employees or partners.",
+    "answer": "True",
+    "why": "These houses are private. Glencore is the exception: it is listed.",
+    "id": "1.2-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which firm is a big name in metals trading rather than energy?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hartree"
+     },
+     {
+      "key": "B",
+      "text": "IXM"
+     },
+     {
+      "key": "C",
+      "text": "Castleton (CCI)"
+     }
+    ],
+    "answer": "B",
+    "why": "IXM is a metals trader. Hartree and Castleton are mainly energy traders.",
+    "id": "1.2-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "ADNOC Global Trading and Aramco Trading are examples of:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Oil majors"
+     },
+     {
+      "key": "B",
+      "text": "Trading arms of national oil companies"
+     },
+     {
+      "key": "C",
+      "text": "Price reporting agencies"
+     },
+     {
+      "key": "D",
+      "text": "Brokers"
+     }
+    ],
+    "answer": "B",
+    "why": "Both are trading arms of state-owned national oil companies (NOCs).",
+    "id": "1.2-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Oil majors such as Shell and BP also run large trading desks.",
+    "answer": "True",
+    "why": "Majors trade their own output and third-party barrels, and compete with the independents.",
+    "id": "1.2-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What do banks mainly provide to trading houses today?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Credit and hedging lines"
+     },
+     {
+      "key": "B",
+      "text": "Most of the world's physical cargoes"
+     },
+     {
+      "key": "C",
+      "text": "Ships and storage tanks"
+     }
+    ],
+    "answer": "A",
+    "why": "Most banks left physical trading but still finance traders and offer hedging.",
+    "id": "1.2-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "An airline buys jet fuel swaps to fix its fuel cost for next year. It is acting as a:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Speculator"
+     },
+     {
+      "key": "B",
+      "text": "Hedger"
+     },
+     {
+      "key": "C",
+      "text": "Broker"
+     },
+     {
+      "key": "D",
+      "text": "Market maker"
+     }
+    ],
+    "answer": "B",
+    "why": "It offsets a real price risk in its business. That is hedging.",
+    "id": "1.2-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A hedge fund that buys copper futures because it expects prices to rise is a hedger.",
+    "answer": "False",
+    "why": "It is taking a price view with no physical exposure to offset, so it is a speculator.",
+    "id": "1.2-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which of these is a core LNG buyer?",
+    "options": [
+     {
+      "key": "A",
+      "text": "JERA"
+     },
+     {
+      "key": "B",
+      "text": "Argus"
+     },
+     {
+      "key": "C",
+      "text": "ICE"
+     }
+    ],
+    "answer": "A",
+    "why": "JERA, a Japanese utility, is one of the world's largest LNG buyers.",
+    "id": "1.2-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Gunvor (renamed Centalion in 2026) is older than Glencore.",
+    "answer": "False",
+    "why": "Gunvor was founded in 2000; Glencore began as Marc Rich + Co in 1974.",
+    "id": "1.2-q16",
     "rank": "intern"
    }
   ]
@@ -270,10 +632,10 @@
     "answer": "20 to 30",
     "rank": "intern",
     "bank": [
+     "60 to 70",
      "20 to 30",
      "1 to 2",
-     "95 to 99",
-     "60 to 70"
+     "95 to 99"
     ]
    },
    {
@@ -335,6 +697,190 @@
     "prompt": "Power can be stored cheaply, so its price rarely spikes.",
     "answer": "False",
     "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "An oil field operator is part of which segment?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Upstream"
+     },
+     {
+      "key": "B",
+      "text": "Midstream"
+     },
+     {
+      "key": "C",
+      "text": "Downstream"
+     }
+    ],
+    "answer": "A",
+    "why": "Upstream finds and produces the raw commodity.",
+    "id": "1.3-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A refinery that sells gasoline to retailers sits in which segment?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Upstream"
+     },
+     {
+      "key": "B",
+      "text": "Midstream"
+     },
+     {
+      "key": "C",
+      "text": "Downstream"
+     }
+    ],
+    "answer": "C",
+    "why": "Downstream processes and sells to end users.",
+    "id": "1.3-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Diesel is a secondary commodity.",
+    "answer": "True",
+    "why": "Diesel is made by refining crude, so it is processed: a secondary commodity.",
+    "id": "1.3-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Refining separates, converts and ____ crude into products.",
+    "answer": "purifies",
+    "bank": [
+     "purifies",
+     "mines",
+     "liquefies",
+     "smelts"
+    ],
+    "why": "Refining has three jobs: separate (distil), convert (crack) and purify (remove sulphur and other impurities).",
+    "id": "1.3-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Put copper in order from least to most pure.",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ore, concentrate, blister, anode, cathode"
+     },
+     {
+      "key": "B",
+      "text": "Concentrate, ore, anode, blister, cathode"
+     },
+     {
+      "key": "C",
+      "text": "Ore, blister, concentrate, cathode, anode"
+     }
+    ],
+    "answer": "A",
+    "why": "Ore (under 2%), concentrate (20 to 30%), blister (98 to 99%), anode (about 99.5%), cathode (99.99%).",
+    "id": "1.3-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Copper cathode is about ____ % pure.",
+    "answer": "99.99",
+    "bank": [
+     "99.99",
+     "98",
+     "30",
+     "2"
+    ],
+    "why": "Cathode is the refined end product, about 99.99% copper.",
+    "id": "1.3-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why is gas turned into LNG?",
+    "options": [
+     {
+      "key": "A",
+      "text": "So it can be shipped across oceans"
+     },
+     {
+      "key": "B",
+      "text": "To raise its energy content"
+     },
+     {
+      "key": "C",
+      "text": "To make it safe to store in homes"
+     }
+    ],
+    "answer": "A",
+    "why": "Cooling gas to liquid shrinks it by about 600 times, so tankers can carry it where pipelines cannot reach.",
+    "id": "1.3-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Global LNG trade hit a record of about 437 Mt in 2025.",
+    "answer": "True",
+    "why": "LNG trade reached a record of about 437 million tonnes in 2025, led by the US, Qatar and Australia.",
+    "id": "1.3-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "A smelter needs concentrate with low arsenic. Three small mines each produce a slightly different grade. What can a trader do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Blend the concentrates to meet the smelter's spec"
+     },
+     {
+      "key": "B",
+      "text": "Refuse the deal, because only big mines can supply smelters"
+     },
+     {
+      "key": "C",
+      "text": "Ship each one to a different smelter at a loss"
+     }
+    ],
+    "answer": "A",
+    "why": "Aggregating and blending small mines' output to suit a smelter is a core metals trading service.",
+    "id": "1.3-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why does power need supply to match demand every moment?",
+    "options": [
+     {
+      "key": "A",
+      "text": "It is hard and expensive to store"
+     },
+     {
+      "key": "B",
+      "text": "Exchanges require it"
+     },
+     {
+      "key": "C",
+      "text": "Power is always priced monthly"
+     }
+    ],
+    "answer": "A",
+    "why": "Electricity is hard to store at scale, so the grid must balance in real time, which makes prices spiky.",
+    "id": "1.3-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Crude oil is a secondary commodity.",
+    "answer": "False",
+    "why": "Crude comes straight from the well, so it is a primary commodity.",
+    "id": "1.3-q17",
+    "rank": "intern"
    }
   ]
  },
@@ -343,7 +889,7 @@
   "title": "Trading hubs",
   "category": 1,
   "keyPoints": [
-   "**Geneva:** the main hub for Vitol, Trafigura, Gunvor and Mercuria oil books, covering Europe, Africa and the Middle East.",
+   "**Geneva:** the main hub for Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria oil books, covering Europe, Africa and the Middle East.",
    "**Houston:** US crude, products, gas, LNG and power, next to Gulf Coast refining and export terminals.",
    "**London** hosts ICE Brent and the LME. **Singapore** is Asia's hub. **Dubai** grew fast after 2022.",
    "Glencore is based in Baar (Zug), with its oil desk in London.",
@@ -424,6 +970,202 @@
     ],
     "answer": "A",
     "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which city is the main hub for the oil books of Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Geneva"
+     },
+     {
+      "key": "B",
+      "text": "Houston"
+     },
+     {
+      "key": "C",
+      "text": "Singapore"
+     },
+     {
+      "key": "D",
+      "text": "Dubai"
+     }
+    ],
+    "answer": "A",
+    "why": "Geneva hosts the oil books for Europe, Africa and the Middle East.",
+    "id": "1.4-q5",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Houston desks trade US crude, products, gas, LNG and power.",
+    "answer": "True",
+    "why": "Houston sits next to Gulf Coast refining and export terminals, so it covers the whole US energy complex.",
+    "id": "1.4-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Asia's main trading hub is ____.",
+    "answer": "Singapore",
+    "bank": [
+     "Singapore",
+     "Tokyo",
+     "Mumbai",
+     "Shanghai"
+    ],
+    "why": "Singapore hosts the Asian desks of most trading houses.",
+    "id": "1.4-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Where are ICE Brent futures mainly traded?",
+    "options": [
+     {
+      "key": "A",
+      "text": "London"
+     },
+     {
+      "key": "B",
+      "text": "Geneva"
+     },
+     {
+      "key": "C",
+      "text": "Houston"
+     }
+    ],
+    "answer": "A",
+    "why": "ICE Futures Europe, home of Brent futures, is based in London.",
+    "id": "1.4-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Dubai grew fast as a trading hub after 2022.",
+    "answer": "True",
+    "why": "Many desks moved to or expanded in Dubai after 2022.",
+    "id": "1.4-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Where is Glencore's oil desk?",
+    "options": [
+     {
+      "key": "A",
+      "text": "London"
+     },
+     {
+      "key": "B",
+      "text": "Baar"
+     },
+     {
+      "key": "C",
+      "text": "Houston"
+     }
+    ],
+    "answer": "A",
+    "why": "Glencore is headquartered in Baar, but its oil desk is in London.",
+    "id": "1.4-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Glencore's headquarters is in Baar, in the Swiss canton of ____.",
+    "answer": "Zug",
+    "bank": [
+     "Zug",
+     "Geneva",
+     "Zurich",
+     "Vaud"
+    ],
+    "why": "Glencore is based in Baar, canton of Zug.",
+    "id": "1.4-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which is a physical hub, not a desk city?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fujairah"
+     },
+     {
+      "key": "B",
+      "text": "Geneva"
+     },
+     {
+      "key": "C",
+      "text": "London"
+     }
+    ],
+    "answer": "A",
+    "why": "Fujairah is a storage and bunkering hub. Desks sit in cities like Geneva and London.",
+    "id": "1.4-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A trader sitting in Geneva can buy diesel stored in ARA tanks.",
+    "answer": "True",
+    "why": "Desks and physical hubs are separate. The desk trades oil that sits wherever it is stored.",
+    "id": "1.4-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "You join a desk that trades WTI barrels at Cushing and the Gulf Coast, US natural gas and Texas power. Where are you most likely based?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Houston"
+     },
+     {
+      "key": "B",
+      "text": "Geneva"
+     },
+     {
+      "key": "C",
+      "text": "Singapore"
+     }
+    ],
+    "answer": "A",
+    "why": "That mix of US crude, gas and power is the classic Houston book.",
+    "id": "1.4-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Most physical oil is stored in the same city where it is traded.",
+    "answer": "False",
+    "why": "Oil sits at physical hubs like ARA, Cushing or Fujairah. The desks are elsewhere.",
+    "id": "1.4-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "ARA is Europe's main hub for which products?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Oil products such as diesel and gasoline"
+     },
+     {
+      "key": "B",
+      "text": "Copper cathode"
+     },
+     {
+      "key": "C",
+      "text": "LNG only"
+     }
+    ],
+    "answer": "A",
+    "why": "Amsterdam-Rotterdam-Antwerp is the main storage and trading hub for European oil products.",
+    "id": "1.4-q16",
+    "rank": "intern"
    }
   ]
  },
@@ -472,9 +1214,9 @@
     "rank": "intern",
     "bank": [
      "Houston",
+     "Midland",
      "St. James",
-     "Cushing",
-     "Midland"
+     "Cushing"
     ]
    },
    {
@@ -528,6 +1270,190 @@
     ],
     "answer": "A",
     "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What are futures exchanges mainly used for in physical trading?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Price discovery and hedging"
+     },
+     {
+      "key": "B",
+      "text": "Moving most physical cargoes"
+     },
+     {
+      "key": "C",
+      "text": "Chartering ships"
+     }
+    ],
+    "answer": "A",
+    "why": "Futures set a transparent price and let traders hedge. Most cargoes move under bilateral contracts.",
+    "id": "1.5-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "The benchmark Henry Hub gas futures contract trades on ____.",
+    "answer": "NYMEX",
+    "bank": [
+     "NYMEX",
+     "LME",
+     "EEX",
+     "SHFE"
+    ],
+    "why": "Henry Hub natural gas futures are listed on CME's NYMEX.",
+    "id": "1.5-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Where does copper trade in the US?",
+    "options": [
+     {
+      "key": "A",
+      "text": "COMEX"
+     },
+     {
+      "key": "B",
+      "text": "ICE"
+     },
+     {
+      "key": "C",
+      "text": "EPEX SPOT"
+     }
+    ],
+    "answer": "A",
+    "why": "COMEX, part of CME Group, lists US copper futures.",
+    "id": "1.5-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "The LME trades base metals such as copper, aluminium and zinc.",
+    "answer": "True",
+    "why": "The London Metal Exchange is the main global exchange for base metals.",
+    "id": "1.5-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "INE in Shanghai is known for which contract?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Crude oil futures"
+     },
+     {
+      "key": "B",
+      "text": "Henry Hub gas"
+     },
+     {
+      "key": "C",
+      "text": "Brent options only"
+     }
+    ],
+    "answer": "A",
+    "why": "INE, part of the Shanghai Futures Exchange group, lists China's crude oil futures.",
+    "id": "1.5-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Most WTI futures contracts end in physical delivery at Cushing.",
+    "answer": "False",
+    "why": "Most positions are closed or rolled before expiry. Only a small share goes to delivery.",
+    "id": "1.5-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Daily payments to cover price moves on futures are called ____ margin.",
+    "answer": "variation",
+    "bank": [
+     "variation",
+     "initial",
+     "profit",
+     "credit"
+    ],
+    "why": "Initial margin is posted upfront; variation margin moves cash each day as prices move.",
+    "id": "1.5-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "You hold a large short futures hedge and prices jump 10% in a day. Your physical cargo gains value, but the cargo is not sold yet. What does treasury need today?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cash to pay the margin call"
+     },
+     {
+      "key": "B",
+      "text": "Nothing, because the hedge is matched"
+     },
+     {
+      "key": "C",
+      "text": "A new bill of lading"
+     }
+    ],
+    "answer": "A",
+    "why": "The futures loss is paid in cash now, while the physical gain only turns into cash later. That is a liquidity squeeze.",
+    "id": "1.5-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who stands between buyer and seller on an exchange trade?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The clearing house"
+     },
+     {
+      "key": "B",
+      "text": "The broker"
+     },
+     {
+      "key": "C",
+      "text": "The price reporting agency"
+     }
+    ],
+    "answer": "A",
+    "why": "The clearing house (CCP) becomes buyer to every seller and seller to every buyer.",
+    "id": "1.5-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "NYMEX WTI futures can end in physical delivery.",
+    "answer": "True",
+    "why": "WTI futures that are held to expiry are delivered at Cushing, Oklahoma.",
+    "id": "1.5-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which is the main grid operator for most of Texas?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ERCOT"
+     },
+     {
+      "key": "B",
+      "text": "PJM"
+     },
+     {
+      "key": "C",
+      "text": "EEX"
+     }
+    ],
+    "answer": "A",
+    "why": "ERCOT runs the Texas grid. PJM covers part of the US Mid-Atlantic and Midwest.",
+    "id": "1.5-q16",
+    "rank": "intern"
    }
   ]
  },
@@ -537,7 +1463,7 @@
   "category": 1,
   "keyPoints": [
    "PRAs (S&P Global Platts, Argus, Fastmarkets) publish daily assessments of physical prices.",
-   "Most physical contracts price off a PRA assessment, not an exchange settlement.",
+   "Most physical oil contracts price off a PRA assessment, not an exchange settlement. Metals often price off the LME official price plus a premium.",
    "Each PRA follows a published methodology that defines which deals count.",
    "Platts leads in Dated Brent; Argus in US crude (such as WTI Houston); Fastmarkets in metals premiums and concentrates."
   ],
@@ -593,6 +1519,216 @@
      }
     ],
     "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "PRA stands for price ____ agency.",
+    "answer": "reporting",
+    "bank": [
+     "reporting",
+     "regulation",
+     "risk",
+     "range"
+    ],
+    "why": "Price reporting agencies publish assessments of physical prices.",
+    "id": "1.6-q4",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which of these is a PRA?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Argus"
+     },
+     {
+      "key": "B",
+      "text": "ICE"
+     },
+     {
+      "key": "C",
+      "text": "ERCOT"
+     },
+     {
+      "key": "D",
+      "text": "Centalion"
+     }
+    ],
+    "answer": "A",
+    "why": "Argus is a price reporting agency. ICE is an exchange, ERCOT a grid operator, Centalion (formerly Gunvor) a trader.",
+    "id": "1.6-q5",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Most physical oil contracts price off a PRA assessment.",
+    "answer": "True",
+    "why": "Physical oil deals usually reference a Platts or Argus price plus a differential. Copper and other metals often price off the LME official price instead.",
+    "id": "1.6-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "How often do PRAs publish their main assessments?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Daily"
+     },
+     {
+      "key": "B",
+      "text": "Monthly"
+     },
+     {
+      "key": "C",
+      "text": "Once a year"
+     }
+    ],
+    "answer": "A",
+    "why": "PRAs assess prices every trading day.",
+    "id": "1.6-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What does a PRA's methodology define?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Which deals, bids and offers count toward the price"
+     },
+     {
+      "key": "B",
+      "text": "The margin a trader must post"
+     },
+     {
+      "key": "C",
+      "text": "The freight rate on each route"
+     }
+    ],
+    "answer": "A",
+    "why": "The published methodology sets the rules for what goes into each assessment.",
+    "id": "1.6-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A PRA can use any deal it likes, whatever its methodology says.",
+    "answer": "False",
+    "why": "Assessments must follow the published methodology, so the market can trust and check them.",
+    "id": "1.6-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Platts leads in ____ Brent.",
+    "answer": "Dated",
+    "bank": [
+     "Dated",
+     "Heavy",
+     "Sour",
+     "Future"
+    ],
+    "why": "Platts publishes Dated Brent, the main physical crude benchmark.",
+    "id": "1.6-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which PRA leads for US crude grades such as WTI Houston?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Argus"
+     },
+     {
+      "key": "B",
+      "text": "Fastmarkets"
+     },
+     {
+      "key": "C",
+      "text": "LME"
+     }
+    ],
+    "answer": "A",
+    "why": "Argus is the main reference for many US crude grades.",
+    "id": "1.6-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "A contract says: 'Price: Dated Brent, average of 5 quotes around B/L, plus $0.80/bbl'. What did the trader actually negotiate?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The $0.80 differential and the pricing period"
+     },
+     {
+      "key": "B",
+      "text": "The level of Dated Brent"
+     },
+     {
+      "key": "C",
+      "text": "The PRA's methodology"
+     }
+    ],
+    "answer": "A",
+    "why": "The benchmark comes from the PRA. The parties agree the differential and which days to average.",
+    "id": "1.6-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why do traders watch the Platts window closely?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bids, offers and deals in it feed the day's assessment"
+     },
+     {
+      "key": "B",
+      "text": "It is when the exchange opens"
+     },
+     {
+      "key": "C",
+      "text": "It is when ships are allowed to load"
+     }
+    ],
+    "answer": "A",
+    "why": "Activity in the window sets the assessment that many physical contracts price from.",
+    "id": "1.6-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A copper cathode contract usually prices off:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The LME official price plus a premium"
+     },
+     {
+      "key": "B",
+      "text": "Dated Brent"
+     },
+     {
+      "key": "C",
+      "text": "Henry Hub"
+     }
+    ],
+    "answer": "A",
+    "why": "Metals usually price off the LME plus a physical premium, which PRAs such as Fastmarkets assess.",
+    "id": "1.6-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Since 2023, a US crude grade can set the Dated Brent price.",
+    "answer": "True",
+    "why": "Platts added WTI Midland to the Dated Brent basket in 2023, and it is often the cheapest grade that sets the price.",
+    "id": "1.6-q15",
     "rank": "intern"
    }
   ]
@@ -663,10 +1799,10 @@
     "answer": "scheduler",
     "rank": "intern",
     "bank": [
-     "dispatcher",
-     "planner",
      "scheduler",
-     "controller"
+     "dispatcher",
+     "controller",
+     "planner"
     ]
    },
    {
@@ -686,10 +1822,206 @@
     "rank": "intern",
     "bank": [
      "middle",
-     "front",
+     "back",
      "risk",
-     "back"
+     "front"
     ]
+   },
+   {
+    "type": "mc",
+    "prompt": "Who runs a trading book day to day?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The trader"
+     },
+     {
+      "key": "B",
+      "text": "The originator"
+     },
+     {
+      "key": "C",
+      "text": "The settlements team"
+     }
+    ],
+    "answer": "A",
+    "why": "The trader manages the book's positions and P&L every day.",
+    "id": "2.1-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Trader Assistants are part of the front office.",
+    "answer": "True",
+    "why": "Front office covers traders, originators, TAs and analysts: the people who make and manage deals.",
+    "id": "2.1-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who executes a deal after it has been agreed: nominations, ships, inspectors, documents?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The operator"
+     },
+     {
+      "key": "B",
+      "text": "The trader"
+     },
+     {
+      "key": "C",
+      "text": "Compliance"
+     }
+    ],
+    "answer": "A",
+    "why": "The operator turns the agreed deal into a real movement of product.",
+    "id": "2.1-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "The team that hires ships is ____.",
+    "answer": "chartering",
+    "bank": [
+     "chartering",
+     "credit",
+     "contracts",
+     "compliance"
+    ],
+    "why": "Chartering fixes vessels for the desk's cargoes.",
+    "id": "2.1-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who sets how much exposure the firm can take on a counterparty?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Credit"
+     },
+     {
+      "key": "B",
+      "text": "Chartering"
+     },
+     {
+      "key": "C",
+      "text": "Claims"
+     },
+     {
+      "key": "D",
+      "text": "The operator"
+     }
+    ],
+    "answer": "A",
+    "why": "Credit sets and monitors counterparty limits.",
+    "id": "2.1-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who invoices the buyer and chases payment?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Settlements"
+     },
+     {
+      "key": "B",
+      "text": "Risk"
+     },
+     {
+      "key": "C",
+      "text": "Originators"
+     }
+    ],
+    "answer": "A",
+    "why": "Settlements issues invoices and makes sure the money arrives.",
+    "id": "2.1-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Compliance checks counterparties, vessels and sanctions.",
+    "answer": "True",
+    "why": "Compliance screens who you trade with and which ships you use, including sanctions checks.",
+    "id": "2.1-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A ship was delayed at the discharge port and the desk wants to recover demurrage from the buyer. Which team handles it?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Claims"
+     },
+     {
+      "key": "B",
+      "text": "Chartering"
+     },
+     {
+      "key": "C",
+      "text": "Credit"
+     }
+    ],
+    "answer": "A",
+    "why": "The claims team builds and recovers demurrage and quality claims.",
+    "id": "2.1-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "The ____ checks the contract paperwork against the agreed terms.",
+    "answer": "contracts team",
+    "bank": [
+     "contracts team",
+     "chartering team",
+     "credit team",
+     "claims team"
+    ],
+    "why": "Contracts drafts and checks the paperwork so it matches the deal.",
+    "id": "2.1-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Risk tracks positions and P&L.",
+    "answer": "True",
+    "why": "Risk monitors the book's exposure and P&L independently of the traders.",
+    "id": "2.1-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "A new buyer wants a cargo on open credit for $40 million. The trader is keen. Who must agree before the deal is done?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Credit, and compliance for KYC"
+     },
+     {
+      "key": "B",
+      "text": "Only the operator"
+     },
+     {
+      "key": "C",
+      "text": "Only the TA"
+     }
+    ],
+    "answer": "A",
+    "why": "Credit must approve the limit and compliance must clear the new counterparty before any deal.",
+    "id": "2.1-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "An originator mainly trades spot cargoes day to day.",
+    "answer": "False",
+    "why": "Originators build long-term supply and offtake deals. Day-to-day spot trading is the trader's job.",
+    "id": "2.1-q17",
+    "rank": "intern"
    }
   ]
  },
@@ -769,8 +2101,8 @@
     "bank": [
      "credit",
      "terminal",
-     "buyer",
-     "vessel"
+     "vessel",
+     "buyer"
     ]
    },
    {
@@ -801,6 +2133,190 @@
     "why": "Counterparties are approved before trading; each deal is then checked against the limit.",
     "prompt": "Credit and KYC checks on a new counterparty only start after the deal is done.",
     "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What does 'on subs' mean?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The deal is agreed but not binding until conditions clear"
+     },
+     {
+      "key": "B",
+      "text": "The deal is cancelled"
+     },
+     {
+      "key": "C",
+      "text": "The cargo is being substituted"
+     }
+    ],
+    "answer": "A",
+    "why": "Subjects are conditions, such as vessel acceptance or credit approval, that must clear before the deal binds.",
+    "id": "2.2-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "The recap is the full, final contract.",
+    "answer": "False",
+    "why": "The recap is the first written record of the main terms. The full contract follows.",
+    "id": "2.2-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "The first written record of a deal's main terms is the ____.",
+    "answer": "recap",
+    "bank": [
+     "recap",
+     "invoice",
+     "B/L",
+     "nomination"
+    ],
+    "why": "The recap summarises what was agreed: product, quantity, price, dates and terms.",
+    "id": "2.2-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What is deal capture?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Booking the deal in the ETRM"
+     },
+     {
+      "key": "B",
+      "text": "Winning a deal from a competitor"
+     },
+     {
+      "key": "C",
+      "text": "Loading the cargo"
+     }
+    ],
+    "answer": "A",
+    "why": "Deal capture is entering the trade into the ETRM, which feeds risk, ops and invoicing.",
+    "id": "2.2-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A booking error in the ETRM only affects the TA's own spreadsheet.",
+    "answer": "False",
+    "why": "The ETRM feeds risk, ops and invoicing, so one wrong field spreads everywhere.",
+    "id": "2.2-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A cargo is priced on the average of March. When should the hedge be lifted?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Across March, in line with the pricing days"
+     },
+     {
+      "key": "B",
+      "text": "All on 1 January"
+     },
+     {
+      "key": "C",
+      "text": "After the invoice is paid"
+     }
+    ],
+    "answer": "A",
+    "why": "The hedge must match the pricing period so the physical price and the hedge move together.",
+    "id": "2.2-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A deal is only closed when all claims are settled.",
+    "answer": "True",
+    "why": "Demurrage and quality claims can come months after discharge. The deal stays open until they are done.",
+    "id": "2.2-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "When is a new counterparty approved?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Before negotiating"
+     },
+     {
+      "key": "B",
+      "text": "After the cargo loads"
+     },
+     {
+      "key": "C",
+      "text": "When the invoice is sent"
+     }
+    ],
+    "answer": "A",
+    "why": "KYC and credit approval come before negotiation, so the desk does not agree a deal it cannot do.",
+    "id": "2.2-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "You buy a fixed-price cargo at 10:00. The contract will only be signed next week. When does the desk hedge?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Right away, because the price risk started at 10:00"
+     },
+     {
+      "key": "B",
+      "text": "Next week, once the contract is signed"
+     },
+     {
+      "key": "C",
+      "text": "After loading"
+     }
+    ],
+    "answer": "A",
+    "why": "Price exposure starts when the deal is agreed, so the hedge goes on then, often before the contract exists.",
+    "id": "2.2-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "A deal is \"done, subject to ____ approval\" until the firm's credit team signs off.",
+    "answer": "credit",
+    "bank": [
+     "credit",
+     "vessel",
+     "terminal",
+     "board"
+    ],
+    "why": "A credit subject means the deal waits for the counterparty limit to be approved.",
+    "id": "2.2-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which order is right?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Negotiate, recap, deal capture, operations, invoice, claims"
+     },
+     {
+      "key": "B",
+      "text": "Invoice, recap, negotiate, claims"
+     },
+     {
+      "key": "C",
+      "text": "Operations, negotiate, recap, deal capture"
+     }
+    ],
+    "answer": "A",
+    "why": "That is the basic life of a trade, from talking to the counterparty to closing the last claim.",
+    "id": "2.2-q17",
     "rank": "intern"
    }
   ]
@@ -891,6 +2407,224 @@
     ],
     "answer": "B",
     "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "ETRM stands for energy trading and ____ management.",
+    "answer": "risk",
+    "bank": [
+     "risk",
+     "revenue",
+     "route",
+     "resource"
+    ],
+    "why": "An ETRM holds deals, positions, risk and P&L in one system.",
+    "id": "2.3-q5",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which of these is an ETRM?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Endur"
+     },
+     {
+      "key": "B",
+      "text": "Kpler"
+     },
+     {
+      "key": "C",
+      "text": "Q88"
+     },
+     {
+      "key": "D",
+      "text": "ICE Chat"
+     }
+    ],
+    "answer": "A",
+    "why": "Endur is an ETRM. Kpler tracks ships, Q88 holds tanker data, ICE Chat is messaging.",
+    "id": "2.3-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Python is increasingly used on desks alongside Excel.",
+    "answer": "True",
+    "why": "Many desks now use Python for reports, data and analysis next to Excel.",
+    "id": "2.3-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Where does a TA usually build an arb sheet?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Excel or Python"
+     },
+     {
+      "key": "B",
+      "text": "The PRA's website"
+     },
+     {
+      "key": "C",
+      "text": "The bill of lading"
+     }
+    ],
+    "answer": "A",
+    "why": "Arb and economics sheets are spreadsheet or Python models fed by prices.",
+    "id": "2.3-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Messages in ICE Chat and Bloomberg chat are recorded.",
+    "answer": "True",
+    "why": "Desk chats are recorded and kept for compliance. Write every message as if a regulator will read it.",
+    "id": "2.3-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Where does a trader look for Platts assessments and market news?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Platts or Argus screens"
+     },
+     {
+      "key": "B",
+      "text": "The ETRM only"
+     },
+     {
+      "key": "C",
+      "text": "Q88"
+     }
+    ],
+    "answer": "A",
+    "why": "PRA screens carry the daily assessments and news.",
+    "id": "2.3-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Ships broadcast their position through ____.",
+    "answer": "AIS",
+    "bank": [
+     "AIS",
+     "SIRE",
+     "ETRM",
+     "Q88"
+    ],
+    "why": "AIS (Automatic Identification System) transponders broadcast a ship's position, speed and identity.",
+    "id": "2.3-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which tool helps vet a tanker's inspection history?",
+    "options": [
+     {
+      "key": "A",
+      "text": "SIRE"
+     },
+     {
+      "key": "B",
+      "text": "Bloomberg"
+     },
+     {
+      "key": "C",
+      "text": "Endur"
+     }
+    ],
+    "answer": "A",
+    "why": "SIRE holds tanker inspection reports used in vetting.",
+    "id": "2.3-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Kpler and Vortexa are mainly used to:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Track cargo flows and ships"
+     },
+     {
+      "key": "B",
+      "text": "Book deals"
+     },
+     {
+      "key": "C",
+      "text": "Publish benchmark prices"
+     }
+    ],
+    "answer": "A",
+    "why": "They combine AIS and other data to track where cargoes are going.",
+    "id": "2.3-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "RightShip is mainly used to vet dry bulk ships.",
+    "answer": "True",
+    "why": "RightShip is the main vetting platform for dry bulk vessels; SIRE is the tanker equivalent.",
+    "id": "2.3-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "A broker messages your trader a price on ICE Chat, and the trader replies 'done'. What should the TA do next?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Send or check the recap and book the deal in the ETRM"
+     },
+     {
+      "key": "B",
+      "text": "Delete the chat for privacy"
+     },
+     {
+      "key": "C",
+      "text": "Wait for the invoice"
+     }
+    ],
+    "answer": "A",
+    "why": "Chat 'done' is a deal. The TA makes sure it is recapped and booked straight away.",
+    "id": "2.3-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Big trading houses always use an off-the-shelf ETRM.",
+    "answer": "False",
+    "why": "Some use Endur, Allegro or RightAngle, but others build in-house systems.",
+    "id": "2.3-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Q88 is best described as:",
+    "options": [
+     {
+      "key": "A",
+      "text": "A standard questionnaire with a tanker's technical details"
+     },
+     {
+      "key": "B",
+      "text": "A futures contract"
+     },
+     {
+      "key": "C",
+      "text": "A price index"
+     }
+    ],
+    "answer": "A",
+    "why": "Q88 is the standard tanker questionnaire that operators and charterers ask for.",
+    "id": "2.3-q17",
+    "rank": "intern"
    }
   ]
  },
@@ -945,10 +2679,10 @@
     "answer": "marked",
     "rank": "intern",
     "bank": [
-     "priced",
      "marked",
-     "booked",
-     "settled"
+     "settled",
+     "priced",
+     "booked"
     ]
    },
    {
@@ -971,6 +2705,220 @@
      }
     ],
     "answer": "A",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "The desk day usually starts with a morning meeting.",
+    "answer": "True",
+    "why": "The morning meeting reviews overnight moves, positions, P&L and the plan for the day.",
+    "id": "2.4-q5",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "When does a Geneva desk's day typically end?",
+    "options": [
+     {
+      "key": "A",
+      "text": "As the US opens"
+     },
+     {
+      "key": "B",
+      "text": "When Asia opens"
+     },
+     {
+      "key": "C",
+      "text": "At noon"
+     }
+    ],
+    "answer": "A",
+    "why": "Geneva starts with Asia's close and ends as the US market opens.",
+    "id": "2.4-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why does a Houston desk start early?",
+    "options": [
+     {
+      "key": "A",
+      "text": "To overlap with Europe"
+     },
+     {
+      "key": "B",
+      "text": "Because NYMEX opens at 4 AM"
+     },
+     {
+      "key": "C",
+      "text": "To catch the Asian close"
+     }
+    ],
+    "answer": "A",
+    "why": "An early start gives Houston some hours of overlap with European markets.",
+    "id": "2.4-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Houston desks work around NYMEX and gas ____ deadlines.",
+    "answer": "nomination",
+    "bank": [
+     "nomination",
+     "invoice",
+     "laycan",
+     "vetting"
+    ],
+    "why": "Pipeline gas has fixed nomination deadlines each day that the desk must hit.",
+    "id": "2.4-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "At end of day, positions and P&L go to risk.",
+    "answer": "True",
+    "why": "After the marks are set, the book's positions and P&L are reported to risk.",
+    "id": "2.4-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What is a handover?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Passing open issues to the next time zone's desk"
+     },
+     {
+      "key": "B",
+      "text": "Transferring title to the buyer"
+     },
+     {
+      "key": "C",
+      "text": "Giving the ship to the charterer"
+     }
+    ],
+    "answer": "A",
+    "why": "Handovers keep issues moving around the clock as Asia, Europe and the US take turns.",
+    "id": "2.4-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "It is 17:30 in Geneva. A ship has a problem at a US Gulf port that will not be fixed today. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Write a clear handover to the Houston team"
+     },
+     {
+      "key": "B",
+      "text": "Leave it until tomorrow morning"
+     },
+     {
+      "key": "C",
+      "text": "Tell the trader to cancel the deal"
+     }
+    ],
+    "answer": "A",
+    "why": "Houston is awake and nearer the problem. A good handover lets them act tonight.",
+    "id": "2.4-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What does the position report show?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The book's net exposure by month"
+     },
+     {
+      "key": "B",
+      "text": "Every ship's location"
+     },
+     {
+      "key": "C",
+      "text": "The firm's tax bill"
+     }
+    ],
+    "answer": "A",
+    "why": "It shows how long or short the book is in each month, after hedges.",
+    "id": "2.4-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "The position report is one of the TA's top daily outputs.",
+    "answer": "True",
+    "why": "Traders and risk rely on it every day, so it must be right and on time.",
+    "id": "2.4-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Valuing open positions at today's prices is called mark-to-____.",
+    "answer": "market",
+    "bank": [
+     "market",
+     "model",
+     "margin",
+     "month"
+    ],
+    "why": "Mark-to-market values positions at current prices to show unrealised P&L.",
+    "id": "2.4-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "When a Geneva desk starts its morning, what is Singapore doing?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Singapore is in its afternoon, near its close"
+     },
+     {
+      "key": "B",
+      "text": "Houston is starting"
+     },
+     {
+      "key": "C",
+      "text": "New York is mid-afternoon"
+     }
+    ],
+    "answer": "A",
+    "why": "Geneva's morning is Singapore's afternoon, so Singapore hands over open issues as its day ends.",
+    "id": "2.4-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A handover only matters for urgent problems.",
+    "answer": "False",
+    "why": "Handovers pass every open issue, so nothing is dropped between time zones.",
+    "id": "2.4-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who uses the TA's morning numbers most?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The trader, to plan the day"
+     },
+     {
+      "key": "B",
+      "text": "The ship's captain"
+     },
+     {
+      "key": "C",
+      "text": "The PRA"
+     }
+    ],
+    "answer": "A",
+    "why": "Traders use the morning numbers to decide what to do that day.",
+    "id": "2.4-q17",
     "rank": "intern"
    }
   ]
@@ -1026,9 +2974,9 @@
     "rank": "intern",
     "bank": [
      "flat",
-     "long",
+     "short",
      "open",
-     "short"
+     "long"
     ]
    }
   ]
@@ -1107,8 +3055,8 @@
     "answer": "0.20",
     "rank": "intern",
     "bank": [
-     "0.50",
      "0.40",
+     "0.50",
      "1.00",
      "0.20"
     ]
@@ -1180,10 +3128,10 @@
     "answer": "1,000",
     "rank": "intern",
     "bank": [
-     "100",
+     "1,000",
      "10,000",
      "5,000",
-     "1,000"
+     "100"
     ]
    },
    {
@@ -1371,10 +3319,10 @@
     "answer": "time",
     "rank": "intern",
     "bank": [
-     "quality",
      "crack",
      "time",
-     "location"
+     "location",
+     "quality"
     ]
    }
   ]
@@ -1430,10 +3378,10 @@
     "answer": "explain",
     "rank": "intern",
     "bank": [
-     "statement",
-     "explain",
      "forecast",
-     "summary"
+     "summary",
+     "statement",
+     "explain"
     ]
    },
    {
@@ -1491,9 +3439,9 @@
     "rank": "intern",
     "bank": [
      "900,000 and 1,100,000",
+     "995,000 and 1,005,000",
      "950,000 and 1,000,000",
-     "950,000 and 1,050,000",
-     "995,000 and 1,005,000"
+     "950,000 and 1,050,000"
     ]
    },
    {
@@ -1877,9 +3825,9 @@
     "answer": "QP",
     "rank": "intern",
     "bank": [
+     "tenor",
      "prompt",
      "laycan",
-     "tenor",
      "QP"
     ]
    },
@@ -2235,9 +4183,9 @@
     "answer": "roll",
     "rank": "intern",
     "bank": [
-     "freight",
      "crack",
      "premium",
+     "freight",
      "roll"
     ]
    }
@@ -2436,9 +4384,9 @@
     "answer": "marks",
     "rank": "ta",
     "bank": [
-     "bids",
-     "quotes",
      "offers",
+     "quotes",
+     "bids",
      "marks"
     ]
    },
@@ -2931,10 +4879,10 @@
     "answer": "timeline",
     "rank": "ops",
     "bank": [
+     "timeline",
      "ledger",
      "recap",
-     "ticket",
-     "timeline"
+     "ticket"
     ]
    },
    {
@@ -2946,9 +4894,9 @@
     "rank": "ops",
     "bank": [
      "invoiced",
-     "declared",
      "nominated",
-     "chartered"
+     "chartered",
+     "declared"
     ]
    },
    {
@@ -3035,10 +4983,10 @@
     "answer": "narrowing",
     "rank": "ops",
     "bank": [
-     "nomination",
      "narrowing",
-     "fixing",
-     "extension"
+     "extension",
+     "nomination",
+     "fixing"
     ]
    },
    {
@@ -3202,10 +5150,10 @@
     "answer": "facts",
     "rank": "ops",
     "bank": [
-     "readiness",
      "loading",
-     "facts",
-     "account"
+     "account",
+     "readiness",
+     "facts"
     ]
    },
    {
@@ -3298,10 +5246,10 @@
     "answer": "factor",
     "rank": "ops",
     "bank": [
-     "gap",
      "index",
-     "margin",
-     "factor"
+     "gap",
+     "factor",
+     "margin"
     ]
    },
    {
@@ -3378,10 +5326,10 @@
     "answer": "queue",
     "rank": "ops",
     "bank": [
-     "queue",
-     "ledger",
      "window",
-     "list"
+     "ledger",
+     "list",
+     "queue"
     ]
    },
    {
@@ -3540,10 +5488,10 @@
     "answer": "e-Tag",
     "rank": "ops",
     "bank": [
+     "ticket",
      "ID",
      "e-Tag",
-     "code",
-     "ticket"
+     "code"
     ]
    },
    {
@@ -3576,10 +5524,10 @@
     "answer": "Central",
     "rank": "ops",
     "bank": [
-     "Eastern",
-     "Mountain",
      "Central",
-     "Pacific"
+     "Mountain",
+     "Pacific",
+     "Eastern"
     ]
    },
    {
@@ -3683,10 +5631,10 @@
     "answer": "B/L",
     "rank": "ops",
     "bank": [
+     "B/L",
      "NOR",
-     "invoice",
      "laycan",
-     "B/L"
+     "invoice"
     ]
    },
    {
@@ -3741,10 +5689,10 @@
     "answer": "actual",
     "rank": "ops",
     "bank": [
-     "nominated",
      "estimated",
      "actual",
-     "scheduled"
+     "scheduled",
+     "nominated"
     ]
    },
    {
