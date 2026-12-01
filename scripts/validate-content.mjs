@@ -19,7 +19,7 @@ for (const l of lessons) {
       if (!/_{3,}/.test(q.prompt)) errors.push(`${q.id}: fill prompt has no blank`);
       if (!q.bank?.includes(q.answer) || q.bank.length < 3) errors.push(`${q.id}: word bank must hold the answer`);
     } else errors.push(`${q.id}: unknown type ${q.type}`);
-    if (!['intern', 'ta', 'ops'].includes(q.rank)) errors.push(`${q.id}: bad rank tag`);
+    if (!['intern', 'ta', 'ops', 'senior'].includes(q.rank)) errors.push(`${q.id}: bad rank tag`);
   }
 }
 const n = lessons.reduce((s, l) => s + l.questions.length, 0);

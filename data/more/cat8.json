@@ -1,0 +1,896 @@
+{
+ "8.1": [
+  {
+   "type": "mc",
+   "prompt": "Which is NOT a function of the bill of lading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Proof the cargo has been paid for"
+    },
+    {
+     "key": "B",
+     "text": "Receipt for the cargo"
+    },
+    {
+     "key": "C",
+     "text": "Evidence of the contract of carriage"
+    },
+    {
+     "key": "D",
+     "text": "Document of title"
+    }
+   ],
+   "answer": "A",
+   "why": "The B/L says nothing about payment."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who issues the bill of lading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The carrier, or the master for it"
+    },
+    {
+     "key": "B",
+     "text": "The seller"
+    },
+    {
+     "key": "C",
+     "text": "The load terminal"
+    },
+    {
+     "key": "D",
+     "text": "The issuing bank"
+    }
+   ],
+   "answer": "A",
+   "why": "The ship signs for what it loaded."
+  },
+  {
+   "type": "mc",
+   "prompt": "How many originals usually make up a full set of B/Ls?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Three"
+    },
+    {
+     "key": "B",
+     "text": "One"
+    },
+    {
+     "key": "C",
+     "text": "Two"
+    },
+    {
+     "key": "D",
+     "text": "Five"
+    }
+   ],
+   "answer": "A",
+   "why": "A full set is usually 3/3; presenting one original is enough to take the cargo."
+  },
+  {
+   "type": "mc",
+   "prompt": "A B/L made out \"to order\" is passed to the next buyer by:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Endorsement and delivery"
+    },
+    {
+     "key": "B",
+     "text": "Emailing a copy"
+    },
+    {
+     "key": "C",
+     "text": "A new nomination"
+    },
+    {
+     "key": "D",
+     "text": "Asking the master to amend it"
+    }
+   ],
+   "answer": "A",
+   "why": "The holder signs it over and hands it on."
+  },
+  {
+   "type": "mc",
+   "prompt": "A B/L with a remark like \"drums dented\" is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Claused"
+    },
+    {
+     "key": "B",
+     "text": "Clean"
+    },
+    {
+     "key": "C",
+     "text": "Straight"
+    },
+    {
+     "key": "D",
+     "text": "Switched"
+    }
+   ],
+   "answer": "A",
+   "why": "Any remark on the cargo's condition makes it claused, which banks usually reject."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A cargo prices on 5 days around B/L. Loading finishes a day later than planned, so the B/L is dated a day later. What is affected?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The pricing days, so the hedge must follow"
+    },
+    {
+     "key": "B",
+     "text": "Only the freight bill"
+    },
+    {
+     "key": "C",
+     "text": "Nothing, pricing is fixed at signing"
+    },
+    {
+     "key": "D",
+     "text": "Only the cargo insurance"
+    }
+   ],
+   "answer": "A",
+   "why": "The B/L date anchors the pricing period."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The seller asks the master to date the B/L two days early so it fits the LC. What is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fraud: B/Ls must show the true date"
+    },
+    {
+     "key": "B",
+     "text": "Normal practice in tight markets"
+    },
+    {
+     "key": "C",
+     "text": "A switch B/L"
+    },
+    {
+     "key": "D",
+     "text": "Acceptable if the buyer agrees by phone"
+    }
+   ],
+   "answer": "A",
+   "why": "A false B/L date misleads banks and buyers and voids protection."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A straight B/L names Refinery X as consignee. Your trader wants to resell the cargo afloat. What is the issue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A straight B/L cannot be endorsed to a new buyer"
+    },
+    {
+     "key": "B",
+     "text": "None, any B/L can be endorsed"
+    },
+    {
+     "key": "C",
+     "text": "The cargo must be reloaded"
+    },
+    {
+     "key": "D",
+     "text": "The bank must issue a new LC"
+    }
+   ],
+   "answer": "A",
+   "why": "Only order B/Ls move down a chain by endorsement."
+  },
+  {
+   "type": "tf",
+   "prompt": "The holder of an original order B/L can demand the cargo from the ship.",
+   "answer": "True",
+   "why": "That is what document of title means."
+  },
+  {
+   "type": "tf",
+   "prompt": "A copy of the B/L is enough for the ship to release the cargo.",
+   "answer": "False",
+   "why": "Without an original, the owner wants an LOI before it discharges."
+  },
+  {
+   "type": "tf",
+   "prompt": "Banks usually reject claused B/Ls under an LC.",
+   "answer": "True",
+   "why": "UCP 600 requires a clean transport document unless the LC says otherwise."
+  },
+  {
+   "type": "tf",
+   "prompt": "Electronic B/Ls have no legal standing in English law.",
+   "answer": "False",
+   "why": "The Electronic Trade Documents Act 2023 gives qualifying electronic B/Ls the same standing as paper."
+  },
+  {
+   "type": "fill",
+   "prompt": "A B/L with no remarks about damage or shortage is called ____.",
+   "answer": "clean",
+   "bank": [
+    "claused",
+    "straight",
+    "original",
+    "clean"
+   ],
+   "why": "Clean B/Ls are what buyers and banks expect."
+  },
+  {
+   "type": "fill",
+   "prompt": "A B/L that names one consignee and cannot be traded is a ____ B/L.",
+   "answer": "straight",
+   "bank": [
+    "clean",
+    "order",
+    "switch",
+    "straight"
+   ],
+   "why": "It cannot be endorsed to anyone else, but under English law the named consignee must still present it to take the cargo."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Payment is due 30 days after B/L. Which date do you put in the payment tracker?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The B/L date plus 30 days, under the contract's day count"
+    },
+    {
+     "key": "B",
+     "text": "The NOR date plus 30 days"
+    },
+    {
+     "key": "C",
+     "text": "The invoice date plus 30 days"
+    },
+    {
+     "key": "D",
+     "text": "The arrival date plus 30 days"
+    }
+   ],
+   "answer": "A",
+   "why": "Payment terms usually count from the B/L date, as the contract sets out."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which document lets a buyer resell a cargo while it is still at sea?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An order B/L"
+    },
+    {
+     "key": "B",
+     "text": "A cargo manifest"
+    },
+    {
+     "key": "C",
+     "text": "A Q88"
+    },
+    {
+     "key": "D",
+     "text": "A certificate of origin"
+    }
+   ],
+   "answer": "A",
+   "why": "Endorsing the order B/L passes title down the chain."
+  }
+ ],
+ "8.2": [
+  {
+   "type": "mc",
+   "prompt": "Which is usually NOT in an oil cargo's document set?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vessel's Q88"
+    },
+    {
+     "key": "B",
+     "text": "Certificate of quality"
+    },
+    {
+     "key": "C",
+     "text": "Certificate of origin"
+    },
+    {
+     "key": "D",
+     "text": "Commercial invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Q88 is for vetting the ship, not for payment."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which document does the seller add because it sold CIF?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The insurance certificate"
+    },
+    {
+     "key": "B",
+     "text": "The certificate of quality"
+    },
+    {
+     "key": "C",
+     "text": "The B/L"
+    },
+    {
+     "key": "D",
+     "text": "The commercial invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Under CIF the seller insures for the buyer, so it shows the cover."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why do so many oil cargoes use LOIs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Original documents often arrive after the cargo"
+    },
+    {
+     "key": "B",
+     "text": "LOIs are cheaper than B/Ls"
+    },
+    {
+     "key": "C",
+     "text": "Banks prefer them to originals"
+    },
+    {
+     "key": "D",
+     "text": "They replace the sale contract"
+    }
+   ],
+   "answer": "A",
+   "why": "Chains and short voyages make paper slower than ships."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who gives a payment LOI, and to whom?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The seller, to the buyer"
+    },
+    {
+     "key": "B",
+     "text": "The buyer, to the seller"
+    },
+    {
+     "key": "C",
+     "text": "The charterer, to the owner"
+    },
+    {
+     "key": "D",
+     "text": "The bank, to the terminal"
+    }
+   ],
+   "answer": "A",
+   "why": "It lets the seller get paid without presenting originals."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who gives a delivery LOI, and to whom?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The charterer, to the shipowner"
+    },
+    {
+     "key": "B",
+     "text": "The seller, to the buyer"
+    },
+    {
+     "key": "C",
+     "text": "The shipowner, to the receiver"
+    },
+    {
+     "key": "D",
+     "text": "The terminal, to the charterer"
+    }
+   ],
+   "answer": "A",
+   "why": "It covers the owner for releasing cargo without an original B/L."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your seller offers an LOI for payment. You have never traded with them and their credit is weak. What do you ask for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A bank countersignature on the LOI"
+    },
+    {
+     "key": "B",
+     "text": "A second unsigned copy"
+    },
+    {
+     "key": "C",
+     "text": "A faster ship"
+    },
+    {
+     "key": "D",
+     "text": "A lower freight rate"
+    }
+   ],
+   "answer": "A",
+   "why": "An LOI is only as strong as whoever stands behind it."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The ship arrives at discharge. The originals are stuck in a bank chain. What usually happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Discharge against a delivery LOI, as the contracts allow"
+    },
+    {
+     "key": "B",
+     "text": "The ship waits until the originals arrive, always"
+    },
+    {
+     "key": "C",
+     "text": "The terminal releases the cargo on a copy B/L"
+    },
+    {
+     "key": "D",
+     "text": "The cargo is sold to someone else"
+    }
+   ],
+   "answer": "A",
+   "why": "This is daily practice in oil, using standard LOI wording."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your buyer's required documents include a certificate of origin, but the inspector did not issue one. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get it issued before presenting, as payment needs the full set"
+    },
+    {
+     "key": "B",
+     "text": "Present without it and explain later"
+    },
+    {
+     "key": "C",
+     "text": "Replace it with the quality certificate"
+    },
+    {
+     "key": "D",
+     "text": "Ask the buyer to pay anyway"
+    }
+   ],
+   "answer": "A",
+   "why": "A missing document can delay or stop payment."
+  },
+  {
+   "type": "tf",
+   "prompt": "A payment LOI includes the seller's promise to hand over the originals later.",
+   "answer": "True",
+   "why": "And to cover the buyer for any loss caused by not having them."
+  },
+  {
+   "type": "tf",
+   "prompt": "An LOI from a strong, well-rated company carries no risk.",
+   "answer": "False",
+   "why": "It still depends on that company staying solvent and honest."
+  },
+  {
+   "type": "tf",
+   "prompt": "The documents required for payment are set by the sale contract or the LC.",
+   "answer": "True",
+   "why": "Ops prepares exactly the list the contract or LC asks for."
+  },
+  {
+   "type": "tf",
+   "prompt": "A delivery LOI is given by the receiver's bank to the terminal.",
+   "answer": "False",
+   "why": "It goes from the charterer to the shipowner."
+  },
+  {
+   "type": "fill",
+   "prompt": "A promise to cover the other side for any loss from acting without original documents is a letter of ____.",
+   "answer": "indemnity",
+   "bank": [
+    "credit",
+    "protest",
+    "intent",
+    "indemnity"
+   ],
+   "why": "LOI: letter of indemnity."
+  },
+  {
+   "type": "fill",
+   "prompt": "The certificate of ____ shows where the cargo comes from.",
+   "answer": "origin",
+   "bank": [
+    "quality",
+    "quantity",
+    "insurance",
+    "origin"
+   ],
+   "why": "Needed for customs, sanctions checks and some contracts."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A seller's LOI states it has full title. Later you learn the same oil was pledged to two banks. What risk hit you?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fraud: the LOI promise is only worth the issuer"
+    },
+    {
+     "key": "B",
+     "text": "Freight risk"
+    },
+    {
+     "key": "C",
+     "text": "Basis risk"
+    },
+    {
+     "key": "D",
+     "text": "Demurrage risk"
+    }
+   ],
+   "answer": "A",
+   "why": "This happened in Singapore after Hin Leong failed in 2020."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which document shows the quantity loaded, as measured by the inspector?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Certificate of quantity"
+    },
+    {
+     "key": "B",
+     "text": "Certificate of origin"
+    },
+    {
+     "key": "C",
+     "text": "Cargo manifest"
+    },
+    {
+     "key": "D",
+     "text": "Commercial invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Quantity and quality certificates come from the independent inspector."
+  }
+ ],
+ "8.3": [
+  {
+   "type": "mc",
+   "prompt": "In an LC, the beneficiary is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The seller, who gets paid"
+    },
+    {
+     "key": "B",
+     "text": "The buyer, who applies"
+    },
+    {
+     "key": "C",
+     "text": "The issuing bank"
+    },
+    {
+     "key": "D",
+     "text": "The confirming bank"
+    }
+   ],
+   "answer": "A",
+   "why": "The LC is opened in favour of the seller."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a confirming bank add?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Its own promise to pay, on top of the issuing bank's"
+    },
+    {
+     "key": "B",
+     "text": "A check of the cargo's quality"
+    },
+    {
+     "key": "C",
+     "text": "Cheaper finance for the buyer"
+    },
+    {
+     "key": "D",
+     "text": "A longer expiry date"
+    }
+   ],
+   "answer": "A",
+   "why": "Confirmation protects the seller if the issuing bank or its country fails."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which rules do most documentary LCs follow?",
+   "options": [
+    {
+     "key": "A",
+     "text": "UCP 600"
+    },
+    {
+     "key": "B",
+     "text": "Incoterms 2020"
+    },
+    {
+     "key": "C",
+     "text": "ISDA"
+    },
+    {
+     "key": "D",
+     "text": "Worldscale"
+    }
+   ],
+   "answer": "A",
+   "why": "The ICC's Uniform Customs and Practice for Documentary Credits, 2007 revision."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under UCP 600, how long does a bank have to examine documents?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Up to five banking days"
+    },
+    {
+     "key": "B",
+     "text": "One hour"
+    },
+    {
+     "key": "C",
+     "text": "Thirty days"
+    },
+    {
+     "key": "D",
+     "text": "Until the LC expires"
+    }
+   ],
+   "answer": "A",
+   "why": "Article 14 sets a maximum of five banking days after presentation."
+  },
+  {
+   "type": "mc",
+   "prompt": "Unless the LC says otherwise, documents must be presented within:",
+   "options": [
+    {
+     "key": "A",
+     "text": "21 days after shipment"
+    },
+    {
+     "key": "B",
+     "text": "5 days after shipment"
+    },
+    {
+     "key": "C",
+     "text": "90 days after shipment"
+    },
+    {
+     "key": "D",
+     "text": "1 year after shipment"
+    }
+   ],
+   "answer": "A",
+   "why": "UCP 600 Article 14(c), and always before the LC expires."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a standby LC (SBLC) do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pays only if the buyer fails to pay"
+    },
+    {
+     "key": "B",
+     "text": "Pays on every shipment"
+    },
+    {
+     "key": "C",
+     "text": "Replaces the B/L"
+    },
+    {
+     "key": "D",
+     "text": "Finances the seller's storage"
+    }
+   ],
+   "answer": "A",
+   "why": "The seller trades on open terms with the SBLC as a safety net."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The LC says \"Gasoil 10 ppm\" but the invoice says \"Gasoil 50 ppm\". What might happen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bank may call it a discrepancy and refuse to pay"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, banks check the cargo, not words"
+    },
+    {
+     "key": "C",
+     "text": "The bank pays and corrects the B/L"
+    },
+    {
+     "key": "D",
+     "text": "The LC is cancelled"
+    }
+   ],
+   "answer": "A",
+   "why": "Strict compliance: documents must match the LC's terms."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Prices fell 20% after loading. The buyer finds a small typo in your documents. What risk do you face?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The buyer refuses to waive it, to walk away or bargain"
+    },
+    {
+     "key": "B",
+     "text": "None, typos never matter"
+    },
+    {
+     "key": "C",
+     "text": "The bank pays anyway, by rule"
+    },
+    {
+     "key": "D",
+     "text": "The ship must return to load port"
+    }
+   ],
+   "answer": "A",
+   "why": "Discrepancies give buyers an option in a falling market."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The LC expires 10 March and the ship loads 12 March. What do you do before loading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the buyer to extend the LC"
+    },
+    {
+     "key": "B",
+     "text": "Ask the master to date the B/L 10 March"
+    },
+    {
+     "key": "C",
+     "text": "Load and present after expiry"
+    },
+    {
+     "key": "D",
+     "text": "Ask the bank to ignore the date"
+    }
+   ],
+   "answer": "A",
+   "why": "Presentation after expiry is not covered."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your buyer is in a country where banks have weak ratings. What protects you most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An LC confirmed by a strong bank"
+    },
+    {
+     "key": "B",
+     "text": "An unconfirmed LC from its local bank"
+    },
+    {
+     "key": "C",
+     "text": "Open credit with a short tenor"
+    },
+    {
+     "key": "D",
+     "text": "A payment LOI from the buyer"
+    }
+   ],
+   "answer": "A",
+   "why": "The confirming bank takes the issuing bank and country risk."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under UCP 600, banks deal with documents, not goods.",
+   "answer": "True",
+   "why": "They pay on compliant papers, whatever happened to the cargo."
+  },
+  {
+   "type": "tf",
+   "prompt": "A bank must pay if the cargo matches the contract, even if the documents do not match the LC.",
+   "answer": "False",
+   "why": "Banks only look at documents. Discrepant papers can be refused."
+  },
+  {
+   "type": "tf",
+   "prompt": "A seller can still be paid on discrepant documents if the buyer waives the discrepancies.",
+   "answer": "True",
+   "why": "The issuing bank asks the applicant, who may accept them."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under UCP 600, LCs are revocable unless they say otherwise.",
+   "answer": "False",
+   "why": "UCP 600 credits are irrevocable."
+  },
+  {
+   "type": "fill",
+   "prompt": "The buyer who asks its bank to open an LC is the ____.",
+   "answer": "applicant",
+   "bank": [
+    "beneficiary",
+    "issuer",
+    "confirmer",
+    "applicant"
+   ],
+   "why": "Applicant (buyer) and beneficiary (seller)."
+  },
+  {
+   "type": "fill",
+   "prompt": "A mismatch between the documents and the LC is a ____.",
+   "answer": "discrepancy",
+   "bank": [
+    "tolerance",
+    "deviation",
+    "claim",
+    "discrepancy"
+   ],
+   "why": "Discrepancies let the bank refuse payment."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which LC party usually checks the documents first, near the seller?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The advising or nominated bank"
+    },
+    {
+     "key": "B",
+     "text": "The shipowner"
+    },
+    {
+     "key": "C",
+     "text": "The inspector"
+    },
+    {
+     "key": "D",
+     "text": "The applicant"
+    }
+   ],
+   "answer": "A",
+   "why": "The seller presents to the nominated bank, which checks them and forwards them to the issuing bank. An advising bank only passes the LC on."
+  }
+ ]
+}

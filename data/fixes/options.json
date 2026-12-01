@@ -1653,5 +1653,100 @@
   "Chartering",
   "The broker",
   "The owner"
+ ],
+ "7.1-q6": [
+  "The seller, as it chartered the ship",
+  "The shipowner in every case",
+  "Seller and buyer half each"
+ ],
+ "7.1-q7": [
+  "CFR (or CIF)",
+  "FOB",
+  "FCA"
+ ],
+ "7.1-q16": [
+  "The terminal's choice of ship",
+  "Your trader's memory of the call",
+  "Incoterms 2020"
+ ],
+ "7.2-q4": [
+  "Raise the price if sanctions rise",
+  "Skip KYC on long-standing clients",
+  "Switch to any ship it likes"
+ ],
+ "7.2-q5": [
+  "Demurrage claims",
+  "Quality claims",
+  "Payment of the price"
+ ],
+ "7.2-q7": [
+  "Whether the price has gone up",
+  "Whether the ship passed vetting",
+  "Whether the LC was confirmed"
+ ],
+ "7.2-q8": [
+  "Laytime and demurrage",
+  "Quality and inspection",
+  "Governing law and jurisdiction"
+ ],
+ "7.2-q9": [
+  "No, only a signed contract binds",
+  "Only once the price is fixed",
+  "Only once the ship is nominated"
+ ],
+ "8.1-q2": [
+  "The seller",
+  "The load terminal",
+  "The issuing bank"
+ ],
+ "8.1-q8": [
+  "None, any B/L can be endorsed",
+  "The cargo must be reloaded",
+  "The bank must open a new LC"
+ ],
+ "8.1-q15": [
+  "The NOR date plus 30 days",
+  "The invoice date plus 30 days",
+  "The arrival date plus 30 days"
+ ],
+ "8.2-q3": [
+  "LOIs are cheaper than B/Ls",
+  "Banks prefer them to originals",
+  "They replace the sale contract"
+ ],
+ "8.2-q6": [
+  "A second signed copy of the LOI",
+  "A faster ship",
+  "A lower freight rate"
+ ],
+ "8.2-q8": [
+  "Present without it, explain later",
+  "Swap in the quality certificate",
+  "Ask the buyer to pay anyway"
+ ],
+ "8.2-q15": [
+  "Freight risk",
+  "Basis risk",
+  "Demurrage risk"
+ ],
+ "8.3-q2": [
+  "A check of the cargo's quality",
+  "Cheaper finance for the buyer",
+  "A longer expiry date"
+ ],
+ "8.3-q7": [
+  "Nothing, banks check the cargo",
+  "The bank pays and fixes the invoice",
+  "The LC is cancelled"
+ ],
+ "8.3-q8": [
+  "None, typos never matter",
+  "The bank must pay anyway",
+  "The ship must go back to load"
+ ],
+ "8.3-q17": [
+  "The advising bank only",
+  "The shipowner",
+  "The applicant"
  ]
 }

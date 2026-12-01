@@ -47,5 +47,20 @@
  "6.8-q5": "The owner's agreement, usually against an LOI",
  "6.8-q9": "Discharge against a delivery LOI",
  "6.8-q10": "The shipowner",
- "6.8-q12": "Tell the trader and legal, check notice rules"
+ "6.8-q12": "Tell the trader and legal, check notice rules",
+ "7.1-q6": "The buyer, who claims on the CIF policy",
+ "7.1-q16": "The contract's nomination deadline",
+ "7.2-q5": "Indirect losses, such as lost profit",
+ "7.2-q7": "The FM clause's wording and notice rules",
+ "7.2-q9": "Yes, once agreed, unless subjects are open",
+ "8.1-q2": "The carrier or its master",
+ "8.1-q8": "A straight B/L cannot be endorsed",
+ "8.1-q15": "The B/L date plus 30 days",
+ "8.2-q3": "Originals often arrive after the cargo",
+ "8.2-q8": "Get it issued before presenting",
+ "8.2-q15": "Fraud: an LOI is only as good as its issuer",
+ "8.3-q2": "Its own promise to pay",
+ "8.3-q7": "The bank may refuse it as discrepant",
+ "8.3-q8": "The buyer won't waive it, to walk away",
+ "8.3-q17": "The nominated (or confirming) bank"
 }

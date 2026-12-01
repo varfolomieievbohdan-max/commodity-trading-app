@@ -85,10 +85,10 @@
     "answer": "form",
     "rank": "intern",
     "bank": [
-     "value",
      "time",
-     "space",
-     "form"
+     "form",
+     "value",
+     "space"
     ],
     "point": 1
    },
@@ -722,10 +722,10 @@
     "answer": "20 to 30",
     "rank": "intern",
     "bank": [
-     "1 to 2",
-     "20 to 30",
+     "60 to 70",
      "95 to 99",
-     "60 to 70"
+     "20 to 30",
+     "1 to 2"
     ],
     "point": 3
    },
@@ -1404,9 +1404,9 @@
     "answer": "Cushing",
     "rank": "intern",
     "bank": [
+     "Midland",
      "Cushing",
      "St. James",
-     "Midland",
      "Houston"
     ],
     "point": 2
@@ -2094,10 +2094,10 @@
     "answer": "scheduler",
     "rank": "intern",
     "bank": [
-     "dispatcher",
-     "scheduler",
      "controller",
-     "planner"
+     "scheduler",
+     "planner",
+     "dispatcher"
     ],
     "point": 2
    },
@@ -2118,10 +2118,10 @@
     "answer": "middle",
     "rank": "intern",
     "bank": [
-     "risk",
      "front",
-     "middle",
-     "back"
+     "back",
+     "risk",
+     "middle"
     ],
     "point": 5
    },
@@ -2440,10 +2440,10 @@
     "answer": "vessel",
     "rank": "intern",
     "bank": [
-     "terminal",
      "vessel",
-     "credit",
-     "buyer"
+     "buyer",
+     "terminal",
+     "credit"
     ],
     "point": 0
    },
@@ -3121,10 +3121,10 @@
     "answer": "marked",
     "rank": "intern",
     "bank": [
-     "marked",
      "booked",
+     "priced",
      "settled",
-     "priced"
+     "marked"
     ],
     "point": 2
    },
@@ -3462,10 +3462,10 @@
     "answer": "flat",
     "rank": "intern",
     "bank": [
-     "long",
+     "flat",
      "open",
-     "short",
-     "flat"
+     "long",
+     "short"
     ],
     "point": 0
    },
@@ -3803,9 +3803,9 @@
     "rank": "intern",
     "bank": [
      "0.20",
-     "0.40",
+     "1.00",
      "0.50",
-     "1.00"
+     "0.40"
     ],
     "point": 0
    },
@@ -4096,10 +4096,10 @@
     "answer": "1,000",
     "rank": "intern",
     "bank": [
-     "100",
-     "5,000",
      "10,000",
-     "1,000"
+     "1,000",
+     "5,000",
+     "100"
     ],
     "point": 1
    },
@@ -4538,8 +4538,8 @@
     "bank": [
      "location",
      "quality",
-     "time",
-     "crack"
+     "crack",
+     "time"
     ],
     "point": 3
    },
@@ -4792,9 +4792,9 @@
     "rank": "intern",
     "bank": [
      "summary",
-     "explain",
      "statement",
-     "forecast"
+     "forecast",
+     "explain"
     ],
     "point": 3
    },
@@ -5077,10 +5077,10 @@
     "answer": "950,000 and 1,050,000",
     "rank": "intern",
     "bank": [
-     "950,000 and 1,050,000",
-     "950,000 and 1,000,000",
      "900,000 and 1,100,000",
-     "995,000 and 1,005,000"
+     "950,000 and 1,050,000",
+     "995,000 and 1,005,000",
+     "950,000 and 1,000,000"
     ],
     "point": 2
    },
@@ -6495,10 +6495,10 @@
     "answer": "QP",
     "rank": "intern",
     "bank": [
-     "QP",
+     "laycan",
      "tenor",
      "prompt",
-     "laycan"
+     "QP"
     ],
     "point": 3
    },
@@ -7452,9 +7452,9 @@
     "rank": "intern",
     "bank": [
      "demurrage",
+     "duty",
      "margin",
-     "insurance",
-     "duty"
+     "insurance"
     ],
     "point": 4
    },
@@ -7529,10 +7529,10 @@
     "answer": "roll",
     "rank": "intern",
     "bank": [
-     "roll",
      "freight",
-     "crack",
-     "premium"
+     "premium",
+     "roll",
+     "crack"
     ],
     "point": 1
    },
@@ -8160,10 +8160,10 @@
     "answer": "marks",
     "rank": "ta",
     "bank": [
-     "marks",
+     "bids",
      "offers",
      "quotes",
-     "bids"
+     "marks"
     ],
     "point": 4
    },
@@ -9873,9 +9873,9 @@
     "answer": "timeline",
     "rank": "ops",
     "bank": [
-     "ticket",
      "recap",
      "timeline",
+     "ticket",
      "ledger"
     ],
     "point": 3
@@ -9888,10 +9888,10 @@
     "answer": "declared",
     "rank": "ops",
     "bank": [
-     "chartered",
-     "declared",
+     "nominated",
      "invoiced",
-     "nominated"
+     "declared",
+     "chartered"
     ],
     "point": 4
    },
@@ -10213,10 +10213,10 @@
     "answer": "narrowing",
     "rank": "ops",
     "bank": [
-     "narrowing",
-     "fixing",
      "nomination",
-     "extension"
+     "extension",
+     "narrowing",
+     "fixing"
     ],
     "point": 1
    },
@@ -10824,10 +10824,10 @@
     "answer": "facts",
     "rank": "ops",
     "bank": [
-     "readiness",
-     "account",
+     "loading",
      "facts",
-     "loading"
+     "readiness",
+     "account"
     ],
     "point": 3
    },
@@ -11150,10 +11150,10 @@
     "answer": "queue",
     "rank": "ops",
     "bank": [
-     "window",
-     "ledger",
+     "queue",
      "list",
-     "queue"
+     "window",
+     "ledger"
     ],
     "point": 1
    },
@@ -11550,10 +11550,10 @@
     "answer": "e-Tag",
     "rank": "ops",
     "bank": [
-     "code",
-     "e-Tag",
+     "ID",
      "ticket",
-     "ID"
+     "e-Tag",
+     "code"
     ],
     "point": 7
    },
@@ -11592,10 +11592,10 @@
     "answer": "Central",
     "rank": "ops",
     "bank": [
-     "Eastern",
+     "Pacific",
      "Mountain",
      "Central",
-     "Pacific"
+     "Eastern"
     ],
     "point": 9
    },
@@ -11803,10 +11803,10 @@
     "answer": "B/L",
     "rank": "ops",
     "bank": [
-     "NOR",
      "B/L",
-     "invoice",
-     "laycan"
+     "laycan",
+     "NOR",
+     "invoice"
     ],
     "point": 2
    },
@@ -11874,8 +11874,8 @@
     "bank": [
      "estimated",
      "scheduled",
-     "nominated",
-     "actual"
+     "actual",
+     "nominated"
     ],
     "point": 7
    },
@@ -12736,6 +12736,1773 @@
     "id": "6.8-q15",
     "rank": "ops",
     "point": 0
+   }
+  ]
+ },
+ {
+  "id": "7.1",
+  "title": "Delivery terms: who does what",
+  "category": 7,
+  "keyPoints": [
+   "The **delivery term** says where the seller hands over the cargo, who books the ship, who insures it, and where **risk** passes. Oil and LNG desks mostly use **FOB, CFR, CIF and DES/DAP**.",
+   "**Incoterms 2020** are the ICC's standard definitions. Oil deals often use the majors' **GT&Cs** (such as BP's), which define the same terms in more detail. They usually say Incoterms apply only where they do not conflict, so the GT&Cs win.",
+   "**FOB**: the seller loads the buyer's ship. The **buyer charters** the vessel, pays freight and insures. Risk passes when the cargo is **on board** at the load port.",
+   "**CFR**: the **seller charters** and pays freight to the discharge port, but risk still passes **at loading**. **CIF** is CFR plus insurance the seller buys for the buyer (Incoterms minimum: Institute Cargo Clauses C, 110% of value).",
+   "**DES / DAP**: the seller delivers **at the discharge port**, so it carries cost and risk for the whole voyage. DES left Incoterms in 2010 (DAP replaced it) but lives on in oil and LNG contracts.",
+   "The term decides **who faces whom on laytime**: on FOB the buyer's ship meets the seller's load terminal; on CFR, CIF and DES the seller's ship meets the buyer's discharge terminal."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "Under FOB, who usually charters the ship?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The buyer"
+     },
+     {
+      "key": "B",
+      "text": "The seller"
+     },
+     {
+      "key": "C",
+      "text": "The load terminal"
+     },
+     {
+      "key": "D",
+      "text": "The seller's insurer"
+     }
+    ],
+    "answer": "A",
+    "why": "FOB means the buyer brings the ship to the seller's load port.",
+    "id": "7.1-q1",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "Under CFR, where does risk pass from seller to buyer?",
+    "options": [
+     {
+      "key": "A",
+      "text": "When the cargo is discharged"
+     },
+     {
+      "key": "B",
+      "text": "When the cargo is on board at loading"
+     },
+     {
+      "key": "C",
+      "text": "When the ship arrives at discharge"
+     },
+     {
+      "key": "D",
+      "text": "When the buyer pays"
+     }
+    ],
+    "answer": "B",
+    "why": "CFR moves freight cost to the seller, but risk still passes at loading.",
+    "id": "7.1-q2",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "mc",
+    "prompt": "What does CIF add to CFR?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Demurrage at the discharge port"
+     },
+     {
+      "key": "B",
+      "text": "Customs clearance at destination"
+     },
+     {
+      "key": "C",
+      "text": "The seller's risk until discharge"
+     },
+     {
+      "key": "D",
+      "text": "Insurance the seller buys for the buyer"
+     }
+    ],
+    "answer": "D",
+    "why": "Cost, Insurance and Freight: the seller insures, though risk passes at loading.",
+    "id": "7.1-q3",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "mc",
+    "prompt": "Under DES, who carries the risk during the voyage?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The seller"
+     },
+     {
+      "key": "B",
+      "text": "The shipowner alone"
+     },
+     {
+      "key": "C",
+      "text": "The cargo insurer alone"
+     },
+     {
+      "key": "D",
+      "text": "The buyer"
+     }
+    ],
+    "answer": "A",
+    "why": "On a delivered term the seller owns the voyage risk until the cargo arrives.",
+    "id": "7.1-q4",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "You sell a crude cargo FOB. The buyer's ship arrives and waits 2 days for your terminal's berth. Who might claim demurrage from you?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The shipowner, directly from you"
+     },
+     {
+      "key": "B",
+      "text": "The terminal, for berth fees"
+     },
+     {
+      "key": "C",
+      "text": "Nobody, the buyer chartered the ship"
+     },
+     {
+      "key": "D",
+      "text": "The buyer, for its ship's waiting time"
+     }
+    ],
+    "answer": "D",
+    "why": "On FOB the buyer's ship meets the seller's terminal, so the buyer can pass its demurrage to the seller under the sale contract.",
+    "id": "7.1-q5",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "scenario",
+    "prompt": "You sell CIF Rotterdam. Mid-voyage the cargo is damaged in a storm. Who bears the loss?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The seller, as it chartered the ship"
+     },
+     {
+      "key": "B",
+      "text": "The shipowner in every case"
+     },
+     {
+      "key": "C",
+      "text": "Seller and buyer half each"
+     },
+     {
+      "key": "D",
+      "text": "The buyer, who claims on the CIF policy"
+     }
+    ],
+    "answer": "D",
+    "why": "Risk passed at loading. The buyer claims on the policy the seller had to buy for it.",
+    "id": "7.1-q6",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "A buyer wants the seller to carry the voyage risk and deliver at its refinery port, without chartering ships itself. Which term fits?",
+    "options": [
+     {
+      "key": "A",
+      "text": "FCA"
+     },
+     {
+      "key": "B",
+      "text": "CFR (or CIF)"
+     },
+     {
+      "key": "C",
+      "text": "FOB"
+     },
+     {
+      "key": "D",
+      "text": "DES (or DAP)"
+     }
+    ],
+    "answer": "D",
+    "why": "On a delivered term the seller handles shipping and delivers at the discharge port.",
+    "id": "7.1-q7",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "Under CFR, the seller pays the freight but risk passes at the load port.",
+    "answer": "True",
+    "why": "Cost and risk split at different points: a classic exam trap.",
+    "id": "7.1-q8",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "tf",
+    "prompt": "Incoterms 2020 still include DES.",
+    "answer": "False",
+    "why": "DES and DEQ were dropped in 2010 and replaced by DAP and DAT (now DPU). Oil and LNG contracts still use DES.",
+    "id": "7.1-q9",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "Where a contract uses BP's GT&Cs, their FOB definition can differ from Incoterms and wins.",
+    "answer": "True",
+    "why": "Industry GT&Cs define the terms in detail and usually say they prevail over Incoterms.",
+    "id": "7.1-q10",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Under CIF Incoterms 2020, the seller must buy the widest insurance cover (Institute Cargo Clauses A).",
+    "answer": "False",
+    "why": "CIF only needs the minimum, Clauses C, for 110% of value. CIP needs Clauses A.",
+    "id": "7.1-q11",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "tf",
+    "prompt": "On a DES sale, laytime at the discharge port is between the seller's ship and the buyer's terminal.",
+    "answer": "True",
+    "why": "The seller brings the ship, so delays at the buyer's berth fall under the sale contract's laytime.",
+    "id": "7.1-q12",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "fill",
+    "prompt": "On FOB, risk passes when the cargo is on ____ at the load port.",
+    "answer": "board",
+    "bank": [
+     "arrival",
+     "discharge",
+     "payment",
+     "board"
+    ],
+    "why": "Incoterms 2020 FOB: risk passes when the goods are placed on board the vessel.",
+    "id": "7.1-q13",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "fill",
+    "prompt": "The ICC's standard delivery terms are called ____.",
+    "answer": "Incoterms",
+    "bank": [
+     "GT&Cs",
+     "UCP 600",
+     "Worldscale",
+     "Incoterms"
+    ],
+    "why": "Incoterms are published by the International Chamber of Commerce; the current set is from 2020.",
+    "id": "7.1-q14",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Which delivery term makes the seller carry the risk for the whole sea voyage?",
+    "options": [
+     {
+      "key": "A",
+      "text": "CIF"
+     },
+     {
+      "key": "B",
+      "text": "CFR"
+     },
+     {
+      "key": "C",
+      "text": "DAP"
+     },
+     {
+      "key": "D",
+      "text": "FOB"
+     }
+    ],
+    "answer": "C",
+    "why": "DAP (or DES in oil) delivers at destination. Under CFR and CIF risk passes at loading.",
+    "id": "7.1-q15",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your FOB buyer is late nominating its ship, and your terminal needs a name. What do you rely on?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The contract's nomination deadline"
+     },
+     {
+      "key": "B",
+      "text": "Your trader's memory of the call"
+     },
+     {
+      "key": "C",
+      "text": "The terminal's choice of ship"
+     },
+     {
+      "key": "D",
+      "text": "Incoterms 2020"
+     }
+    ],
+    "answer": "A",
+    "why": "Incoterms do not set nomination deadlines; the sale contract or GT&Cs do.",
+    "id": "7.1-q16",
+    "rank": "senior",
+    "point": 5
+   }
+  ]
+ },
+ {
+  "id": "7.2",
+  "title": "Title, law and the contract",
+  "category": 7,
+  "keyPoints": [
+   "**Risk** (who bears loss or damage) and **title** (who owns the cargo) can pass at different moments. Under most oil GT&Cs both pass at loading, but a contract can keep title with the seller **until it is paid**.",
+   "A deal is the **recap** plus the **GT&Cs** it names. Where they clash, the recap usually wins. A long-form contract may follow, but the deal is already binding.",
+   "Most oil and metals deals are under **English law**, with disputes at **London arbitration** or the English courts. US domestic deals often use **New York law**.",
+   "Clauses Ops and TAs use every week: **laytime and demurrage**, **quantity and quality** (and who inspects), **payment and security**, **claims and time bars**.",
+   "Protective clauses: **force majeure** (excuse for events outside control), **sanctions** (exit if a deal becomes unlawful), **limitation of liability** (no indirect losses) and **termination on default or insolvency**."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "What is title?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Responsibility for damage"
+     },
+     {
+      "key": "B",
+      "text": "The right to charter the ship"
+     },
+     {
+      "key": "C",
+      "text": "The cargo's insurance cover"
+     },
+     {
+      "key": "D",
+      "text": "Ownership of the cargo"
+     }
+    ],
+    "answer": "D",
+    "why": "Title is ownership; risk is who bears loss or damage.",
+    "id": "7.2-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Where the recap and the named GT&Cs say different things, which usually wins?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Whichever is older"
+     },
+     {
+      "key": "B",
+      "text": "The GT&Cs"
+     },
+     {
+      "key": "C",
+      "text": "Incoterms"
+     },
+     {
+      "key": "D",
+      "text": "The recap"
+     }
+    ],
+    "answer": "D",
+    "why": "The recap holds the specific deal terms; GT&Cs fill the gaps.",
+    "id": "7.2-q2",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Which law governs most international oil and metals deals?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Delaware law"
+     },
+     {
+      "key": "B",
+      "text": "Singapore law"
+     },
+     {
+      "key": "C",
+      "text": "English law"
+     },
+     {
+      "key": "D",
+      "text": "Swiss law"
+     }
+    ],
+    "answer": "C",
+    "why": "Even deals done in Geneva usually choose English law and London arbitration.",
+    "id": "7.2-q3",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "A sanctions clause lets a party:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Skip KYC on long-standing clients"
+     },
+     {
+      "key": "B",
+      "text": "Suspend or exit a deal that becomes unlawful"
+     },
+     {
+      "key": "C",
+      "text": "Switch to any ship it likes"
+     },
+     {
+      "key": "D",
+      "text": "Raise the price if sanctions rise"
+     }
+    ],
+    "answer": "B",
+    "why": "Sanctions can change mid-deal; the clause gives a lawful way out.",
+    "id": "7.2-q4",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "mc",
+    "prompt": "A limitation of liability clause usually excludes:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Demurrage claims"
+     },
+     {
+      "key": "B",
+      "text": "Payment of the price"
+     },
+     {
+      "key": "C",
+      "text": "Indirect losses, such as lost profit"
+     },
+     {
+      "key": "D",
+      "text": "Quality claims"
+     }
+    ],
+    "answer": "C",
+    "why": "Direct losses are paid; lost profits and knock-on losses usually are not.",
+    "id": "7.2-q5",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "A seller keeps title until it is paid, but risk passed at loading. The ship sinks before payment. Who bears the loss?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The buyer, because risk had passed"
+     },
+     {
+      "key": "B",
+      "text": "The bank financing the cargo"
+     },
+     {
+      "key": "C",
+      "text": "The seller, because it still owned the cargo"
+     },
+     {
+      "key": "D",
+      "text": "The shipowner in every case"
+     }
+    ],
+    "answer": "A",
+    "why": "Risk and title split: loss follows risk, not ownership.",
+    "id": "7.2-q6",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "A port strike stops loading. Your supplier says force majeure. What does Ops check first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Whether the LC was confirmed"
+     },
+     {
+      "key": "B",
+      "text": "Whether the price has gone up"
+     },
+     {
+      "key": "C",
+      "text": "The FM clause's wording and notice rules"
+     },
+     {
+      "key": "D",
+      "text": "Whether the ship passed vetting"
+     }
+    ],
+    "answer": "C",
+    "why": "Force majeure only works as the clause says, and notice deadlines are strict.",
+    "id": "7.2-q7",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your counterparty files for insolvency mid-deal. Which clause matters most?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Laytime and demurrage"
+     },
+     {
+      "key": "B",
+      "text": "Governing law and jurisdiction"
+     },
+     {
+      "key": "C",
+      "text": "Quality and inspection"
+     },
+     {
+      "key": "D",
+      "text": "Termination on insolvency or default"
+     }
+    ],
+    "answer": "D",
+    "why": "It lets you close out the deal and limit exposure.",
+    "id": "7.2-q8",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "The trader asks if a deal is binding before the long-form contract is signed. What is the usual answer?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yes, once agreed, unless subjects are open"
+     },
+     {
+      "key": "B",
+      "text": "Only once the ship is nominated"
+     },
+     {
+      "key": "C",
+      "text": "Only once the price is fixed"
+     },
+     {
+      "key": "D",
+      "text": "No, only a signed contract binds"
+     }
+    ],
+    "answer": "A",
+    "why": "Most deals bind at agreement; the long form records them.",
+    "id": "7.2-q9",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Risk and title always pass at the same moment.",
+    "answer": "False",
+    "why": "The contract sets each separately. They often pass together, but title can be kept until payment.",
+    "id": "7.2-q10",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "A seller can keep title until it is paid, to protect itself if the buyer fails.",
+    "answer": "True",
+    "why": "Retention of title is a common seller protection.",
+    "id": "7.2-q11",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "A force majeure clause usually covers a rise in market prices.",
+    "answer": "False",
+    "why": "Price moves are a normal business risk, not force majeure.",
+    "id": "7.2-q12",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "London arbitration is a common way to settle oil trading disputes.",
+    "answer": "True",
+    "why": "It is private, specialist and widely enforceable abroad.",
+    "id": "7.2-q13",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "fill",
+    "prompt": "A clause that excuses a party when events beyond its control stop performance is called ____ majeure.",
+    "answer": "force",
+    "bank": [
+     "vis",
+     "act",
+     "event",
+     "force"
+    ],
+    "why": "Force majeure; the contract lists the events and the notice rules.",
+    "id": "7.2-q14",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "fill",
+    "prompt": "The recap plus the ____ it names make up the contract.",
+    "answer": "GT&Cs",
+    "bank": [
+     "Incoterms",
+     "Q88",
+     "SOF",
+     "GT&Cs"
+    ],
+    "why": "General terms and conditions fill everything the recap leaves out.",
+    "id": "7.2-q15",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Which clause decides how long you have to bring a claim?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Governing law"
+     },
+     {
+      "key": "B",
+      "text": "Force majeure"
+     },
+     {
+      "key": "C",
+      "text": "The sanctions clause"
+     },
+     {
+      "key": "D",
+      "text": "The time bar"
+     }
+    ],
+    "answer": "D",
+    "why": "Miss the time bar and the claim is lost.",
+    "id": "7.2-q16",
+    "rank": "senior",
+    "point": 3
+   }
+  ]
+ },
+ {
+  "id": "8.1",
+  "title": "The bill of lading",
+  "category": 8,
+  "keyPoints": [
+   "The **bill of lading (B/L)** is issued by the carrier at loading. It does three jobs: **receipt** for the cargo, **evidence of the contract of carriage**, and **document of title**.",
+   "Because it is a document of title, the holder of an **original order B/L** can demand the cargo. Originals usually come as a **full set of three (3/3)**; one is enough to take delivery.",
+   "An **order B/L** (\"to order\", or to the order of a bank) is passed down a chain by **endorsement**. A **straight B/L** names one consignee and cannot be traded.",
+   "A **clean B/L** has no remarks about damage or shortage. Banks and buyers want clean B/Ls; a **claused** B/L can stop payment under an LC.",
+   "The **B/L date** drives **pricing** (days around B/L), **payment** (e.g. 30 days after B/L) and **LC deadlines**. Backdating a B/L is fraud.",
+   "**Electronic B/Ls** (essDOCS, Bolero, WAVE BL and others) avoid slow couriers. The UK's Electronic Trade Documents Act 2023 gives them the same legal standing as paper."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "Which is NOT a function of the bill of lading?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Document of title"
+     },
+     {
+      "key": "B",
+      "text": "Evidence of the contract of carriage"
+     },
+     {
+      "key": "C",
+      "text": "Receipt for the cargo"
+     },
+     {
+      "key": "D",
+      "text": "Proof the cargo has been paid for"
+     }
+    ],
+    "answer": "D",
+    "why": "The B/L says nothing about payment.",
+    "id": "8.1-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Who issues the bill of lading?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The issuing bank"
+     },
+     {
+      "key": "B",
+      "text": "The load terminal"
+     },
+     {
+      "key": "C",
+      "text": "The seller"
+     },
+     {
+      "key": "D",
+      "text": "The carrier or its master"
+     }
+    ],
+    "answer": "D",
+    "why": "The ship signs for what it loaded.",
+    "id": "8.1-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "How many originals usually make up a full set of B/Ls?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Two"
+     },
+     {
+      "key": "B",
+      "text": "One"
+     },
+     {
+      "key": "C",
+      "text": "Three"
+     },
+     {
+      "key": "D",
+      "text": "Five"
+     }
+    ],
+    "answer": "C",
+    "why": "A full set is usually 3/3; presenting one original is enough to take the cargo.",
+    "id": "8.1-q3",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "A B/L made out \"to order\" is passed to the next buyer by:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Endorsement and delivery"
+     },
+     {
+      "key": "B",
+      "text": "Emailing a copy"
+     },
+     {
+      "key": "C",
+      "text": "A new nomination"
+     },
+     {
+      "key": "D",
+      "text": "Asking the master to amend it"
+     }
+    ],
+    "answer": "A",
+    "why": "The holder signs it over and hands it on.",
+    "id": "8.1-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "A B/L with a remark like \"drums dented\" is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Switched"
+     },
+     {
+      "key": "B",
+      "text": "Clean"
+     },
+     {
+      "key": "C",
+      "text": "Straight"
+     },
+     {
+      "key": "D",
+      "text": "Claused"
+     }
+    ],
+    "answer": "D",
+    "why": "Any remark on the cargo's condition makes it claused, which banks usually reject.",
+    "id": "8.1-q5",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "A cargo prices on 5 days around B/L. Loading finishes a day later than planned, so the B/L is dated a day later. What is affected?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Only the cargo insurance"
+     },
+     {
+      "key": "B",
+      "text": "The pricing days, so the hedge must follow"
+     },
+     {
+      "key": "C",
+      "text": "Only the freight bill"
+     },
+     {
+      "key": "D",
+      "text": "Nothing, pricing is fixed at signing"
+     }
+    ],
+    "answer": "B",
+    "why": "The B/L date anchors the pricing period.",
+    "id": "8.1-q6",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "The seller asks the master to date the B/L two days early so it fits the LC. What is this?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Normal practice in tight markets"
+     },
+     {
+      "key": "B",
+      "text": "Fraud: B/Ls must show the true date"
+     },
+     {
+      "key": "C",
+      "text": "A switch B/L"
+     },
+     {
+      "key": "D",
+      "text": "Acceptable if the buyer agrees by phone"
+     }
+    ],
+    "answer": "B",
+    "why": "A false B/L date misleads banks and buyers and voids protection.",
+    "id": "8.1-q7",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "A straight B/L names Refinery X as consignee. Your trader wants to resell the cargo afloat. What is the issue?",
+    "options": [
+     {
+      "key": "A",
+      "text": "None, any B/L can be endorsed"
+     },
+     {
+      "key": "B",
+      "text": "The bank must open a new LC"
+     },
+     {
+      "key": "C",
+      "text": "A straight B/L cannot be endorsed"
+     },
+     {
+      "key": "D",
+      "text": "The cargo must be reloaded"
+     }
+    ],
+    "answer": "C",
+    "why": "Only order B/Ls move down a chain by endorsement.",
+    "id": "8.1-q8",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "The holder of an original order B/L can demand the cargo from the ship.",
+    "answer": "True",
+    "why": "That is what document of title means.",
+    "id": "8.1-q9",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "A copy of the B/L is enough for the ship to release the cargo.",
+    "answer": "False",
+    "why": "Without an original, the owner wants an LOI before it discharges.",
+    "id": "8.1-q10",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Banks usually reject claused B/Ls under an LC.",
+    "answer": "True",
+    "why": "UCP 600 requires a clean transport document unless the LC says otherwise.",
+    "id": "8.1-q11",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "tf",
+    "prompt": "Electronic B/Ls have no legal standing in English law.",
+    "answer": "False",
+    "why": "The Electronic Trade Documents Act 2023 gives qualifying electronic B/Ls the same standing as paper.",
+    "id": "8.1-q12",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "fill",
+    "prompt": "A B/L with no remarks about damage or shortage is called ____.",
+    "answer": "clean",
+    "bank": [
+     "claused",
+     "straight",
+     "original",
+     "clean"
+    ],
+    "why": "Clean B/Ls are what buyers and banks expect.",
+    "id": "8.1-q13",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "fill",
+    "prompt": "A B/L that names one consignee and cannot be traded is a ____ B/L.",
+    "answer": "straight",
+    "bank": [
+     "clean",
+     "order",
+     "switch",
+     "straight"
+    ],
+    "why": "It cannot be endorsed to anyone else, but under English law the named consignee must still present it to take the cargo.",
+    "id": "8.1-q14",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "Payment is due 30 days after B/L. Which date do you put in the payment tracker?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The B/L date plus 30 days"
+     },
+     {
+      "key": "B",
+      "text": "The NOR date plus 30 days"
+     },
+     {
+      "key": "C",
+      "text": "The invoice date plus 30 days"
+     },
+     {
+      "key": "D",
+      "text": "The arrival date plus 30 days"
+     }
+    ],
+    "answer": "A",
+    "why": "Payment terms usually count from the B/L date, as the contract sets out.",
+    "id": "8.1-q15",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "mc",
+    "prompt": "Which document lets a buyer resell a cargo while it is still at sea?",
+    "options": [
+     {
+      "key": "A",
+      "text": "An order B/L"
+     },
+     {
+      "key": "B",
+      "text": "A certificate of origin"
+     },
+     {
+      "key": "C",
+      "text": "A Q88"
+     },
+     {
+      "key": "D",
+      "text": "A cargo manifest"
+     }
+    ],
+    "answer": "A",
+    "why": "Endorsing the order B/L passes title down the chain.",
+    "id": "8.1-q16",
+    "rank": "senior",
+    "point": 2
+   }
+  ]
+ },
+ {
+  "id": "8.2",
+  "title": "The document set and LOIs",
+  "category": 8,
+  "keyPoints": [
+   "A typical oil **document set**: commercial invoice, **3/3 original B/Ls**, certificates of **quantity** and **quality**, certificate of **origin**, cargo manifest, and for CIF an **insurance certificate**. The contract lists what is required.",
+   "Documents often travel slower than ships, especially in **chains** and short voyages. So sellers present a **letter of indemnity (LOI)** instead of originals and get paid against it.",
+   "A **payment LOI** goes from seller to buyer: the seller promises it has title, will hand over originals, and will cover any loss. Some buyers ask for it to be **bank-countersigned**.",
+   "A **delivery LOI** goes from the charterer to the shipowner, so the ship discharges without originals. It usually uses the **International Group of P&I Clubs' standard wording**, and owners may ask for a bank countersignature. In a chain, each seller asks its own buyer for a matching LOI.",
+   "An LOI is only as good as **the company behind it**. When a trader fails, its LOIs can be worthless, as banks found after Hin Leong collapsed in 2020."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "Which is usually NOT in an oil cargo's document set?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The vessel's Q88"
+     },
+     {
+      "key": "B",
+      "text": "Certificate of quality"
+     },
+     {
+      "key": "C",
+      "text": "Certificate of origin"
+     },
+     {
+      "key": "D",
+      "text": "Commercial invoice"
+     }
+    ],
+    "answer": "A",
+    "why": "Q88 is for vetting the ship, not for payment.",
+    "id": "8.2-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Which document does the seller add because it sold CIF?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The commercial invoice"
+     },
+     {
+      "key": "B",
+      "text": "The certificate of quality"
+     },
+     {
+      "key": "C",
+      "text": "The B/L"
+     },
+     {
+      "key": "D",
+      "text": "The insurance certificate"
+     }
+    ],
+    "answer": "D",
+    "why": "Under CIF the seller insures for the buyer, so it shows the cover.",
+    "id": "8.2-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Why do so many oil cargoes use LOIs?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Originals often arrive after the cargo"
+     },
+     {
+      "key": "B",
+      "text": "LOIs are cheaper than B/Ls"
+     },
+     {
+      "key": "C",
+      "text": "Banks prefer them to originals"
+     },
+     {
+      "key": "D",
+      "text": "They replace the sale contract"
+     }
+    ],
+    "answer": "A",
+    "why": "Chains and short voyages make paper slower than ships.",
+    "id": "8.2-q3",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Who gives a payment LOI, and to whom?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The bank, to the terminal"
+     },
+     {
+      "key": "B",
+      "text": "The buyer, to the seller"
+     },
+     {
+      "key": "C",
+      "text": "The charterer, to the owner"
+     },
+     {
+      "key": "D",
+      "text": "The seller, to the buyer"
+     }
+    ],
+    "answer": "D",
+    "why": "It lets the seller get paid without presenting originals.",
+    "id": "8.2-q4",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Who gives a delivery LOI, and to whom?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The charterer, to the shipowner"
+     },
+     {
+      "key": "B",
+      "text": "The terminal, to the charterer"
+     },
+     {
+      "key": "C",
+      "text": "The seller, to the buyer"
+     },
+     {
+      "key": "D",
+      "text": "The shipowner, to the receiver"
+     }
+    ],
+    "answer": "A",
+    "why": "It covers the owner for releasing cargo without an original B/L.",
+    "id": "8.2-q5",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your seller offers an LOI for payment. You have never traded with them and their credit is weak. What do you ask for?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A lower freight rate"
+     },
+     {
+      "key": "B",
+      "text": "A faster ship"
+     },
+     {
+      "key": "C",
+      "text": "A second signed copy of the LOI"
+     },
+     {
+      "key": "D",
+      "text": "A bank countersignature on the LOI"
+     }
+    ],
+    "answer": "D",
+    "why": "An LOI is only as strong as whoever stands behind it.",
+    "id": "8.2-q6",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "The ship arrives at discharge. The originals are stuck in a bank chain. What usually happens?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Discharge against a delivery LOI, as the contracts allow"
+     },
+     {
+      "key": "B",
+      "text": "The ship waits until the originals arrive, always"
+     },
+     {
+      "key": "C",
+      "text": "The cargo is sold to someone else"
+     },
+     {
+      "key": "D",
+      "text": "The terminal releases the cargo on a copy B/L"
+     }
+    ],
+    "answer": "A",
+    "why": "This is daily practice in oil, using standard LOI wording.",
+    "id": "8.2-q7",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your buyer's required documents include a certificate of origin, but the inspector did not issue one. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Swap in the quality certificate"
+     },
+     {
+      "key": "B",
+      "text": "Get it issued before presenting"
+     },
+     {
+      "key": "C",
+      "text": "Present without it, explain later"
+     },
+     {
+      "key": "D",
+      "text": "Ask the buyer to pay anyway"
+     }
+    ],
+    "answer": "B",
+    "why": "A missing document can delay or stop payment.",
+    "id": "8.2-q8",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "A payment LOI includes the seller's promise to hand over the originals later.",
+    "answer": "True",
+    "why": "And to cover the buyer for any loss caused by not having them.",
+    "id": "8.2-q9",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "An LOI from a strong, well-rated company carries no risk.",
+    "answer": "False",
+    "why": "It still depends on that company staying solvent and honest.",
+    "id": "8.2-q10",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "The documents required for payment are set by the sale contract or the LC.",
+    "answer": "True",
+    "why": "Ops prepares exactly the list the contract or LC asks for.",
+    "id": "8.2-q11",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "A delivery LOI is given by the receiver's bank to the terminal.",
+    "answer": "False",
+    "why": "It goes from the charterer to the shipowner.",
+    "id": "8.2-q12",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "fill",
+    "prompt": "A promise to cover the other side for any loss from acting without original documents is a letter of ____.",
+    "answer": "indemnity",
+    "bank": [
+     "credit",
+     "protest",
+     "intent",
+     "indemnity"
+    ],
+    "why": "LOI: letter of indemnity.",
+    "id": "8.2-q13",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "fill",
+    "prompt": "The certificate of ____ shows where the cargo comes from.",
+    "answer": "origin",
+    "bank": [
+     "quality",
+     "quantity",
+     "insurance",
+     "origin"
+    ],
+    "why": "Needed for customs, sanctions checks and some contracts.",
+    "id": "8.2-q14",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "A seller's LOI states it has full title. Later you learn the same oil was pledged to two banks. What risk hit you?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Freight risk"
+     },
+     {
+      "key": "B",
+      "text": "Basis risk"
+     },
+     {
+      "key": "C",
+      "text": "Fraud: an LOI is only as good as its issuer"
+     },
+     {
+      "key": "D",
+      "text": "Demurrage risk"
+     }
+    ],
+    "answer": "C",
+    "why": "This happened in Singapore after Hin Leong failed in 2020.",
+    "id": "8.2-q15",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "mc",
+    "prompt": "Which document shows the quantity loaded, as measured by the inspector?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Commercial invoice"
+     },
+     {
+      "key": "B",
+      "text": "Certificate of quantity"
+     },
+     {
+      "key": "C",
+      "text": "Certificate of origin"
+     },
+     {
+      "key": "D",
+      "text": "Cargo manifest"
+     }
+    ],
+    "answer": "B",
+    "why": "Quantity and quality certificates come from the independent inspector.",
+    "id": "8.2-q16",
+    "rank": "senior",
+    "point": 0
+   }
+  ]
+ },
+ {
+  "id": "8.3",
+  "title": "Letters of credit",
+  "category": 8,
+  "keyPoints": [
+   "A **documentary letter of credit (LC)** is a bank's promise to pay the seller when it presents **documents that comply** with the LC. It swaps buyer credit risk for **bank risk**.",
+   "The parties: the **applicant** (buyer) asks its **issuing bank** to open the LC in favour of the **beneficiary** (seller). An **advising bank** passes it on; a **confirming bank** adds its own promise.",
+   "Most LCs follow the ICC's **UCP 600**. Banks deal **in documents, not goods**, and apply **strict compliance**: a typo can be a discrepancy.",
+   "Banks have up to **five banking days** after presentation to check documents. Unless the LC says otherwise, documents must be presented within **21 days after shipment** and before the LC **expires**.",
+   "If documents are **discrepant**, the bank can refuse them. It may ask the buyer whether it will **waive** the discrepancies, but the buyer does not have to. In a falling market a buyer may use a small discrepancy to walk away or bargain.",
+   "A **standby LC (SBLC)** works differently: the seller ships on open terms and only draws on the SBLC if the buyer **fails to pay**. Many oil deals use SBLCs."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "In an LC, the beneficiary is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The seller, who gets paid"
+     },
+     {
+      "key": "B",
+      "text": "The confirming bank"
+     },
+     {
+      "key": "C",
+      "text": "The buyer, who applies"
+     },
+     {
+      "key": "D",
+      "text": "The issuing bank"
+     }
+    ],
+    "answer": "A",
+    "why": "The LC is opened in favour of the seller.",
+    "id": "8.3-q1",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "What does a confirming bank add?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Its own promise to pay"
+     },
+     {
+      "key": "B",
+      "text": "Cheaper finance for the buyer"
+     },
+     {
+      "key": "C",
+      "text": "A check of the cargo's quality"
+     },
+     {
+      "key": "D",
+      "text": "A longer expiry date"
+     }
+    ],
+    "answer": "A",
+    "why": "Confirmation protects the seller if the issuing bank or its country fails.",
+    "id": "8.3-q2",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Which rules do most documentary LCs follow?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Worldscale"
+     },
+     {
+      "key": "B",
+      "text": "Incoterms 2020"
+     },
+     {
+      "key": "C",
+      "text": "UCP 600"
+     },
+     {
+      "key": "D",
+      "text": "ISDA"
+     }
+    ],
+    "answer": "C",
+    "why": "The ICC's Uniform Customs and Practice for Documentary Credits, 2007 revision.",
+    "id": "8.3-q3",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "Under UCP 600, how long does a bank have to examine documents?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Until the LC expires"
+     },
+     {
+      "key": "B",
+      "text": "One hour"
+     },
+     {
+      "key": "C",
+      "text": "Up to five banking days"
+     },
+     {
+      "key": "D",
+      "text": "Thirty days"
+     }
+    ],
+    "answer": "C",
+    "why": "Article 14 sets a maximum of five banking days after presentation.",
+    "id": "8.3-q4",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "mc",
+    "prompt": "Unless the LC says otherwise, documents must be presented within:",
+    "options": [
+     {
+      "key": "A",
+      "text": "90 days after shipment"
+     },
+     {
+      "key": "B",
+      "text": "21 days after shipment"
+     },
+     {
+      "key": "C",
+      "text": "5 days after shipment"
+     },
+     {
+      "key": "D",
+      "text": "1 year after shipment"
+     }
+    ],
+    "answer": "B",
+    "why": "UCP 600 Article 14(c), and always before the LC expires.",
+    "id": "8.3-q5",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "mc",
+    "prompt": "What does a standby LC (SBLC) do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pays on every shipment"
+     },
+     {
+      "key": "B",
+      "text": "Finances the seller's storage"
+     },
+     {
+      "key": "C",
+      "text": "Replaces the B/L"
+     },
+     {
+      "key": "D",
+      "text": "Pays only if the buyer fails to pay"
+     }
+    ],
+    "answer": "D",
+    "why": "The seller trades on open terms with the SBLC as a safety net.",
+    "id": "8.3-q6",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "scenario",
+    "prompt": "The LC says \"Gasoil 10 ppm\" but the invoice says \"Gasoil 50 ppm\". What might happen?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The bank pays and fixes the invoice"
+     },
+     {
+      "key": "B",
+      "text": "Nothing, banks check the cargo"
+     },
+     {
+      "key": "C",
+      "text": "The bank may refuse it as discrepant"
+     },
+     {
+      "key": "D",
+      "text": "The LC is cancelled"
+     }
+    ],
+    "answer": "C",
+    "why": "Strict compliance: documents must match the LC's terms.",
+    "id": "8.3-q7",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "Prices fell 20% after loading. The buyer finds a small typo in your documents. What risk do you face?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The buyer won't waive it, to walk away"
+     },
+     {
+      "key": "B",
+      "text": "The bank must pay anyway"
+     },
+     {
+      "key": "C",
+      "text": "None, typos never matter"
+     },
+     {
+      "key": "D",
+      "text": "The ship must go back to load"
+     }
+    ],
+    "answer": "A",
+    "why": "Discrepancies give buyers an option in a falling market.",
+    "id": "8.3-q8",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "The LC expires 10 March and the ship loads 12 March. What do you do before loading?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ask the master to date the B/L 10 March"
+     },
+     {
+      "key": "B",
+      "text": "Ask the buyer to extend the LC"
+     },
+     {
+      "key": "C",
+      "text": "Load and present after expiry"
+     },
+     {
+      "key": "D",
+      "text": "Ask the bank to ignore the date"
+     }
+    ],
+    "answer": "B",
+    "why": "Presentation after expiry is not covered.",
+    "id": "8.3-q9",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your buyer is in a country where banks have weak ratings. What protects you most?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A payment LOI from the buyer"
+     },
+     {
+      "key": "B",
+      "text": "An LC confirmed by a strong bank"
+     },
+     {
+      "key": "C",
+      "text": "An unconfirmed LC from its local bank"
+     },
+     {
+      "key": "D",
+      "text": "Open credit with a short tenor"
+     }
+    ],
+    "answer": "B",
+    "why": "The confirming bank takes the issuing bank and country risk.",
+    "id": "8.3-q10",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Under UCP 600, banks deal with documents, not goods.",
+    "answer": "True",
+    "why": "They pay on compliant papers, whatever happened to the cargo.",
+    "id": "8.3-q11",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "A bank must pay if the cargo matches the contract, even if the documents do not match the LC.",
+    "answer": "False",
+    "why": "Banks only look at documents. Discrepant papers can be refused.",
+    "id": "8.3-q12",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "A seller can still be paid on discrepant documents if the buyer waives the discrepancies.",
+    "answer": "True",
+    "why": "The issuing bank asks the applicant, who may accept them.",
+    "id": "8.3-q13",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Under UCP 600, LCs are revocable unless they say otherwise.",
+    "answer": "False",
+    "why": "UCP 600 credits are irrevocable.",
+    "id": "8.3-q14",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "fill",
+    "prompt": "The buyer who asks its bank to open an LC is the ____.",
+    "answer": "applicant",
+    "bank": [
+     "beneficiary",
+     "issuer",
+     "confirmer",
+     "applicant"
+    ],
+    "why": "Applicant (buyer) and beneficiary (seller).",
+    "id": "8.3-q15",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "fill",
+    "prompt": "A mismatch between the documents and the LC is a ____.",
+    "answer": "discrepancy",
+    "bank": [
+     "tolerance",
+     "deviation",
+     "claim",
+     "discrepancy"
+    ],
+    "why": "Discrepancies let the bank refuse payment.",
+    "id": "8.3-q16",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "mc",
+    "prompt": "Which LC party usually checks the documents first, near the seller?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The applicant"
+     },
+     {
+      "key": "B",
+      "text": "The nominated (or confirming) bank"
+     },
+     {
+      "key": "C",
+      "text": "The advising bank only"
+     },
+     {
+      "key": "D",
+      "text": "The shipowner"
+     }
+    ],
+    "answer": "B",
+    "why": "The seller presents to the nominated bank, which checks them and forwards them to the issuing bank. An advising bank only passes the LC on.",
+    "id": "8.3-q17",
+    "rank": "senior",
+    "point": 1
    }
   ]
  }

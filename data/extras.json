@@ -3174,5 +3174,400 @@
    "body": "In late 2021 and early 2022 more than 100 ships queued at once to enter the two ports. Liner carriers mostly absorbed the waiting; for tankers and bulkers, laytime and charter terms decide who pays.",
    "source": "Marine Exchange of Southern California"
   }
+ },
+ "7.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "incoterms-risk",
+   "title": "Where risk passes",
+   "body": "Under FOB, CFR and CIF the buyer carries the sea voyage risk. Under DES or DAP the seller does. Who pays freight is a separate question."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Why oil writes its own rules",
+   "body": "Incoterms were written for all goods. Oil needs more: laycan, nominations, laytime, measurement. So oil deals often name a major's GT&Cs. BP's 2015 General Terms are one of the most widely used sets.",
+   "source": "ICC; BP Oil International GTCs 2015"
+  },
+  "2": {
+   "kind": "table",
+   "title": "FOB: who does what",
+   "rows": [
+    [
+     "Charters the ship",
+     "Buyer"
+    ],
+    [
+     "Loads the cargo",
+     "Seller"
+    ],
+    [
+     "Pays freight",
+     "Buyer"
+    ],
+    [
+     "Insures the voyage",
+     "Buyer"
+    ],
+    [
+     "Risk passes",
+     "On board at load port"
+    ]
+   ],
+   "body": "Typical split under FOB. Oil GT&Cs often move risk and title at the vessel's permanent hose connection rather than \"on board\"."
+  },
+  "3": {
+   "kind": "table",
+   "title": "CFR and CIF side by side",
+   "rows": [
+    [
+     "Charters and pays freight",
+     "Seller (both)"
+    ],
+    [
+     "Buys insurance",
+     "Buyer (CFR) / Seller (CIF)"
+    ],
+    [
+     "CIF minimum cover",
+     "Clauses C, 110% of value"
+    ],
+    [
+     "Risk passes",
+     "On board at load port (both)"
+    ]
+   ],
+   "body": "The seller pays for the voyage but does not carry its risk. That gap is why CIF insurance is bought for the buyer."
+  },
+  "4": {
+   "kind": "case",
+   "title": "LNG sold DES",
+   "body": "Many LNG contracts into Japan, Korea and Europe are DES: the seller ships the LNG and delivers at the buyer's regas terminal. Portfolio sellers like Shell or TotalEnergies like DES because they control the ships and can divert cargoes.",
+   "source": "GIIGNL"
+  },
+  "5": {
+   "kind": "math",
+   "title": "Who claims from whom",
+   "rows": [
+    [
+     "FOB sale, buyer's ship waits at our berth",
+     "Buyer claims from us"
+    ],
+    [
+     "CFR sale, our ship waits at buyer's berth",
+     "We claim from buyer"
+    ],
+    [
+     "Our ship's owner",
+     "Claims from us under the charter"
+    ],
+    [
+     "Gap if terms differ",
+     "Ours to keep or pay"
+    ]
+   ],
+   "body": "Illustrative. The delivery term decides who meets whom, and so who chases whom for demurrage."
+  }
+ },
+ "7.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "risk-title",
+   "title": "Risk and title can split",
+   "body": "Risk and title usually pass together at loading, but some sellers keep title until paid. Then, between the two, the buyer bears loss of a cargo it does not own yet."
+  },
+  "1": {
+   "kind": "example",
+   "title": "How the pieces fit",
+   "rows": [
+    [
+     "Recap",
+     "Price, quantity, laycan, ports, payment"
+    ],
+    [
+     "GT&Cs",
+     "Laytime rules, claims, liability, law"
+    ],
+    [
+     "Long-form contract",
+     "Records the whole deal, if used"
+    ],
+    [
+     "Conflict",
+     "Recap usually prevails"
+    ]
+   ],
+   "body": "Illustrative. Ops works from the recap first, then the GT&Cs for everything it does not say."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Swiss desks, English law",
+   "body": "A Geneva trader selling Nigerian crude to an Indian refiner will usually agree English law and London arbitration. Courts and arbitrators worldwide know English commercial law, and awards can be enforced in over 170 countries under the New York Convention.",
+   "source": "UNCITRAL"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Clauses you will open weekly",
+   "rows": [
+    [
+     "Laytime and demurrage",
+     "Who pays for waiting"
+    ],
+    [
+     "Quantity and quality",
+     "Whose figures count"
+    ],
+    [
+     "Payment and security",
+     "When and how we get paid"
+    ],
+    [
+     "Claims and time bars",
+     "How long we have to claim"
+    ]
+   ],
+   "body": "These four cover most daily questions from the trader and the counterparty."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Force majeure in a pandemic",
+   "body": "In February 2020 China's CNOOC declared force majeure on some LNG import contracts as Covid-19 cut demand. Shell and TotalEnergies rejected the notices. Whether FM works depends on the exact clause, not on how bad things look.",
+   "source": "Reuters, 2020"
+  }
+ },
+ "8.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "bl-functions",
+   "title": "One paper, three jobs",
+   "body": "Receipt for the cargo, evidence of the carriage contract, and title to the goods. The third job is why originals matter so much."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Who holds the originals",
+   "rows": [
+    [
+     "Day 0",
+     "Master signs 3/3 originals at loading"
+    ],
+    [
+     "Day 2",
+     "Seller presents them to its bank under the LC"
+    ],
+    [
+     "Day 9",
+     "Buyer's bank releases them to the buyer"
+    ],
+    [
+     "Day 12",
+     "Buyer shows one original to take the cargo"
+    ]
+   ],
+   "body": "Illustrative. In a chain, the same set may pass through several banks and traders."
+  },
+  "2": {
+   "kind": "table",
+   "title": "Order or straight",
+   "rows": [
+    [
+     "\"To order\" / \"to order of X Bank\"",
+     "Can be endorsed down a chain"
+    ],
+    [
+     "Named consignee only",
+     "Straight B/L, not tradable"
+    ],
+    [
+     "Endorsed in blank",
+     "Holder can take delivery"
+    ]
+   ],
+   "body": "Traders want order B/Ls so cargoes can be resold afloat."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Clean means clean",
+   "body": "A remark such as \"cargo discoloured\" on the B/L can make a bank refuse to pay under an LC, even if the buyer is happy with the oil. That is why sellers push for clean B/Ls and inspectors' reports are checked before signing."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Backdated bills",
+   "body": "Backdating B/Ls to fit a pricing period or LC deadline is a classic fraud. English courts treat a falsely dated B/L as a misrepresentation, and a shipowner that knowingly signs a misdated B/L loses its P&I cover for the resulting claims.",
+   "source": "UK P&I Club guidance"
+  },
+  "5": {
+   "kind": "number",
+   "value": "2023",
+   "title": "Electronic B/Ls gain full legal standing in English law",
+   "body": "The UK Electronic Trade Documents Act came into force on 20 September 2023. Qualifying electronic B/Ls can now be possessed and endorsed like paper ones.",
+   "source": "UK Government, 2023"
+  }
+ },
+ "8.2": {
+  "0": {
+   "kind": "example",
+   "title": "A crude cargo's document set",
+   "rows": [
+    [
+     "Commercial invoice",
+     "Seller"
+    ],
+    [
+     "3/3 original B/Ls",
+     "Master"
+    ],
+    [
+     "Quantity and quality certificates",
+     "Inspector"
+    ],
+    [
+     "Certificate of origin",
+     "Chamber of commerce or authority"
+    ],
+    [
+     "Insurance certificate (CIF)",
+     "Insurer"
+    ]
+   ],
+   "body": "Illustrative. The contract or LC lists the exact set."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "paper-vs-ship",
+   "title": "Paper is slower than ships",
+   "body": "Originals pass through several banks and traders. A short voyage can finish long before they arrive, so the seller is paid against an LOI instead."
+  },
+  "2": {
+   "kind": "table",
+   "title": "What a payment LOI promises",
+   "rows": [
+    [
+     "Seller has good title",
+     "Warranty"
+    ],
+    [
+     "Originals will follow",
+     "Undertaking"
+    ],
+    [
+     "Any loss will be covered",
+     "Indemnity"
+    ],
+    [
+     "Bank countersign",
+     "Optional, if asked"
+    ]
+   ],
+   "body": "Standard wording. Most majors' GT&Cs include a form to use."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Delivery without originals",
+   "body": "Shipowners release cargo without original B/Ls only against an LOI, usually on the International Group of P&I Clubs' standard wording. If the wrong party takes the cargo, the owner claims under the LOI.",
+   "source": "International Group of P&I Clubs"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Hin Leong",
+   "body": "Singapore's Hin Leong collapsed in April 2020 owing banks about $3.5bn. Some cargoes behind its financing did not exist or were pledged twice. In November 2024 founder OK Lim was sentenced to 17.5 years for cheating HSBC and abetting forgery; on appeal in 2026 the term was cut to 13.5 years.",
+   "source": "Singapore Police Force, 2024; Singapore High Court, 2026"
+  }
+ },
+ "8.3": {
+  "0": {
+   "kind": "figure",
+   "figure": "lc-flow",
+   "title": "How an LC pays",
+   "body": "The buyer's bank promises to pay. The seller ships, presents compliant documents, and is paid by the bank, not the buyer."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Who is who in an LC",
+   "rows": [
+    [
+     "Applicant",
+     "Buyer"
+    ],
+    [
+     "Issuing bank",
+     "Buyer's bank, makes the promise"
+    ],
+    [
+     "Beneficiary",
+     "Seller"
+    ],
+    [
+     "Advising bank",
+     "Passes the LC to the seller"
+    ],
+    [
+     "Nominated bank",
+     "Where the seller presents; checks and may pay"
+    ],
+    [
+     "Confirming bank",
+     "Adds its own promise"
+    ]
+   ],
+   "body": "One bank can play two roles, such as advising and confirming."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Documents, not goods",
+   "body": "In February 2023 Trafigura said nickel cargoes it had bought held lower-value material instead, and booked a charge of about $577m. A bank paying under an LC would have paid anyway if the papers complied. LCs protect against non-payment, not against what is in the container.",
+   "source": "Trafigura, February 2023"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Counting the LC deadlines",
+   "rows": [
+    [
+     "B/L date",
+     "1 March"
+    ],
+    [
+     "Latest presentation (21 days)",
+     "22 March"
+    ],
+    [
+     "LC expiry",
+     "20 March"
+    ],
+    [
+     "Real deadline",
+     "20 March, the earlier date"
+    ]
+   ],
+   "body": "Illustrative. Present by whichever comes first: 21 days after shipment or the LC expiry."
+  },
+  "4": {
+   "kind": "number",
+   "value": "≈ 70%",
+   "title": "of LC presentations are often said to be discrepant the first time",
+   "body": "Bankers have long quoted figures between 60% and 75%. Most are small errors: spelling, dates, a missing signature. Each one gives the buyer a chance to delay.",
+   "source": "Industry estimates, ICC Banking Commission"
+  },
+  "5": {
+   "kind": "table",
+   "title": "LC or SBLC",
+   "rows": [
+    [
+     "Documentary LC",
+     "Paid on every cargo, against documents"
+    ],
+    [
+     "Standby LC",
+     "Drawn only if the buyer defaults"
+    ],
+    [
+     "Rules",
+     "UCP 600 / ISP98"
+    ],
+    [
+     "Common in",
+     "Risky buyers / regular oil flows"
+    ]
+   ],
+   "body": "SBLCs cost less work per cargo, which suits repeat business."
+  }
  }
 }

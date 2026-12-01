@@ -56,7 +56,7 @@ export default function Career() {
                       </span>
                     </div>
                   ))}
-                  {rank >= 3 && <span className="text-[11px] text-muted">Rank 3 rooms and the map are being built. More content is on the way.</span>}
+                  {rank >= 3 && <span className="text-[11px] text-muted">Legal Suite and Document Vault are open. Chartering, the Research Library and the map are being built.</span>}
                 </div>
               ) : (
                 <div className={`flex flex-col gap-1 pb-[22px] ${next ? '' : 'text-dim'}`}>

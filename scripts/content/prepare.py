@@ -47,7 +47,7 @@ src = json.load(open(sys.argv[1]))
 
 # Extra questions written straight for the app live in data/more/cat*.json, keyed by lesson id.
 import glob
-RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops'}
+RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops', 7: 'senior', 8: 'senior'}
 for f in sorted(glob.glob('data/more/cat*.json')):
     more = json.load(open(f))
     for l in src:

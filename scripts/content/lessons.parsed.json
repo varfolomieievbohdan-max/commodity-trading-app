@@ -3849,5 +3849,78 @@
     "rank": "ops"
    }
   ]
+ },
+ {
+  "id": "7.1",
+  "title": "Delivery terms: who does what",
+  "category": 7,
+  "keyPoints": [
+   "The **delivery term** says where the seller hands over the cargo, who books the ship, who insures it, and where **risk** passes. Oil and LNG desks mostly use **FOB, CFR, CIF and DES/DAP**.",
+   "**Incoterms 2020** are the ICC's standard definitions. Oil deals often use the majors' **GT&Cs** (such as BP's), which define the same terms in more detail. They usually say Incoterms apply only where they do not conflict, so the GT&Cs win.",
+   "**FOB**: the seller loads the buyer's ship. The **buyer charters** the vessel, pays freight and insures. Risk passes when the cargo is **on board** at the load port.",
+   "**CFR**: the **seller charters** and pays freight to the discharge port, but risk still passes **at loading**. **CIF** is CFR plus insurance the seller buys for the buyer (Incoterms minimum: Institute Cargo Clauses C, 110% of value).",
+   "**DES / DAP**: the seller delivers **at the discharge port**, so it carries cost and risk for the whole voyage. DES left Incoterms in 2010 (DAP replaced it) but lives on in oil and LNG contracts.",
+   "The term decides **who faces whom on laytime**: on FOB the buyer's ship meets the seller's load terminal; on CFR, CIF and DES the seller's ship meets the buyer's discharge terminal."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "7.2",
+  "title": "Title, law and the contract",
+  "category": 7,
+  "keyPoints": [
+   "**Risk** (who bears loss or damage) and **title** (who owns the cargo) can pass at different moments. Under most oil GT&Cs both pass at loading, but a contract can keep title with the seller **until it is paid**.",
+   "A deal is the **recap** plus the **GT&Cs** it names. Where they clash, the recap usually wins. A long-form contract may follow, but the deal is already binding.",
+   "Most oil and metals deals are under **English law**, with disputes at **London arbitration** or the English courts. US domestic deals often use **New York law**.",
+   "Clauses Ops and TAs use every week: **laytime and demurrage**, **quantity and quality** (and who inspects), **payment and security**, **claims and time bars**.",
+   "Protective clauses: **force majeure** (excuse for events outside control), **sanctions** (exit if a deal becomes unlawful), **limitation of liability** (no indirect losses) and **termination on default or insolvency**."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "8.1",
+  "title": "The bill of lading",
+  "category": 8,
+  "keyPoints": [
+   "The **bill of lading (B/L)** is issued by the carrier at loading. It does three jobs: **receipt** for the cargo, **evidence of the contract of carriage**, and **document of title**.",
+   "Because it is a document of title, the holder of an **original order B/L** can demand the cargo. Originals usually come as a **full set of three (3/3)**; one is enough to take delivery.",
+   "An **order B/L** (\"to order\", or to the order of a bank) is passed down a chain by **endorsement**. A **straight B/L** names one consignee and cannot be traded.",
+   "A **clean B/L** has no remarks about damage or shortage. Banks and buyers want clean B/Ls; a **claused** B/L can stop payment under an LC.",
+   "The **B/L date** drives **pricing** (days around B/L), **payment** (e.g. 30 days after B/L) and **LC deadlines**. Backdating a B/L is fraud.",
+   "**Electronic B/Ls** (essDOCS, Bolero, WAVE BL and others) avoid slow couriers. The UK's Electronic Trade Documents Act 2023 gives them the same legal standing as paper."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "8.2",
+  "title": "The document set and LOIs",
+  "category": 8,
+  "keyPoints": [
+   "A typical oil **document set**: commercial invoice, **3/3 original B/Ls**, certificates of **quantity** and **quality**, certificate of **origin**, cargo manifest, and for CIF an **insurance certificate**. The contract lists what is required.",
+   "Documents often travel slower than ships, especially in **chains** and short voyages. So sellers present a **letter of indemnity (LOI)** instead of originals and get paid against it.",
+   "A **payment LOI** goes from seller to buyer: the seller promises it has title, will hand over originals, and will cover any loss. Some buyers ask for it to be **bank-countersigned**.",
+   "A **delivery LOI** goes from the charterer to the shipowner, so the ship discharges without originals. It usually uses the **International Group of P&I Clubs' standard wording**, and owners may ask for a bank countersignature. In a chain, each seller asks its own buyer for a matching LOI.",
+   "An LOI is only as good as **the company behind it**. When a trader fails, its LOIs can be worthless, as banks found after Hin Leong collapsed in 2020."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "8.3",
+  "title": "Letters of credit",
+  "category": 8,
+  "keyPoints": [
+   "A **documentary letter of credit (LC)** is a bank's promise to pay the seller when it presents **documents that comply** with the LC. It swaps buyer credit risk for **bank risk**.",
+   "The parties: the **applicant** (buyer) asks its **issuing bank** to open the LC in favour of the **beneficiary** (seller). An **advising bank** passes it on; a **confirming bank** adds its own promise.",
+   "Most LCs follow the ICC's **UCP 600**. Banks deal **in documents, not goods**, and apply **strict compliance**: a typo can be a discrepancy.",
+   "Banks have up to **five banking days** after presentation to check documents. Unless the LC says otherwise, documents must be presented within **21 days after shipment** and before the LC **expires**.",
+   "If documents are **discrepant**, the bank can refuse them. It may ask the buyer whether it will **waive** the discrepancies, but the buyer does not have to. In a falling market a buyer may use a small discrepancy to walk away or bargain.",
+   "A **standby LC (SBLC)** works differently: the seller ships on open terms and only draws on the SBLC if the buyer **fails to pay**. Many oil deals use SBLCs."
+  ],
+  "rank": "senior",
+  "questions": []
  }
 ]

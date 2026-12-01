@@ -790,7 +790,122 @@ function TimeBarChain() {
   );
 }
 
+function IncotermsRisk() {
+  // load port at x=60, discharge at x=250; a bar per term shows where risk sits with the seller (cream) vs buyer (brass)
+  const rows: [string, number][] = [['FOB', 60], ['CFR', 60], ['CIF', 60], ['DES / DAP', 250]];
+  return (
+    <svg viewBox="0 0 300 132">
+      <T x={60} y={12} size={8} fill={C}>load port</T>
+      <T x={250} y={12} size={8} fill={C}>discharge</T>
+      <line x1={60} y1={18} x2={60} y2={112} stroke={D} strokeDasharray="2 3" />
+      <line x1={250} y1={18} x2={250} y2={112} stroke={D} strokeDasharray="2 3" />
+      {rows.map(([t, pass], i) => {
+        const y = 26 + i * 22;
+        return (
+          <g key={t}>
+            <T x={4} y={y + 9} anchor="start" size={8.5} fill={C} weight={500}>{t}</T>
+            <rect x={60} y={y} width={pass - 60} height={12} fill="#2E2A22" stroke={C} strokeDasharray="2 2" />
+            <rect x={pass} y={y} width={280 - pass} height={12} fill="#3A3220" stroke={B} />
+            <circle cx={pass} cy={y + 6} r={3} fill={R} />
+          </g>
+        );
+      })}
+      <rect x={60} y={118} width={10} height={8} fill="#2E2A22" stroke={C} strokeDasharray="2 2" />
+      <T x={74} y={125} anchor="start" size={8}>seller's risk</T>
+      <rect x={150} y={118} width={10} height={8} fill="#3A3220" stroke={B} />
+      <T x={164} y={125} anchor="start" size={8}>buyer's risk</T>
+      <circle cx={252} cy={122} r={3} fill={R} />
+      <T x={258} y={125} anchor="start" size={8}>passes</T>
+    </svg>
+  );
+}
+
+function RiskTitle() {
+  return (
+    <svg viewBox="0 0 300 104">
+      <line x1={20} y1={50} x2={285} y2={50} stroke={D} />
+      {[[30, 'contract'], [110, 'loading'], [200, 'payment'], [270, 'discharge']].map(([x, l]) => (
+        <g key={l as string}>
+          <circle cx={x as number} cy={50} r={3} fill={C} />
+          <T x={x as number} y={66} size={8}>{l}</T>
+        </g>
+      ))}
+      <Arrow x1={110} y1={34} x2={285} y2={34} color={B} />
+      <T x={112} y={27} anchor="start" size={8.5} fill={B}>risk is the buyer's</T>
+      <Arrow x1={200} y1={80} x2={285} y2={80} color={C} />
+      <T x={202} y={96} anchor="start" size={8.5} fill={C}>title is the buyer's</T>
+      <rect x={110} y={74} width={90} height={12} fill="#2A1512" stroke={R} />
+      <T x={155} y={96} size={8} fill={R}>risk without title</T>
+    </svg>
+  );
+}
+
+function BlFunctions() {
+  return (
+    <svg viewBox="0 0 300 110">
+      <rect x={118} y={10} width={64} height={84} fill="#1C1A12" stroke={B} />
+      <T x={150} y={30} fill={B} size={10} weight={500}>B/L</T>
+      {[44, 54, 64, 74].map((y) => <line key={y} x1={128} y1={y} x2={172} y2={y} stroke={D} />)}
+      <Arrow x1={116} y1={30} x2={70} y2={22} color={M} />
+      <T x={6} y={20} anchor="start" size={8.5} fill={C}>receipt</T>
+      <T x={6} y={31} anchor="start" size={7.5}>"we loaded this"</T>
+      <Arrow x1={116} y1={74} x2={70} y2={84} color={M} />
+      <T x={6} y={84} anchor="start" size={8.5} fill={C}>carriage contract</T>
+      <T x={6} y={95} anchor="start" size={7.5}>terms of the voyage</T>
+      <Arrow x1={184} y1={52} x2={226} y2={52} color={B} />
+      <T x={232} y={50} anchor="start" size={8.5} fill={B}>title</T>
+      <T x={232} y={61} anchor="start" size={7.5}>holder can claim</T>
+      <T x={232} y={71} anchor="start" size={7.5}>the cargo</T>
+    </svg>
+  );
+}
+
+function PaperVsShip() {
+  return (
+    <svg viewBox="0 0 300 100">
+      <T x={6} y={22} anchor="start" size={8.5} fill={C}>ship</T>
+      <rect x={60} y={14} width={110} height={12} fill="#1C1A12" stroke={B} />
+      <T x={176} y={24} anchor="start" size={8} fill={B}>arrives day 10</T>
+      <T x={6} y={58} anchor="start" size={8.5} fill={C}>originals</T>
+      {['seller', 'bank', 'trader', 'bank', 'buyer'].map((s, i) => (
+        <g key={i}>
+          <rect x={60 + i * 46} y={48} width={42} height={14} fill="none" stroke={M} />
+          <T x={81 + i * 46} y={58} size={7.5}>{s}</T>
+        </g>
+      ))}
+      <line x1={170} y1={8} x2={170} y2={84} stroke={R} strokeDasharray="3 3" />
+      <T x={170} y={94} size={8} fill={R}>discharge against an LOI</T>
+    </svg>
+  );
+}
+
+function LcFlow() {
+  return (
+    <svg viewBox="0 0 300 120">
+      <Box x={6} y={8} w={84} h={28} label="Buyer" sub="applicant" />
+      <Box x={210} y={8} w={84} h={28} label="Seller" sub="beneficiary" hi />
+      <Box x={6} y={84} w={84} h={28} label="Issuing bank" />
+      <Box x={210} y={84} w={84} h={28} label="Advising bank" />
+      <Arrow x1={48} y1={38} x2={48} y2={82} color={M} />
+      <T x={52} y={63} anchor="start" size={7.5}>1 apply</T>
+      <Arrow x1={92} y1={94} x2={208} y2={94} color={M} />
+      <T x={150} y={89} size={7.5}>2 LC opened</T>
+      <Arrow x1={252} y1={82} x2={252} y2={38} color={M} />
+      <T x={256} y={63} anchor="start" size={7.5}>3 advised</T>
+      <Arrow x1={208} y1={28} x2={92} y2={28} color={C} dash />
+      <T x={150} y={22} size={7.5} fill={C}>4 cargo shipped</T>
+      <Arrow x1={208} y1={104} x2={92} y2={104} color={B} />
+      <T x={150} y={117} size={7.5} fill={B}>5 documents in, payment out</T>
+    </svg>
+  );
+}
+
 export const FIGURES: Record<string, () => React.ReactElement> = {
+  'incoterms-risk': IncotermsRisk,
+  'risk-title': RiskTitle,
+  'bl-functions': BlFunctions,
+  'paper-vs-ship': PaperVsShip,
+  'lc-flow': LcFlow,
   'two-contracts': TwoContracts,
   'three-transformations': ThreeTransformations,
   'founding-timeline': FoundingTimeline,
