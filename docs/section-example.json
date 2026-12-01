@@ -1,0 +1,205 @@
+{
+ "lessons": [
+  {
+   "id": "8.3",
+   "title": "Letters of credit",
+   "category": 8,
+   "keyPoints": [
+    "A **documentary letter of credit (LC)** is a bank's promise to pay the seller when it presents **documents that comply** with the LC. It swaps buyer credit risk for **bank risk**.",
+    "The parties: the **applicant** (buyer) asks its **issuing bank** to open the LC in favour of the **beneficiary** (seller). An **advising bank** passes it on; a **confirming bank** adds its own promise.",
+    "Most LCs follow the ICC's **UCP 600**. Banks deal **in documents, not goods**, and apply **strict compliance**: a typo can be a discrepancy."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "lc-flow",
+     "title": "How an LC pays",
+     "body": "The buyer's bank promises to pay. The seller ships, presents compliant documents, and is paid by the bank, not the buyer."
+    },
+    "1": {
+     "kind": "table",
+     "title": "Who is who in an LC",
+     "rows": [
+      [
+       "Applicant",
+       "Buyer"
+      ],
+      [
+       "Issuing bank",
+       "Buyer's bank, makes the promise"
+      ],
+      [
+       "Beneficiary",
+       "Seller"
+      ],
+      [
+       "Advising bank",
+       "Passes the LC to the seller"
+      ],
+      [
+       "Nominated bank",
+       "Where the seller presents; checks and may pay"
+      ],
+      [
+       "Confirming bank",
+       "Adds its own promise"
+      ]
+     ],
+     "body": "One bank can play two roles, such as advising and confirming."
+    },
+    "2": {
+     "kind": "case",
+     "title": "Documents, not goods",
+     "body": "In February 2023 Trafigura said nickel cargoes it had bought held lower-value material instead, and booked a charge of about $577m. A bank paying under an LC would have paid anyway if the papers complied. LCs protect against non-payment, not against what is in the container.",
+     "source": "Trafigura, February 2023"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "In an LC, the beneficiary is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "The seller, who gets paid"
+      },
+      {
+       "key": "B",
+       "text": "The confirming bank"
+      },
+      {
+       "key": "C",
+       "text": "The buyer, who applies"
+      },
+      {
+       "key": "D",
+       "text": "The issuing bank"
+      }
+     ],
+     "answer": "A",
+     "why": "The LC is opened in favour of the seller."
+    },
+    {
+     "type": "mc",
+     "prompt": "What does a confirming bank add?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Its own promise to pay"
+      },
+      {
+       "key": "B",
+       "text": "Cheaper finance for the buyer"
+      },
+      {
+       "key": "C",
+       "text": "A check of the cargo's quality"
+      },
+      {
+       "key": "D",
+       "text": "A longer expiry date"
+      }
+     ],
+     "answer": "A",
+     "why": "Confirmation protects the seller if the issuing bank or its country fails."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which rules do most documentary LCs follow?",
+     "options": [
+      {
+       "key": "A",
+       "text": "UCP 600"
+      },
+      {
+       "key": "B",
+       "text": "Worldscale"
+      },
+      {
+       "key": "C",
+       "text": "Incoterms 2020"
+      },
+      {
+       "key": "D",
+       "text": "ISDA"
+      }
+     ],
+     "answer": "A",
+     "why": "The ICC's Uniform Customs and Practice for Documentary Credits, 2007 revision."
+    },
+    {
+     "type": "mc",
+     "prompt": "Under UCP 600, how long does a bank have to examine documents?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Up to five banking days"
+      },
+      {
+       "key": "B",
+       "text": "Until the LC expires"
+      },
+      {
+       "key": "C",
+       "text": "One hour"
+      },
+      {
+       "key": "D",
+       "text": "Thirty days"
+      }
+     ],
+     "answer": "A",
+     "why": "Article 14 sets a maximum of five banking days after presentation."
+    },
+    {
+     "type": "mc",
+     "prompt": "Unless the LC says otherwise, documents must be presented within:",
+     "options": [
+      {
+       "key": "A",
+       "text": "21 days after shipment"
+      },
+      {
+       "key": "B",
+       "text": "90 days after shipment"
+      },
+      {
+       "key": "C",
+       "text": "5 days after shipment"
+      },
+      {
+       "key": "D",
+       "text": "1 year after shipment"
+      }
+     ],
+     "answer": "A",
+     "why": "UCP 600 Article 14(c), and always before the LC expires."
+    },
+    {
+     "type": "mc",
+     "prompt": "What does a standby LC (SBLC) do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Pays only if the buyer fails to pay"
+      },
+      {
+       "key": "B",
+       "text": "Pays on every shipment"
+      },
+      {
+       "key": "C",
+       "text": "Finances the seller's storage"
+      },
+      {
+       "key": "D",
+       "text": "Replaces the B/L"
+      }
+     ],
+     "answer": "A",
+     "why": "The seller trades on open terms with the SBLC as a safety net."
+    }
+   ]
+  }
+ ]
+}

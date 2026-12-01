@@ -36,6 +36,14 @@ export const CATEGORY_TITLES: Record<number, string> = {
   6: 'Operator workflow',
   7: 'Delivery terms and contracts',
   8: 'Documents and payment',
+  9: 'Shipping and chartering',
+  10: 'Quality, quantity and inspection',
+  11: 'Compliance and sanctions',
+  12: 'Risk basics',
+  13: 'Energy markets',
+  14: 'Metals markets',
+  15: 'Market drivers',
+  16: 'Firm profiles',
 };
 
 const byId = new Map(LESSONS.map((l) => [l.id, l]));
