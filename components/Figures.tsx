@@ -353,7 +353,7 @@ function TimeZones() {
       {[0, 6, 12, 18, 24].map((h) => (
         <g key={h}>
           <line x1={x(h)} y1={8} x2={x(h)} y2={80} stroke="#2A2824" />
-          <T x={x(h)} y={94} size={8} fill={D}>{`${h}:00`}</T>
+          <T x={x(h)} y={94} anchor={h === 24 ? "end" : h === 0 ? "start" : "middle"} size={8} fill={D}>{`${h}:00`}</T>
         </g>
       ))}
       {rows.map(([n, a, b], i) => (
@@ -388,6 +388,146 @@ function PositionReport() {
   );
 }
 
+const Curve = ({ pts, color, dash }: { pts: [number, number][]; color: string; dash?: boolean }) => (
+  <polyline points={pts.map((p) => p.join(',')).join(' ')} fill="none" stroke={color} strokeWidth="1.6" strokeDasharray={dash ? '4 3' : undefined} />
+);
+
+function ForwardCurves() {
+  const xs = [30, 80, 130, 180, 230, 280];
+  return (
+    <svg viewBox="0 0 300 110">
+      <line x1="24" y1="90" x2="290" y2="90" stroke={D} />
+      <Curve pts={xs.map((x, i) => [x, 24 + i * i * 2.2] as [number, number])} color={B} />
+      <Curve pts={xs.map((x, i) => [x, 80 - i * 9] as [number, number])} color={C} dash />
+      <T x={286} y={84} anchor="end" fill={B} size={9}>backwardation</T>
+      <T x={286} y={28} anchor="end" fill={C} size={9}>contango</T>
+      <T x={30} y={104} anchor="start" size={8} fill={D}>prompt</T>
+      <T x={280} y={104} anchor="end" size={8} fill={D}>later months →</T>
+    </svg>
+  );
+}
+
+function FlatSpread() {
+  return (
+    <svg viewBox="0 0 300 100">
+      <line x1="20" y1="80" x2="290" y2="80" stroke={D} />
+      <Curve pts={[[40, 50], [270, 46]]} color={D} dash />
+      <Curve pts={[[40, 30], [270, 26]]} color={C} />
+      <circle cx="90" cy="29" r="4" fill={B} />
+      <circle cx="220" cy="27" r="4" fill={R} />
+      <T x={90} y={18} fill={B} size={9}>long Mar</T>
+      <T x={220} y={16} fill={R} size={9}>short Apr</T>
+      <T x={155} y={96} size={8}>curve shifts up together → P&L ≈ 0</T>
+    </svg>
+  );
+}
+
+function BidOffer() {
+  return (
+    <svg viewBox="0 0 300 90">
+      <rect x={20} y={30} width={110} height={28} fill="#1C1A12" stroke={B} />
+      <rect x={170} y={30} width={110} height={28} fill="none" stroke={C} />
+      <T x={75} y={48} fill={B} size={11} weight={600}>Bid 70.10</T>
+      <T x={225} y={48} fill={C} size={11} weight={600}>Offer 70.30</T>
+      <T x={150} y={22} size={8.5} fill={M}>spread 0.20</T>
+      <line x1={130} y1={26} x2={170} y2={26} stroke={M} />
+      <T x={75} y={76} size={8}>you hit it to sell</T>
+      <T x={225} y={76} size={8}>you lift it to buy</T>
+    </svg>
+  );
+}
+
+function PhysicalPaper() {
+  return (
+    <svg viewBox="0 0 300 100">
+      <Box x={4} y={22} w={120} h={44} label="Physical cargo" sub="real barrels, ships, docs" />
+      <Box x={176} y={22} w={120} h={44} label="Paper hedge" sub="futures or swaps, cash" hi />
+      <line x1={126} y1={44} x2={174} y2={44} stroke={B} strokeDasharray="3 3" />
+      <T x={150} y={38} size={8} fill={B}>price link</T>
+      <T x={150} y={90} size={8}>long physical + short paper = flat price</T>
+    </svg>
+  );
+}
+
+function CallPayoff() {
+  return (
+    <svg viewBox="0 0 300 110">
+      <line x1="24" y1="70" x2="290" y2="70" stroke={D} />
+      <Curve pts={[[30, 80], [150, 80], [270, 20]]} color={B} />
+      <line x1="150" y1="12" x2="150" y2="94" stroke={D} strokeDasharray="2 3" />
+      <T x={150} y={104} size={8.5} fill={C}>strike</T>
+      <T x={60} y={94} size={8} fill={R}>lose the premium</T>
+      <T x={250} y={14} anchor="end" size={8} fill={B}>gain as price rises</T>
+      <T x={286} y={66} anchor="end" size={8} fill={D}>price →</T>
+    </svg>
+  );
+}
+
+function Crack321() {
+  return (
+    <svg viewBox="0 0 300 100">
+      <Box x={4} y={30} w={84} h={36} label="3 bbl crude" />
+      <Box x={120} y={30} w={60} h={36} label="Refinery" hi />
+      <Box x={212} y={10} w={84} h={30} label="2 bbl gasoline" />
+      <Box x={212} y={56} w={84} h={30} label="1 bbl diesel" />
+      <Arrow x1={90} y1={48} x2={118} y2={48} />
+      <Arrow x1={182} y1={42} x2={210} y2={26} />
+      <Arrow x1={182} y1={54} x2={210} y2={70} />
+      <T x={150} y={96} size={8}>crack = products value − crude cost</T>
+    </svg>
+  );
+}
+
+function Basis() {
+  return (
+    <svg viewBox="0 0 300 110">
+      <line x1="24" y1="96" x2="290" y2="96" stroke={D} />
+      <Curve pts={[[30, 40], [80, 52], [130, 46], [180, 64], [230, 58], [280, 70]]} color={C} />
+      <Curve pts={[[30, 46], [80, 56], [130, 54], [180, 66], [230, 68], [280, 76]]} color={B} dash />
+      <line x1="230" y1="58" x2="230" y2="68" stroke={R} strokeWidth="2" />
+      <T x={238} y={52} anchor="start" size={8} fill={R}>basis</T>
+      <T x={34} y={30} anchor="start" size={8.5} fill={C}>physical</T>
+      <T x={34} y={64} anchor="start" size={8.5} fill={B}>hedge</T>
+    </svg>
+  );
+}
+
+function Laycan() {
+  const days = [8, 9, 10, 11, 12, 13, 14];
+  return (
+    <svg viewBox="0 0 300 90">
+      {days.map((d, i) => {
+        const x = 10 + i * 40;
+        const inWin = d >= 10 && d <= 12;
+        return (
+          <g key={d}>
+            <rect x={x} y={20} width="36" height="36" fill={inWin ? '#1C1A12' : 'none'} stroke={inWin ? B : D} />
+            <T x={x + 18} y={43} fill={inWin ? B : C} size={11}>{d}</T>
+          </g>
+        );
+      })}
+      <T x={150} y={72} size={8.5} fill={B}>laycan 10–12 May</T>
+      <T x={270} y={14} size={8} fill={R}>too late</T>
+    </svg>
+  );
+}
+
+function LoadCurve() {
+  const hours = Array.from({ length: 24 }, (_, h) => h);
+  const load = (h: number) => 50 + (h >= 8 && h < 20 ? 30 : 0) + 8 * Math.sin(((h - 6) / 24) * Math.PI * 2);
+  return (
+    <svg viewBox="0 0 300 110">
+      <rect x={24 + (8 / 24) * 260} y={10} width={(12 / 24) * 260} height={76} fill="#1C1A12" stroke={B} strokeDasharray="3 3" />
+      <rect x={24} y={60} width={260} height={26} fill="none" stroke={M} />
+      <Curve pts={hours.map((h) => [24 + (h / 23) * 260, 96 - load(h)] as [number, number])} color={C} />
+      <T x={154} y={22} size={8.5} fill={B}>peakload 08–20</T>
+      <T x={40} y={78} anchor="start" size={8.5} fill={M}>baseload: every hour</T>
+      <T x={24} y={102} anchor="start" size={8} fill={D}>00:00</T>
+      <T x={284} y={102} anchor="end" size={8} fill={D}>24:00</T>
+    </svg>
+  );
+}
+
 export const FIGURES: Record<string, () => React.ReactElement> = {
   'two-contracts': TwoContracts,
   'three-transformations': ThreeTransformations,
@@ -406,4 +546,13 @@ export const FIGURES: Record<string, () => React.ReactElement> = {
   'trade-lifecycle': TradeLifecycle,
   'time-zones': TimeZones,
   'position-report': PositionReport,
+  'forward-curves': ForwardCurves,
+  'flat-spread': FlatSpread,
+  'bid-offer': BidOffer,
+  'physical-paper': PhysicalPaper,
+  'call-payoff': CallPayoff,
+  'crack-321': Crack321,
+  basis: Basis,
+  laycan: Laycan,
+  'load-curve': LoadCurve,
 };

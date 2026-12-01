@@ -316,12 +316,12 @@
           "2,000,000 bbl"
         ],
         [
-          "Crude at",
-          "$70 / bbl"
+          "Crude at (illustrative)",
+          "$80 / bbl"
         ],
         [
           "Cargo value",
-          "$140,000,000"
+          "$160,000,000"
         ]
       ],
       "body": "Operators are sometimes seen as back office, but one tanker they run can be worth more than many companies. A wrong date on one document can delay payment of the whole sum."
@@ -330,7 +330,7 @@
       "kind": "number",
       "value": "1744",
       "title": "Roots of the Baltic Exchange",
-      "body": "Shipping freight is still priced in London by the Baltic Exchange, whose story began in 1744 at the Virginia and Baltick Coffee House. Chartering teams watch its freight indices every day.",
+      "body": "The Baltic Exchange in London, whose story began in 1744 at the Virginia and Baltick Coffee House, publishes the freight indices chartering teams watch every day. Freight itself is agreed between owners and charterers, usually through brokers.",
       "source": "Baltic Exchange"
     },
     "4": {
@@ -352,7 +352,7 @@
       "rows": [
         [
           "Sub vessel",
-          "buyer must accept the ship"
+          "the other side must accept the ship"
         ],
         [
           "Sub credit",
@@ -446,16 +446,16 @@
       "title": "A three-line arb check",
       "rows": [
         [
-          "Diesel in Rotterdam",
-          "$700 / t"
+          "Gasoline in Rotterdam",
+          "$750 / t"
         ],
         [
           "Freight + costs to New York",
           "$30 / t"
         ],
         [
-          "Diesel in New York",
-          "$745 / t"
+          "Gasoline in New York",
+          "$795 / t"
         ],
         [
           "Arb margin",
@@ -532,13 +532,550 @@
     "3": {
       "kind": "case",
       "title": "A handover that saves a cargo",
-      "body": "A late-night problem at a US port is morning for nobody in Geneva, but mid-afternoon for Houston. A clear handover, with the ship, the issue and who to call, lets the next desk fix it before Europe wakes up."
+      "body": "A problem at a US Gulf port that blows up at 17:30 in Geneva is only mid-morning in Houston. A clear handover, with the ship, the issue and who to call, lets Houston fix it while Europe sleeps."
     },
     "4": {
       "kind": "figure",
       "figure": "position-report",
       "title": "Reading a position report",
-      "body": "Bars above the line are long, below are short. Here the book is long March, nearly flat April and short May: a spread position, not a bet on the flat price."
+      "body": "Bars above the line are long, below are short. Here the book is long March and short May. Because those two roughly offset, it is mainly a spread position, not a bet on the flat price."
+    }
+  },
+  "3.1": {
+    "0": {
+      "kind": "example",
+      "title": "How a long position moves",
+      "rows": [
+        [
+          "Bought",
+          "600,000 bbl, unhedged"
+        ],
+        [
+          "Market",
+          "+$1.00 / bbl"
+        ],
+        [
+          "P&L",
+          "+$600,000"
+        ]
+      ],
+      "body": "The same move down would cost the same amount. That is why most physical longs are hedged."
+    },
+    "1": {
+      "kind": "case",
+      "title": "When a short could not cover",
+      "body": "In March 2022 Tsingshan, a Chinese nickel giant, held a huge short on the LME. When prices spiked it could not easily deliver the right metal or pay the margin, and the price more than doubled in hours. A short is only safe if you can find the supply."
+    },
+    "2": {
+      "kind": "figure",
+      "figure": "flat-spread",
+      "title": "Flat on price, exposed on spread",
+      "body": "Long March and short April of the same size: a parallel move in the curve does nothing, but if March weakens against April, the book loses."
+    },
+    "3": {
+      "kind": "figure",
+      "figure": "position-report",
+      "title": "The book, month by month",
+      "body": "Each bar is the net exposure for one month. The trader reads this every morning to see where the risk sits."
+    }
+  },
+  "3.2": {
+    "0": {
+      "kind": "figure",
+      "figure": "bid-offer",
+      "title": "Bid, offer and the gap",
+      "body": "The buyer's best price is on the left, the seller's on the right. A deal happens when one side crosses the gap."
+    },
+    "1": {
+      "kind": "example",
+      "title": "Firm or indicative?",
+      "rows": [
+        [
+          "'Indic 70.20'",
+          "a guide, no commitment"
+        ],
+        [
+          "'Firm 70.20 for 15 min'",
+          "accept in time and it is a deal"
+        ]
+      ],
+      "body": "Desks are careful to say which is which, because a firm price on a recorded line can be held against you."
+    },
+    "2": {
+      "kind": "case",
+      "title": "Subs can save you",
+      "body": "A buyer agrees a cargo subject to vessel acceptance, then finds the proposed ship failed a recent inspection. Because the subject never cleared, the buyer can walk away without a dispute."
+    },
+    "3": {
+      "kind": "example",
+      "title": "A negotiation in four lines",
+      "rows": [
+        [
+          "Seller",
+          "offers Dated +1.50"
+        ],
+        [
+          "Buyer",
+          "counters +1.10"
+        ],
+        [
+          "Seller",
+          "counters +1.30"
+        ],
+        [
+          "Buyer",
+          "'+1.30 mine'"
+        ]
+      ],
+      "body": "Each counter replaces the last price. The final 'mine' lifts the offer and makes the deal."
+    },
+    "4": {
+      "kind": "case",
+      "title": "Tenders set the tone",
+      "body": "State buyers and sellers, such as Indian refiners or Middle East NOCs, often trade through tenders. When the results are known, the winning price is watched by the whole market as a signal of value."
+    },
+    "5": {
+      "kind": "table",
+      "title": "Spot or term?",
+      "rows": [
+        [
+          "Spot",
+          "one cargo, priced now"
+        ],
+        [
+          "Term",
+          "regular cargoes, months or years"
+        ],
+        [
+          "Why term",
+          "secure supply or outlet"
+        ],
+        [
+          "Why spot",
+          "flexibility and opportunity"
+        ]
+      ],
+      "body": "Most desks run a mix: term deals as the base, spot deals around them."
+    }
+  },
+  "3.3": {
+    "0": {
+      "kind": "figure",
+      "figure": "physical-paper",
+      "title": "Same price, two worlds",
+      "body": "The physical cargo and the paper hedge are linked by price, not by barrels. The paper is settled in cash and never touches a ship."
+    },
+    "1": {
+      "kind": "math",
+      "title": "Lots to barrels",
+      "rows": [
+        [
+          "Cargo",
+          "1,000,000 bbl"
+        ],
+        [
+          "One Brent lot",
+          "1,000 bbl"
+        ],
+        [
+          "Lots to hedge",
+          "1,000"
+        ]
+      ],
+      "body": "Getting this number wrong by a zero is a classic junior mistake, so always check lots against barrels."
+    },
+    "2": {
+      "kind": "example",
+      "title": "How a swap works",
+      "rows": [
+        [
+          "You pay",
+          "fixed $78 / bbl"
+        ],
+        [
+          "You receive",
+          "average of March"
+        ],
+        [
+          "March averages",
+          "$81"
+        ],
+        [
+          "You receive net",
+          "$3 / bbl"
+        ]
+      ],
+      "body": "Paired with a physical purchase priced on the March average, your cost is locked at about $78."
+    },
+    "3": {
+      "kind": "case",
+      "title": "Why EFPs exist",
+      "body": "A trader with a long futures position wants real barrels instead. With an EFP, both sides swap futures for a physical deal at an agreed difference, without moving the futures market."
+    },
+    "4": {
+      "kind": "figure",
+      "figure": "call-payoff",
+      "title": "A call option's payoff",
+      "body": "Below the strike the buyer lets it expire and loses only the premium. Above it, every dollar of price rise is a dollar of gain."
+    }
+  },
+  "3.4": {
+    "0": {
+      "kind": "figure",
+      "figure": "forward-curves",
+      "title": "Two shapes of the curve",
+      "body": "The same commodity can flip between shapes as supply and demand change."
+    },
+    "1": {
+      "kind": "case",
+      "title": "2022: a very tight market",
+      "body": "After Russia invaded Ukraine in 2022, Brent swung into steep backwardation and European diesel cracks hit record highs. Prompt barrels were worth far more than later ones, so no one wanted to store."
+    },
+    "2": {
+      "kind": "case",
+      "title": "2020: super contango",
+      "body": "In April 2020 demand collapsed and later months traded far above prompt. Traders filled onshore tanks and chartered tankers just to store crude, earning the contango."
+    },
+    "3": {
+      "kind": "example",
+      "title": "Reading a time spread",
+      "rows": [
+        [
+          "March",
+          "$80.00"
+        ],
+        [
+          "April",
+          "$79.40"
+        ],
+        [
+          "Mar/Apr spread",
+          "+$0.60 backwardation"
+        ]
+      ],
+      "body": "A positive prompt-minus-later spread means backwardation. Traders quote it as 'Mar/Apr 60 cents'."
+    },
+    "4": {
+      "kind": "figure",
+      "figure": "crack-321",
+      "title": "The 3-2-1 crack",
+      "body": "A classic refining margin: three barrels of crude make about two of gasoline and one of distillate. The value of the products minus the crude cost is the crack."
+    },
+    "5": {
+      "kind": "case",
+      "title": "When rolling hurts",
+      "body": "In 1993 a US unit of Metallgesellschaft hedged long-term fixed-price sales with short-dated futures it kept rolling. When the market fell and moved into contango, the margin calls and roll costs led to losses of about $1.3 billion. Rolling is never free."
+    },
+    "6": {
+      "kind": "math",
+      "title": "A simple spark spread",
+      "rows": [
+        [
+          "Power",
+          "€90 / MWh"
+        ],
+        [
+          "Gas",
+          "€35 / MWh of gas"
+        ],
+        [
+          "Efficiency 50%",
+          "2 MWh gas per MWh power"
+        ],
+        [
+          "Spark spread",
+          "90 − 70 = €20 / MWh"
+        ]
+      ],
+      "body": "Real spreads also take off carbon costs: then it is called a clean spark spread."
+    }
+  },
+  "3.5": {
+    "0": {
+      "kind": "example",
+      "title": "MTM in one line",
+      "rows": [
+        [
+          "Long",
+          "300,000 bbl bought at $78"
+        ],
+        [
+          "Today's mark",
+          "$80"
+        ],
+        [
+          "MTM",
+          "+$600,000"
+        ]
+      ],
+      "body": "Marked every evening, so the number changes daily until the barrels are sold."
+    },
+    "1": {
+      "kind": "table",
+      "title": "Realised vs unrealised",
+      "rows": [
+        [
+          "Realised",
+          "position closed, P&L locked"
+        ],
+        [
+          "Unrealised",
+          "position open, P&L can change"
+        ]
+      ],
+      "body": "Traders care about both, but only realised P&L turns into cash."
+    },
+    "2": {
+      "kind": "example",
+      "title": "Flat price vs differential",
+      "rows": [
+        [
+          "Dated Brent",
+          "$80.00"
+        ],
+        [
+          "Differential",
+          "−$0.50"
+        ],
+        [
+          "Cargo price",
+          "$79.50"
+        ]
+      ],
+      "body": "The trader hedges the $80 and lives on the −$0.50. That 50 cents is where the skill shows."
+    },
+    "3": {
+      "kind": "table",
+      "title": "A P&L explain",
+      "rows": [
+        [
+          "Price moves on old positions",
+          "+$120k"
+        ],
+        [
+          "New deals today",
+          "+$40k"
+        ],
+        [
+          "Basis move",
+          "−$30k"
+        ],
+        [
+          "Costs (freight, demurrage)",
+          "−$10k"
+        ],
+        [
+          "Total change",
+          "+$120k"
+        ]
+      ],
+      "body": "If the pieces do not add up to the total, something is booked wrong."
+    },
+    "4": {
+      "kind": "figure",
+      "figure": "basis",
+      "title": "Why a hedged book still moves",
+      "body": "The physical price and the hedge usually move together, but not exactly. The gap between them, the basis, is what is left."
+    }
+  },
+  "3.6": {
+    "0": {
+      "kind": "table",
+      "title": "Tanker sizes",
+      "rows": [
+        [
+          "VLCC",
+          "about 2 million bbl crude"
+        ],
+        [
+          "Suezmax",
+          "about 1 million bbl"
+        ],
+        [
+          "Aframax",
+          "about 600–750 kb"
+        ],
+        [
+          "MR",
+          "about 30–50 kt products"
+        ]
+      ],
+      "body": "When a trader says 'a cargo', the ship size tells you how big it is."
+    },
+    "1": {
+      "kind": "case",
+      "title": "Liftings under a term deal",
+      "body": "A refinery with a 12-month term contract might lift one cargo a month. Each lifting gets its own nomination, laycan and documents, so one term deal creates twelve sets of work for Ops."
+    },
+    "2": {
+      "kind": "math",
+      "title": "Tolerance in barrels",
+      "rows": [
+        [
+          "Nominal",
+          "600,000 bbl"
+        ],
+        [
+          "Tolerance",
+          "±5%"
+        ],
+        [
+          "Range",
+          "570,000 – 630,000 bbl"
+        ]
+      ],
+      "body": "The side holding the option picks the final quantity. That option has real value when prices move."
+    },
+    "3": {
+      "kind": "figure",
+      "figure": "laycan",
+      "title": "Laycan on a calendar",
+      "body": "The ship must arrive inside the window. Arrive late and the other side may cancel."
+    },
+    "4": {
+      "kind": "table",
+      "title": "Units by market",
+      "rows": [
+        [
+          "Crude",
+          "barrels (bbl, kb, Mb)"
+        ],
+        [
+          "European products",
+          "tonnes"
+        ],
+        [
+          "Metals",
+          "tonnes"
+        ],
+        [
+          "US gas",
+          "MMBtu"
+        ],
+        [
+          "Power",
+          "MWh"
+        ]
+      ],
+      "body": "One barrel is about 159 litres. For diesel, roughly 7.5 barrels make a tonne."
+    },
+    "5": {
+      "kind": "figure",
+      "figure": "load-curve",
+      "title": "Baseload and peakload",
+      "body": "Baseload covers every hour. Peakload covers the busy weekday hours when demand, and usually prices, are higher."
+    }
+  },
+  "3.7": {
+    "0": {
+      "kind": "example",
+      "title": "A deal in one word",
+      "rows": [
+        [
+          "Broker",
+          "'May/Jun 0.35 offered'"
+        ],
+        [
+          "You",
+          "'mine'"
+        ],
+        [
+          "Broker",
+          "'done, recap to follow'"
+        ]
+      ],
+      "body": "That single word on a recorded chat is a binding trade. Read twice, type once."
+    },
+    "1": {
+      "kind": "table",
+      "title": "Who did what",
+      "rows": [
+        [
+          "'Paid 0.40'",
+          "a buyer lifted the offer"
+        ],
+        [
+          "'Given 0.30'",
+          "a seller hit the bid"
+        ]
+      ],
+      "body": "Paid prints tell you buyers are keen; given prints say sellers are pushing."
+    },
+    "2": {
+      "kind": "case",
+      "title": "Why 'off' matters",
+      "body": "Prices can move fast. A trader who forgets to pull a stale offer can be held to it when someone types 'mine'. Typing 'off' the moment you no longer want the price avoids that."
+    },
+    "3": {
+      "kind": "example",
+      "title": "Size and legs",
+      "rows": [
+        [
+          "Outright",
+          "'Brent Mar, 50 lots'"
+        ],
+        [
+          "Spread",
+          "'Mar/Apr, 50 lots'"
+        ],
+        [
+          "Clip",
+          "'what clip?' = how many lots?"
+        ]
+      ],
+      "body": "A spread trade is quoted as one number, but books as two legs."
+    },
+    "4": {
+      "kind": "example",
+      "title": "Working an order",
+      "rows": [
+        [
+          "You",
+          "'Buy 100 kt at +12 or better, good till 5pm'"
+        ],
+        [
+          "Broker",
+          "works it on the screen"
+        ],
+        [
+          "Fill",
+          "'Done 100 kt at +12'"
+        ]
+      ],
+      "body": "The order stays live until it fills, expires or you cancel it."
+    }
+  },
+  "3.8": {
+    "0": {
+      "kind": "table",
+      "title": "Tight vs long",
+      "rows": [
+        [
+          "Tight",
+          "low stocks, backwardation, high premiums"
+        ],
+        [
+          "Long",
+          "high stocks, contango, discounts"
+        ]
+      ],
+      "body": "Traders read the curve and differentials to tell which one they are in."
+    },
+    "1": {
+      "kind": "number",
+      "value": "$6 → $50",
+      "title": "Silver, 1979–1980",
+      "body": "The Hunt brothers bought silver until the price rose from about $6 an ounce in early 1979 to nearly $50 in January 1980. When exchange rules changed and the price crashed, their attempted corner failed. Squeezes work both ways."
+    },
+    "2": {
+      "kind": "case",
+      "title": "Afloat and distressed",
+      "body": "A cargo afloat with no buyer burns money every day in freight and financing. As discharge gets closer, the seller's position weakens and buyers bid lower: that is a distressed cargo."
+    },
+    "3": {
+      "kind": "case",
+      "title": "Daisy chains",
+      "body": "In the old 15-day Brent market of the 1980s, a single North Sea cargo could be bought and sold many times before it loaded, in long 'daisy chains'. Every link had to pass on nominations and documents."
     }
   }
 }

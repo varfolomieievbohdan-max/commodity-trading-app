@@ -1,0 +1,1352 @@
+{
+ "3.1": [
+  {
+   "type": "mc",
+   "prompt": "You bought a cargo and have not sold it or hedged it. You are:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long"
+    },
+    {
+     "key": "B",
+     "text": "Short"
+    },
+    {
+     "key": "C",
+     "text": "Flat"
+    }
+   ],
+   "answer": "A",
+   "why": "You own more than you have sold, so you gain if prices rise."
+  },
+  {
+   "type": "tf",
+   "prompt": "A long position gains when prices rise.",
+   "answer": "True",
+   "why": "If you own it, a higher price raises its value."
+  },
+  {
+   "type": "tf",
+   "prompt": "A short position gains when prices rise.",
+   "answer": "False",
+   "why": "A short gains when prices fall, because you can buy back cheaper than you sold."
+  },
+  {
+   "type": "fill",
+   "prompt": "Having sold more than you own makes you ____.",
+   "answer": "short",
+   "bank": [
+    "short",
+    "long",
+    "flat",
+    "square"
+   ],
+   "why": "A short position means net sold."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why must a physical short be covered with real supply?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You promised to deliver a real cargo"
+    },
+    {
+     "key": "B",
+     "text": "The exchange requires it"
+    },
+    {
+     "key": "C",
+     "text": "Shorts are illegal"
+    }
+   ],
+   "answer": "A",
+   "why": "A physical sale is a promise to deliver. You need to buy or produce the barrels to fill it."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which word means the same as flat?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Square"
+    },
+    {
+     "key": "B",
+     "text": "Tight"
+    },
+    {
+     "key": "C",
+     "text": "Prompt"
+    }
+   ],
+   "answer": "A",
+   "why": "Flat and square both mean no net exposure."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are long 500 kb of March and short 500 kb of April. The flat price rises $2. What happens to your P&L from the flat price move?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Roughly nothing: the legs offset"
+    },
+    {
+     "key": "B",
+     "text": "+$1 million"
+    },
+    {
+     "key": "C",
+     "text": "−$1 million"
+    }
+   ],
+   "answer": "A",
+   "why": "You are flat price overall. Only a change in the March/April spread moves your P&L."
+  },
+  {
+   "type": "tf",
+   "prompt": "Being flat on price means your book cannot lose money.",
+   "answer": "False",
+   "why": "You can still lose on spreads, such as time spreads or differentials."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is the book?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The set of positions a desk manages"
+    },
+    {
+     "key": "B",
+     "text": "The contract template"
+    },
+    {
+     "key": "C",
+     "text": "The ship's log"
+    }
+   ],
+   "answer": "A",
+   "why": "A book holds all of a desk's positions in one view."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does exposure show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "How much the book gains or loses on a price move"
+    },
+    {
+     "key": "B",
+     "text": "How many ships are at sea"
+    },
+    {
+     "key": "C",
+     "text": "The firm's credit rating"
+    }
+   ],
+   "answer": "A",
+   "why": "Exposure measures sensitivity to price moves, usually shown by month."
+  },
+  {
+   "type": "fill",
+   "prompt": "Exposure is usually shown by ____.",
+   "answer": "month",
+   "bank": [
+    "month",
+    "ship",
+    "trader",
+    "country"
+   ],
+   "why": "Positions are bucketed by delivery or pricing month, because each month's price can move differently."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You bought a fixed-price cargo of 1 Mb and sold 1,000 lots of Brent futures against it. Ignoring spreads, your flat price position is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flat"
+    },
+    {
+     "key": "B",
+     "text": "Long 2 Mb"
+    },
+    {
+     "key": "C",
+     "text": "Short 1 Mb"
+    }
+   ],
+   "answer": "A",
+   "why": "1,000 lots of 1,000 bbl is 1 Mb sold, which offsets the 1 Mb bought."
+  },
+  {
+   "type": "tf",
+   "prompt": "If you are long and the market falls, your unrealised P&L drops.",
+   "answer": "True",
+   "why": "Your position is worth less at the lower price."
+  }
+ ],
+ "3.2": [
+  {
+   "type": "fill",
+   "prompt": "The price a buyer is willing to pay is the ____.",
+   "answer": "bid",
+   "bank": [
+    "bid",
+    "offer",
+    "counter",
+    "recap"
+   ],
+   "why": "A bid is a buyer's price; an offer is a seller's price."
+  },
+  {
+   "type": "tf",
+   "prompt": "A firm price can be held against you if the other side accepts it.",
+   "answer": "True",
+   "why": "A firm price is a commitment: if it is accepted in time, you have a deal."
+  },
+  {
+   "type": "mc",
+   "prompt": "Bid 70.10, offer 70.30. Which statement is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A buyer pays 70.30 to lift the offer"
+    },
+    {
+     "key": "B",
+     "text": "A buyer pays 70.10 to lift the offer"
+    },
+    {
+     "key": "C",
+     "text": "A seller gets 70.30 to hit the bid"
+    }
+   ],
+   "answer": "A",
+   "why": "Lifting the offer means buying at the seller's price, 70.30. Hitting the bid sells at 70.10."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a counter do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Replaces the last price with a new one"
+    },
+    {
+     "key": "B",
+     "text": "Cancels the deal"
+    },
+    {
+     "key": "C",
+     "text": "Confirms the deal"
+    }
+   ],
+   "answer": "A",
+   "why": "A counter is a new price that replaces the previous bid or offer."
+  },
+  {
+   "type": "mc",
+   "prompt": "An NOC sells a cargo by inviting bids from several buyers by a deadline. This is a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tender"
+    },
+    {
+     "key": "B",
+     "text": "Book-out"
+    },
+    {
+     "key": "C",
+     "text": "Swap"
+    }
+   ],
+   "answer": "A",
+   "why": "Tenders are a common way for NOCs and utilities to buy or sell."
+  },
+  {
+   "type": "tf",
+   "prompt": "A spot deal is a one-off cargo.",
+   "answer": "True",
+   "why": "Spot means a single cargo; term means regular cargoes over months or years."
+  },
+  {
+   "type": "fill",
+   "prompt": "Regular cargoes over months or years are a ____ deal.",
+   "answer": "term",
+   "bank": [
+    "term",
+    "spot",
+    "prompt",
+    "tender"
+   ],
+   "why": "A term contract covers repeated liftings over a longer period."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A seller offers firm at 70.30 for 30 minutes. After 40 minutes you say 'I'll take it'. What is the status?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No deal unless the seller re-confirms"
+    },
+    {
+     "key": "B",
+     "text": "Deal done at 70.30"
+    },
+    {
+     "key": "C",
+     "text": "Deal done at the bid"
+    }
+   ],
+   "answer": "A",
+   "why": "The firm offer expired. The seller can refresh it or not."
+  },
+  {
+   "type": "mc",
+   "prompt": "What comes straight after a deal is done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A recap"
+    },
+    {
+     "key": "B",
+     "text": "The invoice"
+    },
+    {
+     "key": "C",
+     "text": "Discharge"
+    }
+   ],
+   "answer": "A",
+   "why": "The recap records the agreed terms right away."
+  },
+  {
+   "type": "tf",
+   "prompt": "Saying 'indicative' means you are committed to trade at that price.",
+   "answer": "False",
+   "why": "Indicative means a guide price with no commitment."
+  }
+ ],
+ "3.3": [
+  {
+   "type": "mc",
+   "prompt": "What is paper trading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trading financial contracts on a commodity's price"
+    },
+    {
+     "key": "B",
+     "text": "Trading shipping documents"
+    },
+    {
+     "key": "C",
+     "text": "Trading pulp and paper"
+    }
+   ],
+   "answer": "A",
+   "why": "Paper is a financial contract on the price, usually settled in cash."
+  },
+  {
+   "type": "fill",
+   "prompt": "One lot of NYMEX WTI futures is ____ barrels.",
+   "answer": "1,000",
+   "bank": [
+    "1,000",
+    "100",
+    "10,000",
+    "42"
+   ],
+   "why": "Like Brent, one WTI futures lot is 1,000 barrels."
+  },
+  {
+   "type": "tf",
+   "prompt": "Futures are standardised contracts traded on an exchange.",
+   "answer": "True",
+   "why": "Size, delivery month and terms are fixed by the exchange."
+  },
+  {
+   "type": "mc",
+   "prompt": "A trader wants to fix the price of 100 kb priced on the March average. Which tool fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A March average swap"
+    },
+    {
+     "key": "B",
+     "text": "A call option"
+    },
+    {
+     "key": "C",
+     "text": "A physical cargo for June"
+    }
+   ],
+   "answer": "A",
+   "why": "A swap exchanges the floating March average for a fixed price, matching the exposure."
+  },
+  {
+   "type": "fill",
+   "prompt": "A swap exchanges a fixed price for an average ____ price.",
+   "answer": "floating",
+   "bank": [
+    "floating",
+    "fixed",
+    "spot",
+    "forward"
+   ],
+   "why": "One side pays fixed, the other pays the floating average over the period."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does EFP stand for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Exchange of futures for physical"
+    },
+    {
+     "key": "B",
+     "text": "Export freight premium"
+    },
+    {
+     "key": "C",
+     "text": "Estimated final price"
+    }
+   ],
+   "answer": "A",
+   "why": "An EFP swaps a futures position for a physical one."
+  },
+  {
+   "type": "tf",
+   "prompt": "A put option gives the buyer the right to sell.",
+   "answer": "True",
+   "why": "A put is the right to sell at the strike; a call is the right to buy."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who has the obligation in an option?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The seller (writer)"
+    },
+    {
+     "key": "B",
+     "text": "The buyer"
+    },
+    {
+     "key": "C",
+     "text": "The exchange"
+    }
+   ],
+   "answer": "A",
+   "why": "The buyer has the right; the seller must perform if the buyer exercises."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You sold 50 lots of Brent futures to hedge a cargo. How many barrels did you hedge?",
+   "options": [
+    {
+     "key": "A",
+     "text": "50,000"
+    },
+    {
+     "key": "B",
+     "text": "5,000"
+    },
+    {
+     "key": "C",
+     "text": "500,000"
+    }
+   ],
+   "answer": "A",
+   "why": "50 lots × 1,000 barrels = 50,000 barrels."
+  },
+  {
+   "type": "tf",
+   "prompt": "Physical traders use paper mainly to hedge price risk.",
+   "answer": "True",
+   "why": "Paper lets them remove flat price risk and keep the physical margin."
+  },
+  {
+   "type": "mc",
+   "prompt": "An airline wants protection if jet fuel rises but still wants to benefit if it falls. Which fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy a call option"
+    },
+    {
+     "key": "B",
+     "text": "Sell a put option"
+    },
+    {
+     "key": "C",
+     "text": "Sell a swap"
+    }
+   ],
+   "answer": "A",
+   "why": "A call caps the cost if prices rise; if prices fall the airline just lets it expire."
+  }
+ ],
+ "3.4": [
+  {
+   "type": "tf",
+   "prompt": "The forward curve shows prices for each future delivery month.",
+   "answer": "True",
+   "why": "It plots today's prices for delivery in each coming month."
+  },
+  {
+   "type": "mc",
+   "prompt": "Prompt 75, three months out 79. The market is in:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Contango"
+    },
+    {
+     "key": "B",
+     "text": "Backwardation"
+    },
+    {
+     "key": "C",
+     "text": "Neither"
+    }
+   ],
+   "answer": "A",
+   "why": "Later months above prompt is contango."
+  },
+  {
+   "type": "fill",
+   "prompt": "Prompt above later months is called ____.",
+   "answer": "backwardation",
+   "bank": [
+    "backwardation",
+    "contango",
+    "basis",
+    "arbitrage"
+   ],
+   "why": "Backwardation signals a tight market today."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a steep backwardation usually reward?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Selling now rather than storing"
+    },
+    {
+     "key": "B",
+     "text": "Buying and storing"
+    },
+    {
+     "key": "C",
+     "text": "Delaying all sales"
+    }
+   ],
+   "answer": "A",
+   "why": "Today's price is higher than later, so storing loses money."
+  },
+  {
+   "type": "mc",
+   "prompt": "A crack spread is roughly:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Product price minus crude price"
+    },
+    {
+     "key": "B",
+     "text": "Freight minus insurance"
+    },
+    {
+     "key": "C",
+     "text": "Bid minus offer"
+    }
+   ],
+   "answer": "A",
+   "why": "It is a rough measure of the refining margin."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Gasoline in New York is $45/t above Rotterdam. Freight and costs are $30/t. Is the transatlantic arb open?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes, by about $15/t"
+    },
+    {
+     "key": "B",
+     "text": "No, it loses $15/t"
+    },
+    {
+     "key": "C",
+     "text": "It depends only on the flat price"
+    }
+   ],
+   "answer": "A",
+   "why": "The price gap beats the costs by $15/t, so moving the cargo pays."
+  },
+  {
+   "type": "tf",
+   "prompt": "Contango can pay for storage.",
+   "answer": "True",
+   "why": "If later months are high enough, buying now, storing and selling forward locks in a profit."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is the front month?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nearest futures contract"
+    },
+    {
+     "key": "B",
+     "text": "The first month of the year"
+    },
+    {
+     "key": "C",
+     "text": "The month a ship arrives"
+    }
+   ],
+   "answer": "A",
+   "why": "The front month is the next contract to expire."
+  },
+  {
+   "type": "tf",
+   "prompt": "The spark spread compares the power price with the cost of gas used to make it.",
+   "answer": "True",
+   "why": "It is the power version of a crack spread."
+  }
+ ],
+ "3.5": [
+  {
+   "type": "fill",
+   "prompt": "Valuing open positions at today's prices is ____.",
+   "answer": "mark-to-market",
+   "bank": [
+    "mark-to-market",
+    "realised",
+    "basis",
+    "netback"
+   ],
+   "why": "MTM shows what positions are worth at current prices."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which P&L is locked in?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Realised"
+    },
+    {
+     "key": "B",
+     "text": "Unrealised"
+    },
+    {
+     "key": "C",
+     "text": "Neither"
+    }
+   ],
+   "answer": "A",
+   "why": "Realised P&L comes from closed positions; unrealised can still change."
+  },
+  {
+   "type": "mc",
+   "prompt": "A cargo sold at Dated plus 1.20 is priced at a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Premium"
+    },
+    {
+     "key": "B",
+     "text": "Discount"
+    },
+    {
+     "key": "C",
+     "text": "Flat price"
+    }
+   ],
+   "answer": "A",
+   "why": "Plus means above the benchmark: a premium."
+  },
+  {
+   "type": "tf",
+   "prompt": "The flat price is the outright price, not a difference to a benchmark.",
+   "answer": "True",
+   "why": "Flat price is the full price level, such as $72/bbl."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where do physical traders mostly earn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "On differentials"
+    },
+    {
+     "key": "B",
+     "text": "On the flat price"
+    },
+    {
+     "key": "C",
+     "text": "On exchange fees"
+    }
+   ],
+   "answer": "A",
+   "why": "They hedge flat price and earn on premiums and discounts to benchmarks."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your hedged book lost $200k today. The flat price fell, but your hedge covered it. What is the most likely cause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The differential or basis moved against you"
+    },
+    {
+     "key": "B",
+     "text": "The flat price fell"
+    },
+    {
+     "key": "C",
+     "text": "The recap was sent late"
+    }
+   ],
+   "answer": "A",
+   "why": "A hedge removes flat price risk, not basis. A P&L explain would show the basis move."
+  },
+  {
+   "type": "fill",
+   "prompt": "The gap between a physical price and its hedge is ____.",
+   "answer": "basis",
+   "bank": [
+    "basis",
+    "contango",
+    "laycan",
+    "margin"
+   ],
+   "why": "Basis risk is why a hedged book still moves."
+  },
+  {
+   "type": "tf",
+   "prompt": "A P&L explain should match the change in total P&L.",
+   "answer": "True",
+   "why": "The pieces (price moves, new deals, costs) must add up to the total change, or something is missing."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is part of a P&L explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P&L from price moves on existing positions"
+    },
+    {
+     "key": "B",
+     "text": "The ship's speed"
+    },
+    {
+     "key": "C",
+     "text": "The weather in Geneva"
+    }
+   ],
+   "answer": "A",
+   "why": "An explain splits P&L into existing positions, new trades, costs and adjustments."
+  },
+  {
+   "type": "tf",
+   "prompt": "A discount means the cargo is priced below its benchmark.",
+   "answer": "True",
+   "why": "Minus to the benchmark is a discount."
+  },
+  {
+   "type": "mc",
+   "prompt": "Long 200 kb, the price rises $0.50. Unrealised P&L changes by:",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$100,000"
+    },
+    {
+     "key": "B",
+     "text": "+$10,000"
+    },
+    {
+     "key": "C",
+     "text": "−$100,000"
+    }
+   ],
+   "answer": "A",
+   "why": "200,000 × $0.50 = $100,000 gain on a long position."
+  },
+  {
+   "type": "tf",
+   "prompt": "Unrealised P&L is cash in the bank.",
+   "answer": "False",
+   "why": "It is a paper value that only turns into cash when the position is closed."
+  }
+ ],
+ "3.6": [
+  {
+   "type": "mc",
+   "prompt": "Part of a ship's load is called a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Parcel"
+    },
+    {
+     "key": "B",
+     "text": "Cargo"
+    },
+    {
+     "key": "C",
+     "text": "Lifting"
+    }
+   ],
+   "answer": "A",
+   "why": "A parcel is part of a ship; a cargo is a full ship."
+  },
+  {
+   "type": "fill",
+   "prompt": "A loading, often under a term contract, is a ____.",
+   "answer": "lifting",
+   "bank": [
+    "lifting",
+    "parcel",
+    "laycan",
+    "tender"
+   ],
+   "why": "Each scheduled loading under a term deal is a lifting."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is laycan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The window in which the ship must arrive to load"
+    },
+    {
+     "key": "B",
+     "text": "The time allowed to discharge"
+    },
+    {
+     "key": "C",
+     "text": "The price period"
+    }
+   ],
+   "answer": "A",
+   "why": "Laycan (laydays/cancelling) is the arrival window. Arrive after it and the charterer can cancel."
+  },
+  {
+   "type": "tf",
+   "prompt": "Quantity tolerance lets the final volume vary within a set range.",
+   "answer": "True",
+   "why": "For example ±5%, at the buyer's or seller's option."
+  },
+  {
+   "type": "fill",
+   "prompt": "Quantity tolerance is at the buyer's or seller's ____.",
+   "answer": "option",
+   "bank": [
+    "option",
+    "risk",
+    "cost",
+    "invoice"
+   ],
+   "why": "The contract says which side chooses the final quantity within the range."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does kb mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thousand barrels"
+    },
+    {
+     "key": "B",
+     "text": "Kilobyte"
+    },
+    {
+     "key": "C",
+     "text": "Thousand tonnes"
+    }
+   ],
+   "answer": "A",
+   "why": "kb is a thousand barrels; Mb is a million barrels."
+  },
+  {
+   "type": "mc",
+   "prompt": "In which unit is natural gas usually priced in the US?",
+   "options": [
+    {
+     "key": "A",
+     "text": "MMBtu"
+    },
+    {
+     "key": "B",
+     "text": "Barrels"
+    },
+    {
+     "key": "C",
+     "text": "Tonnes"
+    }
+   ],
+   "answer": "A",
+   "why": "Henry Hub gas is priced in dollars per million British thermal units."
+  },
+  {
+   "type": "tf",
+   "prompt": "Diesel cargoes in Europe are usually traded in tonnes.",
+   "answer": "True",
+   "why": "European oil products are mostly priced per metric tonne."
+  },
+  {
+   "type": "mc",
+   "prompt": "A peakload power contract covers:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The busy daytime hours"
+    },
+    {
+     "key": "B",
+     "text": "Every hour of every day"
+    },
+    {
+     "key": "C",
+     "text": "Only weekends"
+    }
+   ],
+   "answer": "A",
+   "why": "Peakload covers busy weekday hours; baseload covers every hour."
+  },
+  {
+   "type": "fill",
+   "prompt": "Power is priced per ____.",
+   "answer": "MWh",
+   "bank": [
+    "MWh",
+    "MMBtu",
+    "barrel",
+    "tonne"
+   ],
+   "why": "Power is priced per megawatt-hour."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Laycan is 10 to 12 May. The ship arrives on 14 May. What can the buyer usually do on an FOB deal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The seller may cancel or claim, as the ship missed laycan"
+    },
+    {
+     "key": "B",
+     "text": "Nothing changes"
+    },
+    {
+     "key": "C",
+     "text": "The price resets automatically"
+    }
+   ],
+   "answer": "A",
+   "why": "On FOB the buyer sends the ship. Missing laycan gives the seller rights under the contract, often to cancel or claim costs."
+  },
+  {
+   "type": "tf",
+   "prompt": "A 1 Mb cargo is one million barrels.",
+   "answer": "True",
+   "why": "Mb means a million barrels."
+  }
+ ],
+ "3.7": [
+  {
+   "type": "mc",
+   "prompt": "A broker shows a bid and you type 'yours'. You have:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sold at the bid"
+    },
+    {
+     "key": "B",
+     "text": "Bought at the offer"
+    },
+    {
+     "key": "C",
+     "text": "Cancelled your price"
+    }
+   ],
+   "answer": "A",
+   "why": "'Yours' means I sell to you at your bid."
+  },
+  {
+   "type": "fill",
+   "prompt": "Typing '____' means I buy at your offer.",
+   "answer": "mine",
+   "bank": [
+    "mine",
+    "yours",
+    "off",
+    "given"
+   ],
+   "why": "'Mine' takes the offer: you have bought."
+  },
+  {
+   "type": "tf",
+   "prompt": "One word on a recorded chat can make a binding trade.",
+   "answer": "True",
+   "why": "'Mine' or 'yours' on a firm price is a deal."
+  },
+  {
+   "type": "mc",
+   "prompt": "'Paid' means a trade happened at:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The offer"
+    },
+    {
+     "key": "B",
+     "text": "The bid"
+    },
+    {
+     "key": "C",
+     "text": "The mid-price"
+    }
+   ],
+   "answer": "A",
+   "why": "Paid means someone lifted the offer."
+  },
+  {
+   "type": "mc",
+   "prompt": "You want to cancel your price on chat. You type:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Off"
+    },
+    {
+     "key": "B",
+     "text": "Mine"
+    },
+    {
+     "key": "C",
+     "text": "Paid"
+    }
+   ],
+   "answer": "A",
+   "why": "'Off' pulls your bid or offer."
+  },
+  {
+   "type": "fill",
+   "prompt": "Re-confirming that your price still stands is a ____.",
+   "answer": "refresh",
+   "bank": [
+    "refresh",
+    "counter",
+    "recap",
+    "clip"
+   ],
+   "why": "A refresh tells the market the price is still good."
+  },
+  {
+   "type": "mc",
+   "prompt": "'What size?' asks about:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The volume"
+    },
+    {
+     "key": "B",
+     "text": "The ship's length"
+    },
+    {
+     "key": "C",
+     "text": "The price"
+    }
+   ],
+   "answer": "A",
+   "why": "Size, or clip, is the quantity."
+  },
+  {
+   "type": "tf",
+   "prompt": "A spread trade has two legs.",
+   "answer": "True",
+   "why": "A spread buys one thing and sells another, such as May against June."
+  },
+  {
+   "type": "mc",
+   "prompt": "Leaving a target price with a broker to fill if the market gets there is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Working an order"
+    },
+    {
+     "key": "B",
+     "text": "A book-out"
+    },
+    {
+     "key": "C",
+     "text": "A tender"
+    }
+   ],
+   "answer": "A",
+   "why": "The broker works the order until it fills or you cancel it."
+  },
+  {
+   "type": "tf",
+   "prompt": "A bearish trader expects prices to rise.",
+   "answer": "False",
+   "why": "Bearish expects prices to fall; bullish expects them to rise."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Broker: 'May/June 0.30/0.40'. You want to buy the spread now. You type:",
+   "options": [
+    {
+     "key": "A",
+     "text": "'Mine at 0.40'"
+    },
+    {
+     "key": "B",
+     "text": "'Yours at 0.30'"
+    },
+    {
+     "key": "C",
+     "text": "'Off'"
+    }
+   ],
+   "answer": "A",
+   "why": "Buying now means lifting the offer, 0.40."
+  },
+  {
+   "type": "mc",
+   "prompt": "An outright is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "A single price trade with no second leg"
+    },
+    {
+     "key": "B",
+     "text": "A cancelled trade"
+    },
+    {
+     "key": "C",
+     "text": "A trade outside market hours"
+    }
+   ],
+   "answer": "A",
+   "why": "Outright is one price; a spread is two legs."
+  },
+  {
+   "type": "tf",
+   "prompt": "'Given' means the trade happened at the bid.",
+   "answer": "True",
+   "why": "Given means someone hit the bid."
+  }
+ ],
+ "3.8": [
+  {
+   "type": "mc",
+   "prompt": "A tight market has:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too little supply"
+    },
+    {
+     "key": "B",
+     "text": "Too much supply"
+    },
+    {
+     "key": "C",
+     "text": "No buyers"
+    }
+   ],
+   "answer": "A",
+   "why": "Tight means supply is short relative to demand."
+  },
+  {
+   "type": "fill",
+   "prompt": "Estimates of supply and demand are called ____.",
+   "answer": "balances",
+   "bank": [
+    "balances",
+    "marks",
+    "recaps",
+    "netbacks"
+   ],
+   "why": "Analysts build balances to see if a market is getting tighter or looser."
+  },
+  {
+   "type": "mc",
+   "prompt": "A squeeze happens when:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shorts cannot find supply to deliver"
+    },
+    {
+     "key": "B",
+     "text": "Buyers cannot find ships"
+    },
+    {
+     "key": "C",
+     "text": "The exchange closes early"
+    }
+   ],
+   "answer": "A",
+   "why": "Shorts must buy at any price to cover, which drives prices up."
+  },
+  {
+   "type": "tf",
+   "prompt": "A cargo afloat is a cargo at sea.",
+   "answer": "True",
+   "why": "Afloat means loaded and on the water."
+  },
+  {
+   "type": "mc",
+   "prompt": "A distressed cargo is one that:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Must be sold fast, often cheap"
+    },
+    {
+     "key": "B",
+     "text": "Is damaged"
+    },
+    {
+     "key": "C",
+     "text": "Is under sanctions"
+    }
+   ],
+   "answer": "A",
+   "why": "Distressed means the seller is under pressure to sell quickly, so buyers get a discount."
+  },
+  {
+   "type": "fill",
+   "prompt": "The same cargo traded through several parties forms a ____.",
+   "answer": "chain",
+   "bank": [
+    "chain",
+    "book",
+    "clip",
+    "tender"
+   ],
+   "why": "In a chain each party buys and sells the same cargo, and documents and nominations must pass down the line."
+  },
+  {
+   "type": "mc",
+   "prompt": "A co-load is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Several parcels on one ship"
+    },
+    {
+     "key": "B",
+     "text": "Two ships loading at once"
+    },
+    {
+     "key": "C",
+     "text": "A loan secured on cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "Co-loading shares one ship among several parcels, often for different owners or grades."
+  },
+  {
+   "type": "tf",
+   "prompt": "A book-out cancels offsetting deals and settles the difference in cash.",
+   "answer": "True",
+   "why": "Common in US pipeline markets, it avoids moving barrels that would just cancel out."
+  },
+  {
+   "type": "scenario",
+   "prompt": "It is late in the month. A seller has a cargo arriving with no buyer, and storage is full. What will buyers likely do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bid low, because the cargo is distressed"
+    },
+    {
+     "key": "B",
+     "text": "Pay a big premium"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it completely"
+    }
+   ],
+   "answer": "A",
+   "why": "A seller with no options has to accept a discount."
+  },
+  {
+   "type": "mc",
+   "prompt": "What did the LME do during the 2022 nickel squeeze?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Suspended trading and cancelled trades"
+    },
+    {
+     "key": "B",
+     "text": "Raised prices by decree"
+    },
+    {
+     "key": "C",
+     "text": "Closed permanently"
+    }
+   ],
+   "answer": "A",
+   "why": "The LME halted nickel trading on 8 March 2022 and cancelled that morning's trades."
+  },
+  {
+   "type": "tf",
+   "prompt": "A long market is one where traders hold long positions.",
+   "answer": "False",
+   "why": "A long market means there is too much supply."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why do Ops dislike long chains?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Documents and nominations must pass through every party"
+    },
+    {
+     "key": "B",
+     "text": "Chains are illegal"
+    },
+    {
+     "key": "C",
+     "text": "Ships go slower"
+    }
+   ],
+   "answer": "A",
+   "why": "Every link adds delay and risk to nominations, documents and payment."
+  }
+ ]
+}
