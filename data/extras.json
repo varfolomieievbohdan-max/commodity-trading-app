@@ -3569,5 +3569,3983 @@
    ],
    "body": "SBLCs cost less work per cargo, which suits repeat business."
   }
+ },
+ "13.1": {
+  "0": {
+   "kind": "table",
+   "title": "Grades at a glance",
+   "rows": [
+    [
+     "WTI Midland",
+     "Light sweet, about 42° API, under 0.2% sulphur"
+    ],
+    [
+     "Forties",
+     "Light, medium sulphur, in the Dated Brent basket"
+    ],
+    [
+     "Arab Light",
+     "Medium sour, about 33° API, about 2% sulphur"
+    ],
+    [
+     "Western Canadian Select",
+     "Heavy sour, about 21° API, about 3.5% sulphur"
+    ]
+   ],
+   "body": "Higher API means lighter. More sulphur means sour, which costs more to refine."
+  },
+  "1": {
+   "kind": "number",
+   "value": "13.6 mb/d",
+   "title": "US crude output, 2025",
+   "body": "A record, with the Permian alone near 6.6 mb/d. The US pumps more crude than any other country, ahead of Saudi Arabia and Russia.",
+   "source": "EIA, 2026"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Hormuz, 2026",
+   "body": "The Iran war began on 28 February 2026. Hormuz oil flows fell from about 20 mb/d to an average 2.7 mb/d in March to May, IEA members agreed a record 400 mb stock release, and Dated Brent hit an all-time high of about $144/bbl in April.",
+   "source": "IEA, 2026"
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "energy-refinery",
+   "title": "Simple vs complex",
+   "body": "Every refinery distils crude in the CDU. Complex plants add crackers and cokers to upgrade the residue that a simple plant must sell as fuel oil."
+  },
+  "4": {
+   "kind": "math",
+   "title": "A gasoil crack",
+   "rows": [
+    [
+     "ICE gasoil",
+     "$700/t"
+    ],
+    [
+     "Convert at 7.45 bbl/t",
+     "700 ÷ 7.45 = $93.96/bbl"
+    ],
+    [
+     "Brent",
+     "$70.00/bbl"
+    ],
+    [
+     "Crack",
+     "93.96 - 70.00 = $23.96/bbl"
+    ]
+   ],
+   "body": "Illustrative. Gasoil trades in tonnes and crude in barrels, so convert first. A wide crack tells refiners to run hard."
+  }
+ },
+ "13.2": {
+  "0": {
+   "kind": "table",
+   "title": "The barrel, top to bottom",
+   "rows": [
+    [
+     "LPG",
+     "Cooking, heating, petchem"
+    ],
+    [
+     "Naphtha",
+     "Petchem feed, gasoline blending"
+    ],
+    [
+     "Gasoline",
+     "Cars; RBOB and Eurobob benchmarks"
+    ],
+    [
+     "Jet and diesel",
+     "Planes, trucks, heating; ICE gasoil"
+    ],
+    [
+     "Fuel oil",
+     "Ships and some power plants"
+    ]
+   ],
+   "body": "Light products sit at the top of the barrel, heavy ones at the bottom."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Product ship sizes",
+   "rows": [
+    [
+     "MR",
+     "About 30 to 40 kt; most clean cargoes"
+    ],
+    [
+     "LR1",
+     "About 55 to 65 kt"
+    ],
+    [
+     "LR2",
+     "About 80 to 110 kt; long-haul naphtha and jet"
+    ],
+    [
+     "Barge",
+     "About 1 to 3 kt; ARA and the Rhine"
+    ]
+   ],
+   "body": "Illustrative. Sizes vary by owner and port."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "energy-product-seasons",
+   "title": "Two seasons",
+   "body": "Gasoline demand peaks in summer, heating oil in winter. Traders build stocks before each peak, which moves time spreads."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Russian diesel goes elsewhere",
+   "body": "The EU banned Russian refined products on 5 February 2023. Europe replaced the diesel with cargoes from the US Gulf, India and the Middle East, while Russian diesel went to Turkey, Brazil and Africa. From 21 January 2026 the EU also banned products refined from Russian crude in third countries.",
+   "source": "EU Council, 2023; S&P Global, 2025"
+  },
+  "4": {
+   "kind": "case",
+   "title": "US jet fills the gap",
+   "body": "The Middle East was the largest jet fuel exporter in 2025. When the Iran war cut Gulf flows in 2026, US refiners made record jet and the US became a net jet exporter, after being a net importer in April 2025.",
+   "source": "IEA, 2026"
+  },
+  "5": {
+   "kind": "number",
+   "value": "> 54.9 Mt",
+   "title": "Singapore bunker sales",
+   "body": "Singapore sold a record volume of marine fuel in 2025, beating 2024's 54.9 Mt. It is the world's largest bunkering port.",
+   "source": "MPA Singapore, 2026"
+  }
+ },
+ "13.3": {
+  "0": {
+   "kind": "table",
+   "title": "The main gas hubs",
+   "rows": [
+    [
+     "Henry Hub",
+     "Louisiana pipeline hub; NYMEX; $/MMBtu"
+    ],
+    [
+     "TTF",
+     "Dutch virtual hub; ICE Endex; €/MWh"
+    ],
+    [
+     "NBP",
+     "UK virtual hub; ICE; pence/therm"
+    ],
+    [
+     "JKM",
+     "Asian LNG assessment by Platts; $/MMBtu"
+    ]
+   ],
+   "body": "Four units for one molecule. Convert before you compare."
+  },
+  "1": {
+   "kind": "math",
+   "title": "TTF into $/MMBtu",
+   "rows": [
+    [
+     "TTF",
+     "€35.00/MWh"
+    ],
+    [
+     "× 0.293 MWh per MMBtu",
+     "€10.26/MMBtu"
+    ],
+    [
+     "× 1.10 $ per €",
+     "$11.28/MMBtu"
+    ]
+   ],
+   "body": "Illustrative. Convert before comparing TTF with Henry Hub or JKM."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "energy-gas-storage",
+   "title": "Inject in summer, draw in winter",
+   "body": "Storage fills from spring to autumn and empties over winter. The summer-winter spread pays for it."
+  },
+  "3": {
+   "kind": "number",
+   "value": "≈ 70%",
+   "title": "EU storage, mid-November 2026",
+   "body": "EU storage was about 70% full on 17 November 2026, against about 82% a year earlier, the lowest in over a decade for the time of year. Lost Qatari LNG after the Iran war made refilling costly.",
+   "source": "GIE data via GMK Center, 2026"
+  },
+  "4": {
+   "kind": "table",
+   "title": "US vs Europe",
+   "rows": [
+    [
+     "US supply",
+     "Domestic shale; Henry Hub about $3.5/MMBtu in 2025"
+    ],
+    [
+     "Europe supply",
+     "Norwegian pipeline gas and LNG imports"
+    ],
+    [
+     "Europe price",
+     "TTF averaged about $14.7/MMBtu in H1 2026"
+    ],
+    [
+     "Price link",
+     "TTF must beat JKM to win flexible cargoes"
+    ]
+   ],
+   "body": "The gap between Henry Hub and TTF roughly pays for liquefying, shipping and regasifying US gas."
+  },
+  "5": {
+   "kind": "case",
+   "title": "The 2022 crisis",
+   "body": "After Russia invaded Ukraine, Gazprom cut flows and TTF hit about €340/MWh in August 2022; the Nord Stream pipelines were blown up in September. Europe added floating LNG terminals, cut demand and set storage rules. The EU now bans Russian LNG under long-term contracts from 1 January 2027.",
+   "source": "ICE, 2022; S&P Global, 2026"
+  }
+ },
+ "13.4": {
+  "0": {
+   "kind": "number",
+   "value": "≈ 1/600",
+   "title": "Why liquefy",
+   "body": "Cooling gas to about -162°C shrinks it about 600 times, so a ship can carry it across an ocean. That is the only way to move gas where no pipeline reaches.",
+   "source": "GIIGNL, 2025"
+  },
+  "1": {
+   "kind": "example",
+   "title": "One cargo, roughly",
+   "rows": [
+    [
+     "Ship size",
+     "174,000 m³ of LNG"
+    ],
+    [
+     "Weight",
+     "About 75,000 to 80,000 t"
+    ],
+    [
+     "Energy",
+     "About 3.7 to 4 million MMBtu"
+    ],
+    [
+     "Value at $12/MMBtu",
+     "About $44m to $48m"
+    ]
+   ],
+   "body": "Illustrative. Energy depends on density and heating value, so cargoes are invoiced on measured MMBtu, not cubic metres."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "energy-fob-des",
+   "title": "FOB vs DES",
+   "body": "FOB moves the voyage and the destination choice to the buyer. DES keeps both with the seller until the cargo reaches the buyer's terminal."
+  },
+  "3": {
+   "kind": "table",
+   "title": "US export terminals",
+   "rows": [
+    [
+     "Sabine Pass",
+     "Cheniere, Louisiana; first cargo 2016"
+    ],
+    [
+     "Corpus Christi",
+     "Cheniere, Texas; Stage 3 trains from 2025"
+    ],
+    [
+     "Plaquemines",
+     "Venture Global, Louisiana; started December 2024"
+    ],
+    [
+     "Golden Pass",
+     "QatarEnergy and ExxonMobil, Texas; first cargo April 2026"
+    ]
+   ],
+   "body": "US exports averaged about 15 Bcf/d in 2025 and about 17.4 Bcf/d in the first half of 2026."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Qatar's 2026 shock",
+   "body": "When the Iran war closed Hormuz in March 2026, QatarEnergy declared force majeure. An Iranian strike on Ras Laffan on 18 March took out about 17% of Qatar's capacity, with repairs expected to take years, and the first North Field East train slipped to the first half of 2027.",
+   "source": "Oil & Gas Journal, Reuters, 2026"
+  },
+  "5": {
+   "kind": "number",
+   "value": "17.4 Bcf/d",
+   "title": "US LNG exports, H1 2026",
+   "body": "Up 23% on a year earlier as new trains ramped up. Exports to Asia roughly doubled as buyers replaced lost Qatari supply.",
+   "source": "EIA, 2026"
+  }
+ },
+ "13.5": {
+  "0": {
+   "kind": "case",
+   "title": "The Iberian blackout",
+   "body": "On 28 April 2025 the grids of Spain and Portugal collapsed within seconds, and power was not fully restored until the next day. It showed how tightly supply, demand and voltage must be held in balance.",
+   "source": "ENTSO-E, 2025"
+  },
+  "1": {
+   "kind": "number",
+   "value": "15 min",
+   "title": "Day-ahead goes quarter-hourly",
+   "body": "From delivery day 1 October 2025, Europe's single day-ahead coupling (SDAC) trades 96 quarter-hours a day instead of 24 hours. Prices can now move within the hour as solar ramps up and down.",
+   "source": "NEMO Committee, 2025"
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "energy-merit-order",
+   "title": "The merit order",
+   "body": "Plants stack from cheapest to dearest. Demand sets how far up the stack you go; at a sunny midday, the price can fall to zero or below."
+  },
+  "3": {
+   "kind": "number",
+   "value": "573 hours",
+   "title": "Negative prices in Germany, 2025",
+   "body": "Up from 457 hours in 2024, as solar kept growing. That is about 6.5% of the year.",
+   "source": "Bundesnetzagentur, 2026"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Winter Storm Uri",
+   "body": "In February 2021 a freeze knocked out Texas power plants and gas supply. ERCOT held real-time prices at the $9,000/MWh cap for days, millions lost power, and a big co-op and several retailers went bankrupt. The cap was later cut to $5,000/MWh.",
+   "source": "ERCOT, PUCT, 2021"
+  },
+  "5": {
+   "kind": "table",
+   "title": "Who trades power where",
+   "rows": [
+    [
+     "Houston",
+     "ERCOT, PJM, MISO; power next to the gas book"
+    ],
+    [
+     "Geneva",
+     "Smaller power books; oil, gas and LNG first"
+    ],
+    [
+     "Europe",
+     "Utilities lead; EEX futures, EPEX SPOT"
+    ],
+    [
+     "PPAs",
+     "Companies buy wind and solar output long term"
+    ]
+   ],
+   "body": "A power TA reads weather and load forecasts as closely as an oil TA reads stock data."
+  }
+ },
+ "13.6": {
+  "0": {
+   "kind": "number",
+   "value": "6.6 mb/d",
+   "title": "Permian output, 2025",
+   "body": "About 48% of US crude. With Eagle Ford and Bakken, the three shale basins give almost two-thirds of US output.",
+   "source": "EIA, 2026"
+  },
+  "1": {
+   "kind": "case",
+   "title": "Negative WTI",
+   "body": "On 20 April 2020 the May WTI contract settled at -$37.63/bbl. Covid had crushed demand and Cushing tanks were filling, so holders of long futures who could not take delivery paid others to take the barrels.",
+   "source": "CME Group, CFTC, 2020"
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "energy-us-flows",
+   "title": "From the Permian to the water",
+   "body": "Crude flows by pipeline to Cushing, Houston and Corpus Christi. Most exports leave from Corpus Christi and the Houston area."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Gulf Coast export outlets",
+   "rows": [
+    [
+     "Corpus Christi",
+     "Largest US crude export port"
+    ],
+    [
+     "Houston, Texas City",
+     "Crude, products and petchem"
+    ],
+    [
+     "Beaumont, Nederland",
+     "Crude and products, next to big refineries"
+    ],
+    [
+     "LOOP",
+     "Offshore Louisiana; can load a full VLCC"
+    ]
+   ],
+   "body": "Most Texas ports cannot fill a VLCC alongside, so cargoes are topped up offshore by reverse lightering."
+  },
+  "4": {
+   "kind": "case",
+   "title": "The swing supplier, 2026",
+   "body": "When the Iran war cut Gulf flows, buyers turned to the Atlantic Basin. US crude and product exports hit a record in May 2026, and US LNG exports to Asia roughly doubled in the first half of the year.",
+   "source": "IEA; EIA, 2026"
+  },
+  "5": {
+   "kind": "example",
+   "title": "Reading the Wednesday EIA",
+   "rows": [
+    [
+     "Crude stocks",
+     "Draw of 4 mb vs 1 mb expected: bullish"
+    ],
+    [
+     "Cushing",
+     "Down 1.5 mb: WTI spreads firm"
+    ],
+    [
+     "Refinery runs",
+     "Up: more crude demand"
+    ],
+    [
+     "Exports",
+     "Up: more Gulf barrels going abroad"
+    ]
+   ],
+   "body": "Illustrative. The report lands at 10:30 Eastern on Wednesday. Know the consensus before it does."
+  }
+ },
+ "13.7": {
+  "0": {
+   "kind": "table",
+   "title": "North Sea grades",
+   "rows": [
+    [
+     "Brent, Forties, Oseberg, Ekofisk, Troll",
+     "The original Dated Brent basket"
+    ],
+    [
+     "WTI Midland",
+     "Added in 2023; often the cheapest grade, so it sets Dated"
+    ],
+    [
+     "Johan Sverdrup",
+     "Norway's biggest field; medium sour; not in the basket"
+    ]
+   ],
+   "body": "Geneva books trade these cargoes and the swaps around them."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "energy-geneva-flows",
+   "title": "Where the crude goes",
+   "body": "North Sea and West African crude feeds Europe and Asia; Middle East crude goes mostly east. Since 2022 Russian crude goes to India, China and Turkey."
+  },
+  "2": {
+   "kind": "number",
+   "value": "650 kb/d",
+   "title": "Dangote refinery",
+   "body": "Africa's largest refinery, near Lagos, has cut Nigeria's fuel imports and now exports gasoline and jet. It buys Nigerian, US and other crude, changing old West African flows.",
+   "source": "Dangote Group, IEA, 2026"
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "energy-hormuz-bypass",
+   "title": "Around Hormuz",
+   "body": "In 2026 Saudi exports via Yanbu rose from about 2 mb/d to over 5 mb/d, and the UAE used its 1.8 mb/d Habshan-Fujairah line. Together they replaced only part of the lost flow."
+  },
+  "4": {
+   "kind": "table",
+   "title": "Russian oil: the rules",
+   "rows": [
+    [
+     "5 Dec 2022",
+     "EU crude embargo; G7 cap $60/bbl"
+    ],
+    [
+     "5 Feb 2023",
+     "EU product embargo"
+    ],
+    [
+     "3 Sep 2025",
+     "EU cap cut to $47.60/bbl"
+    ],
+    [
+     "22 Oct 2025",
+     "US sanctions Rosneft and Lukoil"
+    ],
+    [
+     "1 Feb 2026",
+     "EU cap $44.10/bbl, reviewed every six months"
+    ]
+   ],
+   "body": "Western shipping and insurance may carry Russian oil only if it is sold at or below the cap. Much of it now moves on a shadow fleet instead."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Gunvor and Lukoil",
+   "body": "After the US sanctioned Lukoil in October 2025, Lukoil accepted an offer from Gunvor (now Centalion) for its foreign assets. On 6 November the US Treasury called Gunvor the 'Kremlin's puppet' and said it would not license the deal, and Gunvor withdrew.",
+   "source": "Bloomberg, Reuters, 2025"
+  }
+ },
+ "7.3": {
+  "0": {
+   "kind": "table",
+   "title": "Spot vs term",
+   "rows": [
+    [
+     "Spot",
+     "One cargo, agreed for prompt delivery"
+    ],
+    [
+     "Term",
+     "Monthly or quarterly cargoes for a year or more"
+    ],
+    [
+     "Price",
+     "Both usually float on a benchmark plus a differential"
+    ],
+    [
+     "Why term",
+     "Secure supply or outlet, steady volume for logistics"
+    ],
+    [
+     "Why spot",
+     "Chase the best margin, fill gaps in the book"
+    ]
+   ],
+   "body": "A trading house runs both: term cargoes form the base, spot deals optimise around them."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "legal-prepay-flow",
+   "title": "How a prepayment works",
+   "body": "The trader advances cash, largely funded by banks. The producer repays by delivering cargoes, and the trader sells them to repay the banks."
+  },
+  "2": {
+   "kind": "case",
+   "title": "When the oil price fell",
+   "body": "In 2014 Glencore and partner banks lent Chad's state oil company more than $1bn, to be repaid in crude. When oil prices crashed, Chad could not keep up and the debt was restructured in 2015 and again in 2018. A prepayment is a loan to a producer, with all the risk that brings.",
+   "source": "Reuters, 2018"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Tolling margin, per barrel",
+   "rows": [
+    [
+     "Product value from the crude",
+     "$86.00"
+    ],
+    [
+     "Less crude cost",
+     "− $78.00"
+    ],
+    [
+     "Less tolling fee to the refinery",
+     "− $4.50"
+    ],
+    [
+     "Less freight and losses",
+     "− $1.50"
+    ],
+    [
+     "Trader margin",
+     "= $2.00 per barrel"
+    ]
+   ],
+   "body": "Illustrative. The refinery earns a fixed fee; the trader carries the crack spread risk and usually hedges it."
+  },
+  "4": {
+   "kind": "example",
+   "title": "An evergreen notice",
+   "rows": [
+    [
+     "Contract",
+     "12 cargoes a year, evergreen"
+    ],
+    [
+     "Term ends",
+     "31 December"
+    ],
+    [
+     "Notice to terminate",
+     "At least 90 days before"
+    ],
+    [
+     "Last day to send",
+     "2 October"
+    ],
+    [
+     "If missed",
+     "Another full year of liftings"
+    ]
+   ],
+   "body": "Illustrative. Diary every notice date the day the contract is signed."
+  },
+  "5": {
+   "kind": "example",
+   "title": "A term lifting programme",
+   "rows": [
+    [
+     "March",
+     "Cargo 1, laycan 3 to 5"
+    ],
+    [
+     "March",
+     "Cargo 2, laycan 18 to 20"
+    ],
+    [
+     "April",
+     "Cargo 3, laycan 8 to 10"
+    ],
+    [
+     "Year to date",
+     "7 of 12 cargoes lifted"
+    ],
+    [
+     "Tolerance used",
+     "+4% on cargo 2"
+    ]
+   ],
+   "body": "Illustrative. Ops tracks each lifting against the annual quantity so the year ends inside the tolerance."
+  }
+ },
+ "7.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "legal-master-confirm",
+   "title": "One master, many trades",
+   "body": "The heavy terms are negotiated once. Each new deal needs only a short confirmation of its commercial terms."
+  },
+  "1": {
+   "kind": "table",
+   "title": "The NAESB package",
+   "rows": [
+    [
+     "Base Contract",
+     "Standard terms, same for everyone"
+    ],
+    [
+     "Elections",
+     "Payment date, netting, credit choices"
+    ],
+    [
+     "Special Provisions",
+     "Changes the two parties agree"
+    ],
+    [
+     "Transaction Confirmation",
+     "One deal: volume, price, delivery point, dates"
+    ]
+   ],
+   "body": "Houston schedulers see confirmations every day; the base contract sits in legal's files."
+  },
+  "2": {
+   "kind": "table",
+   "title": "Which master for which market",
+   "rows": [
+    [
+     "US physical gas",
+     "NAESB Base Contract"
+    ],
+    [
+     "European gas and power",
+     "EFET General Agreement"
+    ],
+    [
+     "UK power",
+     "GTMA, or EFET"
+    ],
+    [
+     "OTC swaps and options",
+     "ISDA Master Agreement"
+    ],
+    [
+     "LNG cargoes",
+     "MSPA, then a confirmation"
+    ]
+   ],
+   "body": "Crude and products are different: deals use the recap plus a major's GT&Cs (lesson 7.2)."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Lehman Brothers, 2008",
+   "body": "When Lehman Brothers filed for bankruptcy on 15 September 2008, its counterparties used their ISDA Master Agreements to terminate open derivatives and net them into single claims. Close-out netting turned a mass of trades into one number per counterparty.",
+   "source": "ISDA, 2008"
+  },
+  "4": {
+   "kind": "math",
+   "title": "Close-out netting",
+   "rows": [
+    [
+     "Trade 1: we owe them",
+     "− $4.0m"
+    ],
+    [
+     "Trade 2: they owe us",
+     "+ $6.5m"
+    ],
+    [
+     "Trade 3: they owe us",
+     "+ $1.5m"
+    ],
+    [
+     "Net amount",
+     "+ $4.0m owed to us"
+    ],
+    [
+     "Without netting",
+     "We pay $4.0m and claim $8.0m in the insolvency"
+    ]
+   ],
+   "body": "Illustrative. Netting stops a defaulter collecting what it is owed while not paying what it owes."
+  },
+  "5": {
+   "kind": "example",
+   "title": "When terms clash",
+   "rows": [
+    [
+     "NAESB elections",
+     "Payment on the 25th of the next month"
+    ],
+    [
+     "Confirmation",
+     "Payment 10 days after delivery"
+    ],
+    [
+     "Which applies",
+     "The confirmation, for that deal only"
+    ],
+    [
+     "Action",
+     "Check it was meant, then book it correctly"
+    ]
+   ],
+   "body": "Illustrative. An unnoticed clash shows up later as a late payment or a disputed invoice."
+  }
+ },
+ "8.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "legal-laytime-line",
+   "title": "From NOR to hoses off",
+   "body": "Laytime starts after the notice period, runs to the allowance, then demurrage runs until hoses off."
+  },
+  "1": {
+   "kind": "math",
+   "title": "A simple timesheet",
+   "rows": [
+    [
+     "NOR tendered",
+     "Monday 06:00"
+    ],
+    [
+     "Laytime starts (6 h notice)",
+     "Monday 12:00"
+    ],
+    [
+     "Hoses off",
+     "Wednesday 18:00 = 54 h"
+    ],
+    [
+     "Less shifting berth (excepted)",
+     "− 2 h = 52 h used"
+    ],
+    [
+     "Less allowed laytime",
+     "− 36 h = 16 h over"
+    ],
+    [
+     "Demurrage at $45,000 a day",
+     "16 ÷ 24 × $45,000 = $30,000"
+    ]
+   ],
+   "body": "Illustrative. Every line must be backed by the SOF and the contract's laytime clause."
+  },
+  "2": {
+   "kind": "table",
+   "title": "What an ullage report shows",
+   "rows": [
+    [
+     "Ullage",
+     "Empty space from the reference point to the liquid"
+    ],
+    [
+     "Temperature",
+     "To correct volume to 15°C or 60°F"
+    ],
+    [
+     "Free water",
+     "Measured and deducted"
+    ],
+    [
+     "Result",
+     "Gross and net standard volume per tank"
+    ]
+   ],
+   "body": "The inspector signs it. Ship figures are compared with shore figures to spot losses."
+  },
+  "3": {
+   "kind": "math",
+   "title": "Provisional to final (copper cathode)",
+   "rows": [
+    [
+     "Provisional: 5,000 t × $10,000",
+     "$50.0m paid"
+    ],
+    [
+     "Final LME average over the QP",
+     "$10,200 a tonne"
+    ],
+    [
+     "Final: 5,000 t × $10,200",
+     "$51.0m"
+    ],
+    [
+     "Difference",
+     "$1.0m debit note to the buyer"
+    ]
+   ],
+   "body": "Illustrative. A lower final price would mean a credit note back to the buyer."
+  },
+  "4": {
+   "kind": "number",
+   "value": "25 t",
+   "title": "One LME copper warrant",
+   "body": "Copper, aluminium, zinc and lead trade in 25-tonne lots, and each warrant covers one lot. Nickel lots are 6 tonnes. Warrants now exist only electronically in LMEsword.",
+   "source": "LME, 2026"
+  },
+  "5": {
+   "kind": "table",
+   "title": "The metals document set",
+   "rows": [
+    [
+     "Assay certificate",
+     "Metal content, from the lab; umpire if results differ"
+    ],
+    [
+     "Weight note",
+     "Wet weight and moisture, giving dry metric tonnes"
+    ],
+    [
+     "Packing list",
+     "Bundles, bundle numbers and pieces"
+    ],
+    [
+     "Certificate of analysis",
+     "The producer confirms the brand meets spec"
+    ]
+   ],
+   "body": "For concentrates, payment uses dry tonnes and the agreed assay, so these papers set the invoice."
+  }
+ },
+ "11.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "legal-kyc-pipeline",
+   "title": "Onboarding in five steps",
+   "body": "Compliance gathers documents, traces owners, screens names, rates the risk and approves. Screening then continues for as long as the relationship lasts."
+  },
+  "1": {
+   "kind": "number",
+   "value": "25%",
+   "title": "Where ownership counts",
+   "body": "EU anti-money laundering rules treat anyone holding more than 25% of a company as a beneficial owner. Many trading houses go lower for high-risk countries.",
+   "source": "EU AML Regulation, 2024"
+  },
+  "2": {
+   "kind": "table",
+   "title": "Who counts as a PEP",
+   "rows": [
+    [
+     "Head of state or minister",
+     "PEP"
+    ],
+    [
+     "Senior official of a state oil company",
+     "PEP in most policies"
+    ],
+    [
+     "Spouse, child or sibling",
+     "Family member, treated as PEP"
+    ],
+    [
+     "Business partner of a minister",
+     "Close associate"
+    ],
+    [
+     "Former official",
+     "Often stays a PEP for years"
+    ]
+   ],
+   "body": "Trading with state oil companies means PEPs are everywhere, so the question is managing the risk, not avoiding it."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A screening hit",
+   "rows": [
+    [
+     "Hit",
+     "Article on owner's bribery investigation"
+    ],
+    [
+     "Same person?",
+     "Check name, age, nationality"
+    ],
+    [
+     "If yes",
+     "Compliance assesses and may ask questions"
+    ],
+    [
+     "Outcome",
+     "Approve with conditions, or reject"
+    ],
+    [
+     "Record",
+     "Write down the reasoning"
+    ]
+   ],
+   "body": "Illustrative. A hit is a question to answer, not an automatic rejection."
+  },
+  "4": {
+   "kind": "example",
+   "title": "\"Can we just book it?\"",
+   "rows": [
+    [
+     "Trader",
+     "Done a cargo sale to a new buyer"
+    ],
+    [
+     "Status",
+     "Buyer not yet onboarded"
+    ],
+    [
+     "Ops answer",
+     "Keep it on subs until approval"
+    ],
+    [
+     "If booked anyway",
+     "Possible sanctions or AML breach"
+    ],
+    [
+     "Fix",
+     "Push compliance, not the rules"
+    ]
+   ],
+   "body": "Illustrative. Prepaid cash does not fix it: dirty money paid in advance is still dirty money."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Overnight change: Rosneft and Lukoil",
+   "body": "On 22 October 2025 the US added Rosneft and Lukoil to the SDN list, with a short wind-down period. Companies they owned 50% or more were blocked too, so counterparties approved for years needed immediate review.",
+   "source": "US Treasury, 2025"
+  }
+ },
+ "11.2": {
+  "0": {
+   "kind": "table",
+   "title": "The four regimes a Geneva desk watches",
+   "rows": [
+    [
+     "US",
+     "OFAC (Treasury): SDN list, secondary sanctions"
+    ],
+    [
+     "EU",
+     "Council regulations, enforced by member states"
+    ],
+    [
+     "UK",
+     "OFSI (HM Treasury) for financial sanctions"
+    ],
+    [
+     "Switzerland",
+     "SECO, usually adopting EU measures"
+    ]
+   ],
+   "body": "US sanctions reach any deal in dollars or with US persons, so non-US firms follow them too."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Blocking vs sectoral",
+   "rows": [
+    [
+     "SDN listing",
+     "No dealings at all; assets frozen"
+    ],
+    [
+     "Sectoral (SSI)",
+     "Only certain debt or equity banned"
+    ],
+    [
+     "Product bans",
+     "e.g. EU ban on Russian crude imports"
+    ],
+    [
+     "Services bans",
+     "e.g. no shipping or insurance above the cap"
+    ]
+   ],
+   "body": "Illustrative. The same Russian company could face all four layers at once."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "legal-fifty-rule",
+   "title": "Owners add up",
+   "body": "Two blocked people with 30% and 25% together own 55%, so the company is blocked under the US rule even though neither holds 50% alone."
+  },
+  "3": {
+   "kind": "number",
+   "value": "$44.10",
+   "title": "EU and UK cap on Russian crude",
+   "body": "Since 1 February 2026 the EU and UK cap Russian crude at $44.10 a barrel. In July 2026 the EU froze it at that level for a year instead of letting its floating formula raise it. The US cap stays at $60.",
+   "source": "S&P Global, July 2026"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Price cap attestation tiers",
+   "rows": [
+    [
+     "Tier 1",
+     "Traders, refiners: hold price documents"
+    ],
+    [
+     "Tier 2",
+     "Banks, brokers: get documents or attestation"
+    ],
+    [
+     "Tier 3",
+     "Insurers, shipowners, flags: get attestation"
+    ],
+    [
+     "Every tier",
+     "Keep records and report breaches"
+    ]
+   ],
+   "body": "Ops often collects and passes on these attestations with the voyage documents."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Venezuela reopens, partly",
+   "body": "After the US operation that removed Nicolás Maduro in January 2026, Vitol and Trafigura won the first deals to market Venezuelan crude. OFAC then issued general licences allowing some PdVSA oil trade, but PdVSA itself remains blocked and the licences can be revoked.",
+   "source": "Reuters; McDermott Will & Schulte, 2026"
+  }
+ },
+ "11.3": {
+  "0": {
+   "kind": "number",
+   "value": "550+",
+   "title": "Ships listed by the EU",
+   "body": "By its 19th package in October 2025 the EU had listed more than 550 shadow fleet vessels, banning them from EU ports and services. Later packages in 2026 added more.",
+   "source": "Council of the EU, 2025"
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "legal-ais-gap",
+   "title": "A dark transfer",
+   "body": "The tanker goes dark, meets another ship at sea, and the cargo reappears with a new origin story. Spoofing can show it somewhere else entirely."
+  },
+  "2": {
+   "kind": "table",
+   "title": "STS: normal or a red flag?",
+   "rows": [
+    [
+     "Lightering a VLCC off the US Gulf",
+     "Normal"
+    ],
+    [
+     "Approved STS area, both ships transmitting",
+     "Normal"
+    ],
+    [
+     "AIS off during the transfer",
+     "Red flag"
+    ],
+    [
+     "Open sea, no port or reason",
+     "Red flag"
+    ],
+    [
+     "Old ship, unknown owner, new flag",
+     "Red flag"
+    ]
+   ],
+   "body": "Context decides. Vetting and compliance look at the pattern, not one fact."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Flag history red flags",
+   "rows": [
+    [
+     "Three flags in 18 months",
+     "Flag hopping"
+    ],
+    [
+     "Registry has no record of the ship",
+     "Possible fraudulent flag"
+    ],
+    [
+     "Flag state recently deregistered it",
+     "Possibly stateless"
+    ],
+    [
+     "Owner a single-ship company",
+     "Opaque ownership"
+    ]
+   ],
+   "body": "Check the registry yourself; the Q88 is filled in by the owner."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Eagle S and the Baltic cables",
+   "body": "On 25 December 2024 the tanker Eagle S, flagged in the Cook Islands and carrying Russian oil products, was suspected of dragging its anchor across the Estlink 2 power cable and telecom cables. Finland detained it, and the EU later listed the ship.",
+   "source": "Finnish authorities; Council of the EU, 2025"
+  },
+  "5": {
+   "kind": "table",
+   "title": "The operator's vessel checklist",
+   "rows": [
+    [
+     "Identity",
+     "IMO number, name and flag history"
+    ],
+    [
+     "Ownership",
+     "Registered owner, manager, operator"
+    ],
+    [
+     "Cover",
+     "IG P&I club, IACS class society"
+    ],
+    [
+     "Track",
+     "12 months of AIS, port calls, STS"
+    ],
+    [
+     "Lists",
+     "OFAC, EU, UK vessel designations"
+    ]
+   ],
+   "body": "Use a screening tool such as a maritime intelligence platform, then escalate any gap."
+  }
+ },
+ "11.4": {
+  "0": {
+   "kind": "table",
+   "title": "The laws that matter",
+   "rows": [
+    [
+     "US FCPA (1977)",
+     "Bribes to foreign officials; reaches US-linked firms and dollar payments"
+    ],
+    [
+     "UK Bribery Act 2010",
+     "Public and private bribery; failure to prevent"
+    ],
+    [
+     "Swiss Criminal Code Art. 102",
+     "Company liable for failing to prevent bribery"
+    ],
+    [
+     "UK ECCTA, from Sept 2025",
+     "Failure to prevent fraud"
+    ]
+   ],
+   "body": "US enforcement narrowed under new DOJ guidelines in 2025, but the FCPA still applies and cases continue."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Glencore, 2022",
+   "body": "In May 2022 Glencore pleaded guilty in the US and UK to bribing officials to win oil cargoes and other business, and in the US also to manipulating fuel oil prices. It agreed to pay over $1.1bn to US authorities, and a UK court ordered it to pay about £281m in November 2022.",
+   "source": "US DOJ; UK SFO, 2022"
+  },
+  "2": {
+   "kind": "number",
+   "value": "$661m",
+   "title": "Gunvor in Ecuador, 2024",
+   "body": "In March 2024 Gunvor pleaded guilty in the US to bribing Ecuadorian officials for oil-backed deals and agreed to pay over $661m to US and Swiss authorities.",
+   "source": "US DOJ, 2024"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Trafigura in Switzerland, 2025",
+   "body": "On 31 January 2025 the Swiss Federal Criminal Court convicted Trafigura for failing to prevent bribes to an Angolan official. It fined the company CHF 3m and ordered about $145m in compensation; a former senior executive was also convicted. Trafigura appealed.",
+   "source": "Swissinfo, 2025"
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "legal-agent-flow",
+   "title": "The agent problem",
+   "body": "In most of these cases the trader paid a consultant or agent, who passed part of the commission to an official at a state oil company."
+  },
+  "5": {
+   "kind": "example",
+   "title": "A dinner invitation",
+   "rows": [
+    [
+     "Offer",
+     "Dinner from a supplier, about $80 a head"
+    ],
+    [
+     "Timing",
+     "No tender or negotiation open"
+    ],
+    [
+     "Policy",
+     "Under the limit, record it"
+    ],
+    [
+     "If a tender is open",
+     "Decline"
+    ],
+    [
+     "If in doubt",
+     "Ask compliance first"
+    ]
+   ],
+   "body": "Illustrative. Limits and rules differ by firm; the gift register exists to protect you."
+  }
+ },
+ "11.5": {
+  "0": {
+   "kind": "table",
+   "title": "Who polices what",
+   "rows": [
+    [
+     "REMIT (EU)",
+     "Wholesale gas and power; ACER and national regulators"
+    ],
+    [
+     "MAR (EU, UK)",
+     "Financial instruments such as futures"
+    ],
+    [
+     "CFTC (US)",
+     "Futures and swaps, including spoofing"
+    ],
+    [
+     "FERC (US)",
+     "Physical gas and power markets"
+    ]
+   ],
+   "body": "A single trading strategy can fall under several regimes at once."
+  },
+  "1": {
+   "kind": "case",
+   "title": "BP and the Houston Ship Channel",
+   "body": "In 2016 FERC ordered BP to pay a civil penalty of about $20m for trading physical gas at the Houston Ship Channel in 2008 in a way that lowered the index price to benefit its financial positions. Physical trades can manipulate prices too.",
+   "source": "FERC, 2016"
+  },
+  "2": {
+   "kind": "example",
+   "title": "An outage to publish",
+   "rows": [
+    [
+     "Event",
+     "Our gas plant trips, 400 MW offline"
+    ],
+    [
+     "Rule",
+     "Inside information under REMIT"
+    ],
+    [
+     "Action",
+     "Publish on a platform promptly"
+    ],
+    [
+     "Meanwhile",
+     "No trading on it before publication"
+    ],
+    [
+     "Record",
+     "Time of event and of publication"
+    ]
+   ],
+   "body": "Illustrative. Ops or asset teams often trigger this, not traders."
+  },
+  "3": {
+   "kind": "number",
+   "value": "25",
+   "title": "Core US contracts with federal limits",
+   "body": "The CFTC's position limits rule covers 25 core referenced futures, from NYMEX WTI and Henry Hub to COMEX copper, plus linked contracts.",
+   "source": "CFTC, 2020"
+  },
+  "4": {
+   "kind": "number",
+   "value": ">$2bn",
+   "title": "Fines for off-channel chats",
+   "body": "Since 2021 US regulators, led by the SEC and CFTC, have fined banks and brokers more than $2bn for staff using WhatsApp and other unrecorded apps for business.",
+   "source": "SEC; CFTC, 2024"
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "legal-info-barrier",
+   "title": "The wall",
+   "body": "Information about outages, client orders or asset plans stays on its side of the barrier. Compliance monitors chats and trading for leaks."
+  }
+ },
+ "11.6": {
+  "0": {
+   "kind": "table",
+   "title": "Who asks, and why",
+   "rows": [
+    [
+     "Carmakers, cable makers",
+     "Their own customers and laws"
+    ],
+    [
+     "Banks",
+     "Lending policies and financed emissions"
+    ],
+    [
+     "LME",
+     "Brand listing rules"
+    ],
+    [
+     "EU regulators",
+     "Conflict minerals, CBAM, due diligence laws"
+    ]
+   ],
+   "body": "A trader that cannot answer these questions loses buyers and finance, not just reputation."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "legal-oecd-steps",
+   "title": "The OECD five steps",
+   "body": "The framework is about managing risk: find it, respond, verify independently and report. It does not demand leaving high-risk areas."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Brand rules with teeth",
+   "body": "After the US and UK banned Russian-origin aluminium, copper and nickel in April 2024, the LME stopped accepting metal produced by Russian producers on or after 13 April 2024. Brand status decides whether metal can be delivered.",
+   "source": "LME, 2024"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Conflict minerals rules",
+   "rows": [
+    [
+     "3TG",
+     "Tin, tantalum, tungsten, gold"
+    ],
+    [
+     "US Dodd-Frank s.1502",
+     "Listed users disclose sources"
+    ],
+    [
+     "EU Regulation 2017/821",
+     "Importers do due diligence, from 2021"
+    ],
+    [
+     "Focus area",
+     "DRC and neighbouring countries"
+    ]
+   ],
+   "body": "Tin is the 3TG metal a base metals desk is most likely to trade."
+  },
+  "4": {
+   "kind": "example",
+   "title": "Scopes for a trading house",
+   "rows": [
+    [
+     "Scope 1",
+     "Fuel burnt by owned ships, plants"
+    ],
+    [
+     "Scope 2",
+     "Electricity bought for offices, terminals"
+    ],
+    [
+     "Scope 3",
+     "Emissions from using the oil, gas and metal sold"
+    ],
+    [
+     "Who asks",
+     "Banks, buyers, investors, regulators"
+    ]
+   ],
+   "body": "Illustrative. For a trader, Scope 3 is by far the biggest and the hardest to measure."
+  },
+  "5": {
+   "kind": "case",
+   "title": "CBAM goes live",
+   "body": "From 1 January 2026, EU importers of aluminium, steel, cement and other covered goods must account for the embedded emissions of what they import, with certificates bought from 2027 for 2026 imports. Importers bringing in less than 50 tonnes a year are exempt.",
+   "source": "European Commission; EU Regulation 2025/2083"
+  }
+ },
+ "15.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "markets-balance",
+   "title": "From balance to price",
+   "body": "Supply minus demand lands in stocks. Stocks drive the prompt spreads, and the flat price follows."
+  },
+  "1": {
+   "kind": "number",
+   "value": "≈ 4 mb/d",
+   "title": "Stocks took the hit",
+   "body": "With Hormuz effectively shut, the IMF put the March to May 2026 oil deficit at about 4 mb/d, met almost entirely by drawing commercial and strategic stocks. Inventories are the shock absorber.",
+   "source": "IMF, July 2026"
+  },
+  "2": {
+   "kind": "example",
+   "title": "One outage, two effects",
+   "rows": [
+    [
+     "Event",
+     "300 kb/d refinery shuts for 6 weeks"
+    ],
+    [
+     "Crude",
+     "Less demand: local grades weaken"
+    ],
+    [
+     "Products",
+     "Less supply: local cracks strengthen"
+    ],
+    [
+     "Desk",
+     "Crude seller and products buyer both react"
+    ]
+   ],
+   "body": "Illustrative. The same outage is bearish crude and bullish products in that region."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Surplus shows up in Dated first",
+   "body": "In early November 2026 Brent fell about 16% in a week as Gulf flows recovered and analysts saw a renewed surplus of about 1.4 mb/d. Physical Dated Brent fell below nearby futures, the classic sign of a looser prompt market.",
+   "source": "Reuters, November 2026"
+  },
+  "4": {
+   "kind": "math",
+   "title": "A quarter in a balance",
+   "rows": [
+    [
+     "Supply",
+     "102.0 mb/d"
+    ],
+    [
+     "Demand",
+     "101.2 mb/d"
+    ],
+    [
+     "Surplus",
+     "0.8 mb/d"
+    ],
+    [
+     "Over 90 days",
+     "0.8 x 90 = 72 mb"
+    ],
+    [
+     "Result",
+     "Stocks build about 72 mb"
+    ]
+   ],
+   "body": "Illustrative. A build that size would usually flatten backwardation or deepen contango."
+  }
+ },
+ "15.2": {
+  "0": {
+   "kind": "table",
+   "title": "The OPEC+ core in late 2026",
+   "rows": [
+    [
+     "Saudi Arabia",
+     "Leader, most spare capacity"
+    ],
+    [
+     "Russia",
+     "Leads the non-OPEC allies"
+    ],
+    [
+     "Iraq, Kuwait",
+     "Gulf producers behind Hormuz"
+    ],
+    [
+     "Kazakhstan, Algeria, Oman",
+     "Rest of the voluntary core"
+    ],
+    [
+     "UAE",
+     "Left OPEC and OPEC+ on 1 May 2026"
+    ]
+   ],
+   "body": "The seven named here (without the UAE) are the core that sets monthly voluntary targets."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "markets-opec-layers",
+   "title": "Three layers of cuts",
+   "body": "Two voluntary layers have now been unwound. The group-wide layer and 2027 baselines are the open question."
+  },
+  "2": {
+   "kind": "case",
+   "title": "2027 pushed to June",
+   "body": "At its 29 November 2026 meeting OPEC+ endorsed the capacity assessment as the reference for 2027 baselines, gave some members until end-March 2027 to query it, and deferred 2027 output levels to a 6 June 2027 meeting.",
+   "source": "OPEC, November 2026"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Spare capacity in the wrong place",
+   "body": "After the US-Israeli war on Iran began on 28 February 2026, Hormuz was effectively closed to about 20 mb/d of oil. Gulf spare capacity could not reach the market; only pipelines to Yanbu and Fujairah bypassed the strait.",
+   "source": "IMF and Al Majalla, 2026"
+  },
+  "4": {
+   "kind": "number",
+   "value": "≈ 13.8 mb/d",
+   "title": "US crude, 2026",
+   "body": "EIA forecast record US crude output of about 13.8 mb/d in 2026. Non-Gulf supply growth, led by the US, helped offset lost Gulf barrels.",
+   "source": "EIA, September 2026"
+  },
+  "5": {
+   "kind": "example",
+   "title": "Quota vs reality",
+   "rows": [
+    [
+     "Quota",
+     "4.0 mb/d"
+    ],
+    [
+     "Survey output",
+     "4.3 mb/d"
+    ],
+    [
+     "Overproduction",
+     "0.3 mb/d"
+    ],
+    [
+     "Compensation plan",
+     "Cut 0.1 mb/d for 3 months"
+    ],
+    [
+     "Desk view",
+     "Trust tankers, not plans"
+    ]
+   ],
+   "body": "Illustrative. Compensation pledges are often slow to show in export data."
+  }
+ },
+ "15.3": {
+  "0": {
+   "kind": "number",
+   "value": "> 50%",
+   "title": "China's share of refined copper use",
+   "body": "China consumes more than half of the world's refined copper. A change in Chinese buying moves LME spreads and premiums worldwide.",
+   "source": "ICSG, 2025"
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "markets-teapot-flow",
+   "title": "How a teapot buys crude",
+   "body": "Quotas cap how much a teapot can import. When quotas run low late in the year, buying slows and discounts on its favourite grades widen."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Extra crude for the teapots",
+   "body": "In March 2026 China raised crude imports to guard against Gulf disruption, and in April it let teapot refiners have more crude to cope with the Iran crunch. State policy changed flows within weeks.",
+   "source": "Bloomberg, March and April 2026"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Demand centres to know",
+   "rows": [
+    [
+     "China",
+     "Largest crude importer, over half of copper use"
+    ],
+    [
+     "India",
+     "Third-largest oil user, fastest growth"
+    ],
+    [
+     "US",
+     "Largest oil consumer, now a big exporter"
+    ],
+    [
+     "Europe",
+     "Shrinking refining, imports diesel and LNG"
+    ]
+   ],
+   "body": "A TA should be able to name the top importers and what each one buys."
+  },
+  "4": {
+   "kind": "example",
+   "title": "Property down, EVs up",
+   "rows": [
+    [
+     "Property",
+     "Wiring, pipes, aluminium windows: weaker"
+    ],
+    [
+     "EVs",
+     "Several times the copper of a petrol car"
+    ],
+    [
+     "Grid",
+     "Cables and transformers: stronger"
+    ],
+    [
+     "Net effect",
+     "Watch import premiums and SHFE stocks"
+    ]
+   ],
+   "body": "Illustrative. The balance between old and new demand decides whether China imports more metal."
+  }
+ },
+ "15.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "markets-hormuz",
+   "title": "Hormuz and its bypasses",
+   "body": "Only two pipeline routes avoid the strait: Saudi Arabia's East-West line to Yanbu and the UAE's line to Fujairah. Both carry far less than 20 mb/d."
+  },
+  "1": {
+   "kind": "case",
+   "title": "The 2026 Hormuz shock",
+   "body": "Strikes on Iran began on 28 February 2026. Brent jumped up to 13% to $86 on 2 March and peaked at $112.19 on 20 March. On 11 March IEA members agreed a record 400 mb stock release, and QatarEnergy later declared force majeure on some LNG contracts.",
+   "source": "IEA, Al Jazeera, Fortune, 2026"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Sanctions on Rosneft and Lukoil",
+   "body": "On 22 October 2025 the US sanctioned Russia's Rosneft and Lukoil. Lukoil's trading arm Litasco shrank fast, and buyers had to rework supply chains and payment routes.",
+   "source": "US Treasury and Reuters, 2025"
+  },
+  "3": {
+   "kind": "number",
+   "value": "≈ 95%",
+   "title": "Hurricane Ida, 2021",
+   "body": "Ida shut about 95% of US Gulf of Mexico offshore oil output at its peak in August 2021 and closed several Louisiana refineries. Ops teams rescheduled ships and pipeline nominations for weeks.",
+   "source": "BSEE, 2021"
+  },
+  "4": {
+   "kind": "example",
+   "title": "The first hour after a headline",
+   "rows": [
+    [
+     "1",
+     "Pull positions by month and location"
+    ],
+    [
+     "2",
+     "List ships loading, sailing or discharging nearby"
+    ],
+    [
+     "3",
+     "Check force majeure, war risk and sanctions clauses"
+    ],
+    [
+     "4",
+     "Get freight and war-risk insurance quotes"
+    ],
+    [
+     "5",
+     "Brief the trader in three lines"
+    ]
+   ],
+   "body": "Illustrative. Facts first, opinions later."
+  },
+  "5": {
+   "kind": "case",
+   "title": "The premium that faded",
+   "body": "When Israel struck Iran in June 2025, Brent jumped sharply. Oil kept flowing through Hormuz, and after the ceasefire on 24 June prices fell back below their pre-war level within days.",
+   "source": "Reuters, June 2025"
+  }
+ },
+ "15.5": {
+  "0": {
+   "kind": "case",
+   "title": "Ras Laffan hit",
+   "body": "In March 2026 an Iranian attack damaged two of Qatar's 14 LNG trains, cutting about 17% of its export capacity, or 12.8 Mt a year, for three to five years. QatarEnergy declared force majeure on some long-term contracts.",
+   "source": "Al Jazeera, March 2026"
+  },
+  "1": {
+   "kind": "number",
+   "value": "> $13,000/t",
+   "title": "Copper records",
+   "body": "LME copper set records above $13,000 a tonne in 2026, driven by mine disruptions, US tariff fears and demand from grids and data centres.",
+   "source": "Argus and Benchmark, 2026"
+  },
+  "2": {
+   "kind": "table",
+   "title": "Recent refinery closures",
+   "rows": [
+    [
+     "Grangemouth, Scotland",
+     "Stopped refining in 2025"
+    ],
+    [
+     "Wesseling, Germany",
+     "Shell closing crude unit, 2025"
+    ],
+    [
+     "Los Angeles, Phillips 66",
+     "Closed late 2025"
+    ],
+    [
+     "Benicia, Valero",
+     "Closing in 2026"
+    ]
+   ],
+   "body": "Each closure turns a region into a bigger importer of products."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Data calendar",
+   "rows": [
+    [
+     "EIA weekly",
+     "Wednesday, US stocks and runs"
+    ],
+    [
+     "EIA STEO, IEA OMR, OPEC MOMR",
+     "Monthly balances"
+    ],
+    [
+     "LME stocks",
+     "Daily, with cancelled warrants"
+    ],
+    [
+     "Kpler, Vortexa",
+     "Live flows, revised often"
+    ],
+    [
+     "Baker Hughes, CFTC",
+     "Friday"
+    ]
+   ],
+   "body": "Know which numbers are estimates and which get revised."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "markets-morning-view",
+   "title": "Data in, view out",
+   "body": "Many sources feed one balance. The output is a short view on the book, not a data dump."
+  },
+  "5": {
+   "kind": "example",
+   "title": "A 30-second market view",
+   "rows": [
+    [
+     "View",
+     "Diesel cracks in Europe stay firm"
+    ],
+    [
+     "Driver 1",
+     "Refinery closures cut local supply"
+    ],
+    [
+     "Driver 2",
+     "Russian product exports disrupted"
+    ],
+    [
+     "Trade",
+     "Long ICE gasoil vs Brent crack"
+    ],
+    [
+     "Risk",
+     "Weak industry demand or a mild winter"
+    ]
+   ],
+   "body": "Illustrative. Structure beats certainty: view, drivers, trade, risk."
+  }
+ },
+ "16.1": {
+  "0": {
+   "kind": "number",
+   "value": "8 mb/d",
+   "title": "Vitol volumes, 2025",
+   "body": "Vitol traded about 8 mb/d of crude and products in 2025, up from 7.2 mb/d, plus 23 Mt of LNG, on $343bn of turnover.",
+   "source": "Vitol, 2026"
+  },
+  "1": {
+   "kind": "table",
+   "title": "Vitol's asset base",
+   "rows": [
+    [
+     "Refining",
+     "About 1.2 mb/d, incl. Rotterdam"
+    ],
+    [
+     "Retail",
+     "10,000+ service stations"
+    ],
+    [
+     "Upstream",
+     "About 93 kboe/d"
+    ],
+    [
+     "Power",
+     "About 8 GW, built or building"
+    ],
+    [
+     "Owners",
+     "About 600 employees"
+    ]
+   ],
+   "body": "Assets give Vitol steady outlets and supply for its trading books."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "markets-vitol-mercuria",
+   "title": "Profit after the boom",
+   "body": "Both houses earned less in 2025 than in the 2022 to 2024 boom years. War volatility in 2026 lifted profits again."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Mercuria in 2026",
+   "body": "Mercuria reported profit of about $1.1bn for the six months to March 2026, up 88%. Equity rose to about $7.1bn, and it lent $1.2bn to help finance the buyout of a Kazakh copper miner.",
+   "source": "Bloomberg via Mining.com, 2026"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Vitol's 2020 settlement",
+   "body": "In December 2020 Vitol agreed to pay about $135m to US authorities over bribery in Brazil, Ecuador and Mexico. A former Vitol trader was convicted in a related US trial in 2024.",
+   "source": "US DOJ and CFTC, 2020"
+  }
+ },
+ "16.2": {
+  "0": {
+   "kind": "table",
+   "title": "Trafigura FY2025 (to 30 Sept)",
+   "rows": [
+    [
+     "Net profit",
+     "About $2.7bn"
+    ],
+    [
+     "Revenue",
+     "About $240bn"
+    ],
+    [
+     "Oil and gas",
+     "About 7.6 mb/d"
+    ],
+    [
+     "Staff",
+     "About 14,500"
+    ],
+    [
+     "CEO",
+     "Richard Holtum"
+    ]
+   ],
+   "body": "Energy made about 70% of revenue and metals and minerals about 30%."
+  },
+  "1": {
+   "kind": "case",
+   "title": "A record half year",
+   "body": "Trafigura earned $4.1bn net in October 2025 to March 2026, more than its whole 2025 year, and traded 8.7 mb/d of oil and gas. It credited the cost and complexity of delivering supply, not high prices.",
+   "source": "Reuters, June 2026"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Mongolia",
+   "body": "Trafigura found serious misconduct in its Mongolian oil products business in 2024, a loss of about $1.1bn. Its CEO called it humbling, and it overhauled governance and controls.",
+   "source": "Bloomberg, 2024 and 2025"
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "markets-traf-glen",
+   "title": "Two business models",
+   "body": "Glencore is a miner whose traders also handle third-party flows. Trafigura is a trader that owns some assets to support its trading."
+  },
+  "4": {
+   "kind": "number",
+   "value": "$2.66bn",
+   "title": "Glencore energy marketing, H1 2026",
+   "body": "Glencore's energy marketing adjusted EBIT rose to $2.66bn in the first half of 2026 from $40m a year earlier. Oil volumes reached about 5.2 mb/d.",
+   "source": "Reuters, August 2026"
+  },
+  "5": {
+   "kind": "table",
+   "title": "Graduate routes",
+   "rows": [
+    [
+     "Trafigura Commercial",
+     "Trading, deals desk, operations"
+    ],
+    [
+     "Trafigura Development",
+     "Support functions"
+    ],
+    [
+     "Trafigura Technical",
+     "Technical and asset roles"
+    ],
+    [
+     "Glencore",
+     "Analyst and operator hires in marketing"
+    ]
+   ],
+   "body": "Check each firm's careers page each autumn for dates and locations."
+  }
+ },
+ "16.3": {
+  "0": {
+   "kind": "figure",
+   "figure": "markets-centalion-timeline",
+   "title": "Gunvor to Centalion",
+   "body": "Twenty-six years from founding to a new name, with Russia-linked risk at each turn."
+  },
+  "1": {
+   "kind": "case",
+   "title": "The Lukoil bid",
+   "body": "After the US sanctioned Lukoil in October 2025, Gunvor agreed to buy its international assets. On 6 November the US Treasury publicly called Gunvor the Kremlin's puppet, and Gunvor withdrew. Carlyle later pursued the assets.",
+   "source": "Reuters and S&P Global, 2025 and 2026"
+  },
+  "2": {
+   "kind": "number",
+   "value": "$104m",
+   "title": "Gunvor 2025 profit",
+   "body": "Profit fell 85% in the buyout year, after $462m of writedowns by new management. Volumes still rose to 253 Mt, and the first half of 2026 brought $909m.",
+   "source": "Reuters and Bloomberg, 2026"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Centalion is born",
+   "body": "The new name took effect on 2 October 2026 after a partner vote in July. The group has more than 2,000 staff, main trading offices in Singapore, Geneva and Houston, and plans to redomicile from Cyprus to Singapore.",
+   "source": "Centalion press release, October 2026"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Other names around Geneva",
+   "rows": [
+    [
+     "Litasco",
+     "Lukoil trading arm, shrank under sanctions"
+    ],
+    [
+     "TotalEnergies Trading SA",
+     "Major's trading arm in Geneva"
+    ],
+    [
+     "Mercuria",
+     "Geneva-headquartered independent"
+    ],
+    [
+     "Trafigura, Vitol",
+     "Large Geneva trading floors"
+    ]
+   ],
+   "body": "Geneva is a cluster: oil books, banks, inspectors and shipping all in one city."
+  },
+  "5": {
+   "kind": "example",
+   "title": "Say it right in interview",
+   "rows": [
+    [
+     "Name",
+     "Centalion (formerly Gunvor)"
+    ],
+    [
+     "Why",
+     "New owners after the 2025 buyout"
+    ],
+    [
+     "Base",
+     "Geneva trading, Houston CEO, Singapore legal home"
+    ],
+    [
+     "Theme",
+     "Sanctions risk shapes the business"
+    ]
+   ],
+   "body": "Illustrative. Getting the name and story right shows you follow the industry."
+  }
+ },
+ "16.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "markets-houston-map",
+   "title": "Head office vs desk",
+   "body": "Several US houses keep their head office in the north-east, but their physical operations sit in Houston."
+  },
+  "1": {
+   "kind": "table",
+   "title": "CCI at a glance",
+   "rows": [
+    [
+     "Origin",
+     "Louis Dreyfus Highbridge Energy"
+    ],
+    [
+     "Since 2012",
+     "Owned by management and backers"
+    ],
+    [
+     "Head office",
+     "Stamford, Connecticut"
+    ],
+    [
+     "Assets",
+     "Gas fields, power plants, storage"
+    ],
+    [
+     "Credit",
+     "$2.4bn facilities, renewed Nov 2026"
+    ]
+   ],
+   "body": "CCI bought Morgan Stanley's global oil merchanting business in 2015."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Hartree buys ED&F Man Commodities",
+   "body": "Hartree closed its purchase of ED&F Man's commodities business in July 2025, widening it beyond energy. Its backer Oaktree was reported in 2025 to be exploring a minority stake sale.",
+   "source": "Business Wire and Bloomberg, 2025"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Freepoint and Petrobras",
+   "body": "In December 2023 Freepoint agreed to pay more than $98m to US authorities to settle charges of bribing Brazilian officials for Petrobras business. Mid-size firms face the same compliance rules as the giants.",
+   "source": "US DOJ, 2023"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Other Houston employers",
+   "rows": [
+    [
+     "Macquarie",
+     "Large North American gas marketer"
+    ],
+    [
+     "Vitol, Trafigura",
+     "Big US crude and products desks"
+    ],
+    [
+     "Mercuria",
+     "US gas, power and crude"
+    ],
+    [
+     "Centalion",
+     "CEO in Houston, US gas push"
+    ]
+   ],
+   "body": "Houston roles often say scheduler, not operator."
+  },
+  "5": {
+   "kind": "example",
+   "title": "A Houston application plan",
+   "rows": [
+    [
+     "Learn",
+     "Pipeline cycles and gas nominations"
+    ],
+    [
+     "Target",
+     "Scheduler and Ops roles at mid-size firms"
+    ],
+    [
+     "Network",
+     "Alumni, industry events, LinkedIn"
+    ],
+    [
+     "Check",
+     "US work authorisation"
+    ],
+    [
+     "Pitch",
+     "Why physical, why this firm's assets"
+    ]
+   ],
+   "body": "Illustrative. Specific knowledge of a firm's assets stands out."
+  }
+ },
+ "14.1": {
+  "0": {
+   "kind": "table",
+   "title": "LME prices, 11 November 2026",
+   "rows": [
+    [
+     "Copper (3M)",
+     "$13,795/t"
+    ],
+    [
+     "Aluminium (3M)",
+     "$3,064/t"
+    ],
+    [
+     "Zinc (3M)",
+     "$3,746/t"
+    ],
+    [
+     "Nickel (3M)",
+     "$16,140/t"
+    ],
+    [
+     "Tin (3M)",
+     "$46,900/t"
+    ]
+   ],
+   "body": "LME official prices as reported by Argus. Copper set an intraday record of $14,875/t on 10 September 2026 (Fastmarkets)."
+  },
+  "1": {
+   "kind": "table",
+   "title": "What each metal is for",
+   "rows": [
+    [
+     "Copper",
+     "Wiring, grids, motors, buildings"
+    ],
+    [
+     "Aluminium",
+     "Cars, cans, buildings, power lines"
+    ],
+    [
+     "Zinc",
+     "Galvanising steel against rust"
+    ],
+    [
+     "Lead",
+     "Lead-acid batteries (about two-thirds of US use)"
+    ],
+    [
+     "Tin",
+     "Solder, tinplate, chemicals"
+    ],
+    [
+     "Nickel",
+     "Stainless steel, alloys, EV batteries"
+    ]
+   ],
+   "body": "Lead's battery share is from USGS, 2026. Knowing the end use tells you which data to watch: property starts, car sales or steel output."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "metals-china-share",
+   "title": "China's share of supply",
+   "body": "China's share of 2025 world output, from USGS estimates (45 of 74 Mt aluminium, 14 of 29 Mt refined copper). For mined metals, China also imports much of what it smelts."
+  },
+  "3": {
+   "kind": "number",
+   "value": "≈ 67%",
+   "title": "Indonesia's share of nickel mining",
+   "body": "Indonesia mined about 2.6 Mt of the world's 3.9 Mt of nickel in 2025, after banning raw ore exports to build its own smelters. Its quota decisions now move the nickel price.",
+   "source": "USGS, 2026"
+  },
+  "4": {
+   "kind": "math",
+   "title": "How big is each market?",
+   "rows": [
+    [
+     "Copper",
+     "≈ 29 Mt × ≈ $12,000 ≈ $350bn"
+    ],
+    [
+     "Aluminium",
+     "≈ 74 Mt × ≈ $2,800 ≈ $210bn"
+    ],
+    [
+     "Nickel",
+     "≈ 3.9 Mt × ≈ $15,000 ≈ $60bn"
+    ],
+    [
+     "Tin",
+     "≈ 0.3 Mt × ≈ $45,000 ≈ $13bn"
+    ]
+   ],
+   "body": "Rough values using 2025 output (USGS, 2026) and round 2026 prices. A small market like tin can move 5% on one smelter outage."
+  },
+  "5": {
+   "kind": "table",
+   "title": "Who trades base metals",
+   "rows": [
+    [
+     "Glencore",
+     "Miner, smelter owner and trader in one"
+    ],
+    [
+     "Trafigura",
+     "Big copper and zinc trader; owns smelter group Nyrstar"
+    ],
+    [
+     "Mercuria",
+     "Energy house building a metals book"
+    ],
+    [
+     "IXM",
+     "Concentrate specialist owned by China's CMOC"
+    ],
+    [
+     "Concord, Traxys, Ocean Partners",
+     "Mid-size metals specialists"
+    ]
+   ],
+   "body": "These are the names you will meet on tenders and as counterparties."
+  }
+ },
+ "14.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "metals-value-chain",
+   "title": "Where traders sit",
+   "body": "Concentrate desks work between mines and smelters. Refined desks work between smelters and fabricators."
+  },
+  "1": {
+   "kind": "number",
+   "value": "≈ 2 t",
+   "title": "Alumina per tonne of aluminium",
+   "body": "A smelter needs about two tonnes of alumina, made from roughly four to five tonnes of bauxite, plus a large block of power for each tonne of metal. Power cost decides which smelters survive.",
+   "source": "International Aluminium Institute"
+  },
+  "2": {
+   "kind": "example",
+   "title": "An offtake with prepayment",
+   "rows": [
+    [
+     "Trader pays mine upfront",
+     "$50m prepayment"
+    ],
+    [
+     "Mine delivers",
+     "All its concentrate for 5 years"
+    ],
+    [
+     "Repayment",
+     "Deducted from each cargo's value"
+    ],
+    [
+     "Trader then",
+     "Blends and sells to smelters"
+    ]
+   ],
+   "body": "Illustrative. The prepayment secures supply the trader can place with smelters; the risk is that the mine fails to deliver."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Semis by metal",
+   "rows": [
+    [
+     "Copper",
+     "Wire rod, tube, sheet, strip"
+    ],
+    [
+     "Aluminium",
+     "Billet for extrusions, slab for sheet and cans"
+    ],
+    [
+     "Zinc",
+     "Coating for galvanised steel"
+    ],
+    [
+     "Nickel",
+     "Stainless steel, alloys, battery chemicals"
+    ]
+   ],
+   "body": "Fabricators want a specific brand and shape, delivered on time. That service is what the premium pays for."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Smelters turn to scrap",
+   "body": "In August 2026 S&P Global reported Chinese copper smelters buying more scrap as concentrate grew scarcer and spot TCs fell deep below zero. Scrap desks gained as concentrate desks struggled.",
+   "source": "S&P Global, August 2026"
+  },
+  "5": {
+   "kind": "case",
+   "title": "A trader owns smelters",
+   "body": "Trafigura took control of Nyrstar in 2019. In August 2025 Australian governments put together about A$135m of support to keep its Port Pirie and Hobart smelters running.",
+   "source": "Mining Weekly, August 2025"
+  }
+ },
+ "14.3": {
+  "0": {
+   "kind": "example",
+   "title": "Payable copper at three grades",
+   "rows": [
+    [
+     "20% Cu",
+     "96.5% gives 19.3%, but min 1 unit: pay 19.0%"
+    ],
+    [
+     "28% Cu",
+     "96.5% gives 27.02%, but min 1 unit: pay 27.0%"
+    ],
+    [
+     "32% Cu",
+     "96.5% gives 30.88%, deduction 1.12: pay 30.88%"
+    ]
+   ],
+   "body": "Illustrative terms. The minimum deduction bites on lower grades; on high grades the 96.5% applies."
+  },
+  "1": {
+   "kind": "number",
+   "value": "$0/t, 0¢/lb",
+   "title": "The 2026 copper benchmark",
+   "body": "In December 2025 Antofagasta agreed 2026 TC/RCs of zero with Chinese smelters, down from $21.25/t and 2.125¢/lb for 2025. Smelters now lean on by-products such as sulphuric acid and gold for profit.",
+   "source": "Mining.com / Reuters, December 2025"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Smelters pay the miner",
+   "body": "In October 2026 Antofagasta sold Centinela concentrate at a TC of about -$310/t and Los Pelambres tonnes for 2027 at about -$330/t. In mid-2026 it also agreed spot-indexed terms with some Chinese smelters.",
+   "source": "Reuters via Kitco, October 2026; CRU, July 2026"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Typical penalty clauses",
+   "rows": [
+    [
+     "Arsenic",
+     "Above 0.2%: $2 to $3 per 0.1% per dmt"
+    ],
+    [
+     "Bismuth",
+     "Above 0.05%: charged per 0.01%"
+    ],
+    [
+     "Mercury",
+     "Above 10 ppm: charged per ppm"
+    ],
+    [
+     "China rule",
+     "No imports above 0.5% arsenic"
+    ]
+   ],
+   "body": "Illustrative levels; each contract sets its own. Bad impurities cut value and limit who can buy."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "metals-conc-value",
+   "title": "From wet tonnes to net value",
+   "body": "Dry tonnes, payable grade, LME price, then the deductions. Every box is a number the TA must check."
+  },
+  "5": {
+   "kind": "math",
+   "title": "Valuing a copper cargo",
+   "rows": [
+    [
+     "10,000 wmt at 9.0% moisture",
+     "9,100 dmt"
+    ],
+    [
+     "26.0% Cu minus 1 unit",
+     "Pay 25.0%"
+    ],
+    [
+     "Payable copper",
+     "9,100 × 25.0% = 2,275 t"
+    ],
+    [
+     "× LME QP average $10,000/t",
+     "$22,750,000"
+    ],
+    [
+     "TC $20/dmt × 9,100",
+     "- $182,000"
+    ],
+    [
+     "RC 2.0¢/lb × 2,275 t × 2,204.62",
+     "- $100,310"
+    ],
+    [
+     "Arsenic 0.30% vs 0.20% free, $2.50 per 0.1%",
+     "- $22,750"
+    ],
+    [
+     "Net value",
+     "$22,444,940"
+    ]
+   ],
+   "body": "Illustrative terms, no precious metal credits. In 2026 real TC/RCs were zero or negative, which raises the miner's net."
+  }
+ },
+ "14.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "metals-prompt-dates",
+   "title": "Daily, weekly, monthly",
+   "body": "Daily prompts to 3M, weekly to 6M, then monthly. Copper and aluminium go furthest out."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Words you hear on the LME desk",
+   "rows": [
+    [
+     "Cash",
+     "Prompt two business days out"
+    ],
+    [
+     "3M",
+     "Prompt three months out; rolls daily"
+    ],
+    [
+     "Tom-next",
+     "Roll from tomorrow's prompt to the next day"
+    ],
+    [
+     "Third Wednesday",
+     "Monthly prompt, used by most OTC hedges"
+    ]
+   ],
+   "body": "A trader saying 'cash-3s is 40 contango' means cash is $40/t below 3M."
+  },
+  "2": {
+   "kind": "math",
+   "title": "A cash-and-carry",
+   "rows": [
+    [
+     "Buy cash warrants",
+     "$9,800/t"
+    ],
+    [
+     "Sell 3M",
+     "$10,000/t"
+    ],
+    [
+     "Contango earned",
+     "$200/t"
+    ],
+    [
+     "Finance: 9,800 × 4.5% × 91/360",
+     "- $111.48/t"
+    ],
+    [
+     "Rent: $0.55/t/day × 91 days",
+     "- $50.05/t"
+    ],
+    [
+     "Net carry",
+     "≈ $38.5/t, ≈ $192,000 on 5,000 t"
+    ]
+   ],
+   "body": "Illustrative. The trader borrows (buys near, sells far) and stores the metal. It only pays if contango beats finance and rent."
+  },
+  "3": {
+   "kind": "example",
+   "title": "How a cathode sale prices",
+   "rows": [
+    [
+     "Contract",
+     "LME cash settlement average, M+1"
+    ],
+    [
+     "Plus premium",
+     "Agreed per tonne for brand and location"
+    ],
+    [
+     "Source",
+     "Official prices from the Ring"
+    ],
+    [
+     "Hedge",
+     "Sell LME prompts to match the QP"
+    ]
+   ],
+   "body": "Illustrative. The cash settlement price is the official cash offer from the second Ring session."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Fined for the night shift",
+   "body": "In March 2025 the FCA fined the LME £9.2m. In the early hours of 8 March 2022, with only junior staff on duty in Asian hours, nickel more than doubled to over $100,000/t before trading was stopped.",
+   "source": "FCA, March 2025"
+  }
+ },
+ "14.5": {
+  "0": {
+   "kind": "table",
+   "title": "LME lot sizes",
+   "rows": [
+    [
+     "Copper, aluminium, zinc, lead",
+     "25 t"
+    ],
+    [
+     "Nickel",
+     "6 t"
+    ],
+    [
+     "Tin",
+     "5 t"
+    ]
+   ],
+   "body": "Each warrant is one lot of one brand in one warehouse. Ops checks brand, location and rent paid-to date on every warrant received."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "metals-warrant-queue",
+   "title": "Life of a warrant",
+   "body": "Cancelled metal still sits in the shed and still pays rent until it is loaded out."
+  },
+  "2": {
+   "kind": "case",
+   "title": "The Detroit queue",
+   "body": "By 2014 aluminium cancelled in Metro's Detroit sheds waited more than 600 days to leave, while owners paid rent. A US Senate inquiry followed, and Goldman sold Metro in 2014.",
+   "source": "US Senate PSI, 2014; LME"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Regional premiums, autumn 2026",
+   "rows": [
+    [
+     "US Midwest aluminium",
+     "≈ $1.10/lb (Sep 2026)"
+    ],
+    [
+     "Rotterdam aluminium, duty-paid",
+     "$550 to $585/t (Oct 2026)"
+    ],
+    [
+     "Japan MJP, Q4 2026",
+     "$255/t, down from $395/t in Q3"
+    ],
+    [
+     "China copper import premium",
+     "$220/t, a record (Nov 2026)"
+    ]
+   ],
+   "body": "Sources: Platts (Midwest, MJP, China) and Fastmarkets (Rotterdam). All are paid on top of the LME price."
+  },
+  "4": {
+   "kind": "number",
+   "value": "$1.097/lb",
+   "title": "The Midwest premium",
+   "body": "On 10 September 2026 Platts assessed the US Midwest aluminium premium at $1.097/lb, about $2,420/t on top of LME, more than four times its early-2025 level, driven by the 50% US tariff.",
+   "source": "S&P Global, September 2026"
+  },
+  "5": {
+   "kind": "example",
+   "title": "Where the margin is",
+   "rows": [
+    [
+     "Buy P1020 ingot, Rotterdam duty-paid",
+     "LME + $520/t"
+    ],
+    [
+     "Sell delivered to German extruder",
+     "LME + $585/t"
+    ],
+    [
+     "Truck and finance",
+     "- $35/t"
+    ],
+    [
+     "Margin, LME hedged both ways",
+     "$30/t, $150,000 on 5,000 t"
+    ]
+   ],
+   "body": "Illustrative. The LME price washes out through the hedge; the premium spread is the trade."
+  }
+ },
+ "14.6": {
+  "0": {
+   "kind": "figure",
+   "figure": "metals-nickel-2022",
+   "title": "Nickel's two days",
+   "body": "Nickel closed near $48,000/t on 7 March 2022 and spiked above $100,000/t early on 8 March, when the LME stepped in."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Qingdao: one stock, many loans",
+   "body": "From 2012 to 2014 Dezheng pledged the same metal at Qingdao and Penglai ports to several banks and traders. Citi and Mercuria settled their court fight over about $270m of potential losses in 2016.",
+   "source": "GTR, December 2018"
+  },
+  "2": {
+   "kind": "number",
+   "value": "≈ $577m",
+   "title": "Trafigura's nickel charge",
+   "body": "Trafigura's 2023 charge on the nickel cargoes. Judge Saini ruled on 30 January 2026 that it was a victim of fraud by Gupta and his companies. Trafigura can pursue about $500m.",
+   "source": "Trafigura, 2023; GTR, January 2026"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Stones on warrant",
+   "body": "In March 2023 the LME found that nickel behind nine warrants at Access World's Rotterdam site was stones. JPMorgan held the warrants; the LME required checks across its network.",
+   "source": "Bloomberg, March 2023"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Operator checklist from the cases",
+   "rows": [
+    [
+     "Position vs supply",
+     "Can we deliver or fund margin in a squeeze?"
+    ],
+    [
+     "Inspection",
+     "Independent sampling, seals and photos"
+    ],
+    [
+     "Receipts",
+     "Confirm direct with warehouse; no duplicates"
+    ],
+    [
+     "Counterparty",
+     "Binding buy-back terms, not just intent"
+    ],
+    [
+     "Red flags",
+     "Discounts, refusals to inspect, odd routes"
+    ]
+   ],
+   "body": "Each line maps to a real loss above. A TA who asks these questions early saves money."
+  }
+ },
+ "10.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "quality-crude-map",
+   "title": "Where the big grades sit",
+   "body": "Top left is light and sweet, bottom right heavy and sour. The 0.5% line is the usual sweet or sour cut-off."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Typical API and sulphur",
+   "rows": [
+    [
+     "WTI Midland",
+     "about 42°, 0.1% S"
+    ],
+    [
+     "Brent",
+     "about 38°, 0.4% S"
+    ],
+    [
+     "Arab Light / Dubai",
+     "about 31 to 33°, 2% S"
+    ],
+    [
+     "Urals",
+     "about 31°, 1.3 to 1.8% S"
+    ],
+    [
+     "Maya / WCS",
+     "about 21°, 3.3 to 3.7% S"
+    ]
+   ],
+   "body": "Figures vary cargo by cargo, which is why every lifting gets its own quality certificate. Sources: BP crude list 2025, Crude Monitor 2026, published assays."
+  },
+  "2": {
+   "kind": "number",
+   "value": "TAN ≈ 1.1",
+   "title": "Western Canadian Select",
+   "body": "Recent WCS samples average about 21° API, 3.7% sulphur and a TAN near 1 mg KOH/g, high enough that some refiners limit how much they run. One assay, three reasons for a discount.",
+   "source": "Crude Monitor, November 2026"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Pricing a grade off its yield",
+   "rows": [
+    [
+     "Grade X product value in refinery",
+     "$82.00/bbl"
+    ],
+    [
+     "Benchmark product value",
+     "$80.50/bbl"
+    ],
+    [
+     "Extra processing cost for X",
+     "$0.60/bbl"
+    ],
+    [
+     "Worth vs benchmark",
+     "+1.50 − 0.60 = +$0.90/bbl"
+    ]
+   ],
+   "body": "Illustrative. The refiner would pay up to about benchmark plus $0.90 for grade X; the trader uses the same sum to set an offer."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Heavy sour finds new buyers",
+   "body": "Canada's heavy sour WCS went mostly to US refineries with cokers until the Trans Mountain expansion opened in May 2024. Its 890,000 b/d of capacity to the Pacific coast let complex refiners in Asia and California bid for it too.",
+   "source": "Trans Mountain Corporation, 2024"
+  }
+ },
+ "10.2": {
+  "0": {
+   "kind": "table",
+   "title": "What each product is judged on",
+   "rows": [
+    [
+     "Diesel",
+     "Sulphur, cetane, flash point, cold flow"
+    ],
+    [
+     "Gasoline",
+     "Octane, vapour pressure, benzene, oxygenates"
+    ],
+    [
+     "Jet A-1",
+     "Freezing point, flash point, contamination"
+    ],
+    [
+     "Fuel oil",
+     "Sulphur, viscosity, density, sediment"
+    ],
+    [
+     "Naphtha",
+     "Paraffin content, density, sulphur"
+    ]
+   ],
+   "body": "The contract lists the limits and the test method for each. Ops checks the certificate against every line, not just sulphur."
+  },
+  "1": {
+   "kind": "number",
+   "value": "10 ppm",
+   "title": "Sulphur in EU road diesel",
+   "body": "EN 590 caps sulphur at 10 mg/kg, about one part in 100,000. A cargo at 12 ppm is off-spec for European road use, even if it is perfect diesel in every other way.",
+   "source": "CEN, EN 590"
+  },
+  "2": {
+   "kind": "table",
+   "title": "Octane words",
+   "rows": [
+    [
+     "RON",
+     "Research octane, used in Europe and Asia"
+    ],
+    [
+     "MON",
+     "Motor octane, a harsher test, lower number"
+    ],
+    [
+     "(R+M)/2",
+     "Average shown on US pumps: 87 is regular"
+    ],
+    [
+     "RVP",
+     "Reid vapour pressure, limited in summer"
+    ]
+   ],
+   "body": "Eurobob is typically a 95 RON grade. US 87 regular is roughly 91 to 92 RON, so always check which octane number a contract quotes."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Jet fuel grades",
+   "rows": [
+    [
+     "Jet A-1",
+     "International grade, freezing point max −47°C"
+    ],
+    [
+     "Jet A",
+     "US domestic grade, freezing point max −40°C"
+    ],
+    [
+     "DEF STAN 91-091",
+     "UK Ministry of Defence spec"
+    ],
+    [
+     "ASTM D1655",
+     "US standard spec"
+    ]
+   ],
+   "body": "Most airports outside the US supply Jet A-1 to a joint checklist that meets both standards."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "quality-imo-2020",
+   "title": "IMO 2020 choices",
+   "body": "Ships comply by burning 0.50% fuel, by cleaning exhaust with a scrubber, or by using cleaner distillate or LNG. A ban on carrying non-compliant fuel without a scrubber followed on 1 March 2020."
+  },
+  "5": {
+   "kind": "example",
+   "title": "Same naphtha, two buyers",
+   "rows": [
+    [
+     "Paraffins 75%",
+     "Steam cracker likes it: more ethylene"
+    ],
+    [
+     "Naphthenes + aromatics 40%",
+     "Reformer likes it: more octane"
+    ],
+    [
+     "Trader's job",
+     "Send each cargo to the buyer who values it most"
+    ]
+   ],
+   "body": "Illustrative. Naphtha is often sold with a guaranteed minimum paraffin content, and the price adjusts for it."
+  }
+ },
+ "10.3": {
+  "0": {
+   "kind": "math",
+   "title": "From €/MWh to $/MMBtu",
+   "rows": [
+    [
+     "TTF price",
+     "€35.00/MWh"
+    ],
+    [
+     "× EUR/USD 1.17",
+     "$40.95/MWh"
+    ],
+    [
+     "÷ 3.412 MMBtu per MWh",
+     "$12.00/MMBtu"
+    ]
+   ],
+   "body": "Illustrative prices. 1 MWh is 3.412 MMBtu. Traders do this sum every day to compare TTF with Henry Hub and JKM."
+  },
+  "1": {
+   "kind": "number",
+   "value": "≈ 10%",
+   "title": "Gross vs net",
+   "body": "For natural gas, NCV is roughly 10% below GCV. Pricing a cargo on the wrong basis is a mistake of that size on the whole invoice.",
+   "source": "IEA / IGU energy statistics conventions"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Groningen's low-calorific gas",
+   "body": "The Netherlands' Groningen field produced L-gas, rich in nitrogen and lower in energy, and parts of Dutch, German and Belgian grids were built for it. After production stopped in 2023, those markets have been converting appliances to H-gas and blending nitrogen into imported gas.",
+   "source": "Dutch government, 2023 to 2024"
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "quality-lng-energy",
+   "title": "How an LNG cargo is measured",
+   "body": "The CTMS gives volume, the lab gives density and GCV from a sample of the cargo. Multiply and you get the energy on the invoice."
+  },
+  "4": {
+   "kind": "table",
+   "title": "Lean vs rich LNG",
+   "rows": [
+    [
+     "Lean",
+     "Mostly methane, lower GCV, lighter"
+    ],
+    [
+     "Rich",
+     "More ethane and propane, higher GCV, denser"
+    ],
+    [
+     "US Gulf exports",
+     "Generally lean"
+    ],
+    [
+     "Grid limits",
+     "UK and others cap heating value or Wobbe"
+    ]
+   ],
+   "body": "Composition is in the supply contract. Ops checks it against the receiving terminal's limits before the cargo is fixed."
+  }
+ },
+ "10.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "quality-lme-brand",
+   "title": "From mine to warrant",
+   "body": "Only output from a listed brand can become an LME warrant. The rest must find a physical buyer."
+  },
+  "1": {
+   "kind": "table",
+   "title": "LME grades",
+   "rows": [
+    [
+     "Copper",
+     "Grade A cathode, BS EN 1978 Cu-CATH-1"
+    ],
+    [
+     "Aluminium",
+     "P1020A: min 99.7% Al, Fe ≤ 0.20%, Si ≤ 0.10%"
+    ],
+    [
+     "Zinc",
+     "Special high grade, 99.995%"
+    ],
+    [
+     "Nickel",
+     "Min 99.80% (ASTM B39), cathode, briquettes or pellets"
+    ]
+   ],
+   "body": "Each listed brand must also pass LME testing and responsible sourcing checks."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Russian metal off the LME",
+   "body": "After new UK and US sanctions in April 2024, the LME stopped accepting Russian aluminium, copper and nickel produced on or after 13 April 2024. The brands still exist, but their new metal can no longer be delivered on the exchange.",
+   "source": "LME notice 24/171, April 2024"
+  },
+  "3": {
+   "kind": "number",
+   "value": "0.5%",
+   "title": "Arsenic limit for China",
+   "body": "China does not allow imports of copper concentrate above 0.5% arsenic. Traders blend high-arsenic concentrate with clean material or sell it to smelters that can handle it.",
+   "source": "Fastmarkets, China customs rules"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Stones instead of nickel",
+   "body": "In March 2023 the LME found that bags under nine nickel warrants in an Access World warehouse in Rotterdam held stones, not metal. The 54 tonnes were worth about $1.3m, and the LME cancelled the warrants.",
+   "source": "Bloomberg / Mining.com, March 2023"
+  }
+ },
+ "10.5": {
+  "0": {
+   "kind": "table",
+   "title": "Who inspects what",
+   "rows": [
+    [
+     "SGS",
+     "Geneva; oil, gas, metals, much more"
+    ],
+    [
+     "Saybolt",
+     "Oil, part of Core Laboratories"
+    ],
+    [
+     "Intertek",
+     "Oil and products, London-based"
+    ],
+    [
+     "Bureau Veritas",
+     "Oil, metals, minerals, Paris-based"
+    ],
+    [
+     "Alex Stewart",
+     "Metals and concentrates, assaying"
+    ]
+   ],
+   "body": "Ops books the inspector early, and both sides often appoint the same one jointly to save cost."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "quality-umpire",
+   "title": "How the umpire works",
+   "body": "Illustrative. The two assays differ by more than the agreed splitting limit, so a sealed sample goes to the umpire. Often the side whose figure is further from the umpire's pays its fee."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "quality-ship-shore",
+   "title": "Ship, shore and the VEF",
+   "body": "Illustrative. Once the ship's figure is divided by its VEF, the gap to shore is tiny. Without the VEF it would look like a 3,000 bbl loss."
+  },
+  "3": {
+   "kind": "math",
+   "title": "Is the loss claimable?",
+   "rows": [
+    [
+     "B/L quantity",
+     "1,000,000 bbl"
+    ],
+    [
+     "Outturn at discharge",
+     "996,200 bbl"
+    ],
+    [
+     "Loss",
+     "3,800 bbl = 0.38%"
+    ],
+    [
+     "Contract allowance",
+     "0.50%"
+    ],
+    [
+     "Claim",
+     "None: loss is inside the allowance"
+    ]
+   ],
+   "body": "Illustrative numbers. Check the actual allowance and how it is measured in each contract."
+  },
+  "4": {
+   "kind": "math",
+   "title": "Blending to 0.50% sulphur",
+   "rows": [
+    [
+     "Component A",
+     "0.30% S"
+    ],
+    [
+     "Component B (cheaper)",
+     "1.00% S"
+    ],
+    [
+     "Share of B",
+     "(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6%"
+    ],
+    [
+     "In a 100,000 t blend",
+     "28,600 t of B, 71,400 t of A"
+    ]
+   ],
+   "body": "Illustrative, by weight. Going any higher on B breaks the spec; any lower gives away quality for free."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Contaminated bunkers in Singapore",
+   "body": "In 2022 around 200 ships in Singapore took high-sulphur fuel oil containing chlorinated organic compounds, and some suffered engine damage. Singapore's port authority traced it to a cargo loaded at Khor Fakkan and suspended Glencore's bunker supply licence for two months.",
+   "source": "Maritime and Port Authority of Singapore, 2022"
+  }
+ },
+ "12.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "risk-hedge-life",
+   "title": "When the hedge goes on and comes off",
+   "body": "The hedge lives between the two price fixes. Sell futures as the purchase prices, buy them back as the sale prices."
+  },
+  "1": {
+   "kind": "example",
+   "title": "A swap hedge for an averaged sale",
+   "rows": [
+    [
+     "Bought",
+     "Cargo at a fixed $70/bbl"
+    ],
+    [
+     "Will sell",
+     "At the June average of Platts quotes"
+    ],
+    [
+     "Hedge",
+     "Sell a June swap at $71: receive $71, pay the June average"
+    ],
+    [
+     "Locked in",
+     "Sale effectively fixed at $71, margin $1/bbl"
+    ]
+   ],
+   "body": "Illustrative. The swap's floating leg uses the same quotes as the physical sale, so the two cancel."
+  },
+  "2": {
+   "kind": "number",
+   "value": "≈ 744 bbl",
+   "title": "One ICE gasoil lot in barrels",
+   "body": "ICE delivers a 100-tonne gasoil lot as 118.35 cubic metres at a density of 0.845 kg/litre. That is about 744 barrels, so desks use roughly 7.45 bbl/t. Each product has its own factor, set by its density.",
+   "source": "ICE contract specification, 2026"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Counting the lots",
+   "rows": [
+    [
+     "Crude cargo",
+     "600,000 bbl ÷ 1,000 = 600 Brent lots"
+    ],
+    [
+     "WTI barrels",
+     "50,000 bbl ÷ 1,000 = 50 WTI lots"
+    ],
+    [
+     "Diesel cargo",
+     "30,000 t ÷ 100 = 300 gasoil lots"
+    ],
+    [
+     "Copper cathode",
+     "2,000 t ÷ 25 = 80 LME lots"
+    ]
+   ],
+   "body": "Illustrative volumes. Always check the unit: gasoil lots are tonnes, so a diesel cargo booked in barrels must be converted first."
+  },
+  "4": {
+   "kind": "math",
+   "title": "An under-hedge in numbers",
+   "rows": [
+    [
+     "Cargo",
+     "600,000 bbl bought at a fixed $70"
+    ],
+    [
+     "Hedge",
+     "500 Brent lots sold at $70"
+    ],
+    [
+     "Prices fall $4",
+     "Cargo −$2.4m, futures +$2.0m"
+    ],
+    [
+     "Net",
+     "−$0.4m on the 100,000 bbl left open"
+    ]
+   ],
+   "body": "Illustrative. The unhedged sixth of the cargo was a price bet nobody chose."
+  }
+ },
+ "12.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "risk-basis-gap",
+   "title": "Hedged, but not risk-free",
+   "body": "Both prices fall together most days. When the physical falls faster, the futures gain does not cover the cargo loss."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Jet fuel hedged with gasoil",
+   "rows": [
+    [
+     "Physical",
+     "Jet cargo priced on Platts CIF NWE jet"
+    ],
+    [
+     "Hedge",
+     "ICE gasoil futures, the liquid proxy"
+    ],
+    [
+     "Risk left",
+     "The jet vs gasoil spread, called the regrade"
+    ],
+    [
+     "Fix",
+     "Hedge the regrade with a swap if one trades"
+    ]
+   ],
+   "body": "Illustrative. Proxy hedges are normal; the TA must show the remaining spread as its own position."
+  },
+  "2": {
+   "kind": "math",
+   "title": "A hedged cargo that loses",
+   "rows": [
+    [
+     "Buy",
+     "600,000 bbl at a fixed $75"
+    ],
+    [
+     "Hedge",
+     "Sell 600 Brent futures at $75"
+    ],
+    [
+     "Sell cargo",
+     "At Dated, which averages $70: −$3.0m"
+    ],
+    [
+     "Buy back futures",
+     "At $71: +$2.4m"
+    ],
+    [
+     "Net",
+     "−$0.6m: Dated fell $1 more than futures"
+    ]
+   ],
+   "body": "Illustrative. Flat price was hedged. The loss is all basis, Dated against futures."
+  },
+  "3": {
+   "kind": "number",
+   "value": "−$37.63",
+   "title": "WTI's negative settlement",
+   "body": "On 20 April 2020, the day before expiry, NYMEX May WTI settled at minus $37.63 a barrel as Cushing storage filled. Holders who had not rolled out of May had to pay to close.",
+   "source": "CFTC, 2020"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Metallgesellschaft, 1993",
+   "body": "MG's US arm sold fixed-price oil products for up to 10 years and hedged with near-month futures rolled each month. When the curve flipped into contango, rolls and margin calls drained cash, and closing out cost about $1.5bn.",
+   "source": "Penn State EBF 301 case study"
+  }
+ },
+ "12.3": {
+  "0": {
+   "kind": "table",
+   "title": "What a credit analyst looks at",
+   "rows": [
+    [
+     "Accounts",
+     "Profit, debt, cash and liquidity"
+    ],
+    [
+     "Rating",
+     "Agency or internal score"
+    ],
+    [
+     "Track record",
+     "How it has paid us before"
+    ],
+    [
+     "Country",
+     "Where it and its banks sit"
+    ],
+    [
+     "Tenor",
+     "How long our exposure lasts"
+    ]
+   ],
+   "body": "The result is a limit in dollars and often a maximum tenor. Unknown or weak names trade only with security."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Ways to secure a sale",
+   "rows": [
+    [
+     "Documentary LC",
+     "Bank pays against compliant documents"
+    ],
+    [
+     "Standby LC",
+     "Bank pays only if the buyer does not"
+    ],
+    [
+     "Parent guarantee",
+     "The parent pays for its subsidiary"
+    ],
+    [
+     "Credit insurance",
+     "Insurer covers an agreed share of non-payment"
+    ],
+    [
+     "Prepayment",
+     "Buyer pays before loading"
+    ]
+   ],
+   "body": "Security is only as good as its issuer. A guarantee from a weak parent adds little."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "risk-credit-exposure",
+   "title": "Exposure against the limit",
+   "body": "When MTM plus receivables passes the limit, the extra must be covered by security or approved."
+  },
+  "3": {
+   "kind": "math",
+   "title": "Working out exposure",
+   "rows": [
+    [
+     "Receivable",
+     "500,000 bbl delivered at $70 = $35.0m"
+    ],
+    [
+     "Forward sale",
+     "300,000 bbl sold at $75; market now $70"
+    ],
+    [
+     "MTM",
+     "$5 × 300,000 = $1.5m in our favour"
+    ],
+    [
+     "Exposure",
+     "$35.0m + $1.5m = $36.5m"
+    ],
+    [
+     "Limit $30m",
+     "$6.5m over: ask for an LC or SBLC"
+    ]
+   ],
+   "body": "Illustrative. If the buyer fails, we lose the unpaid cargo and must resell the forward volume $5 lower."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Hin Leong, 2020",
+   "body": "Singapore's Hin Leong sought court protection in April 2020 owing about $3.85bn to 23 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
+   "source": "Reuters, 2020; Singapore Police Force, 2024; Singapore High Court, 2026"
+  }
+ },
+ "12.4": {
+  "0": {
+   "kind": "table",
+   "title": "Small errors, real costs",
+   "rows": [
+    [
+     "Wrong nomination",
+     "Ship rejected or wrong grade loaded"
+    ],
+    [
+     "Missed time bar",
+     "A valid claim is lost entirely"
+    ],
+    [
+     "Booking error",
+     "Wrong position, wrong hedge, P&L surprise"
+    ],
+    [
+     "Document error",
+     "LC discrepancy, payment late or refused"
+    ]
+   ],
+   "body": "None of these is a market move, yet each can cost more than the deal's margin."
+  },
+  "1": {
+   "kind": "example",
+   "title": "A booking error caught",
+   "rows": [
+    [
+     "Trader's recap",
+     "Buy 30 kt, pricing June"
+    ],
+    [
+     "ETRM booking",
+     "Buy 30 kt, pricing July"
+    ],
+    [
+     "Effect",
+     "Report shows a June short and a July long that do not exist"
+    ],
+    [
+     "Caught by",
+     "Checking the counterparty's confirmation"
+    ]
+   ],
+   "body": "Illustrative. Left uncaught, the trader would roll or re-hedge a position that was never there."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "risk-double-pledge",
+   "title": "Double pledging",
+   "body": "At Qingdao, Dezheng used fake and repeated receipts on the same metal to borrow from many banks. Its founder was jailed for 23 years in 2018."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Cases a TA should know",
+   "rows": [
+    [
+     "Qingdao, 2014",
+     "Same metal pledged many times for loans"
+    ],
+    [
+     "Mercuria and Citi, 2014",
+     "Repo metal at Qingdao went missing; court case in 2015, settled 2016"
+    ],
+    [
+     "Hin Leong, 2020",
+     "About $3.85bn owed to 23 banks; founder jailed"
+    ],
+    [
+     "Trafigura nickel, 2023",
+     "Containers held low-value material; about $577m charge"
+    ],
+    [
+     "Trafigura Mongolia, 2024",
+     "Misconduct in a fuel business; about $1.1bn hit"
+    ]
+   ],
+   "body": "Large, respected firms were caught. Fraud targets gaps in checking, not weak firms."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Trafigura v Gupta, 2026",
+   "body": "In January 2026 London's High Court found Trafigura was the victim of fraud by Prateek Gupta's companies, which sold it supposed nickel cargoes from 2018 to 2022. Trafigura only inspected the containers in late 2022, after buy-backs stalled, and found no nickel.",
+   "source": "High Court, [2026] EWHC 159 (Comm); GTR, 2026"
+  }
+ },
+ "12.5": {
+  "0": {
+   "kind": "table",
+   "title": "The margin words",
+   "rows": [
+    [
+     "Initial margin",
+     "Deposit per lot, set by the clearing house"
+    ],
+    [
+     "Variation margin",
+     "Daily gain or loss, paid in cash"
+    ],
+    [
+     "Margin call",
+     "Demand to top up, usually by next morning"
+    ],
+    [
+     "OTC collateral",
+     "Set by the credit agreement with the bank"
+    ]
+   ],
+   "body": "Margin protects the clearing house, not you. It must be paid even when the hedge is doing its job."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "risk-margin-timing",
+   "title": "The cash gap",
+   "body": "The hedge's loss is paid tomorrow; the cargo's matching gain arrives weeks later. Bank lines fund the gap."
+  },
+  "2": {
+   "kind": "math",
+   "title": "A margin call in numbers",
+   "rows": [
+    [
+     "Hedge",
+     "Short 600 Brent lots against 600,000 bbl"
+    ],
+    [
+     "Price",
+     "Brent rises $8 in a week"
+    ],
+    [
+     "Variation margin",
+     "600 × 1,000 × $8 = $4.8m paid out"
+    ],
+    [
+     "Initial margin",
+     "May also rise if the exchange raises rates"
+    ],
+    [
+     "Cargo",
+     "Gains $4.8m, paid about 30 days after B/L"
+    ]
+   ],
+   "body": "Illustrative. P&L is flat; cash is $4.8m down until the cargo is paid."
+  },
+  "3": {
+   "kind": "number",
+   "value": "≥ €1.5 trn",
+   "title": "Europe's 2022 margin bill",
+   "body": "In September 2022 Equinor estimated that European energy firms, excluding Britain, needed at least €1.5 trillion to meet margin calls. The same week Switzerland gave Axpo a credit line of up to CHF 4bn.",
+   "source": "Equinor via Reuters, 2022; Axpo, 2022"
+  },
+  "4": {
+   "kind": "case",
+   "title": "LME nickel, March 2022",
+   "body": "On 8 March 2022 nickel passed $100,000/t in a short squeeze. The LME cancelled about $12bn of trades, saying record margin calls of about $20bn could push at least seven clearing members into default. The High Court backed the LME in 2023.",
+   "source": "Reuters via Mining.com, 2023"
+  },
+  "5": {
+   "kind": "table",
+   "title": "Where the cash comes from",
+   "rows": [
+    [
+     "RCF",
+     "Committed bank line, drawn as needed"
+    ],
+    [
+     "Transactional lines",
+     "LCs and cargo finance per deal"
+    ],
+    [
+     "Borrowing base",
+     "Loans against stock and receivables"
+    ],
+    [
+     "Headroom",
+     "Unused lines kept for a stress"
+    ]
+   ],
+   "body": "A house can be right on every trade and still fail if it cannot meet a margin call."
+  }
+ },
+ "12.6": {
+  "0": {
+   "kind": "math",
+   "title": "Freight that moved",
+   "rows": [
+    [
+     "Arb sheet",
+     "Freight $20/t × 90,000 t = $1.8m"
+    ],
+    [
+     "Fixed a week later",
+     "$25/t × 90,000 t = $2.25m"
+    ],
+    [
+     "Cost",
+     "$5/t × 90,000 t = $450,000 off the margin"
+    ]
+   ],
+   "body": "Illustrative. An FFA bought on the arb day would have gained as rates rose and offset most of it."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Some Baltic routes",
+   "rows": [
+    [
+     "TD3C",
+     "VLCC, Middle East Gulf to China"
+    ],
+    [
+     "TD20",
+     "Suezmax, West Africa to Europe"
+    ],
+    [
+     "TC2",
+     "MR products, Europe to US Atlantic coast"
+    ],
+    [
+     "Cleared on",
+     "ICE, SGX and EEX"
+    ]
+   ],
+   "body": "Your ship rarely sails the exact index route, so FFAs leave freight basis risk too."
+  },
+  "2": {
+   "kind": "math",
+   "title": "An unhedged euro sale",
+   "rows": [
+    [
+     "Sale",
+     "€7m of gasoil, paid in 60 days"
+    ],
+    [
+     "Booked at",
+     "EUR/USD 1.10 = $7.70m"
+    ],
+    [
+     "At payment",
+     "EUR/USD 1.05 = $7.35m"
+    ],
+    [
+     "Loss",
+     "$350,000"
+    ],
+    [
+     "Hedge",
+     "Sell €7m forward on the deal date"
+    ]
+   ],
+   "body": "Illustrative, ignoring forward points. The margin on the cargo was probably smaller than the FX loss."
+  },
+  "3": {
+   "kind": "number",
+   "value": "≈ 1%",
+   "title": "Red Sea war-risk cover, 2024",
+   "body": "After Houthi attacks on ships began, war-risk cover for one Red Sea transit rose from a small fraction of a percent to around 1% of a ship's value in early 2024. Many tankers went round the Cape instead, adding days and freight.",
+   "source": "Reuters; Lloyd's List, 2024"
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "risk-var-dist",
+   "title": "What VaR measures",
+   "body": "VaR marks where the worst 5% of days begin. It does not say how far into that tail a bad day can go."
+  },
+  "5": {
+   "kind": "table",
+   "title": "The daily risk report",
+   "rows": [
+    [
+     "Positions",
+     "Net by product and month, physical and paper"
+    ],
+    [
+     "P&L",
+     "Day, month and year, with the explain"
+    ],
+    [
+     "VaR",
+     "Against the desk's limit"
+    ],
+    [
+     "Stress",
+     "Loss in set scenarios, such as 2020 or 2022"
+    ],
+    [
+     "Credit",
+     "Exposure against each counterparty limit"
+    ]
+   ],
+   "body": "Risk produces it; the TA should be able to explain every line for the trader's book."
+  }
+ },
+ "9.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "ship-tanker-sizes",
+   "title": "Tanker classes to scale",
+   "body": "A VLCC carries about twice a Suezmax and about three times an Aframax. A desk that thinks in cargoes thinks in these sizes."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Benchmark product routes",
+   "rows": [
+    [
+     "TC2",
+     "MR, 37,000 t, Rotterdam to New York"
+    ],
+    [
+     "TC14",
+     "MR, 38,000 t, US Gulf to Europe"
+    ],
+    [
+     "TC5",
+     "LR1, 55,000 t, Gulf to Japan"
+    ],
+    [
+     "TC1",
+     "LR2, 75,000 t, Gulf to Japan"
+    ]
+   ],
+   "body": "These Baltic Exchange route codes appear in freight reports every morning. Each code fixes the ship class, cargo size and route."
+  },
+  "2": {
+   "kind": "number",
+   "value": "266,000 cbm",
+   "title": "The biggest LNG carriers",
+   "body": "Qatar's 14 Q-Max ships, built around 2008 to 2010, are the largest LNG carriers. Most new ships hold about 174,000 cbm, because more terminals can take them.",
+   "source": "Nakilat / QatarEnergy"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Dry bulk classes",
+   "rows": [
+    [
+     "Capesize",
+     "About 180,000 dwt, iron ore and coal mostly"
+    ],
+    [
+     "Panamax / Kamsarmax",
+     "About 75,000 to 85,000 dwt"
+    ],
+    [
+     "Supramax / Ultramax",
+     "About 50,000 to 65,000 dwt"
+    ],
+    [
+     "Handysize",
+     "About 25,000 to 40,000 dwt, many concentrate parcels"
+    ]
+   ],
+   "body": "Concentrate cargoes are often 5,000 to 30,000 tonnes, so they suit the smaller, geared ships that can use their own cranes at small ports."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Why US crude needs lightering",
+   "body": "LOOP, offshore Louisiana, is the only US port that can fully load or unload a VLCC. Elsewhere on the Gulf Coast, VLCCs are part-loaded at the dock and topped up offshore from smaller ships (reverse lightering), which adds cost per barrel.",
+   "source": "EIA / LOOP LLC"
+  }
+ },
+ "9.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "ship-charter-split",
+   "title": "Who pays what",
+   "body": "On a voyage charter the owner carries the fuel and port costs inside the freight. On a time charter the charterer runs the commercial side and pays them."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Ways to hire a ship",
+   "rows": [
+    [
+     "Voyage charter",
+     "One trip, freight per tonne or lump sum"
+    ],
+    [
+     "Time charter",
+     "Months or years, hire per day"
+    ],
+    [
+     "COA",
+     "Set volume over a period, owner picks ships"
+    ],
+    [
+     "Bareboat",
+     "Ship only; charterer hires the crew"
+    ]
+   ],
+   "body": "Big trading houses run fleets of time-chartered ships, then top up with spot voyage charters."
+  },
+  "2": {
+   "kind": "example",
+   "title": "From offer to clean fixture",
+   "rows": [
+    [
+     "10:00",
+     "Broker circulates the cargo; owners offer ships"
+    ],
+    [
+     "13:30",
+     "Rate agreed: fixed on subs (vetting, management)"
+    ],
+    [
+     "17:00",
+     "Vetting approves; charterer lifts subs"
+    ],
+    [
+     "17:15",
+     "Broker sends the clean fixture recap"
+    ]
+   ],
+   "body": "Illustrative. Until subs are lifted, either side can walk away, so Ops does not tell the buyer the ship is firm."
+  },
+  "3": {
+   "kind": "math",
+   "title": "Worldscale to $/bbl",
+   "rows": [
+    [
+     "Flat rate (illustrative)",
+     "$10.00 / tonne"
+    ],
+    [
+     "Fixed at WS 60",
+     "$10.00 x 0.60 = $6.00 / tonne"
+    ],
+    [
+     "Cargo 270,000 t",
+     "$6.00 x 270,000 = $1.62m"
+    ],
+    [
+     "About 7.3 bbl per tonne",
+     "270,000 x 7.3 = 1.97 mb"
+    ],
+    [
+     "Freight per barrel",
+     "$1.62m / 1.97 mb = about $0.82"
+    ]
+   ],
+   "body": "The arb sheet needs freight in the same unit as the price spread, here $/bbl."
+  },
+  "4": {
+   "kind": "number",
+   "value": "> $400,000/day",
+   "title": "Freight in a crisis",
+   "body": "In March 2026, with Hormuz effectively shut, benchmark VLCC earnings passed $400,000 a day, a record. At such rates freight can be larger than the arb itself.",
+   "source": "Lloyd's List, March 2026"
+  }
+ },
+ "9.3": {
+  "0": {
+   "kind": "table",
+   "title": "Common charter forms",
+   "rows": [
+    [
+     "Asbatankvoy",
+     "US brokers' form, 1977; the most used tanker form"
+    ],
+    [
+     "Shellvoy 6",
+     "Shell's form, 2005; seen as charterer-friendly"
+    ],
+    [
+     "BPVOY",
+     "BP's tanker voyage form"
+    ],
+    [
+     "GENCON",
+     "BIMCO's dry cargo voyage form"
+    ]
+   ],
+   "body": "Each fixture recap names the form, then lists the changes. Ops reads the recap and the rider, not just the printed form."
+  },
+  "1": {
+   "kind": "case",
+   "title": "The Happy Day (2002)",
+   "body": "A ship's NOR was invalid, but the receivers started discharging without complaint. The English Court of Appeal held that laytime still started, at the latest when discharge began. Even so, Ops should have the agent re-tender NOR rather than rely on the courts.",
+   "source": "England and Wales Court of Appeal, 2002"
+  },
+  "2": {
+   "kind": "math",
+   "title": "A demurrage claim",
+   "rows": [
+    [
+     "Laytime allowed",
+     "72 hours"
+    ],
+    [
+     "Time used (from SOF)",
+     "100 hours"
+    ],
+    [
+     "Excess",
+     "100 - 72 = 28 hours"
+    ],
+    [
+     "Rate",
+     "$60,000 per day"
+    ],
+    [
+     "Demurrage",
+     "28 / 24 x $60,000 = $70,000"
+    ]
+   ],
+   "body": "Demurrage is pro rata: part days count in hours and minutes."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Changing the discharge port",
+   "rows": [
+    [
+     "Trader",
+     "Wants Gdansk; CP range is Rotterdam to Hamburg"
+    ],
+    [
+     "Ops",
+     "Asks the owner, via the broker, for terms"
+    ],
+    [
+     "Owner",
+     "Agrees for extra freight and the extra days"
+    ],
+    [
+     "Ops",
+     "Gets it in writing, then tells the insurer"
+    ]
+   ],
+   "body": "Illustrative. A new port outside the CP is a new deal with the owner, not just new voyage orders."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "ship-b2b-demurrage",
+   "title": "When terms do not pass through",
+   "body": "The trader pays the owner under the CP but can only recover what the sale contract allows. Mismatched laytime, rates or time bars leave a loss."
+  }
+ },
+ "9.4": {
+  "0": {
+   "kind": "table",
+   "title": "Storage hubs and their data",
+   "rows": [
+    [
+     "ARA",
+     "Insights Global stocks, weekly"
+    ],
+    [
+     "Fujairah",
+     "FEDCom / S&P Global stocks, weekly"
+    ],
+    [
+     "Singapore",
+     "Enterprise Singapore stocks, weekly"
+    ],
+    [
+     "US Gulf, Cushing",
+     "EIA weekly report, Wednesday"
+    ]
+   ],
+   "body": "Fujairah sits outside the Strait of Hormuz, which makes it a key storage and bunkering hub for the Gulf."
+  },
+  "1": {
+   "kind": "example",
+   "title": "A tank lease",
+   "rows": [
+    [
+     "Tank",
+     "80,000 cbm, gasoline service"
+    ],
+    [
+     "Term",
+     "12 months, fixed fee"
+    ],
+    [
+     "Fee",
+     "$5.00 per cbm per month"
+    ],
+    [
+     "Extras",
+     "Throughput, blending, heating, losses"
+    ],
+    [
+     "Rules",
+     "Commingling and blending as per terminal rules"
+    ]
+   ],
+   "body": "Illustrative. A fixed-fee lease is paid whether the tank is full or empty, so the trader must use it well."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Negative oil, April 2020",
+   "body": "On 20 April 2020 the May WTI future settled at minus $37.63 a barrel, as tanks at Cushing filled during the Covid demand collapse. Traders around the world hired tankers as floating storage.",
+   "source": "CME Group / EIA, 2020"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Does storage pay?",
+   "rows": [
+    [
+     "Contango, 1 month",
+     "$0.90 / bbl"
+    ],
+    [
+     "Tank fee",
+     "$0.45 / bbl"
+    ],
+    [
+     "Financing ($72 x 5% / 12)",
+     "$0.30 / bbl"
+    ],
+    [
+     "Insurance and losses",
+     "$0.05 / bbl"
+    ],
+    [
+     "Margin",
+     "0.90 - 0.80 = $0.10 / bbl"
+    ]
+   ],
+   "body": "Illustrative. A VLCC at $60,000 a day costs about $0.90 a barrel a month, so floating storage needs a much steeper contango."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "ship-metal-storage",
+   "title": "Bonded or duty paid",
+   "body": "Metal in bond can be traded, warranted or re-exported without paying duty. Duty and VAT are due only when it is cleared into the country."
+  }
+ },
+ "9.5": {
+  "0": {
+   "kind": "figure",
+   "figure": "ship-chokepoints",
+   "title": "Where oil squeezes through",
+   "body": "Gulf oil goes east via Malacca or west via Bab el-Mandeb and Suez, or round the Cape. Flows are EIA estimates for the first half of 2025, before the 2026 war."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Red Sea attacks, 2023 to 2025",
+   "body": "The Houthis seized the car carrier Galaxy Leader on 19 November 2023 and went on to attack many ships, sinking the Magic Seas and Eternity C in July 2025. Oil through Bab el-Mandeb fell from 9.3 mb/d in 2023 to 4.1 mb/d in 2024, while the Cape route rose to 9.3 mb/d.",
+   "source": "EIA, 2026"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Panama runs dry, 2023 to 2024",
+   "body": "Low rainfall at Gatun Lake forced the canal to cut daily transits from about 36 to as few as 22 in late 2023 and to limit draft. US LPG and LNG cargoes for Asia paid record slot fees or went the long way. Flows recovered in 2025.",
+   "source": "Panama Canal Authority / EIA"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Cost of going round the Cape",
+   "rows": [
+    [
+     "Extra distance, Gulf to Rotterdam",
+     "about 4,500 nautical miles"
+    ],
+    [
+     "At 13 knots (312 nm a day)",
+     "about 14 extra days"
+    ],
+    [
+     "Suezmax hire",
+     "$40,000 x 14 = $560,000"
+    ],
+    [
+     "Per barrel, 1 mb cargo",
+     "about $0.56 / bbl, plus fuel"
+    ]
+   ],
+   "body": "Illustrative. The extra days also add financing cost, and Suez canal dues are saved."
+  },
+  "4": {
+   "kind": "number",
+   "value": "400 million bbl",
+   "title": "A record stock release",
+   "body": "On 11 March 2026, IEA members agreed their largest ever emergency oil stock release, about four days of world demand, to offset lost Gulf supply.",
+   "source": "IEA, March 2026"
+  }
+ },
+ "9.6": {
+  "0": {
+   "kind": "table",
+   "title": "Institute Cargo Clauses",
+   "rows": [
+    [
+     "ICC (A)",
+     "All risks, with listed exclusions"
+    ],
+    [
+     "ICC (B)",
+     "Named perils, such as fire, sinking, collision"
+    ],
+    [
+     "ICC (C)",
+     "Fewer named perils; the CIF minimum"
+    ],
+    [
+     "War and Strikes Clauses",
+     "Bought on top of (A), (B) or (C)"
+    ]
+   ],
+   "body": "The current clauses date from 2009. A typical oil cargo cover is ICC (A) plus war and strikes."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "ship-insurance-layers",
+   "title": "Four covers on one voyage",
+   "body": "The cargo, the ship, the owner's liabilities and war risks are insured separately. Only the cargo cover belongs to the trader."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Insurance closes Hormuz, 2026",
+   "body": "After strikes on Iran began on 28 February 2026, insurers cancelled war cover for the Gulf at short notice and quotes for Hormuz transits rose several times over within days. Without cover most owners would not sail.",
+   "source": "Lloyd's List / Reuters, March 2026"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Ever Given, 2021",
+   "body": "On 23 March 2021 the Ever Given, a 20,000 TEU container ship, grounded in the Suez Canal and blocked it for six days. Its owner declared general average, so cargo owners had to post security before their containers were released.",
+   "source": "Lloyd's List / Reuters, 2021"
+  },
+  "4": {
+   "kind": "example",
+   "title": "Who insures the cargo",
+   "rows": [
+    [
+     "FOB",
+     "Buyer, from loading"
+    ],
+    [
+     "CFR",
+     "Buyer, though the seller books the ship"
+    ],
+    [
+     "CIF",
+     "Seller, for the buyer; ICC (C), 110% minimum"
+    ],
+    [
+     "DES / DAP",
+     "Seller, until delivery at the discharge port"
+    ]
+   ],
+   "body": "Illustrative summary of Incoterms 2020. Contracts can ask for more, such as ICC (A)."
+  }
  }
 }

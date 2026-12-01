@@ -3880,6 +3880,36 @@
   "questions": []
  },
  {
+  "id": "7.3",
+  "title": "Term, offtake and tolling deals",
+  "category": 7,
+  "keyPoints": [
+   "A **spot** deal is one cargo agreed now for delivery soon. A **term contract** covers regular cargoes over months or years, usually at a formula price. Term gives the producer a secure outlet and the trader a secure supply.",
+   "An **offtake** agreement gives the trader the right to buy a producer's output, often for years. Many are backed by a **prepayment**: the trader advances cash, mostly borrowed from banks, and the producer repays in cargoes.",
+   "Prepayments win supply from mines and **NOCs** that need cash, but the trader takes **producer risk**: if output stops, prices crash or the state defaults, repayment stops. Security, insurance and bank syndication limit the loss.",
+   "A **tolling agreement** pays a refinery or smelter a fee to process the trader's own feedstock. The trader keeps **title** throughout and sells the products, so it earns the processing margin without owning the plant.",
+   "Term contracts carry **volume flexibility**, such as plus or minus 10% per lifting, and many are **evergreen**: they roll over each year unless one side gives notice by a set date. A missed notice date can lock the firm in for another year.",
+   "For Ops, a term deal is a **monthly routine**: agree the **lifting programme**, nominate ships, narrow laycans and track volume against the annual quantity. Under-lifting or over-lifting can cost penalties or lost cargoes."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "7.4",
+  "title": "Master agreements",
+  "category": 7,
+  "keyPoints": [
+   "A **master agreement** sets the legal terms once: credit, payment, netting, default and governing law. Each trade is then a short **confirmation** under it. Only price, volume and dates need agreeing, so trading is fast.",
+   "US physical gas trades under the **NAESB Base Contract** (2006 version). Houston desks deal daily with many counterparties, so each pair signs one NAESB, tailored by **Special Provisions**, and each deal is a short **Transaction Confirmation**.",
+   "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** (master sale and purchase agreements) and agree each spot cargo in a confirmation notice.",
+   "**ISDA** Master Agreements, usually the 2002 version, cover OTC derivatives such as swaps and options. A **Schedule** tailors it, and a **Credit Support Annex (CSA)** sets how collateral moves between the parties.",
+   "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade under the master and net them into **one amount**. Without a master, each trade is a separate claim.",
+   "The **hierarchy**: the confirmation usually overrides the master for that trade. Ops and the back office check each confirmation against the booking, because the master's terms govern everything the confirmation leaves out."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
   "id": "8.1",
   "title": "The bill of lading",
   "category": 8,
@@ -3919,6 +3949,677 @@
    "Banks have up to **five banking days** after presentation to check documents. Unless the LC says otherwise, documents must be presented within **21 days after shipment** and before the LC **expires**.",
    "If documents are **discrepant**, the bank can refuse them. It may ask the buyer whether it will **waive** the discrepancies, but the buyer does not have to. In a falling market a buyer may use a small discrepancy to walk away or bargain.",
    "A **standby LC (SBLC)** works differently: the seller ships on open terms and only draws on the SBLC if the buyer **fails to pay**. Many oil deals use SBLCs."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "8.4",
+  "title": "Port and metals documents",
+  "category": 8,
+  "keyPoints": [
+   "The **NOR** (notice of readiness) says the ship has arrived and is ready. The **statement of facts (SOF)** logs every event of the port call and is signed by the master and the agent. Check the SOF before signing: times, remarks and protests become evidence.",
+   "The **timesheet** turns the SOF into **laytime used**: it starts after the notice period, stops at hoses off, and deducts **exceptions** such as shifting berth. Time beyond the allowance is paid as **demurrage**.",
+   "The **ullage report** records each tank's empty space, temperature and water, from which the inspector calculates the cargo volume. The **cargo manifest** lists all cargo on board for customs and the port.",
+   "A **provisional invoice** bills on estimated price, weight or assay so cash moves early. The **final invoice** follows once the pricing period, outturn or assays are known, and the difference is settled by **debit or credit note**.",
+   "An **LME warrant** is a bearer document of title to one lot of LME-brand metal in an LME-approved warehouse, held electronically in **LMEsword**. A **warehouse receipt** does the same job for a private warehouse, but is only as good as the warehouse.",
+   "Metals shipments carry an **assay certificate** (metal content), **weight notes** (wet weight and moisture, giving dry tonnes) and a **packing list** (bundle and piece counts). The final invoice is built from these numbers."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "9.1",
+  "title": "Ships and sizes",
+  "category": 9,
+  "keyPoints": [
+   "Ships are sized by **deadweight (dwt)**, the weight they can carry. Crude tankers come in three main classes: **VLCC** (about 2 million barrels), **Suezmax** (about 1 million) and **Aframax** (about 600,000 to 750,000). The class tells you the cargo size.",
+   "Clean products move on **LR2** (cargoes of about 75,000 to 90,000 tonnes), **LR1** (about 55,000 to 65,000 tonnes) and **MR** tankers (about 35,000 to 40,000 tonnes). The MR is the workhorse of gasoline and diesel trade.",
+   "Gas carriers are sized in **cubic metres (cbm)**. A standard **LNG carrier** holds about 170,000 to 180,000 cbm, roughly 3.5 trillion Btu; a **VLGC** carries about 44,000 tonnes of LPG. Gas deals are written around these cargo sizes.",
+   "Metals ride on **dry bulk** ships, from Capesize (about 180,000 dwt) down to Supramax and **Handysize**, which carry most concentrate parcels. Refined metal, such as copper cathode, mostly moves in **containers** or as break bulk.",
+   "Bigger ships mean cheaper freight per barrel, but **draft** (depth below the waterline), length and beam decide which ports and canals a ship can use. A full VLCC cannot load at most US Gulf docks or transit Suez fully laden."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "9.2",
+  "title": "Chartering basics",
+  "category": 9,
+  "keyPoints": [
+   "A **voyage charter** hires a ship for one trip: the owner pays fuel and port costs and the charterer pays **freight**. A **time charter** hires a ship for a period at a daily **hire**, and the charterer pays fuel and port costs.",
+   "A **contract of affreightment (COA)** commits an owner to carry a set volume over a period, on ships it chooses. COAs and time charters lock in freight for regular flows; spot voyage charters suit one-off cargoes.",
+   "Ships are fixed through **shipbrokers**. A deal agreed **on subjects** (such as vetting or management approval) is not binding until the subjects are lifted and the ship is **fully fixed**. The broker then sends a recap.",
+   "Tanker freight is quoted in **Worldscale**: a percentage of a published flat rate in $/tonne for each route, so WS 100 equals the flat rate. Freight can also be a **lump sum**. Owners compare earnings as **TCE**, in $/day.",
+   "In the arb sheet, freight is turned into $/barrel, $/tonne or $/MMBtu and taken off the destination price. A move of a few Worldscale points can open or shut an arb, so traders may hedge with **forward freight agreements (FFAs)**."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "9.3",
+  "title": "Charter party terms",
+  "category": 9,
+  "keyPoints": [
+   "The **charter party (CP)** is the contract with the shipowner. Tanker voyage CPs usually start from a standard form, such as **Asbatankvoy**, **Shellvoy 6** or **BPVOY**, plus typed rider clauses and the fixture recap.",
+   "**Laycan** is the window to present the ship: miss the cancelling date and the charterer may cancel. After a valid **NOR**, **laytime** runs, often 72 hours in total for loading and discharge on Asbatankvoy.",
+   "When laytime runs out, the charterer pays **demurrage** per day, pro rata. Asbatankvoy halves the rate for some delays, such as storms or strikes. Most tanker CPs pay no **despatch**.",
+   "Orders must stay within the CP: named ports, ranges and routes. Leaving the agreed route without right is **deviation**; it can put the owner in breach and threaten insurance. Ops agrees any change with the owner in writing.",
+   "The CP and the sale contract must fit together. If you pay the owner demurrage but your buyer's contract has shorter laytime, a lower rate or a shorter **time bar**, you lose the difference. Aim for **back-to-back** terms."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "9.4",
+  "title": "Ports, terminals and storage",
+  "category": 9,
+  "keyPoints": [
+   "Oil sits in **tank farms** at hubs: **ARA** (Amsterdam-Rotterdam-Antwerp), **Fujairah**, Singapore and the US Gulf, plus Cushing, Oklahoma, for WTI. Weekly stock reports from these hubs move cracks and spreads.",
+   "Traders lease tanks for a term and pay a **storage fee** per cubic metre per month, plus throughput, heating and blending charges. **Terminal rules** set what may be blended, how losses are shared and how ships are scheduled.",
+   "**Floating storage** keeps oil on a tanker. It costs more than tanks, so it pays only in a steep contango, or when cargoes must wait for a buyer or a port. In 2020 the world ran short of tank space.",
+   "Storage pays when the **contango** beats the full **cost of carry**: storage fee, financing, insurance and losses. The trader buys prompt, sells forward and locks in the spread.",
+   "Metals sit in **LME-approved warehouses** (as warrants) or private sheds, often **bonded**, meaning import duty and VAT are unpaid until the metal enters the country. The metals logistics lesson covers queues and release."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "9.5",
+  "title": "Chokepoints and routes",
+  "category": 9,
+  "keyPoints": [
+   "A **chokepoint** is a narrow sea passage that much trade must use. The biggest for oil are **Malacca** (about 23 mb/d) and **Hormuz** (about 20 mb/d). If one closes, ships take longer routes or cargoes stop.",
+   "The Red Sea route runs through **Bab el-Mandeb** and the **Suez Canal**, with the SUMED pipeline. Houthi attacks from late 2023 halved oil flows there in 2024, sending ships round the **Cape of Good Hope**.",
+   "The **Panama Canal** links the US Gulf with Asia and the Pacific coast; the **Turkish Straits** carry Black Sea and Caspian oil. Panama's locks need fresh water, and drought in 2023 cut transits.",
+   "Longer routes raise **tonne-miles**: each voyage ties up a ship for more days, so fewer ships are free and **freight rates** jump. The arb must absorb the extra freight, insurance and days of financing.",
+   "In 2026 **Hormuz** became a war zone. After US and Israeli strikes on Iran began on 28 February, traffic collapsed and Brent passed $100. The **IEA** released a record 400 million barrels, and flows were still well below normal in late 2026."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "9.6",
+  "title": "Marine insurance",
+  "category": 9,
+  "keyPoints": [
+   "**Cargo insurance** covers the goods. Most policies use the **Institute Cargo Clauses**: (A) covers all risks, (B) and (C) only named perils, with (C) the narrowest. Traders hold an **open cover** and declare each cargo.",
+   "Owners buy **hull and machinery (H&M)** cover for damage to the ship, and join a **P&I club** for liability to others: pollution, crew, wreck removal and cargo claims. The 12 clubs of the **International Group** cover about 90% of ocean-going tonnage.",
+   "War, strikes and terrorism are excluded from normal cover and bought as **war risk** insurance. Ships entering **listed areas**, set by the Joint War Committee in London, pay an **additional premium** per voyage, usually passed to the charterer.",
+   "**General average** is an old sea rule: when the master sacrifices cargo or spends money to save the voyage, ship and cargo share the cost in proportion to value. Cargo is released only once its owner posts **GA security**.",
+   "Who insures the cargo follows the delivery term: under **FOB** and **CFR** the buyer insures; under **CIF** the seller insures for the buyer. Ops checks the certificate matches the sale contract and any **LC**."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "10.1",
+  "title": "Crude oil quality",
+  "category": 10,
+  "keyPoints": [
+   "**API gravity** measures how light a crude is: the higher the number, the lighter the oil and the more gasoline, jet and diesel it yields. Water is 10°; most traded grades sit between about 20° and 45°.",
+   "**Sulphur** splits crude into **sweet** (below about 0.5%) and **sour** (above). Fuels must be nearly sulphur-free, so a refinery needs costly hydrotreating to run sour crude.",
+   "The **assay** is the crude's lab profile: yields of each cut plus **TAN** (acidity, which corrodes units) and **metals** such as nickel and vanadium, which poison catalysts. Refiners feed it into their planning model to value a grade.",
+   "Quality sets the **differential** to the benchmark. A grade is worth what its products fetch in the buyer's refinery minus the extra cost to process it, so light sweet usually trades at a premium and heavy sour at a discount.",
+   "Quality also decides **who can buy**. Simple refineries need light sweet crude; complex ones with **cokers** and big desulphurisation units buy heavy sour cheaply. Knowing which plants can run a grade is how a trader finds the best home."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "10.2",
+  "title": "Product specs",
+  "category": 10,
+  "keyPoints": [
+   "Every product is sold against a **specification**: a list of limits such as sulphur, density, flash point and octane, usually tied to a national standard. A cargo outside any limit is **off-spec**, which can mean a claim, a discount or rejection.",
+   "European road diesel follows **EN 590**: at most **10 ppm sulphur** (10 mg/kg) and a cetane number of at least 51. US on-road diesel (ULSD) allows 15 ppm. Winter grades add cold-flow limits so fuel does not wax.",
+   "Gasoline is bought on **octane** (resistance to knock) and vapour pressure. Traders deal in blendstocks: **RBOB** in the US, made to take 10% ethanol, and **Eurobob** in Northwest Europe. Vapour pressure limits tighten in summer.",
+   "Jet fuel is the strictest product. **Jet A-1** must meet **DEF STAN 91-091** and **ASTM D1655**, with a freezing point no higher than −47°C, and every batch must be traceable. Any contamination makes it unusable for aircraft.",
+   "**IMO 2020** cut sulphur in ships' fuel to **0.50%** from January 2020 (0.10% in emission control areas). Most ships burn **VLSFO**; those with **scrubbers** can still burn high-sulphur fuel oil (**HSFO**), usually up to 3.5%.",
+   "**Naphtha** is light gasoline-range feed for petrochemical crackers and for gasoline blending. Crackers want paraffinic naphtha; reformers want naphthenes and aromatics. The same molecule spec can be worth different amounts to each buyer."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "10.3",
+  "title": "Gas and LNG quality",
+  "category": 10,
+  "keyPoints": [
+   "Gas is sold by **energy**, not volume, because a cubic metre of gas can hold more or less heat depending on its mix. Units: **MMBtu** in the US and LNG, **MWh** in Europe, **therms** in the UK (1 therm = 0.1 MMBtu).",
+   "**Gross calorific value (GCV)** counts the heat recovered when water in the exhaust condenses; **net calorific value (NCV)** does not, so it is about 10% lower for gas. Every contract must say which basis it uses.",
+   "The **Wobbe index** (calorific value divided by the square root of relative density) tells whether gas will burn the same way in a boiler or turbine. Grids set **Wobbe and composition limits**; gas outside them cannot be injected.",
+   "An LNG cargo's energy comes from the ship's **CTMS** (custody transfer measurement system): tanks are gauged before and after, then volume × density × GCV gives MMBtu, less gas returned to shore. An independent surveyor witnesses it.",
+   "**Lean** LNG is nearly all methane; **rich** LNG has more ethane and propane, so it is denser and has a higher GCV. Some grids cap heating value, so a rich cargo may need treatment or a different home."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "10.4",
+  "title": "Metals quality and brands",
+  "category": 10,
+  "keyPoints": [
+   "The LME only accepts metal from **listed brands**: named plants whose output it has tested and approved. An **unlisted brand** cannot be put on warrant, so it can only be sold off-exchange, usually at a discount.",
+   "Each metal has an LME grade. Copper must be **Grade A cathode** (BS EN 1978 Cu-CATH-1, about 99.99%); aluminium **P1020A** (at least 99.7%); zinc **special high grade** (99.995%); nickel at least 99.8%.",
+   "Brands differ in price even when all meet spec. Buyers prefer some for shape, consistency or origin. A long LME position delivers whatever brand the warrant holds, so a trader may get an unpopular one.",
+   "**Concentrates** are paid on their metal content less treatment charges, with **penalties** for harmful elements such as **arsenic**, mercury and bismuth above set levels. Very dirty concentrate may be unsellable in some countries.",
+   "Checks matter because fraud and errors happen. Ops checks **certificates of analysis**, brand markings and inspection reports. The LME is tightening rules so that copper must carry a certificate of analysis and indelible markings."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "10.5",
+  "title": "Inspection, losses and blending",
+  "category": 10,
+  "keyPoints": [
+   "**Independent inspectors** measure and sample cargo for both sides: SGS, Saybolt, Intertek and Bureau Veritas in oil, Alex Stewart in metals and concentrates. The contract names who appoints them, who pays (often split 50/50) and which result is **final**.",
+   "Samples are sealed and split, with **retained samples** kept for disputes. For concentrates, each side assays its own sample; if results differ by more than the **splitting limit**, a sealed sample goes to an **umpire** lab whose result decides.",
+   "At loading, the ship's figure is adjusted by its **VEF** and compared with shore. If the gap is larger than normal tolerance, the inspector or master issues a **letter of protest** before sailing, which protects a later claim.",
+   "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge, from evaporation, clingage, water and measurement. Contracts set an allowance; only losses beyond it can be claimed.",
+   "**Blending** is a big value source: mixing cheaper components to just meet a spec, such as low and high sulphur fuel oil to make 0.50%. Every unit of quality above the spec is **giveaway** the buyer does not pay for.",
+   "Blending has **limits**. Fuel rules in the EU, US and elsewhere restrict what can be added, the Netherlands polices fuel blended for West Africa, and one bad component can contaminate a whole tank."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "11.1",
+  "title": "Know your counterparty",
+  "category": 11,
+  "keyPoints": [
+   "**KYC** (know your customer, or counterparty) means checking who you trade with before the first deal. Compliance collects company documents, owners, directors and business purpose, then approves or rejects. No approval, no trade.",
+   "**Beneficial owners** are the real people who own or control a company, usually anyone with **25%** or more, and a lower threshold for high-risk cases. Shell companies and nominee directors can hide a sanctioned person or a corrupt official.",
+   "**PEPs** (politically exposed persons) hold or held prominent public roles, such as ministers or heads of state companies, plus their family and close associates. A PEP link is allowed but needs **enhanced due diligence** and senior sign-off.",
+   "**Adverse media** screening looks for news of fraud, bribery, sanctions evasion or disputes. Screening covers the counterparty and its owners, and often the banks, agents and vessels in the deal.",
+   "No deal goes ahead with an **unapproved counterparty**: the ETRM blocks booking and credit sets no limit. A deal done first and checked later can breach sanctions or money laundering law, and the **firm** is liable.",
+   "Approval is not permanent. Screening runs **daily** against updated lists, and files are **refreshed** every one to three years, sooner for high risk. A long-standing counterparty can become untouchable overnight."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "11.2",
+  "title": "Sanctions regimes",
+  "category": 11,
+  "keyPoints": [
+   "Sanctions restrict dealings with countries, companies, people and ships. Traders face four main regimes: the US (**OFAC**), the **EU**, the UK (**OFSI**, part of HM Treasury) and Switzerland (**SECO**). A deal must comply with every regime that reaches it.",
+   "A **blocking** sanction (the US **SDN** list, EU and UK asset freezes) bans almost all dealings. **Sectoral** sanctions ban only certain activities, such as new debt or specific products. Read which type applies before saying no or yes.",
+   "The **50% rule**: a company owned 50% or more, in total, by blocked persons is blocked too, even if not listed. The EU and UK use similar ownership and control tests. So screen the owners, not just the name.",
+   "The **Russian oil price cap** lets Western shipping, insurance and finance serve Russian oil only if it was bought at or below the cap. The EU and UK crude cap is **$44.10** a barrel (the EU froze it in July 2026); the US cap is still **$60**.",
+   "Service providers prove compliance through **attestation tiers**: tier 1 (traders, refiners) hold price records, tier 2 (banks, brokers) get them or an attestation, tier 3 (insurers, shipowners) rely on attestations. A false attestation is a serious breach.",
+   "**Iran** stays under near-total US sanctions, which also hit foreign buyers, ships and Chinese refiners, and UN sanctions returned in 2025. **Venezuela** eased in 2026 through US **general licences**, but PdVSA stays blocked. Always check the current licence."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "11.3",
+  "title": "Ships, flags and the shadow fleet",
+  "category": 11,
+  "keyPoints": [
+   "The **shadow fleet** is a fleet of mostly old tankers with opaque owners that carries sanctioned Russian, Iranian or Venezuelan oil outside Western shipping and insurance. Regulators list these ships one by one, so a fixture can turn toxic.",
+   "**AIS** (automatic identification system) broadcasts a ship's identity and position. Shadow tankers switch it off (**AIS gaps**) or **spoof** it to show a false position, hiding port calls and transfers.",
+   "**STS transfers** move cargo ship to ship at sea. They have normal uses, but sanctioned oil is often moved by STS to hide its origin, then blended and given new documents.",
+   "**Flag hopping** means changing flag often to stay ahead of checks. Some ships fly **fraudulent flags** from fake or unauthorised registries, so no real state oversees them, and the ship may be treated as stateless.",
+   "**Insurance gaps**: shadow tankers often lack cover from an **International Group P&I club**, so a spill or collision may go unpaid. Coastal states now board and check suspect ships, and ports and charterers ask for proof of cover.",
+   "What an operator checks: **IMO number** (it never changes), name and flag history, owner and manager, **P&I and class**, at least 12 months of AIS and STS history, and sanctions lists. Any gap is escalated before the ship is accepted."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "11.4",
+  "title": "Bribery and corruption",
+  "category": 11,
+  "keyPoints": [
+   "Bribery means offering or paying anything of value to win business improperly. The US **FCPA** (1977) targets bribes to foreign officials; the **UK Bribery Act 2010** also covers private bribes and makes a firm liable for **failing to prevent** bribery.",
+   "Every big trading house has paid. **Glencore** admitted in 2022 to bribes across Africa and Latin America, paying over $1.1bn to US authorities (including market manipulation) and about **£281m** in the UK. Most bribes went through **agents**.",
+   "**Vitol** paid $135m in 2020 over bribes in Ecuador, Mexico and Brazil. **Gunvor** (now Centalion) was convicted in Switzerland in 2019 over Congo and Côte d'Ivoire, and paid over **$661m** in 2024 over Ecuador.",
+   "**Trafigura** pleaded guilty in the US in 2024 over bribes in Brazil, paying about $127m. In January 2025 a Swiss court convicted it over bribes in Angola: a **CHF 3m** fine and about **$145m** in compensation. Trafigura appealed.",
+   "For a new joiner: no **gifts or hospitality** above policy limits without approval, never **facilitation payments** (small 'speed-up' payments to officials), and know every **agent** and intermediary in your deals.",
+   "**Red flags**: an official's relative in the deal, an agent with vague services or a high commission, payment to an unrelated country, cash, or pressure to skip compliance. Report them; whistleblowers are protected."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "11.5",
+  "title": "Market conduct rules",
+  "category": 11,
+  "keyPoints": [
+   "**Market abuse** covers **insider dealing** (trading on non-public, price-moving information) and **manipulation** (false signals or prices). In the EU, **REMIT** covers wholesale gas and power, and **MAR** covers financial instruments such as futures.",
+   "In the US, the **CFTC** polices futures and swaps, including **spoofing** (placing orders you intend to cancel), and **FERC** polices physical gas and power. Physical deals can manipulate a benchmark too, including a PRA assessment.",
+   "REMIT makes firms **publish inside information**, such as a plant outage, promptly, and **report trades** to **ACER**, the EU energy regulator. REMIT II (2024) widened its reach and strengthened penalties.",
+   "**Position limits** cap how many contracts one firm can hold, mainly near expiry. US federal limits cover 25 core contracts, including NYMEX WTI, Henry Hub and COMEX copper; the EU sets limits on key commodity derivatives.",
+   "Use only **recorded** channels: desk phones and approved chat. Never WhatsApp or a personal phone for business. Regulators have fined firms billions for **off-channel** messages, and chats are the first thing investigators read.",
+   "**Information barriers** keep inside information, from assets, terminals or client orders, away from traders who could misuse it. Ops often sees such data first: share it only on a need-to-know basis."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "11.6",
+  "title": "Responsible sourcing",
+  "category": 11,
+  "keyPoints": [
+   "**Responsible sourcing** means checking that metal was not produced with child or forced labour, conflict financing, bribery or severe environmental harm. Buyers, banks and exchanges now ask traders to prove it, cargo by cargo.",
+   "The **OECD Due Diligence Guidance** for minerals is the global standard. Its **five steps**: build management systems, identify risks in the supply chain, respond to them, get an **independent audit**, and report every year.",
+   "The **LME** requires every listed brand to show OECD-aligned due diligence. Brands that fail can be **delisted**, so their metal cannot go on warrant. The LME also stopped accepting Russian metal produced from 13 April 2024.",
+   "**Conflict minerals** are tin, tantalum, tungsten and gold (**3TG**). US Dodd-Frank (2010) makes listed users disclose their sources, and the EU Conflict Minerals Regulation (since 2021) makes importers carry out due diligence.",
+   "**Emissions reporting** splits into **Scope 1** (own operations), **Scope 2** (bought energy) and **Scope 3** (the value chain, such as burning the oil sold). Banks report financed emissions and buyers report Scope 3, so both ask traders for data.",
+   "The EU's **CBAM** (Carbon Border Adjustment Mechanism) puts a carbon cost on imports such as **aluminium** from 2026, based on embedded emissions. Verified low-carbon metal costs the importer less; missing data costs more."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "12.1",
+  "title": "Price risk and hedging",
+  "category": 12,
+  "keyPoints": [
+   "**Price exposure** opens when one side of a deal has a fixed price and the other does not yet, and closes when the other side fixes. A fixed-price buy is exposed from the deal date; a floating one opens day by day as it prices.",
+   "Desks hedge flat price with **futures** (exchange-traded, margined daily) or **swaps** (OTC, settled against an average). Swaps suit deals priced on a month of Platts quotes, because the hedge uses the same average.",
+   "Hedges are counted in **lots**: ICE Brent and NYMEX WTI are 1,000 barrels, ICE gasoil 100 tonnes, LME copper 25 tonnes. Convert the cargo to the contract's unit first, using a **conversion factor** such as about 7.45 bbl per tonne of gasoil.",
+   "The **hedge ratio** is hedge volume divided by exposure. Desks usually aim for 100% of the priced volume, then adjust when the final **B/L quantity** is known, since tolerance can move a cargo 5% either way.",
+   "**Over-hedging** leaves paper with no cargo behind it; **under-hedging** leaves part of the cargo open. Either one is an unplanned price bet, so the TA checks the net position by month every day."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "12.2",
+  "title": "Basis and spread risk",
+  "category": 12,
+  "keyPoints": [
+   "**Basis** is the gap between your physical price and the benchmark you hedge with. A futures hedge removes flat price but leaves basis, so a hedged trader really holds a **spread** position.",
+   "**Location basis** (Houston vs Cushing, US Gulf vs ARA) and **quality basis** (jet vs ICE gasoil, a sour grade vs Brent) move with local supply, freight and refinery demand. A proxy hedge works only while the two prices move together.",
+   "**Timing mismatch**: the cargo and the hedge price on different days or benchmarks, such as Dated Brent around B/L against an ICE Brent futures month. Between those dates the two can drift apart.",
+   "**Roll risk**: a hedge in a near month must be rolled into the next before expiry. The roll costs or earns the **time spread**, and an expiring contract can behave strangely in a squeeze or a glut.",
+   "So a **hedged book can still lose**. TAs split P&L into flat price, basis and spreads in the P&L explain, so the trader sees which leg is hurting and can hedge it if a market exists."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "12.3",
+  "title": "Credit and counterparty risk",
+  "category": 12,
+  "keyPoints": [
+   "**Credit risk** is the loss if a counterparty does not pay or does not perform. The credit team sets a **credit limit** for each counterparty from its accounts and rating; trading beyond it needs approval or security.",
+   "On **open credit** the seller ships and waits to be paid. Otherwise it asks for **security**: an **LC**, an **SBLC**, a **parent company guarantee** (PCG) or **credit insurance**, each moving the risk to someone stronger.",
+   "**Exposure** = **mark-to-market** on open deals (the cost to replace them if the counterparty fails) **+ receivables** (delivered but unpaid). It is checked against the limit before each new deal and each loading.",
+   "Exposure moves with prices and loadings. A price fall raises what a buyer owes you on fixed-price sales, and one loading adds a whole cargo of receivable. Ops tells credit **before** loading, not after.",
+   "After a **default**: suspend performance where the contract allows, **terminate and close out**, **net** what each side owes, call the LC or guarantee, claim on insurance, and file in the insolvency."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "12.4",
+  "title": "Operational and fraud risk",
+  "category": 12,
+  "keyPoints": [
+   "**Operational risk** is loss from failed processes, people or systems. Common desk errors: a **wrong nomination**, a **missed time bar**, a **booking error** in the ETRM, or a **document error** that makes an LC discrepant.",
+   "Simple controls catch most errors: **four-eyes checks**, same-day **confirmations**, daily **reconciliations** of the ETRM against brokers and invoices, and a deadline timeline per deal. Most losses follow a skipped check.",
+   "**Fraud** in commodities reuses a few tricks: **fake or double-pledged warehouse receipts**, cargo that is not what the papers say, and **circular trades** with no real goods. Qingdao in 2014 is the textbook case.",
+   "Big recent cases: Hin Leong (2020) hid losses and sold pledged oil; Trafigura's supposed nickel containers held low-value material (2023); and misconduct in Trafigura's Mongolian fuel business cost about $1.1bn (2024).",
+   "Controls against fraud: **KYC** on every counterparty, independent **inspection** and sampling, **collateral managers** and warehouse audits, checking receipts with the issuer, and asking why a deal looks **too good**. Escalate red flags."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "12.5",
+  "title": "Liquidity and margin calls",
+  "category": 12,
+  "keyPoints": [
+   "**Initial margin** is a deposit the clearing house holds for each open futures position. **Variation margin** is the daily cash that settles price moves. Both are cash today, whatever the cargo is worth.",
+   "A hedged trader is **cash-negative when prices rise**: short futures pay margin daily, but the gain on the cargo turns to cash only when it is sold and paid, often 30 days after B/L.",
+   "The cash gap scales with size: 600 Brent lots pay $600,000 for every $1 rise. Clearing houses also raise **initial margin** when volatility jumps, so calls grow just when cash is tightest.",
+   "In 2022 European gas and power prices soared. Utilities and traders faced huge **margin calls**, and governments stepped in with emergency credit, such as Switzerland's CHF 4bn line for Axpo.",
+   "In March 2022 the **LME nickel** squeeze took prices above $100,000/t. The LME suspended trading and cancelled trades, saying record margin calls could make clearing members default.",
+   "So physical houses keep large **revolving credit facilities** (RCFs) with unused headroom, and **treasury** forecasts margin daily. Some hedges move to **OTC** lines with collateral thresholds, swapping daily cash calls for credit exposure."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "12.6",
+  "title": "Freight, FX and country risk",
+  "category": 12,
+  "keyPoints": [
+   "**Freight risk** sits with whoever charters: the seller on CFR, the buyer on FOB. An arb priced with $20/t freight loses margin if rates rise before the ship is fixed, so traders fix early or hedge.",
+   "**FFAs** (forward freight agreements) are cash-settled swaps on Baltic Exchange route assessments, such as **TD3C**, VLCC Middle East Gulf to China. Charterers buy FFAs to lock in freight; shipowners sell them.",
+   "**FX risk** arises when a price or cost is not in US dollars: a euro sale, local port costs, or a metals sale in yuan. Treasury hedges with **FX forwards** for the payment date.",
+   "**Country risk** covers sanctions, export bans, capital controls, war and expropriation. Insurers write **war risk** and **political risk** cover, and banks may require them before financing a deal.",
+   "**VaR** (value at risk) estimates a loss that should be exceeded only on a small share of days, such as 1 day in 20 at 95%. It says little about how bad the worst days get.",
+   "**Stress tests** revalue the book under extreme moves, like April 2020 oil or 2022 gas. A daily **risk report** shows positions by month, P&L, VaR against limits, stress results and credit exposure."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.1",
+  "title": "Crude oil",
+  "category": 13,
+  "keyPoints": [
+   "Crude is graded by **API gravity** (higher means lighter) and **sulphur** (sweet is low, sour is high). Light sweet crude yields more valuable products, so it usually prices above heavy sour crude.",
+   "The **US**, **Saudi Arabia** and **Russia** pump the most crude; the US made a record 13.6 mb/d in 2025. **China** and **India** are the biggest importers, so their buying decides where many cargoes go.",
+   "Chokepoints matter. About **20 mb/d** passed the **Strait of Hormuz** before 2026. When the Iran war cut that flow, prices hit records and buyers scrambled for Atlantic barrels.",
+   "A refinery first boils crude in the **crude distillation unit (CDU)**. A **simple** (hydroskimming) plant stops there and sells lots of fuel oil; a **complex** plant adds **crackers and cokers** to turn residue into diesel and gasoline.",
+   "Refiners buy crude for its **yield** at a price. Complex plants profit from cheap heavy sour crude, so the **light-heavy spread** and **crack spreads** (lesson 3.4) tell a TA which grades are wanted."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.2",
+  "title": "Refined products",
+  "category": 13,
+  "keyPoints": [
+   "The barrel splits into **light ends** (LPG, naphtha, gasoline), **middle distillates** (jet, diesel and gasoil) and **heavy ends** (fuel oil). Each product has its own buyers, benchmarks and seasons.",
+   "Products move in smaller ships than crude: **MR** tankers (about 30 to 40 kt) for most clean cargoes and **LR1/LR2** for long hauls. More, smaller cargoes means more work for Ops.",
+   "**Gasoline** demand peaks in the US **driving season** (Memorial Day to Labor Day), when a low-evaporation summer grade (lower **RVP**) is required. **Heating oil** peaks in winter. Stocks are built ahead of each peak.",
+   "The EU banned Russian products on **5 February 2023**. Europe now buys diesel from the **US Gulf, India and the Middle East**, while Russian diesel goes to **Turkey, Brazil and Africa**: longer voyages and new arbs.",
+   "The **US Gulf Coast** is a giant product export hub, shipping gasoline and diesel to **Mexico and Latin America** and diesel to Europe. In 2026 the US also became a net jet exporter.",
+   "**Bunkers** are ship fuel. Since **IMO 2020**, ships must burn fuel with at most 0.5% sulphur (**VLSFO**) unless they have scrubbers. **Singapore** is the biggest bunkering port."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.3",
+  "title": "Natural gas",
+  "category": 13,
+  "keyPoints": [
+   "Gas moves by **pipeline** within continents and as **LNG** across oceans. Moving it is costly and route-bound, so regional gas prices can differ far more than oil prices do.",
+   "**Henry Hub** is a physical pipeline hub in Louisiana, priced in $/MMBtu. **TTF** (Dutch) and **NBP** (UK) are **virtual hubs**: any gas in the grid can change hands there. TTF, in **€/MWh**, is Europe's benchmark.",
+   "Demand peaks in **winter**, so gas is **injected** into storage from about April to October and **withdrawn** in winter. The **summer-winter spread** pays storage owners and sets how hard Europe refills.",
+   "After 2022 the EU required storage **90% full** by 1 November. Rules softened in 2025: hit 90% any time from **1 October to 1 December**, with deviations allowed in hard markets. In November 2026 storage was only about 70%.",
+   "The US is **self-supplied** by shale, so Henry Hub is cheap and local hubs trade at a **basis** set by pipeline space. Europe **imports** most of its gas, so TTF must price high enough to pull LNG away from Asia.",
+   "In **2022** Russia cut pipeline flows and TTF hit about **€340/MWh**. Europe switched to **LNG**, added floating import terminals and cut demand. The EU now bans Russian LNG: short-term deals from 2026, long-term from 2027."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.4",
+  "title": "LNG",
+  "category": 13,
+  "keyPoints": [
+   "**LNG** is gas cooled to about -162°C, shrinking it about 600 times. The chain runs **liquefaction**, shipping, then **regasification**. Liquefaction plants cost billions, so new plants decide future supply.",
+   "A standard modern carrier holds about **174,000 m³**, roughly 3.6 Bcf of gas. Some cargo **boils off** each day and is often burnt as ship fuel, and a little LNG, the **heel**, stays aboard to keep tanks cold.",
+   "Under **FOB** the buyer lifts at the loading port with its own ship and chooses the destination. Under **DES** the seller delivers to the buyer's terminal and carries the voyage risk. US offtake is mostly FOB and **destination-free**.",
+   "The **US** is the largest LNG exporter: about 15 Bcf/d in 2025 from terminals such as **Sabine Pass**, **Corpus Christi** and **Plaquemines**. **Golden Pass** shipped its first cargo in April 2026.",
+   "**Qatar** (77 Mtpa) plans to reach **142 Mtpa** through its North Field expansions. In 2026 the Iran war forced **force majeure**, a strike knocked out about 17% of capacity, and first North Field East LNG slipped to 2027.",
+   "**Portfolio players** (Shell, TotalEnergies, BP) and trading houses (Vitol, Trafigura, Mercuria, Centalion) buy flexible FOB volumes and resell where the **netback** is best. New US supply is expected to loosen the market into 2027."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.5",
+  "title": "Power",
+  "category": 13,
+  "keyPoints": [
+   "Electricity is hard to store at scale, so a **grid operator** (a **TSO** in Europe, an **ISO** in the US) balances supply and demand every second. That is why power prices swing more than any other commodity.",
+   "Most power trades **day-ahead** in an auction for each period of tomorrow, then **intraday** as forecasts change. Europe's day-ahead auction moved to **15-minute** products for delivery from 1 October 2025.",
+   "Forwards trade in **baseload** and **peakload** blocks (lesson 3.6). The **merit order** stacks plants from cheapest to dearest, and the last plant needed sets the price, which is why gas often sets European power prices.",
+   "Solar and wind cost little to run, so on sunny, windy days prices can go **negative**: generators pay to produce. Germany had **573** such hours in 2025. **Batteries** earn by shifting power to the evening.",
+   "**ERCOT** runs most of Texas as its own grid with few links to neighbours, in an **energy-only** market with a high price cap. Scarcity can send prices to the cap, so Houston trades it hard. Demand hit a record above 91 GW in July 2026.",
+   "A **PPA** is a long-term deal to buy a plant's output, often wind or solar. Houston firms trade power because US ISO markets are big and tied to their gas books; Geneva oil houses run smaller power books."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.6",
+  "title": "The US market",
+  "category": 13,
+  "keyPoints": [
+   "**Shale** wells are drilled sideways and fracked, and output reacts to price within months. The **Permian** (West Texas and New Mexico) gave about **6.6 mb/d** in 2025, almost half of US crude.",
+   "**Cushing**, Oklahoma, is a giant tank farm and the NYMEX WTI delivery point. Falling Cushing stocks firm WTI time spreads; near-full tanks can crush them, as in April 2020.",
+   "Pipelines carry Permian crude to **Houston** and **Corpus Christi**. Permian gas comes out with the oil (**associated gas**), so when gas pipes fill, **Waha** prices can turn negative.",
+   "The **Gulf Coast** holds about half of US refining capacity, mostly complex plants that import heavy crude while the US exports light shale crude, about **4 mb/d** in 2025, mainly from Corpus Christi and Houston.",
+   "The US is the world's top **crude producer** and top **LNG exporter**. In the 2026 Hormuz crisis it became the key **swing supplier**, with crude and product exports at a record in May 2026.",
+   "Houston interviewers expect you to know the **EIA weekly report** (Wednesday: stocks, Cushing, runs, exports), the main hubs and pipelines, and a view on what moves WTI spreads this week."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "13.7",
+  "title": "Geneva's markets",
+  "category": 13,
+  "keyPoints": [
+   "The **North Sea** grades in Dated Brent (Brent, Forties, Oseberg, Ekofisk, Troll and, since 2023, **WTI Midland**) set the price for most Atlantic crude. Norway's **Johan Sverdrup** is big but not in the basket.",
+   "In the **Mediterranean**, Geneva desks trade **CPC Blend** (Kazakh crude loaded near Novorossiysk), **Azeri** from Ceyhan, Libyan grades and Iraq's **Kirkuk**. Outages and politics often move these differentials.",
+   "**West Africa** (Nigeria's Bonny Light and Qua Iboe, Angolan grades) sells mostly light sweet crude priced off Dated Brent to Europe, India and China. Nigeria's 650 kb/d **Dangote** refinery is reshaping these flows.",
+   "**Middle East** grades (Arab Light, Basrah, Murban, Oman) mostly go east on term at monthly **OSPs**. In 2026 the Hormuz crisis pushed Saudi exports through **Yanbu** on the Red Sea and UAE crude through **Fujairah**.",
+   "After the EU embargo (crude from **5 December 2022**) and the G7 **price cap**, Russian crude moved to **India, China and Turkey**, much of it on a **shadow fleet**. The EU cap fell to $47.60 in 2025 and **$44.10** in February 2026.",
+   "For a TA, **sanctions compliance** is daily work: check origin, vessel, owner and price before a deal. The big Geneva houses stepped back from Russian crude after 2022, and US sanctions on **Rosneft and Lukoil** in October 2025 tightened that."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "14.1",
+  "title": "Base metals overview",
+  "category": 14,
+  "keyPoints": [
+   "The six **base metals** on the LME are copper, aluminium, zinc, nickel, lead and tin. Demand follows construction, power grids, cars and factories, so prices track industry and the economy.",
+   "Each metal has a main job. **Copper** carries electricity, **aluminium** is light, **zinc** galvanises steel, **lead** goes into car batteries, **tin** into solder and tinplate, and **nickel** mostly into stainless steel, with a growing slice for EV batteries.",
+   "**China** is the centre of gravity. It makes about 61% of the world's primary aluminium and 48% of its refined copper, and uses about 58% of refined copper, so Chinese demand and policy set the tone on every metals desk.",
+   "Mine supply is concentrated. **Chile**, the **DRC** and Peru lead copper mining, and **Indonesia** mines about two-thirds of the world's nickel. A strike, export ban or quota change in one country can move the whole market.",
+   "**Copper** is the biggest market by value: about 29 Mt refined in 2025, worth roughly $350bn at 2026 prices. **Aluminium** is the biggest by tonnage, about 74 Mt. Tin is tiny, so it swings hardest.",
+   "Physical flows run through producer-traders such as **Glencore** and independents such as **Trafigura**, **Mercuria** and **IXM**, plus Concord, Traxys and Ocean Partners. Their edge is logistics, finance and blending, not guessing the price."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "14.2",
+  "title": "The metals value chain",
+  "category": 14,
+  "keyPoints": [
+   "The chain runs **mine, concentrate, smelter, refinery, refined metal, semis, fabricator**. Each step adds purity and value, and each hand-off is a contract where a trader can sit.",
+   "Not every metal follows copper's route. **Aluminium** goes bauxite to **alumina** to a power-hungry smelter, using about two tonnes of alumina per tonne of metal. **Nickel** splits into LME-grade **Class 1** and nickel pig iron for stainless steel.",
+   "The **concentrate desk** buys from mines, often through **offtake** deals backed by prepayments, then blends lots and sells to smelters. Its P&L lives in TC/RCs, assays, penalties and freight, not only the LME price.",
+   "The **refined desk** buys cathode, ingot and slab from smelters and sells to fabricators who make **semis**: rod, wire, sheet, tube and extrusions. Its margin is the **premium** over LME for brand, location and timing.",
+   "**Scrap** is a second supply stream. Recycled copper and aluminium feed smelters and fabricators directly, and when concentrate is scarce, smelters buy more scrap to stay busy.",
+   "Some traders own assets. **Trafigura** owns zinc and lead smelter group **Nyrstar**, and Glencore runs mines and smelters. Assets secure flows but add operating, political and funding risk."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "14.3",
+  "title": "Concentrates deals",
+  "category": 14,
+  "keyPoints": [
+   "A smelter pays for most, not all, of the metal. Copper terms often pay **96.5%** of the copper content with a **minimum deduction** of one unit (one percentage point), because some is lost in smelting.",
+   "**TC** (dollars per dry tonne of concentrate) and **RC** (cents per payable pound) are the smelter's fee, deducted from value. The annual **benchmark** between a big miner and Chinese smelters fell from $21.25/t and 2.125¢/lb in 2025 to **zero** for 2026.",
+   "The **spot** market went lower still. With mines short of output and smelters in surplus, spot TCs turned **negative** in 2025, and Fastmarkets' index reached about **-$272/t** in October 2026. Term deals are moving to **index-linked** TC/RCs.",
+   "**Penalties** charge for impurities such as arsenic, bismuth and mercury above a free level, usually per dry tonne. High arsenic also shrinks the buyer pool: China bars copper concentrate above **0.5% arsenic**.",
+   "Weights are taken **wet**; the moisture assay converts them to **dry metric tonnes (dmt)**, the basis for payment and TC. A one-point moisture error on 10,000 wet tonnes moves 100 dmt, about 25 t of copper.",
+   "Value is **payable metal × the LME QP average, minus TC, RC and penalties**, plus credits for gold and silver. The TA rebuilds this on every provisional and final invoice."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "14.4",
+  "title": "LME mechanics",
+  "category": 14,
+  "keyPoints": [
+   "The LME trades **prompt dates**: every business day out to three months, then every Wednesday to six months, then the **third Wednesday** of each month, up to 123 months. A hedge can match a physical pricing date exactly.",
+   "**Cash** is the prompt two business days ahead; **3-month (3M)** is the rolling benchmark contract; **tom-next** rolls a position from tomorrow's prompt to the next day. Hedges often start as 3M and are later moved to the exact date.",
+   "A **carry** buys one prompt and sells another in one trade. **Borrowing** buys near and sells far; **lending** sells near and buys far. Near cheaper than far is **contango**; near dearer is **backwardation**.",
+   "The **Ring**, the LME's open-outcry floor, sets the **official prices** in its second session around midday London. They price most physical contracts. **Closing prices**, set from electronic trading later in the day, are used for margin.",
+   "**LMEselect**, the electronic market, runs 01:00 to 19:00 London; the inter-office market runs around the clock. Trades clear through **LME Clear**, which calls margin daily, so hedge losses need cash before the physical deal pays."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "14.5",
+  "title": "Warehouses and premiums",
+  "category": 14,
+  "keyPoints": [
+   "An **LME warrant** is a bearer document of title to one lot of metal in an LME-approved warehouse, held electronically. A short delivers warrants, and the **seller chooses** the brand and location, so buyers may get metal where they do not want it.",
+   "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** means less free metal, so traders watch it daily as a tightness signal.",
+   "From 2010 to 2014, warehouses in **Detroit** (Goldman Sachs's Metro) and **Vlissingen** (Glencore's Pacorini) built queues of well over a year while earning rent. Users paid record premiums, and the LME later capped rent and linked load-in to load-out.",
+   "Physical metal sells at **LME plus a premium** for location, form and duty status. Key benchmarks: **Rotterdam duty-paid** aluminium, the **US Midwest** premium, Japan's quarterly **MJP**, and China's copper **import (Yangshan) premium**.",
+   "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered.",
+   "Hedging removes LME price risk, so the **physical trader's margin sits in the premium**: buy at one premium, sell at a higher one, net of freight, finance and storage. A TA tracks premiums as closely as the LME price."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "14.6",
+  "title": "Metals case studies",
+  "category": 14,
+  "keyPoints": [
+   "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled about $3.9bn of that day's trades; English courts later upheld the decision.",
+   "**Qingdao, 2014**: Dezheng Resources used fake receipts to pledge the same aluminium and copper to several lenders. Banks faced over $3bn of exposure, and founder **Chen Jihong** was jailed for 23 years in 2018.",
+   "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
+   "**LME stones, 2023**: inspectors found bags of stones instead of nickel behind nine warrants (about 54 t) owned by JPMorgan at an Access World warehouse in Rotterdam. Even exchange-approved metal needs checking.",
+   "Lessons for operators: size positions to what you can **deliver and fund**, **inspect and assay** the metal not just the paper, know the warehouse and its controls, and **escalate** anything cheap or unusual."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "15.1",
+  "title": "Supply and demand basics",
+  "category": 15,
+  "keyPoints": [
+   "A **balance** sets supply (production plus imports) against demand. For crude, demand means **refinery runs**; for concentrate, **smelter runs**. The gap is the heart of every market view a TA is asked for.",
+   "The gap shows up in **inventories**. Builds mean surplus, draws mean deficit. Weekly stock data (EIA, ARA, LME) is how the desk checks whether a balance is right.",
+   "Refinery and smelter runs swing with **maintenance seasons**, mainly spring and autumn. An outage cuts demand for crude or concentrate but tightens the products or metal it would have made.",
+   "Balances move **spreads** before flat price. A deficit draws stocks and pushes the curve into **backwardation**; a surplus builds stocks and opens **contango**. Physical differentials show where the tightness sits.",
+   "To build a simple view, start from a published balance, adjust for what you see (outages, ship-tracking, runs), then test it against stocks and spreads. Always say what would change your mind."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "15.2",
+  "title": "OPEC+ and producers",
+  "category": 15,
+  "keyPoints": [
+   "**OPEC** (founded 1960) and allies led by Russia form **OPEC+** under the 2016 **Declaration of Cooperation**. The UAE left both on 1 May 2026, so Saudi Arabia leads an even clearer core.",
+   "Quotas come in layers: group-wide targets plus **voluntary cuts** by a smaller core. The 2.2 mb/d layer was unwound from April to September 2025 and the 1.65 mb/d layer by September 2026.",
+   "On 29 November 2026 OPEC+ endorsed a **capacity assessment** as the reference for 2027 baselines but deferred 2027 output levels to its June 2027 meeting. The core seven held targets steady.",
+   "**Spare capacity** is output a producer can add within weeks and hold. Most sits in Saudi Arabia and the Gulf, so in 2026 much of it was trapped behind a closed Hormuz.",
+   "**US shale** answers price with a lag of months through rigs and well completions. EIA expects a record of about 13.8 mb/d of US crude in 2026, which caps rallies and fills export docks.",
+   "Quotas are not output. Some members overproduce and owe **compensation cuts**. Desks follow actual barrels from surveys and ship-tracking, not just the headline."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "15.3",
+  "title": "China and demand centres",
+  "category": 15,
+  "keyPoints": [
+   "**China** is the world's largest crude importer and uses **more than half of the world's refined copper**. Its buying sets the tone for oil and metals, so its monthly data is on every desk.",
+   "**Teapots** are independent refiners, mostly in Shandong. They need state **import quotas** (257 Mt for non-state importers in 2026) and often buy discounted Iranian, Russian or Venezuelan crude.",
+   "China **stockpiles** crude when prices are low. Those commercial and strategic stocks cushioned the 2026 Hormuz shock, and Beijing gave teapots extra crude to cope.",
+   "**India** is the third-largest oil consumer and, for the IEA, the largest source of oil demand growth to 2030. Its refiners switch between Middle East, Russian and US crude on price and sanctions.",
+   "In metals, China's **property** slump cut demand for copper in buildings, while **EVs, grids and solar** added more. Chinese import premiums and SHFE stocks show whether China is pulling metal in."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "15.4",
+  "title": "Geopolitics and disruptions",
+  "category": 15,
+  "keyPoints": [
+   "**Chokepoints** are narrow sea lanes that carry huge flows. **Hormuz** carried about 20 mb/d of oil before 2026; the Red Sea, Suez, the Turkish Straits and Malacca matter too. A threat moves freight and insurance first.",
+   "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent Brent to a 2026 high of about $112 and triggered a record 400 mb IEA stock release.",
+   "**Sanctions** on Russia, Iran and Venezuela reroute flows rather than remove them. They create discounts, shadow fleets and screening work for Compliance and Ops on every deal.",
+   "**Strikes, accidents and weather** also cut supply. US Gulf hurricanes shut offshore output and refineries; mine accidents and drone attacks on refineries hit metals and products.",
+   "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials usually move more than flat price.",
+   "A **risk premium** fades if barrels keep flowing. Prices fall back fast when the feared outage does not happen, so the TA tracks real flows, not headlines."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "15.5",
+  "title": "Energy transition and data sources",
+  "category": 15,
+  "keyPoints": [
+   "An **LNG wave** of new US and Qatari capacity was set to lift supply in 2026. War damage at Ras Laffan cut about 17% of Qatar's export capacity, so **TTF and JKM** now trade on Gulf news too.",
+   "**Copper** demand grows with **grids, EVs and data centres**, while mine supply keeps disappointing. LME copper set records above $13,000 a tonne in 2026.",
+   "**Refinery closures** in Europe and California, such as Grangemouth in 2025, make those regions import more diesel and gasoline. That widens **import arbs** and supports regional cracks.",
+   "Know the core data: **EIA** weekly stocks and monthly STEO, the **IEA OMR**, **OPEC MOMR**, **LME stocks**, ship-tracking from **Kpler or Vortexa**, and news and prices from Reuters, Bloomberg, Platts and Argus.",
+   "A TA turns data into a **morning view**: what changed overnight, what it means for our positions and spreads, and what to watch today. Three lines beat three pages.",
+   "To answer **\"give me a market view\"** in an interview: pick one market, state a direction, give two or three drivers with numbers, say how you would trade it, and name the risk."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "16.1",
+  "title": "Vitol and Mercuria",
+  "category": 16,
+  "keyPoints": [
+   "**Vitol** was founded in Rotterdam in 1966 and is owned by about 600 of its staff. It is the largest independent energy trader: about 8 mb/d of crude and products and $343bn of turnover in 2025.",
+   "Vitol also owns **assets**: about 1.2 mb/d of refining, more than 10,000 service stations, upstream output and power plants. Profit fell to about $4.2bn in 2025 from about $8bn, then rebounded in 2026.",
+   "**Mercuria** was founded in Geneva in 2004 by **Marco Dunand and Daniel Jaeggi** and is partner-owned. Turnover is about $130bn; it earned $1.43bn in 2025 and is pushing into **metals, LNG and shipping**.",
+   "Mercuria grows by deals: it bought JPMorgan's physical commodities business in 2014, set up an Indian venture with Tata, and lends to producers through prepayments. It now keeps profits to build equity.",
+   "Both are trader-led and lean, with big Geneva, London, Houston and Singapore desks. They hire graduates into analyst and operator roles. Vitol settled US bribery charges in 2020, so Compliance is central."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "16.2",
+  "title": "Trafigura and Glencore",
+  "category": 16,
+  "keyPoints": [
+   "**Trafigura** was founded in 1993 by Claude Dauphin and partners and is owned by its employees. Its year ends on 30 September; in FY2025 it earned $2.7bn on about 7.6 mb/d of oil and gas.",
+   "In the six months to March 2026 Trafigura made a **record $4.1bn** as war disrupted flows. It owns **Nyrstar** smelters and terminals and is led by **Richard Holtum**.",
+   "Trafigura has had costly failures: a Mongolia fraud of about $1.1bn, a nickel fraud, and a **2025 Swiss bribery conviction** over Angola. The lesson for new staff: controls and documents matter.",
+   "**Glencore** began in 1974 as Marc Rich + Co. It is a **listed miner with a marketing arm**, based in Baar, Switzerland, with its oil desk in London. Rio Tinto merger talks ended in February 2026.",
+   "Glencore's **marketing** earnings jump in volatile markets: energy marketing EBIT was $2.66bn in the first half of 2026, from $40m a year earlier. Its traders also sell output from its own mines.",
+   "Both hire graduates. Trafigura runs Commercial, Development and Technical programmes; Glencore hires analysts and operators into its marketing teams."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "16.3",
+  "title": "Centalion and other Geneva houses",
+  "category": 16,
+  "keyPoints": [
+   "**Gunvor** was founded in 2000 by Torbjörn Törnqvist and Gennady Timchenko and grew on Russian oil. Timchenko sold out in 2014, before US sanctions hit him. Its main trading office is Geneva.",
+   "In November 2025 Gunvor bid for Lukoil's foreign assets after US sanctions on Lukoil. The US Treasury called it **the Kremlin's puppet**, and Gunvor withdrew the bid within days.",
+   "In December 2025 Törnqvist sold his stake in a **management buyout** valued at about $5bn, funded partly by his own loan. **Gary Pedersen**, a Houston-based American, became CEO.",
+   "On 2 October 2026 Gunvor became **Centalion**. It plans to move its legal home from Cyprus to Singapore, keeps trading hubs in Geneva, Houston and Singapore, and is buying US gas assets.",
+   "Geneva hosts other houses too. **Litasco**, Lukoil's trading arm, shrank fast after the 2025 sanctions. Producer and major arms such as TotalEnergies' trading arm also trade from Geneva.",
+   "For interviews, use the new name and know why it changed: **sanctions and reputation risk** now shape ownership, banks' appetite and who a house can trade with."
+  ],
+  "rank": "senior",
+  "questions": []
+ },
+ {
+  "id": "16.4",
+  "title": "Houston and mid-size firms",
+  "category": 16,
+  "keyPoints": [
+   "**Houston** is the base for US crude, products, gas, LNG and power. Mid-size US houses run big physical desks there, often with head offices in Stamford or New York.",
+   "**Castleton Commodities (CCI)** grew from Louis Dreyfus Highbridge Energy, bought by its managers and backers in 2012. It trades oil, gas, power and LNG and owns gas fields and power plants.",
+   "**Hartree Partners** grew out of Hess Energy Trading and is backed by Oaktree. Based in New York with a big Houston office, it trades energy and metals and bought ED&F Man Commodities in 2025.",
+   "**Freepoint Commodities** was founded in 2011 in Stamford with Stone Point Capital backing. It trades oil, gas and metals concentrates, and paid over $98m in 2023 to settle a Brazil bribery case.",
+   "Others to know: **Macquarie**, a top North American gas marketer, and the **Houston offices** of Vitol, Trafigura, Mercuria and Centalion. Many hire **schedulers** for pipelines, gas and power.",
+   "These firms can be **less crowded**: smaller brands, fewer formal schemes and direct hires. Learn pipeline scheduling and gas nominations, network, and check you have the right to work in the US."
   ],
   "rank": "senior",
   "questions": []

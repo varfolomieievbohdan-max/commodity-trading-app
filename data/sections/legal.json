@@ -1,0 +1,3616 @@
+{
+ "lessons": [
+  {
+   "id": "7.3",
+   "title": "Term, offtake and tolling deals",
+   "category": 7,
+   "keyPoints": [
+    "A **spot** deal is one cargo agreed now for delivery soon. A **term contract** covers regular cargoes over months or years, usually at a formula price. Term gives the producer a secure outlet and the trader a secure supply.",
+    "An **offtake** agreement gives the trader the right to buy a producer's output, often for years. Many are backed by a **prepayment**: the trader advances cash, mostly borrowed from banks, and the producer repays in cargoes.",
+    "Prepayments win supply from mines and **NOCs** that need cash, but the trader takes **producer risk**: if output stops, prices crash or the state defaults, repayment stops. Security, insurance and bank syndication limit the loss.",
+    "A **tolling agreement** pays a refinery or smelter a fee to process the trader's own feedstock. The trader keeps **title** throughout and sells the products, so it earns the processing margin without owning the plant.",
+    "Term contracts carry **volume flexibility**, such as plus or minus 10% per lifting, and many are **evergreen**: they roll over each year unless one side gives notice by a set date. A missed notice date can lock the firm in for another year.",
+    "For Ops, a term deal is a **monthly routine**: agree the **lifting programme**, nominate ships, narrow laycans and track volume against the annual quantity. Under-lifting or over-lifting can cost penalties or lost cargoes."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "Spot vs term",
+     "rows": [
+      [
+       "Spot",
+       "One cargo, agreed for prompt delivery"
+      ],
+      [
+       "Term",
+       "Monthly or quarterly cargoes for a year or more"
+      ],
+      [
+       "Price",
+       "Both usually float on a benchmark plus a differential"
+      ],
+      [
+       "Why term",
+       "Secure supply or outlet, steady volume for logistics"
+      ],
+      [
+       "Why spot",
+       "Chase the best margin, fill gaps in the book"
+      ]
+     ],
+     "body": "A trading house runs both: term cargoes form the base, spot deals optimise around them."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "legal-prepay-flow",
+     "title": "How a prepayment works",
+     "body": "The trader advances cash, largely funded by banks. The producer repays by delivering cargoes, and the trader sells them to repay the banks."
+    },
+    "2": {
+     "kind": "case",
+     "title": "When the oil price fell",
+     "body": "In 2014 Glencore and partner banks lent Chad's state oil company more than $1bn, to be repaid in crude. When oil prices crashed, Chad could not keep up and the debt was restructured in 2015 and again in 2018. A prepayment is a loan to a producer, with all the risk that brings.",
+     "source": "Reuters, 2018"
+    },
+    "3": {
+     "kind": "math",
+     "title": "Tolling margin, per barrel",
+     "rows": [
+      [
+       "Product value from the crude",
+       "$86.00"
+      ],
+      [
+       "Less crude cost",
+       "− $78.00"
+      ],
+      [
+       "Less tolling fee to the refinery",
+       "− $4.50"
+      ],
+      [
+       "Less freight and losses",
+       "− $1.50"
+      ],
+      [
+       "Trader margin",
+       "= $2.00 per barrel"
+      ]
+     ],
+     "body": "Illustrative. The refinery earns a fixed fee; the trader carries the crack spread risk and usually hedges it."
+    },
+    "4": {
+     "kind": "example",
+     "title": "An evergreen notice",
+     "rows": [
+      [
+       "Contract",
+       "12 cargoes a year, evergreen"
+      ],
+      [
+       "Term ends",
+       "31 December"
+      ],
+      [
+       "Notice to terminate",
+       "At least 90 days before"
+      ],
+      [
+       "Last day to send",
+       "2 October"
+      ],
+      [
+       "If missed",
+       "Another full year of liftings"
+      ]
+     ],
+     "body": "Illustrative. Diary every notice date the day the contract is signed."
+    },
+    "5": {
+     "kind": "example",
+     "title": "A term lifting programme",
+     "rows": [
+      [
+       "March",
+       "Cargo 1, laycan 3 to 5"
+      ],
+      [
+       "March",
+       "Cargo 2, laycan 18 to 20"
+      ],
+      [
+       "April",
+       "Cargo 3, laycan 8 to 10"
+      ],
+      [
+       "Year to date",
+       "7 of 12 cargoes lifted"
+      ],
+      [
+       "Tolerance used",
+       "+4% on cargo 2"
+      ]
+     ],
+     "body": "Illustrative. Ops tracks each lifting against the annual quantity so the year ends inside the tolerance."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What is a term contract?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Regular cargoes over a set period"
+      },
+      {
+       "key": "B",
+       "text": "One cargo for prompt delivery"
+      },
+      {
+       "key": "C",
+       "text": "A futures position rolled monthly"
+      },
+      {
+       "key": "D",
+       "text": "A lease of storage tanks"
+      }
+     ],
+     "answer": "A",
+     "why": "Term means repeated liftings over months or years, not a single cargo."
+    },
+    {
+     "type": "mc",
+     "prompt": "In a prepayment-backed offtake, how does the producer usually repay?",
+     "options": [
+      {
+       "key": "A",
+       "text": "With cargoes delivered to the trader"
+      },
+      {
+       "key": "B",
+       "text": "In cash at the end of the term"
+      },
+      {
+       "key": "C",
+       "text": "By issuing shares to the trader"
+      },
+      {
+       "key": "D",
+       "text": "Through an LC opened by the trader's bank"
+      }
+     ],
+     "answer": "A",
+     "why": "The prepayment is repaid in kind: the trader takes cargoes and sells them."
+    },
+    {
+     "type": "mc",
+     "prompt": "Under a tolling agreement, who owns the feedstock while it is processed?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The trader who supplied it"
+      },
+      {
+       "key": "B",
+       "text": "The refinery or smelter"
+      },
+      {
+       "key": "C",
+       "text": "The bank that built the plant"
+      },
+      {
+       "key": "D",
+       "text": "The end buyer of the products"
+      }
+     ],
+     "answer": "A",
+     "why": "The plant only processes for a fee. Title stays with the trader, who sells the output."
+    },
+    {
+     "type": "mc",
+     "prompt": "What does an evergreen clause do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Renews the contract unless notice is given"
+      },
+      {
+       "key": "B",
+       "text": "Fixes the price for the whole term"
+      },
+      {
+       "key": "C",
+       "text": "Lets the buyer cancel any cargo"
+      },
+      {
+       "key": "D",
+       "text": "Requires green certificates per cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "Evergreen contracts roll over automatically, so the notice date is the real deadline."
+    },
+    {
+     "type": "mc",
+     "prompt": "Where does most of the cash in a large prepayment usually come from?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Banks lending to the trader"
+      },
+      {
+       "key": "B",
+       "text": "The producer's other customers"
+      },
+      {
+       "key": "C",
+       "text": "Margin returned by the exchange"
+      },
+      {
+       "key": "D",
+       "text": "The trader's freight savings"
+      }
+     ],
+     "answer": "A",
+     "why": "Traders syndicate prepayments to banks, often with insurance, to keep risk off their own balance sheet."
+    },
+    {
+     "type": "mc",
+     "prompt": "What is the main risk a trader takes in a prepayment?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The producer fails to deliver"
+      },
+      {
+       "key": "B",
+       "text": "The LC turns out discrepant"
+      },
+      {
+       "key": "C",
+       "text": "Freight rates fall mid-voyage"
+      },
+      {
+       "key": "D",
+       "text": "The PRA changes its method"
+      }
+     ],
+     "answer": "A",
+     "why": "Repayment depends on future cargoes. No production or a state default means no repayment."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator on a term FOB purchase of 12 cargoes a year from a West African NOC. The NOC sends next month's lifting programme. What do you do first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Check the dates and plan the nomination"
+      },
+      {
+       "key": "B",
+       "text": "Wait until the trader has sold the cargo on"
+      },
+      {
+       "key": "C",
+       "text": "Ask the NOC to fix the price today"
+      },
+      {
+       "key": "D",
+       "text": "Book a new spot deal in the ETRM"
+      }
+     ],
+     "answer": "A",
+     "why": "The programme starts the monthly cycle: check laycans and volumes, then nominate a ship on time."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A term contract lets you lift plus or minus 10% per cargo at your option. The market is weak and the trader has no buyer. What can you do within the contract?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Lift at the minimum tolerance"
+      },
+      {
+       "key": "B",
+       "text": "Refuse the cargo without notice"
+      },
+      {
+       "key": "C",
+       "text": "Declare force majeure"
+      },
+      {
+       "key": "D",
+       "text": "Ask the NOC to delay the B/L date"
+      }
+     ],
+     "answer": "A",
+     "why": "Volume flexibility is there for this. Force majeure does not cover a deal that just became unattractive."
+    },
+    {
+     "type": "scenario",
+     "prompt": "An evergreen contract ends on 31 December and needs 90 days' notice. It is 15 September and the trader wants out. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Send written notice now, as the contract says"
+      },
+      {
+       "key": "B",
+       "text": "Wait until December to see prices"
+      },
+      {
+       "key": "C",
+       "text": "Just stop nominating ships in January"
+      },
+      {
+       "key": "D",
+       "text": "Ask the seller to call us in the fourth quarter"
+      }
+     ],
+     "answer": "A",
+     "why": "Notice must arrive in the form and time the contract requires, or the contract rolls on."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A miner you prepaid misses two shipments in a row. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Escalate to the trader, credit and legal"
+      },
+      {
+       "key": "B",
+       "text": "Wait for next month's programme"
+      },
+      {
+       "key": "C",
+       "text": "Cancel the bank facility on your own authority"
+      },
+      {
+       "key": "D",
+       "text": "Ship a cargo from storage instead"
+      }
+     ],
+     "answer": "A",
+     "why": "Missed deliveries mean the prepayment is not being repaid. Credit and legal may need to use the security or call a default."
+    },
+    {
+     "type": "tf",
+     "prompt": "A prepayment usually gives the trader the producer's output, not just interest on the loan.",
+     "answer": "True",
+     "why": "The point of a prepayment is supply: the trader earns on marketing the cargoes."
+    },
+    {
+     "type": "tf",
+     "prompt": "Under a tolling agreement, the refinery buys the crude from the trader and sells the products back.",
+     "answer": "False",
+     "why": "The trader keeps title throughout. The refinery is paid a fee for processing."
+    },
+    {
+     "type": "tf",
+     "prompt": "Over-lifting or under-lifting the annual volume of a term contract has no consequences.",
+     "answer": "False",
+     "why": "Contracts set tolerances. Outside them you may pay penalties, lose cargoes or breach the contract."
+    },
+    {
+     "type": "tf",
+     "prompt": "Term contracts often fix the volume but let the price float with a benchmark.",
+     "answer": "True",
+     "why": "Most term deals price off a benchmark average plus a differential agreed for the year."
+    },
+    {
+     "type": "fill",
+     "prompt": "A ____ agreement pays a smelter a fee to process the trader's own concentrate.",
+     "answer": "tolling",
+     "bank": [
+      "tolling",
+      "offtake",
+      "prepayment",
+      "evergreen"
+     ],
+     "why": "In tolling the trader supplies the feed, pays the fee and takes the metal."
+    },
+    {
+     "type": "fill",
+     "prompt": "Cash advanced to a producer and repaid in cargoes is a ____.",
+     "answer": "prepayment",
+     "bank": [
+      "prepayment",
+      "toll",
+      "premium",
+      "demurrage"
+     ],
+     "why": "Prepayments are how trading houses secure supply from cash-hungry mines and NOCs."
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "title": "Master agreements",
+   "category": 7,
+   "keyPoints": [
+    "A **master agreement** sets the legal terms once: credit, payment, netting, default and governing law. Each trade is then a short **confirmation** under it. Only price, volume and dates need agreeing, so trading is fast.",
+    "US physical gas trades under the **NAESB Base Contract** (2006 version). Houston desks deal daily with many counterparties, so each pair signs one NAESB, tailored by **Special Provisions**, and each deal is a short **Transaction Confirmation**.",
+    "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** (master sale and purchase agreements) and agree each spot cargo in a confirmation notice.",
+    "**ISDA** Master Agreements, usually the 2002 version, cover OTC derivatives such as swaps and options. A **Schedule** tailors it, and a **Credit Support Annex (CSA)** sets how collateral moves between the parties.",
+    "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade under the master and net them into **one amount**. Without a master, each trade is a separate claim.",
+    "The **hierarchy**: the confirmation usually overrides the master for that trade. Ops and the back office check each confirmation against the booking, because the master's terms govern everything the confirmation leaves out."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "legal-master-confirm",
+     "title": "One master, many trades",
+     "body": "The heavy terms are negotiated once. Each new deal needs only a short confirmation of its commercial terms."
+    },
+    "1": {
+     "kind": "table",
+     "title": "The NAESB package",
+     "rows": [
+      [
+       "Base Contract",
+       "Standard terms, same for everyone"
+      ],
+      [
+       "Elections",
+       "Payment date, netting, credit choices"
+      ],
+      [
+       "Special Provisions",
+       "Changes the two parties agree"
+      ],
+      [
+       "Transaction Confirmation",
+       "One deal: volume, price, delivery point, dates"
+      ]
+     ],
+     "body": "Houston schedulers see confirmations every day; the base contract sits in legal's files."
+    },
+    "2": {
+     "kind": "table",
+     "title": "Which master for which market",
+     "rows": [
+      [
+       "US physical gas",
+       "NAESB Base Contract"
+      ],
+      [
+       "European gas and power",
+       "EFET General Agreement"
+      ],
+      [
+       "UK power",
+       "GTMA, or EFET"
+      ],
+      [
+       "OTC swaps and options",
+       "ISDA Master Agreement"
+      ],
+      [
+       "LNG cargoes",
+       "MSPA, then a confirmation"
+      ]
+     ],
+     "body": "Crude and products are different: deals use the recap plus a major's GT&Cs (lesson 7.2)."
+    },
+    "3": {
+     "kind": "case",
+     "title": "Lehman Brothers, 2008",
+     "body": "When Lehman Brothers filed for bankruptcy on 15 September 2008, its counterparties used their ISDA Master Agreements to terminate open derivatives and net them into single claims. Close-out netting turned a mass of trades into one number per counterparty.",
+     "source": "ISDA, 2008"
+    },
+    "4": {
+     "kind": "math",
+     "title": "Close-out netting",
+     "rows": [
+      [
+       "Trade 1: we owe them",
+       "− $4.0m"
+      ],
+      [
+       "Trade 2: they owe us",
+       "+ $6.5m"
+      ],
+      [
+       "Trade 3: they owe us",
+       "+ $1.5m"
+      ],
+      [
+       "Net amount",
+       "+ $4.0m owed to us"
+      ],
+      [
+       "Without netting",
+       "We pay $4.0m and claim $8.0m in the insolvency"
+      ]
+     ],
+     "body": "Illustrative. Netting stops a defaulter collecting what it is owed while not paying what it owes."
+    },
+    "5": {
+     "kind": "example",
+     "title": "When terms clash",
+     "rows": [
+      [
+       "NAESB elections",
+       "Payment on the 25th of the next month"
+      ],
+      [
+       "Confirmation",
+       "Payment 10 days after delivery"
+      ],
+      [
+       "Which applies",
+       "The confirmation, for that deal only"
+      ],
+      [
+       "Action",
+       "Check it was meant, then book it correctly"
+      ]
+     ],
+     "body": "Illustrative. An unnoticed clash shows up later as a late payment or a disputed invoice."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Under a master agreement, what is agreed for each new trade?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A short confirmation of its terms"
+      },
+      {
+       "key": "B",
+       "text": "A new set of credit and default terms"
+      },
+      {
+       "key": "C",
+       "text": "A new governing law"
+      },
+      {
+       "key": "D",
+       "text": "A fresh KYC file"
+      }
+     ],
+     "answer": "A",
+     "why": "The master holds the legal terms; each deal needs only its commercial details."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which master is standard for US physical gas?",
+     "options": [
+      {
+       "key": "A",
+       "text": "NAESB Base Contract"
+      },
+      {
+       "key": "B",
+       "text": "ISDA 2002 Master"
+      },
+      {
+       "key": "C",
+       "text": "EFET General Agreement"
+      },
+      {
+       "key": "D",
+       "text": "BP GT&Cs"
+      }
+     ],
+     "answer": "A",
+     "why": "Most US gas deals sit under the NAESB Base Contract for Sale and Purchase of Natural Gas."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which master covers OTC swaps and options?",
+     "options": [
+      {
+       "key": "A",
+       "text": "ISDA Master Agreement"
+      },
+      {
+       "key": "B",
+       "text": "NAESB Base Contract"
+      },
+      {
+       "key": "C",
+       "text": "EFET Election Sheet"
+      },
+      {
+       "key": "D",
+       "text": "LNG MSPA"
+      }
+     ],
+     "answer": "A",
+     "why": "ISDA documents derivatives; NAESB, EFET and MSPAs cover physical delivery."
+    },
+    {
+     "type": "mc",
+     "prompt": "What does an ISDA Credit Support Annex set out?",
+     "options": [
+      {
+       "key": "A",
+       "text": "How collateral moves"
+      },
+      {
+       "key": "B",
+       "text": "The cargo's quality spec"
+      },
+      {
+       "key": "C",
+       "text": "The laytime for each ship"
+      },
+      {
+       "key": "D",
+       "text": "The nomination deadlines"
+      }
+     ],
+     "answer": "A",
+     "why": "The CSA sets thresholds and the collateral each side posts as exposure changes."
+    },
+    {
+     "type": "mc",
+     "prompt": "European physical gas and power desks mostly trade under:",
+     "options": [
+      {
+       "key": "A",
+       "text": "EFET General Agreements"
+      },
+      {
+       "key": "B",
+       "text": "NAESB Base Contracts"
+      },
+      {
+       "key": "C",
+       "text": "Incoterms 2020"
+      },
+      {
+       "key": "D",
+       "text": "ISDA Schedules"
+      }
+     ],
+     "answer": "A",
+     "why": "EFET (the European Federation of Energy Traders) publishes the standard gas and power masters."
+    },
+    {
+     "type": "mc",
+     "prompt": "What does close-out netting allow when a counterparty defaults?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ending all trades and netting to one sum"
+      },
+      {
+       "key": "B",
+       "text": "Delaying each payment by a month"
+      },
+      {
+       "key": "C",
+       "text": "Moving the trades to an exchange"
+      },
+      {
+       "key": "D",
+       "text": "Charging late interest on each separate cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "All trades under the master are valued and netted, so the firm faces one figure, not many claims."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are a Houston gas scheduler. The trader buys 10,000 MMBtu a day for next month from a new counterparty. What must be in place first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A NAESB, KYC approval and credit"
+      },
+      {
+       "key": "B",
+       "text": "A new ISDA Schedule and CSA"
+      },
+      {
+       "key": "C",
+       "text": "An LC for each day's gas"
+      },
+      {
+       "key": "D",
+       "text": "An LNG MSPA with them"
+      }
+     ],
+     "answer": "A",
+     "why": "Physical US gas needs a NAESB plus an approved, credit-checked counterparty before the first flow."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A counterparty's confirmation shows a payment date different from your NAESB elections. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Flag it and agree the right date before accepting"
+      },
+      {
+       "key": "B",
+       "text": "Ignore it, since the master always wins"
+      },
+      {
+       "key": "C",
+       "text": "Accept it quietly to keep the relationship sweet"
+      },
+      {
+       "key": "D",
+       "text": "Cancel the trade in the ETRM"
+      }
+     ],
+     "answer": "A",
+     "why": "The confirmation can override the master, so an unchallenged wrong date may bind you."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The trader wants to buy a spot LNG cargo loading in three weeks from a seller you have no MSPA with. What do you tell them?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A one-off contract is needed, which takes time"
+      },
+      {
+       "key": "B",
+       "text": "The trade can go under our ISDA"
+      },
+      {
+       "key": "C",
+       "text": "A recap and the seller's GT&Cs are enough for LNG"
+      },
+      {
+       "key": "D",
+       "text": "We can use their NAESB instead"
+      }
+     ],
+     "answer": "A",
+     "why": "Without an MSPA the whole contract must be negotiated, which is why LNG desks keep MSPAs with many counterparties."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A counterparty goes insolvent with 20 open trades under your EFET agreement. What does the master let you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Terminate all trades and net them"
+      },
+      {
+       "key": "B",
+       "text": "Keep delivering until paid"
+      },
+      {
+       "key": "C",
+       "text": "Claim each trade separately"
+      },
+      {
+       "key": "D",
+       "text": "Pass the trades to a broker"
+      }
+     ],
+     "answer": "A",
+     "why": "Close-out netting under the master turns 20 trades into one net amount."
+    },
+    {
+     "type": "tf",
+     "prompt": "A confirmation usually overrides the master agreement for that specific trade.",
+     "answer": "True",
+     "why": "The master's order of precedence normally puts the confirmation first, for that deal only."
+    },
+    {
+     "type": "tf",
+     "prompt": "Each NAESB trade needs its own set of credit and default terms.",
+     "answer": "False",
+     "why": "Credit and default terms sit in the base contract and elections, signed once."
+    },
+    {
+     "type": "tf",
+     "prompt": "ISDA Master Agreements are used mainly for physical LNG cargoes.",
+     "answer": "False",
+     "why": "ISDA covers OTC derivatives. Physical LNG uses MSPAs or one-off SPAs."
+    },
+    {
+     "type": "tf",
+     "prompt": "Two parties can tailor an EFET General Agreement through its Election Sheet.",
+     "answer": "True",
+     "why": "The Election Sheet changes or adds terms, much like NAESB Special Provisions."
+    },
+    {
+     "type": "fill",
+     "prompt": "Under NAESB, each deal is documented in a short Transaction ____.",
+     "answer": "Confirmation",
+     "bank": [
+      "Confirmation",
+      "Recap",
+      "Invoice",
+      "Nomination"
+     ],
+     "why": "The Transaction Confirmation records one deal's volume, price, point and dates."
+    },
+    {
+     "type": "fill",
+     "prompt": "ISDA collateral terms sit in the Credit Support ____.",
+     "answer": "Annex",
+     "bank": [
+      "Annex",
+      "Schedule",
+      "Election",
+      "Provision"
+     ],
+     "why": "The CSA is an annex to the ISDA Schedule."
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "title": "Port and metals documents",
+   "category": 8,
+   "keyPoints": [
+    "The **NOR** (notice of readiness) says the ship has arrived and is ready. The **statement of facts (SOF)** logs every event of the port call and is signed by the master and the agent. Check the SOF before signing: times, remarks and protests become evidence.",
+    "The **timesheet** turns the SOF into **laytime used**: it starts after the notice period, stops at hoses off, and deducts **exceptions** such as shifting berth. Time beyond the allowance is paid as **demurrage**.",
+    "The **ullage report** records each tank's empty space, temperature and water, from which the inspector calculates the cargo volume. The **cargo manifest** lists all cargo on board for customs and the port.",
+    "A **provisional invoice** bills on estimated price, weight or assay so cash moves early. The **final invoice** follows once the pricing period, outturn or assays are known, and the difference is settled by **debit or credit note**.",
+    "An **LME warrant** is a bearer document of title to one lot of LME-brand metal in an LME-approved warehouse, held electronically in **LMEsword**. A **warehouse receipt** does the same job for a private warehouse, but is only as good as the warehouse.",
+    "Metals shipments carry an **assay certificate** (metal content), **weight notes** (wet weight and moisture, giving dry tonnes) and a **packing list** (bundle and piece counts). The final invoice is built from these numbers."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "legal-laytime-line",
+     "title": "From NOR to hoses off",
+     "body": "Laytime starts after the notice period, runs to the allowance, then demurrage runs until hoses off."
+    },
+    "1": {
+     "kind": "math",
+     "title": "A simple timesheet",
+     "rows": [
+      [
+       "NOR tendered",
+       "Monday 06:00"
+      ],
+      [
+       "Laytime starts (6 h notice)",
+       "Monday 12:00"
+      ],
+      [
+       "Hoses off",
+       "Wednesday 18:00 = 54 h"
+      ],
+      [
+       "Less shifting berth (excepted)",
+       "− 2 h = 52 h used"
+      ],
+      [
+       "Less allowed laytime",
+       "− 36 h = 16 h over"
+      ],
+      [
+       "Demurrage at $45,000 a day",
+       "16 ÷ 24 × $45,000 = $30,000"
+      ]
+     ],
+     "body": "Illustrative. Every line must be backed by the SOF and the contract's laytime clause."
+    },
+    "2": {
+     "kind": "table",
+     "title": "What an ullage report shows",
+     "rows": [
+      [
+       "Ullage",
+       "Empty space from the reference point to the liquid"
+      ],
+      [
+       "Temperature",
+       "To correct volume to 15°C or 60°F"
+      ],
+      [
+       "Free water",
+       "Measured and deducted"
+      ],
+      [
+       "Result",
+       "Gross and net standard volume per tank"
+      ]
+     ],
+     "body": "The inspector signs it. Ship figures are compared with shore figures to spot losses."
+    },
+    "3": {
+     "kind": "math",
+     "title": "Provisional to final (copper cathode)",
+     "rows": [
+      [
+       "Provisional: 5,000 t × $10,000",
+       "$50.0m paid"
+      ],
+      [
+       "Final LME average over the QP",
+       "$10,200 a tonne"
+      ],
+      [
+       "Final: 5,000 t × $10,200",
+       "$51.0m"
+      ],
+      [
+       "Difference",
+       "$1.0m debit note to the buyer"
+      ]
+     ],
+     "body": "Illustrative. A lower final price would mean a credit note back to the buyer."
+    },
+    "4": {
+     "kind": "number",
+     "value": "25 t",
+     "title": "One LME copper warrant",
+     "body": "Copper, aluminium, zinc and lead trade in 25-tonne lots, and each warrant covers one lot. Nickel lots are 6 tonnes. Warrants now exist only electronically in LMEsword.",
+     "source": "LME, 2026"
+    },
+    "5": {
+     "kind": "table",
+     "title": "The metals document set",
+     "rows": [
+      [
+       "Assay certificate",
+       "Metal content, from the lab; umpire if results differ"
+      ],
+      [
+       "Weight note",
+       "Wet weight and moisture, giving dry metric tonnes"
+      ],
+      [
+       "Packing list",
+       "Bundles, bundle numbers and pieces"
+      ],
+      [
+       "Certificate of analysis",
+       "The producer confirms the brand meets spec"
+      ]
+     ],
+     "body": "For concentrates, payment uses dry tonnes and the agreed assay, so these papers set the invoice."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What does the timesheet do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Calculates laytime used"
+      },
+      {
+       "key": "B",
+       "text": "Records each tank's ullage"
+      },
+      {
+       "key": "C",
+       "text": "Lists the cargo for customs"
+      },
+      {
+       "key": "D",
+       "text": "Confirms the ship's vetting"
+      }
+     ],
+     "answer": "A",
+     "why": "The timesheet applies the contract's laytime rules to the SOF times."
+    },
+    {
+     "type": "mc",
+     "prompt": "An ullage is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "The empty space above the liquid"
+      },
+      {
+       "key": "B",
+       "text": "The water at the bottom of a tank"
+      },
+      {
+       "key": "C",
+       "text": "The cargo left after discharge"
+      },
+      {
+       "key": "D",
+       "text": "The gap between ship and shore figures"
+      }
+     ],
+     "answer": "A",
+     "why": "Inspectors measure ullage and convert it to cargo volume using tank tables."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which document lists all cargo on board for customs?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Cargo manifest"
+      },
+      {
+       "key": "B",
+       "text": "Statement of facts"
+      },
+      {
+       "key": "C",
+       "text": "Packing list"
+      },
+      {
+       "key": "D",
+       "text": "Timesheet"
+      }
+     ],
+     "answer": "A",
+     "why": "The manifest is built from the B/Ls and goes to customs and the port."
+    },
+    {
+     "type": "mc",
+     "prompt": "What is an LME warrant?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Title to one lot in an LME warehouse"
+      },
+      {
+       "key": "B",
+       "text": "A lab report on metal purity"
+      },
+      {
+       "key": "C",
+       "text": "A permit to export metal"
+      },
+      {
+       "key": "D",
+       "text": "An option to buy metal later"
+      }
+     ],
+     "answer": "A",
+     "why": "The warrant is a bearer document of title, now held in LMEsword."
+    },
+    {
+     "type": "mc",
+     "prompt": "A weight note shows wet tonnes and moisture. Why does moisture matter?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Payment is on dry tonnes"
+      },
+      {
+       "key": "B",
+       "text": "Wet cargo earns a premium"
+      },
+      {
+       "key": "C",
+       "text": "Moisture sets the freight rate"
+      },
+      {
+       "key": "D",
+       "text": "LME warrants use wet weight"
+      }
+     ],
+     "answer": "A",
+     "why": "Concentrates are paid on dry metric tonnes, so moisture is deducted from the wet weight."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which document gives bundle and piece counts for cathodes?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Packing list"
+      },
+      {
+       "key": "B",
+       "text": "Assay certificate"
+      },
+      {
+       "key": "C",
+       "text": "Ullage report"
+      },
+      {
+       "key": "D",
+       "text": "Notice of readiness"
+      }
+     ],
+     "answer": "A",
+     "why": "The packing list lets the receiver check every bundle arrived."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. The SOF shows NOR at 06:00, but free pratique was only granted at 14:00, and the contract says NOR is valid only after free pratique. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Query the NOR before agreeing the timesheet"
+      },
+      {
+       "key": "B",
+       "text": "Sign the SOF as it stands"
+      },
+      {
+       "key": "C",
+       "text": "Start laytime at 06:00 as the agent wrote it"
+      },
+      {
+       "key": "D",
+       "text": "Ask the inspector to change times"
+      }
+     ],
+     "answer": "A",
+     "why": "An invalid NOR may not start laytime, which changes the demurrage."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are checking a seller's demurrage claim. The timesheet counts 3 hours of shifting berth, which the contract excepts. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Deduct the 3 hours"
+      },
+      {
+       "key": "B",
+       "text": "Count them, as the ship was in port"
+      },
+      {
+       "key": "C",
+       "text": "Add them as extra demurrage"
+      },
+      {
+       "key": "D",
+       "text": "Split them 50:50 with the seller"
+      }
+     ],
+     "answer": "A",
+     "why": "Excepted time does not count as laytime or demurrage."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A new buyer offers to pay against a warehouse receipt for copper in a private warehouse you do not know. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Verify the receipt with the warehouse"
+      },
+      {
+       "key": "B",
+       "text": "Accept it, as it looks like LME paper"
+      },
+      {
+       "key": "C",
+       "text": "Ask the buyer to insure the metal"
+      },
+      {
+       "key": "D",
+       "text": "Book the sale and check later"
+      }
+     ],
+     "answer": "A",
+     "why": "Fake or double-pledged receipts have caused big frauds. Check the warehouse and the receipt directly."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The final assay shows a lower metal content than the provisional invoice assumed. You are the seller. What follows?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A credit note to the buyer"
+      },
+      {
+       "key": "B",
+       "text": "The provisional amount stands"
+      },
+      {
+       "key": "C",
+       "text": "The B/L is reissued"
+      },
+      {
+       "key": "D",
+       "text": "The provisional invoice is cancelled"
+      }
+     ],
+     "answer": "A",
+     "why": "The final invoice reflects the true content; the overpayment goes back by credit note."
+    },
+    {
+     "type": "tf",
+     "prompt": "The SOF is usually signed by the ship's master and the agent.",
+     "answer": "True",
+     "why": "Signatures make it evidence. Add a protest or remark if you disagree with a time."
+    },
+    {
+     "type": "tf",
+     "prompt": "An LME warrant can be issued for metal in any private warehouse.",
+     "answer": "False",
+     "why": "Warrants only cover LME-brand metal in LME-approved warehouses."
+    },
+    {
+     "type": "tf",
+     "prompt": "A provisional invoice is the final word on price, so no further payment follows.",
+     "answer": "False",
+     "why": "The final invoice trues up price, weight and assay; a debit or credit note follows."
+    },
+    {
+     "type": "tf",
+     "prompt": "The ullage report gives the inspector the data to calculate each tank's volume.",
+     "answer": "True",
+     "why": "Ullage, temperature and water readings are converted with tank tables into standard volume."
+    },
+    {
+     "type": "fill",
+     "prompt": "Time beyond the allowed laytime is paid as ____.",
+     "answer": "demurrage",
+     "bank": [
+      "demurrage",
+      "despatch",
+      "freight",
+      "ullage"
+     ],
+     "why": "Demurrage compensates the owner for extra time the ship is held."
+    },
+    {
+     "type": "fill",
+     "prompt": "The ____ certificate states the metal content of a concentrate parcel.",
+     "answer": "assay",
+     "bank": [
+      "assay",
+      "origin",
+      "insurance",
+      "ullage"
+     ],
+     "why": "Seller and buyer exchange assays; an umpire decides if they differ by too much."
+    }
+   ]
+  },
+  {
+   "id": "11.1",
+   "title": "Know your counterparty",
+   "category": 11,
+   "keyPoints": [
+    "**KYC** (know your customer, or counterparty) means checking who you trade with before the first deal. Compliance collects company documents, owners, directors and business purpose, then approves or rejects. No approval, no trade.",
+    "**Beneficial owners** are the real people who own or control a company, usually anyone with **25%** or more, and a lower threshold for high-risk cases. Shell companies and nominee directors can hide a sanctioned person or a corrupt official.",
+    "**PEPs** (politically exposed persons) hold or held prominent public roles, such as ministers or heads of state companies, plus their family and close associates. A PEP link is allowed but needs **enhanced due diligence** and senior sign-off.",
+    "**Adverse media** screening looks for news of fraud, bribery, sanctions evasion or disputes. Screening covers the counterparty and its owners, and often the banks, agents and vessels in the deal.",
+    "No deal goes ahead with an **unapproved counterparty**: the ETRM blocks booking and credit sets no limit. A deal done first and checked later can breach sanctions or money laundering law, and the **firm** is liable.",
+    "Approval is not permanent. Screening runs **daily** against updated lists, and files are **refreshed** every one to three years, sooner for high risk. A long-standing counterparty can become untouchable overnight."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "legal-kyc-pipeline",
+     "title": "Onboarding in five steps",
+     "body": "Compliance gathers documents, traces owners, screens names, rates the risk and approves. Screening then continues for as long as the relationship lasts."
+    },
+    "1": {
+     "kind": "number",
+     "value": "25%",
+     "title": "Where ownership counts",
+     "body": "EU anti-money laundering rules treat anyone holding more than 25% of a company as a beneficial owner. Many trading houses go lower for high-risk countries.",
+     "source": "EU AML Regulation, 2024"
+    },
+    "2": {
+     "kind": "table",
+     "title": "Who counts as a PEP",
+     "rows": [
+      [
+       "Head of state or minister",
+       "PEP"
+      ],
+      [
+       "Senior official of a state oil company",
+       "PEP in most policies"
+      ],
+      [
+       "Spouse, child or sibling",
+       "Family member, treated as PEP"
+      ],
+      [
+       "Business partner of a minister",
+       "Close associate"
+      ],
+      [
+       "Former official",
+       "Often stays a PEP for years"
+      ]
+     ],
+     "body": "Trading with state oil companies means PEPs are everywhere, so the question is managing the risk, not avoiding it."
+    },
+    "3": {
+     "kind": "example",
+     "title": "A screening hit",
+     "rows": [
+      [
+       "Hit",
+       "Article on owner's bribery investigation"
+      ],
+      [
+       "Same person?",
+       "Check name, age, nationality"
+      ],
+      [
+       "If yes",
+       "Compliance assesses and may ask questions"
+      ],
+      [
+       "Outcome",
+       "Approve with conditions, or reject"
+      ],
+      [
+       "Record",
+       "Write down the reasoning"
+      ]
+     ],
+     "body": "Illustrative. A hit is a question to answer, not an automatic rejection."
+    },
+    "4": {
+     "kind": "example",
+     "title": "\"Can we just book it?\"",
+     "rows": [
+      [
+       "Trader",
+       "Done a cargo sale to a new buyer"
+      ],
+      [
+       "Status",
+       "Buyer not yet onboarded"
+      ],
+      [
+       "Ops answer",
+       "Keep it on subs until approval"
+      ],
+      [
+       "If booked anyway",
+       "Possible sanctions or AML breach"
+      ],
+      [
+       "Fix",
+       "Push compliance, not the rules"
+      ]
+     ],
+     "body": "Illustrative. Prepaid cash does not fix it: dirty money paid in advance is still dirty money."
+    },
+    "5": {
+     "kind": "case",
+     "title": "Overnight change: Rosneft and Lukoil",
+     "body": "On 22 October 2025 the US added Rosneft and Lukoil to the SDN list, with a short wind-down period. Companies they owned 50% or more were blocked too, so counterparties approved for years needed immediate review.",
+     "source": "US Treasury, 2025"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What does KYC mainly check?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Who the counterparty is and who owns it"
+      },
+      {
+       "key": "B",
+       "text": "Whether the cargo meets the contract spec"
+      },
+      {
+       "key": "C",
+       "text": "Whether the vessel can load"
+      },
+      {
+       "key": "D",
+       "text": "How much margin the deal makes"
+      }
+     ],
+     "answer": "A",
+     "why": "KYC is about identity, ownership and reputation, before any trade."
+    },
+    {
+     "type": "mc",
+     "prompt": "A beneficial owner is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "A person who ultimately owns or controls it"
+      },
+      {
+       "key": "B",
+       "text": "The bank that finances the company"
+      },
+      {
+       "key": "C",
+       "text": "The company's registered agent"
+      },
+      {
+       "key": "D",
+       "text": "Any minority shareholder listed in the register"
+      }
+     ],
+     "answer": "A",
+     "why": "Ownership chains are traced up to real people, not just holding companies."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which of these is a PEP?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A deputy oil minister's brother"
+      },
+      {
+       "key": "B",
+       "text": "A private refinery's shift manager"
+      },
+      {
+       "key": "C",
+       "text": "A retired shipbroker"
+      },
+      {
+       "key": "D",
+       "text": "A bank's credit analyst"
+      }
+     ],
+     "answer": "A",
+     "why": "Family members of senior officials are treated as PEPs."
+    },
+    {
+     "type": "mc",
+     "prompt": "What does a PEP link usually require?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Enhanced due diligence and sign-off"
+      },
+      {
+       "key": "B",
+       "text": "Automatic rejection of the counterparty"
+      },
+      {
+       "key": "C",
+       "text": "A letter of credit"
+      },
+      {
+       "key": "D",
+       "text": "A change of governing law"
+      }
+     ],
+     "answer": "A",
+     "why": "PEPs are not banned, but the bribery risk needs closer checks and senior approval."
+    },
+    {
+     "type": "mc",
+     "prompt": "Adverse media screening looks for:",
+     "options": [
+      {
+       "key": "A",
+       "text": "News of fraud, bribery or sanctions"
+      },
+      {
+       "key": "B",
+       "text": "Recent moves in the market"
+      },
+      {
+       "key": "C",
+       "text": "Market share data from PRAs"
+      },
+      {
+       "key": "D",
+       "text": "Positive coverage of the firm"
+      }
+     ],
+     "answer": "A",
+     "why": "Negative news can reveal risks that registers and lists do not show."
+    },
+    {
+     "type": "mc",
+     "prompt": "Why is KYC repeated after approval?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Owners and sanctions lists change"
+      },
+      {
+       "key": "B",
+       "text": "Licences expire every month"
+      },
+      {
+       "key": "C",
+       "text": "Credit limits reset daily"
+      },
+      {
+       "key": "D",
+       "text": "The ETRM deletes old files"
+      }
+     ],
+     "answer": "A",
+     "why": "A counterparty can be sold, or its owner designated, at any time."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The trader has agreed a cargo sale on subs with a new Dubai buyer and wants to send the recap now. The buyer is not onboarded. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Keep it on subs until approved"
+      },
+      {
+       "key": "B",
+       "text": "Send the recap and onboard later"
+      },
+      {
+       "key": "C",
+       "text": "Book it under a related company that is approved"
+      },
+      {
+       "key": "D",
+       "text": "Accept cash in advance instead"
+      }
+     ],
+     "answer": "A",
+     "why": "The deal must not bind until the counterparty is approved. Booking under another name is worse."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Onboarding papers show the buyer is 100% owned by a BVI company with nominee directors. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ask for the chain up to real people"
+      },
+      {
+       "key": "B",
+       "text": "Approve, as BVI firms are common"
+      },
+      {
+       "key": "C",
+       "text": "Reject at once without asking"
+      },
+      {
+       "key": "D",
+       "text": "Accept a letter saying owners are clean"
+      }
+     ],
+     "answer": "A",
+     "why": "Offshore holding companies are normal; hidden owners are not. Trace the chain to the beneficial owners."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Screening flags an article saying the counterparty's owner is under investigation for bribery. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Escalate it to compliance"
+      },
+      {
+       "key": "B",
+       "text": "Ignore it until there is a conviction"
+      },
+      {
+       "key": "C",
+       "text": "Ask the owner and carry on"
+      },
+      {
+       "key": "D",
+       "text": "Clear the alert yourself"
+      }
+     ],
+     "answer": "A",
+     "why": "Compliance decides whether the risk is acceptable and records why."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Mid-deal, a counterparty's parent is added to the SDN list. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Stop and escalate to compliance and legal"
+      },
+      {
+       "key": "B",
+       "text": "Finish this cargo first, then stop trading"
+      },
+      {
+       "key": "C",
+       "text": "Pay faster to close it out"
+      },
+      {
+       "key": "D",
+       "text": "Switch to a different bank"
+      }
+     ],
+     "answer": "A",
+     "why": "Under the 50% rule the counterparty may now be blocked. Act only on legal advice."
+    },
+    {
+     "type": "tf",
+     "prompt": "Trading with a company owned by a PEP is always banned.",
+     "answer": "False",
+     "why": "It is allowed with enhanced due diligence and senior approval."
+    },
+    {
+     "type": "tf",
+     "prompt": "KYC applies only to buyers, because sellers receive our money.",
+     "answer": "False",
+     "why": "Paying a sanctioned or corrupt seller is just as unlawful as selling to one."
+    },
+    {
+     "type": "tf",
+     "prompt": "A trade with an unapproved counterparty can expose the firm, not just the trader, to legal liability.",
+     "answer": "True",
+     "why": "Sanctions and money laundering laws apply to the company, which is why systems block such bookings."
+    },
+    {
+     "type": "tf",
+     "prompt": "Many firms screen the vessels, banks and agents in a deal, not only the counterparty.",
+     "answer": "True",
+     "why": "Any party in the chain can bring sanctions or bribery risk."
+    },
+    {
+     "type": "fill",
+     "prompt": "The real people who own or control a company are its ____ owners.",
+     "answer": "beneficial",
+     "bank": [
+      "beneficial",
+      "registered",
+      "nominal",
+      "minority"
+     ],
+     "why": "Beneficial ownership looks through nominees and holding companies."
+    },
+    {
+     "type": "fill",
+     "prompt": "PEP stands for politically ____ person.",
+     "answer": "exposed",
+     "bank": [
+      "exposed",
+      "elected",
+      "employed",
+      "engaged"
+     ],
+     "why": "Their public role makes them a bribery and corruption risk."
+    }
+   ]
+  },
+  {
+   "id": "11.2",
+   "title": "Sanctions regimes",
+   "category": 11,
+   "keyPoints": [
+    "Sanctions restrict dealings with countries, companies, people and ships. Traders face four main regimes: the US (**OFAC**), the **EU**, the UK (**OFSI**, part of HM Treasury) and Switzerland (**SECO**). A deal must comply with every regime that reaches it.",
+    "A **blocking** sanction (the US **SDN** list, EU and UK asset freezes) bans almost all dealings. **Sectoral** sanctions ban only certain activities, such as new debt or specific products. Read which type applies before saying no or yes.",
+    "The **50% rule**: a company owned 50% or more, in total, by blocked persons is blocked too, even if not listed. The EU and UK use similar ownership and control tests. So screen the owners, not just the name.",
+    "The **Russian oil price cap** lets Western shipping, insurance and finance serve Russian oil only if it was bought at or below the cap. The EU and UK crude cap is **$44.10** a barrel (the EU froze it in July 2026); the US cap is still **$60**.",
+    "Service providers prove compliance through **attestation tiers**: tier 1 (traders, refiners) hold price records, tier 2 (banks, brokers) get them or an attestation, tier 3 (insurers, shipowners) rely on attestations. A false attestation is a serious breach.",
+    "**Iran** stays under near-total US sanctions, which also hit foreign buyers, ships and Chinese refiners, and UN sanctions returned in 2025. **Venezuela** eased in 2026 through US **general licences**, but PdVSA stays blocked. Always check the current licence."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "The four regimes a Geneva desk watches",
+     "rows": [
+      [
+       "US",
+       "OFAC (Treasury): SDN list, secondary sanctions"
+      ],
+      [
+       "EU",
+       "Council regulations, enforced by member states"
+      ],
+      [
+       "UK",
+       "OFSI (HM Treasury) for financial sanctions"
+      ],
+      [
+       "Switzerland",
+       "SECO, usually adopting EU measures"
+      ]
+     ],
+     "body": "US sanctions reach any deal in dollars or with US persons, so non-US firms follow them too."
+    },
+    "1": {
+     "kind": "example",
+     "title": "Blocking vs sectoral",
+     "rows": [
+      [
+       "SDN listing",
+       "No dealings at all; assets frozen"
+      ],
+      [
+       "Sectoral (SSI)",
+       "Only certain debt or equity banned"
+      ],
+      [
+       "Product bans",
+       "e.g. EU ban on Russian crude imports"
+      ],
+      [
+       "Services bans",
+       "e.g. no shipping or insurance above the cap"
+      ]
+     ],
+     "body": "Illustrative. The same Russian company could face all four layers at once."
+    },
+    "2": {
+     "kind": "figure",
+     "figure": "legal-fifty-rule",
+     "title": "Owners add up",
+     "body": "Two blocked people with 30% and 25% together own 55%, so the company is blocked under the US rule even though neither holds 50% alone."
+    },
+    "3": {
+     "kind": "number",
+     "value": "$44.10",
+     "title": "EU and UK cap on Russian crude",
+     "body": "Since 1 February 2026 the EU and UK cap Russian crude at $44.10 a barrel. In July 2026 the EU froze it at that level for a year instead of letting its floating formula raise it. The US cap stays at $60.",
+     "source": "S&P Global, July 2026"
+    },
+    "4": {
+     "kind": "table",
+     "title": "Price cap attestation tiers",
+     "rows": [
+      [
+       "Tier 1",
+       "Traders, refiners: hold price documents"
+      ],
+      [
+       "Tier 2",
+       "Banks, brokers: get documents or attestation"
+      ],
+      [
+       "Tier 3",
+       "Insurers, shipowners, flags: get attestation"
+      ],
+      [
+       "Every tier",
+       "Keep records and report breaches"
+      ]
+     ],
+     "body": "Ops often collects and passes on these attestations with the voyage documents."
+    },
+    "5": {
+     "kind": "case",
+     "title": "Venezuela reopens, partly",
+     "body": "After the US operation that removed Nicolás Maduro in January 2026, Vitol and Trafigura won the first deals to market Venezuelan crude. OFAC then issued general licences allowing some PdVSA oil trade, but PdVSA itself remains blocked and the licences can be revoked.",
+     "source": "Reuters; McDermott Will & Schulte, 2026"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Which body runs US sanctions?",
+     "options": [
+      {
+       "key": "A",
+       "text": "OFAC"
+      },
+      {
+       "key": "B",
+       "text": "OFSI"
+      },
+      {
+       "key": "C",
+       "text": "SECO"
+      },
+      {
+       "key": "D",
+       "text": "FERC"
+      }
+     ],
+     "answer": "A",
+     "why": "The Office of Foreign Assets Control, part of the US Treasury."
+    },
+    {
+     "type": "mc",
+     "prompt": "Swiss sanctions are run by:",
+     "options": [
+      {
+       "key": "A",
+       "text": "SECO"
+      },
+      {
+       "key": "B",
+       "text": "FINMA"
+      },
+      {
+       "key": "C",
+       "text": "OFSI"
+      },
+      {
+       "key": "D",
+       "text": "ACER"
+      }
+     ],
+     "answer": "A",
+     "why": "The State Secretariat for Economic Affairs; FINMA is the financial markets supervisor."
+    },
+    {
+     "type": "mc",
+     "prompt": "Under OFAC's 50% rule, a company is blocked if:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Blocked persons own 50% or more"
+      },
+      {
+       "key": "B",
+       "text": "It does half its trade with Russia"
+      },
+      {
+       "key": "C",
+       "text": "Half its directors are PEPs"
+      },
+      {
+       "key": "D",
+       "text": "Its bank is 50% state-owned"
+      }
+     ],
+     "answer": "A",
+     "why": "Blocked owners' stakes are added together; at 50% or more the company is blocked."
+    },
+    {
+     "type": "mc",
+     "prompt": "The EU price cap on Russian crude in late 2026 is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "$44.10 a barrel"
+      },
+      {
+       "key": "B",
+       "text": "$60.00 a barrel"
+      },
+      {
+       "key": "C",
+       "text": "$47.60 a barrel"
+      },
+      {
+       "key": "D",
+       "text": "$35.00 a barrel"
+      }
+     ],
+     "answer": "A",
+     "why": "$47.60 applied from September 2025, then $44.10 from February 2026, frozen in July 2026. $60 is still the US level."
+    },
+    {
+     "type": "mc",
+     "prompt": "Under the price cap, which tier usually includes insurers and shipowners?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tier 3"
+      },
+      {
+       "key": "B",
+       "text": "Tier 1"
+      },
+      {
+       "key": "C",
+       "text": "Tier 2"
+      },
+      {
+       "key": "D",
+       "text": "Tier 4"
+      }
+     ],
+     "answer": "A",
+     "why": "They never see the price, so they rely on attestations from their customers."
+    },
+    {
+     "type": "mc",
+     "prompt": "What do sectoral sanctions typically do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ban certain activities only"
+      },
+      {
+       "key": "B",
+       "text": "Freeze every asset of the target"
+      },
+      {
+       "key": "C",
+       "text": "Ban all trade with a country"
+      },
+      {
+       "key": "D",
+       "text": "Apply only to ships and flags"
+      }
+     ],
+     "answer": "A",
+     "why": "Sectoral measures target specific dealings, such as new debt, rather than everything."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A counterparty is on no list, but one sanctioned oligarch owns 30% and another sanctioned person owns 25%. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Treat it as blocked under US rules"
+      },
+      {
+       "key": "B",
+       "text": "Proceed, as no one holds 50%"
+      },
+      {
+       "key": "C",
+       "text": "Proceed, as it is not listed"
+      },
+      {
+       "key": "D",
+       "text": "Ask for a price discount"
+      }
+     ],
+     "answer": "A",
+     "why": "OFAC adds up the stakes of blocked owners: 55% means blocked."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A Geneva desk is offered Russian crude priced above $44.10 at the load port, on a Greek tanker with International Group P&I cover. What is the answer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Decline: EU services cannot carry it"
+      },
+      {
+       "key": "B",
+       "text": "Proceed, as India is the buyer"
+      },
+      {
+       "key": "C",
+       "text": "Proceed, as the US cap is $60"
+      },
+      {
+       "key": "D",
+       "text": "Proceed if paid by LC"
+      }
+     ],
+     "answer": "A",
+     "why": "EU shipping and insurance can serve the cargo only at or below the EU cap."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A Houston colleague who is a US person wants to work on a Venezuelan crude cargo. What do you check first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "That a current OFAC licence covers it"
+      },
+      {
+       "key": "B",
+       "text": "Nothing: Venezuela was delisted"
+      },
+      {
+       "key": "C",
+       "text": "That it is paid in euros"
+      },
+      {
+       "key": "D",
+       "text": "Nothing: all such trade is banned"
+      }
+     ],
+     "answer": "A",
+     "why": "Venezuela trade is allowed only within specific general licences, which change."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A buyer offers cheap \"Malaysian blend\". The ship had AIS gaps near Iran and an STS off Malaysia. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Treat it as likely Iranian oil and escalate"
+      },
+      {
+       "key": "B",
+       "text": "Accept, since the certificate of origin says Malaysia"
+      },
+      {
+       "key": "C",
+       "text": "Accept if the price is low enough"
+      },
+      {
+       "key": "D",
+       "text": "Ask for a new certificate of origin"
+      }
+     ],
+     "answer": "A",
+     "why": "Relabelled Iranian oil is a known pattern. A paper certificate does not outweigh the vessel's history."
+    },
+    {
+     "type": "tf",
+     "prompt": "A company on no sanctions list can still be blocked under the 50% rule.",
+     "answer": "True",
+     "why": "Ownership by blocked persons is enough."
+    },
+    {
+     "type": "tf",
+     "prompt": "The US and EU have always applied the same Russian crude price cap.",
+     "answer": "False",
+     "why": "Both started at $60 in 2022, but the EU and UK lowered theirs in 2025 and 2026 while the US kept $60."
+    },
+    {
+     "type": "tf",
+     "prompt": "UN sanctions on Iran were reimposed in September 2025.",
+     "answer": "True",
+     "why": "The UK, France and Germany triggered the snapback mechanism, restoring UN measures."
+    },
+    {
+     "type": "tf",
+     "prompt": "OFAC general licences in 2026 unblocked PdVSA entirely.",
+     "answer": "False",
+     "why": "They authorise specific oil activities. PdVSA remains a blocked entity."
+    },
+    {
+     "type": "fill",
+     "prompt": "The US list of blocked persons is the ____ list.",
+     "answer": "SDN",
+     "bank": [
+      "SDN",
+      "PEP",
+      "UBO",
+      "KYC"
+     ],
+     "why": "Specially Designated Nationals and Blocked Persons."
+    },
+    {
+     "type": "fill",
+     "prompt": "In the UK, financial sanctions are run by ____, part of HM Treasury.",
+     "answer": "OFSI",
+     "bank": [
+      "OFSI",
+      "OFAC",
+      "SECO",
+      "FCA"
+     ],
+     "why": "The Office of Financial Sanctions Implementation."
+    }
+   ]
+  },
+  {
+   "id": "11.3",
+   "title": "Ships, flags and the shadow fleet",
+   "category": 11,
+   "keyPoints": [
+    "The **shadow fleet** is a fleet of mostly old tankers with opaque owners that carries sanctioned Russian, Iranian or Venezuelan oil outside Western shipping and insurance. Regulators list these ships one by one, so a fixture can turn toxic.",
+    "**AIS** (automatic identification system) broadcasts a ship's identity and position. Shadow tankers switch it off (**AIS gaps**) or **spoof** it to show a false position, hiding port calls and transfers.",
+    "**STS transfers** move cargo ship to ship at sea. They have normal uses, but sanctioned oil is often moved by STS to hide its origin, then blended and given new documents.",
+    "**Flag hopping** means changing flag often to stay ahead of checks. Some ships fly **fraudulent flags** from fake or unauthorised registries, so no real state oversees them, and the ship may be treated as stateless.",
+    "**Insurance gaps**: shadow tankers often lack cover from an **International Group P&I club**, so a spill or collision may go unpaid. Coastal states now board and check suspect ships, and ports and charterers ask for proof of cover.",
+    "What an operator checks: **IMO number** (it never changes), name and flag history, owner and manager, **P&I and class**, at least 12 months of AIS and STS history, and sanctions lists. Any gap is escalated before the ship is accepted."
+   ],
+   "cards": {
+    "0": {
+     "kind": "number",
+     "value": "550+",
+     "title": "Ships listed by the EU",
+     "body": "By its 19th package in October 2025 the EU had listed more than 550 shadow fleet vessels, banning them from EU ports and services. Later packages in 2026 added more.",
+     "source": "Council of the EU, 2025"
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "legal-ais-gap",
+     "title": "A dark transfer",
+     "body": "The tanker goes dark, meets another ship at sea, and the cargo reappears with a new origin story. Spoofing can show it somewhere else entirely."
+    },
+    "2": {
+     "kind": "table",
+     "title": "STS: normal or a red flag?",
+     "rows": [
+      [
+       "Lightering a VLCC off the US Gulf",
+       "Normal"
+      ],
+      [
+       "Approved STS area, both ships transmitting",
+       "Normal"
+      ],
+      [
+       "AIS off during the transfer",
+       "Red flag"
+      ],
+      [
+       "Open sea, no port or reason",
+       "Red flag"
+      ],
+      [
+       "Old ship, unknown owner, new flag",
+       "Red flag"
+      ]
+     ],
+     "body": "Context decides. Vetting and compliance look at the pattern, not one fact."
+    },
+    "3": {
+     "kind": "table",
+     "title": "Flag history red flags",
+     "rows": [
+      [
+       "Three flags in 18 months",
+       "Flag hopping"
+      ],
+      [
+       "Registry has no record of the ship",
+       "Possible fraudulent flag"
+      ],
+      [
+       "Flag state recently deregistered it",
+       "Possibly stateless"
+      ],
+      [
+       "Owner a single-ship company",
+       "Opaque ownership"
+      ]
+     ],
+     "body": "Check the registry yourself; the Q88 is filled in by the owner."
+    },
+    "4": {
+     "kind": "case",
+     "title": "Eagle S and the Baltic cables",
+     "body": "On 25 December 2024 the tanker Eagle S, flagged in the Cook Islands and carrying Russian oil products, was suspected of dragging its anchor across the Estlink 2 power cable and telecom cables. Finland detained it, and the EU later listed the ship.",
+     "source": "Finnish authorities; Council of the EU, 2025"
+    },
+    "5": {
+     "kind": "table",
+     "title": "The operator's vessel checklist",
+     "rows": [
+      [
+       "Identity",
+       "IMO number, name and flag history"
+      ],
+      [
+       "Ownership",
+       "Registered owner, manager, operator"
+      ],
+      [
+       "Cover",
+       "IG P&I club, IACS class society"
+      ],
+      [
+       "Track",
+       "12 months of AIS, port calls, STS"
+      ],
+      [
+       "Lists",
+       "OFAC, EU, UK vessel designations"
+      ]
+     ],
+     "body": "Use a screening tool such as a maritime intelligence platform, then escalate any gap."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What stays the same when a ship changes name and flag?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Its IMO number"
+      },
+      {
+       "key": "B",
+       "text": "Its call sign"
+      },
+      {
+       "key": "C",
+       "text": "Its MMSI number"
+      },
+      {
+       "key": "D",
+       "text": "Its P&I club"
+      }
+     ],
+     "answer": "A",
+     "why": "Call sign and MMSI change with the flag; the IMO number stays with the hull for life."
+    },
+    {
+     "type": "mc",
+     "prompt": "An AIS gap means:",
+     "options": [
+      {
+       "key": "A",
+       "text": "The ship stopped broadcasting"
+      },
+      {
+       "key": "B",
+       "text": "The ship lost its class"
+      },
+      {
+       "key": "C",
+       "text": "The ship is at anchor"
+      },
+      {
+       "key": "D",
+       "text": "The ship's draft is too deep"
+      }
+     ],
+     "answer": "A",
+     "why": "Gaps can have innocent causes, but long gaps near sanctioned areas are a red flag."
+    },
+    {
+     "type": "mc",
+     "prompt": "AIS spoofing is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Broadcasting a false position"
+      },
+      {
+       "key": "B",
+       "text": "Switching AIS off in a storm"
+      },
+      {
+       "key": "C",
+       "text": "Sharing AIS data with brokers"
+      },
+      {
+       "key": "D",
+       "text": "Tracking ships by satellite"
+      }
+     ],
+     "answer": "A",
+     "why": "Spoofing hides where the ship really is, such as an Iranian or Russian port."
+    },
+    {
+     "type": "mc",
+     "prompt": "A fraudulent flag is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "A flag from a fake registry"
+      },
+      {
+       "key": "B",
+       "text": "A flag of convenience such as Panama"
+      },
+      {
+       "key": "C",
+       "text": "A flag changed after a sale"
+      },
+      {
+       "key": "D",
+       "text": "A flag from a landlocked state"
+      }
+     ],
+     "answer": "A",
+     "why": "Open registries are legal; a fake one means no state really oversees the ship."
+    },
+    {
+     "type": "mc",
+     "prompt": "Why does International Group P&I cover matter?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It pays large third-party claims"
+      },
+      {
+       "key": "B",
+       "text": "It guarantees the cargo's quality"
+      },
+      {
+       "key": "C",
+       "text": "It sets the freight rate"
+      },
+      {
+       "key": "D",
+       "text": "It replaces the B/L"
+      }
+     ],
+     "answer": "A",
+     "why": "IG clubs cover spills, collisions and wreck removal up to very high limits."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which is true of STS transfers?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They have normal uses but draw scrutiny"
+      },
+      {
+       "key": "B",
+       "text": "They are banned by international law"
+      },
+      {
+       "key": "C",
+       "text": "They only happen inside ports"
+      },
+      {
+       "key": "D",
+       "text": "They are only used for LNG"
+      }
+     ],
+     "answer": "A",
+     "why": "Lightering and cargo consolidation are routine; hidden STS is a sanctions red flag."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are vetting a tanker for a CIF cargo. AIS shows it went dark for nine days in the Gulf of Oman. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Escalate and ask for an explanation"
+      },
+      {
+       "key": "B",
+       "text": "Accept: AIS gaps are normal at sea"
+      },
+      {
+       "key": "C",
+       "text": "Accept if the freight rate is cheap enough to justify it"
+      },
+      {
+       "key": "D",
+       "text": "Ask the broker to ignore it"
+      }
+     ],
+     "answer": "A",
+     "why": "A long gap near Iran needs a documented, checkable explanation before acceptance."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A ship offered for your cargo has changed flag three times in 18 months and is 22 years old. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Treat it as high risk and screen fully"
+      },
+      {
+       "key": "B",
+       "text": "Accept: flag changes are routine"
+      },
+      {
+       "key": "C",
+       "text": "Accept: age does not matter"
+      },
+      {
+       "key": "D",
+       "text": "Reject the cargo, not just the ship"
+      }
+     ],
+     "answer": "A",
+     "why": "Age plus flag hopping fits the shadow fleet profile. Full screening first."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The owner's P&I cover is from an insurer outside the International Group that you do not know. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Refer it to vetting and insurance"
+      },
+      {
+       "key": "B",
+       "text": "Accept: any cover is enough"
+      },
+      {
+       "key": "C",
+       "text": "Buy P&I for the ship yourself"
+      },
+      {
+       "key": "D",
+       "text": "Ask the inspector to approve it"
+      }
+     ],
+     "answer": "A",
+     "why": "Weak cover leaves the charterer and cargo exposed if something goes wrong."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The Q88 says Liberia, but the Liberian registry has no record of the ship. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Treat it as a possible false flag"
+      },
+      {
+       "key": "B",
+       "text": "Proceed, as the Q88 says Liberia"
+      },
+      {
+       "key": "C",
+       "text": "Proceed: registries are slow"
+      },
+      {
+       "key": "D",
+       "text": "Ask the master to reflag"
+      }
+     ],
+     "answer": "A",
+     "why": "A ship missing from its claimed registry may be falsely flagged or stateless."
+    },
+    {
+     "type": "tf",
+     "prompt": "A ship can change its name and flag, but its IMO number stays the same.",
+     "answer": "True",
+     "why": "That is why screening starts from the IMO number."
+    },
+    {
+     "type": "tf",
+     "prompt": "All STS transfers are a sign of sanctions evasion.",
+     "answer": "False",
+     "why": "Many are routine, such as lightering large tankers."
+    },
+    {
+     "type": "tf",
+     "prompt": "Shadow fleet tankers are usually young ships with top insurance.",
+     "answer": "False",
+     "why": "They are typically old, often over 15 or 20 years, with weak or unknown cover."
+    },
+    {
+     "type": "tf",
+     "prompt": "AIS history is part of standard sanctions screening of a vessel.",
+     "answer": "True",
+     "why": "Gaps, spoofing and port calls show where a ship has really been."
+    },
+    {
+     "type": "fill",
+     "prompt": "Moving cargo from one ship to another at sea is an ____ transfer.",
+     "answer": "STS",
+     "bank": [
+      "STS",
+      "FOB",
+      "ETA",
+      "AIS"
+     ],
+     "why": "Ship-to-ship."
+    },
+    {
+     "type": "fill",
+     "prompt": "Changing flags often to dodge checks is called flag ____.",
+     "answer": "hopping",
+     "bank": [
+      "hopping",
+      "sharing",
+      "signing",
+      "keeping"
+     ],
+     "why": "Each new flag can reset the paper trail for a while."
+    }
+   ]
+  },
+  {
+   "id": "11.4",
+   "title": "Bribery and corruption",
+   "category": 11,
+   "keyPoints": [
+    "Bribery means offering or paying anything of value to win business improperly. The US **FCPA** (1977) targets bribes to foreign officials; the **UK Bribery Act 2010** also covers private bribes and makes a firm liable for **failing to prevent** bribery.",
+    "Every big trading house has paid. **Glencore** admitted in 2022 to bribes across Africa and Latin America, paying over $1.1bn to US authorities (including market manipulation) and about **£281m** in the UK. Most bribes went through **agents**.",
+    "**Vitol** paid $135m in 2020 over bribes in Ecuador, Mexico and Brazil. **Gunvor** (now Centalion) was convicted in Switzerland in 2019 over Congo and Côte d'Ivoire, and paid over **$661m** in 2024 over Ecuador.",
+    "**Trafigura** pleaded guilty in the US in 2024 over bribes in Brazil, paying about $127m. In January 2025 a Swiss court convicted it over bribes in Angola: a **CHF 3m** fine and about **$145m** in compensation. Trafigura appealed.",
+    "For a new joiner: no **gifts or hospitality** above policy limits without approval, never **facilitation payments** (small 'speed-up' payments to officials), and know every **agent** and intermediary in your deals.",
+    "**Red flags**: an official's relative in the deal, an agent with vague services or a high commission, payment to an unrelated country, cash, or pressure to skip compliance. Report them; whistleblowers are protected."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "The laws that matter",
+     "rows": [
+      [
+       "US FCPA (1977)",
+       "Bribes to foreign officials; reaches US-linked firms and dollar payments"
+      ],
+      [
+       "UK Bribery Act 2010",
+       "Public and private bribery; failure to prevent"
+      ],
+      [
+       "Swiss Criminal Code Art. 102",
+       "Company liable for failing to prevent bribery"
+      ],
+      [
+       "UK ECCTA, from Sept 2025",
+       "Failure to prevent fraud"
+      ]
+     ],
+     "body": "US enforcement narrowed under new DOJ guidelines in 2025, but the FCPA still applies and cases continue."
+    },
+    "1": {
+     "kind": "case",
+     "title": "Glencore, 2022",
+     "body": "In May 2022 Glencore pleaded guilty in the US and UK to bribing officials to win oil cargoes and other business, and in the US also to manipulating fuel oil prices. It agreed to pay over $1.1bn to US authorities, and a UK court ordered it to pay about £281m in November 2022.",
+     "source": "US DOJ; UK SFO, 2022"
+    },
+    "2": {
+     "kind": "number",
+     "value": "$661m",
+     "title": "Gunvor in Ecuador, 2024",
+     "body": "In March 2024 Gunvor pleaded guilty in the US to bribing Ecuadorian officials for oil-backed deals and agreed to pay over $661m to US and Swiss authorities.",
+     "source": "US DOJ, 2024"
+    },
+    "3": {
+     "kind": "case",
+     "title": "Trafigura in Switzerland, 2025",
+     "body": "On 31 January 2025 the Swiss Federal Criminal Court convicted Trafigura for failing to prevent bribes to an Angolan official. It fined the company CHF 3m and ordered about $145m in compensation; a former senior executive was also convicted. Trafigura appealed.",
+     "source": "Swissinfo, 2025"
+    },
+    "4": {
+     "kind": "figure",
+     "figure": "legal-agent-flow",
+     "title": "The agent problem",
+     "body": "In most of these cases the trader paid a consultant or agent, who passed part of the commission to an official at a state oil company."
+    },
+    "5": {
+     "kind": "example",
+     "title": "A dinner invitation",
+     "rows": [
+      [
+       "Offer",
+       "Dinner from a supplier, about $80 a head"
+      ],
+      [
+       "Timing",
+       "No tender or negotiation open"
+      ],
+      [
+       "Policy",
+       "Under the limit, record it"
+      ],
+      [
+       "If a tender is open",
+       "Decline"
+      ],
+      [
+       "If in doubt",
+       "Ask compliance first"
+      ]
+     ],
+     "body": "Illustrative. Limits and rules differ by firm; the gift register exists to protect you."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "The UK Bribery Act makes a company liable for:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Failing to prevent bribery"
+      },
+      {
+       "key": "B",
+       "text": "Any gift given to a client"
+      },
+      {
+       "key": "C",
+       "text": "Paying any agent commission"
+      },
+      {
+       "key": "D",
+       "text": "Late payment of invoices"
+      }
+     ],
+     "answer": "A",
+     "why": "Section 7 applies when an associated person bribes for the company, unless it had adequate procedures."
+    },
+    {
+     "type": "mc",
+     "prompt": "The FCPA mainly targets:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Bribes to foreign officials"
+      },
+      {
+       "key": "B",
+       "text": "Price manipulation on exchanges"
+      },
+      {
+       "key": "C",
+       "text": "Sanctions breaches at sea"
+      },
+      {
+       "key": "D",
+       "text": "Tax evasion by traders"
+      }
+     ],
+     "answer": "A",
+     "why": "The Foreign Corrupt Practices Act covers foreign public officials, including staff of state oil companies."
+    },
+    {
+     "type": "mc",
+     "prompt": "In the trading house cases, how did most bribes reach officials?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Through agents and intermediaries"
+      },
+      {
+       "key": "B",
+       "text": "Through futures margin accounts"
+      },
+      {
+       "key": "C",
+       "text": "Through LC confirmations"
+      },
+      {
+       "key": "D",
+       "text": "Through freight rebates"
+      }
+     ],
+     "answer": "A",
+     "why": "Agents received 'commissions' and passed part on to officials."
+    },
+    {
+     "type": "mc",
+     "prompt": "Gunvor's 2024 US resolution concerned bribes in:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ecuador"
+      },
+      {
+       "key": "B",
+       "text": "Angola"
+      },
+      {
+       "key": "C",
+       "text": "Nigeria"
+      },
+      {
+       "key": "D",
+       "text": "Mexico"
+      }
+     ],
+     "answer": "A",
+     "why": "Gunvor paid over $661m over bribes to Ecuadorian officials."
+    },
+    {
+     "type": "mc",
+     "prompt": "In January 2025 a Swiss court convicted Trafigura over bribes in:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Angola"
+      },
+      {
+       "key": "B",
+       "text": "Ecuador"
+      },
+      {
+       "key": "C",
+       "text": "Brazil"
+      },
+      {
+       "key": "D",
+       "text": "Congo"
+      }
+     ],
+     "answer": "A",
+     "why": "The Brazil case was resolved in the US in 2024; Angola was the Swiss case."
+    },
+    {
+     "type": "mc",
+     "prompt": "A facilitation payment is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "A small payment to speed up a routine act"
+      },
+      {
+       "key": "B",
+       "text": "A legal commission to a broker"
+      },
+      {
+       "key": "C",
+       "text": "A fee paid to a bank for issuing a letter of credit"
+      },
+      {
+       "key": "D",
+       "text": "A bonus paid to a ship's crew"
+      }
+     ],
+     "answer": "A",
+     "why": "They are illegal under the UK Bribery Act and banned by trading house policies."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A port official says your delayed cargo will clear today for a $500 cash 'fee' with no receipt. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Refuse and report it to compliance"
+      },
+      {
+       "key": "B",
+       "text": "Pay, since small amounts are allowed"
+      },
+      {
+       "key": "C",
+       "text": "Pay and book it as port costs"
+      },
+      {
+       "key": "D",
+       "text": "Ask the agent to pay it for you"
+      }
+     ],
+     "answer": "A",
+     "why": "This is a facilitation payment. Paying through the agent is still bribery."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The trader wants to hire an agent in a West African country who is the cousin of the NOC's head of crude marketing. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Refer it to compliance for due diligence"
+      },
+      {
+       "key": "B",
+       "text": "Hire: the agent knows the NOC well"
+      },
+      {
+       "key": "C",
+       "text": "Hire, but cap the fee at 1%"
+      },
+      {
+       "key": "D",
+       "text": "Pay the agent through a third party to keep it quiet"
+      }
+     ],
+     "answer": "A",
+     "why": "A family link to an official is a major red flag and needs full due diligence and approval."
+    },
+    {
+     "type": "scenario",
+     "prompt": "During a tender, a counterparty invites you to a weekend at a ski chalet. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Decline it and log the offer"
+      },
+      {
+       "key": "B",
+       "text": "Accept: it is only hospitality"
+      },
+      {
+       "key": "C",
+       "text": "Accept and tell nobody"
+      },
+      {
+       "key": "D",
+       "text": "Accept if you pay for flights"
+      }
+     ],
+     "answer": "A",
+     "why": "Lavish hospitality during a tender can look like an inducement."
+    },
+    {
+     "type": "scenario",
+     "prompt": "An agent asks to be paid his commission into an account in a country where he neither lives nor works. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Treat it as a red flag and escalate"
+      },
+      {
+       "key": "B",
+       "text": "Pay if the invoice is correct"
+      },
+      {
+       "key": "C",
+       "text": "Pay half now, half later"
+      },
+      {
+       "key": "D",
+       "text": "Ask Treasury to wire it fast"
+      }
+     ],
+     "answer": "A",
+     "why": "Payments to unrelated jurisdictions are a classic way to hide bribes."
+    },
+    {
+     "type": "tf",
+     "prompt": "The FCPA was repealed in 2025.",
+     "answer": "False",
+     "why": "It was paused for review in early 2025, then enforced under new DOJ guidelines. It remains law."
+    },
+    {
+     "type": "tf",
+     "prompt": "Under UK law a company can be guilty if someone acting for it pays a bribe, unless it had adequate procedures.",
+     "answer": "True",
+     "why": "That is the failure to prevent offence in section 7."
+    },
+    {
+     "type": "tf",
+     "prompt": "The trading house bribery cases led only to company fines, never to individual convictions.",
+     "answer": "False",
+     "why": "Individuals were convicted too, including a former Vitol trader in the US and a former Trafigura executive in Switzerland."
+    },
+    {
+     "type": "tf",
+     "prompt": "Glencore paid more than $1 billion to US authorities in 2022.",
+     "answer": "True",
+     "why": "Over $1.1bn covering bribery and market manipulation."
+    },
+    {
+     "type": "fill",
+     "prompt": "The UK offence of failing to ____ bribery applies to companies.",
+     "answer": "prevent",
+     "bank": [
+      "prevent",
+      "report",
+      "disclose",
+      "record"
+     ],
+     "why": "Firms need adequate procedures to defend themselves."
+    },
+    {
+     "type": "fill",
+     "prompt": "Most bribes in the trading cases reached officials through third-party ____.",
+     "answer": "agents",
+     "bank": [
+      "agents",
+      "banks",
+      "insurers",
+      "auditors"
+     ],
+     "why": "That is why agents face the toughest due diligence."
+    }
+   ]
+  },
+  {
+   "id": "11.5",
+   "title": "Market conduct rules",
+   "category": 11,
+   "keyPoints": [
+    "**Market abuse** covers **insider dealing** (trading on non-public, price-moving information) and **manipulation** (false signals or prices). In the EU, **REMIT** covers wholesale gas and power, and **MAR** covers financial instruments such as futures.",
+    "In the US, the **CFTC** polices futures and swaps, including **spoofing** (placing orders you intend to cancel), and **FERC** polices physical gas and power. Physical deals can manipulate a benchmark too, including a PRA assessment.",
+    "REMIT makes firms **publish inside information**, such as a plant outage, promptly, and **report trades** to **ACER**, the EU energy regulator. REMIT II (2024) widened its reach and strengthened penalties.",
+    "**Position limits** cap how many contracts one firm can hold, mainly near expiry. US federal limits cover 25 core contracts, including NYMEX WTI, Henry Hub and COMEX copper; the EU sets limits on key commodity derivatives.",
+    "Use only **recorded** channels: desk phones and approved chat. Never WhatsApp or a personal phone for business. Regulators have fined firms billions for **off-channel** messages, and chats are the first thing investigators read.",
+    "**Information barriers** keep inside information, from assets, terminals or client orders, away from traders who could misuse it. Ops often sees such data first: share it only on a need-to-know basis."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "Who polices what",
+     "rows": [
+      [
+       "REMIT (EU)",
+       "Wholesale gas and power; ACER and national regulators"
+      ],
+      [
+       "MAR (EU, UK)",
+       "Financial instruments such as futures"
+      ],
+      [
+       "CFTC (US)",
+       "Futures and swaps, including spoofing"
+      ],
+      [
+       "FERC (US)",
+       "Physical gas and power markets"
+      ]
+     ],
+     "body": "A single trading strategy can fall under several regimes at once."
+    },
+    "1": {
+     "kind": "case",
+     "title": "BP and the Houston Ship Channel",
+     "body": "In 2016 FERC ordered BP to pay a civil penalty of about $20m for trading physical gas at the Houston Ship Channel in 2008 in a way that lowered the index price to benefit its financial positions. Physical trades can manipulate prices too.",
+     "source": "FERC, 2016"
+    },
+    "2": {
+     "kind": "example",
+     "title": "An outage to publish",
+     "rows": [
+      [
+       "Event",
+       "Our gas plant trips, 400 MW offline"
+      ],
+      [
+       "Rule",
+       "Inside information under REMIT"
+      ],
+      [
+       "Action",
+       "Publish on a platform promptly"
+      ],
+      [
+       "Meanwhile",
+       "No trading on it before publication"
+      ],
+      [
+       "Record",
+       "Time of event and of publication"
+      ]
+     ],
+     "body": "Illustrative. Ops or asset teams often trigger this, not traders."
+    },
+    "3": {
+     "kind": "number",
+     "value": "25",
+     "title": "Core US contracts with federal limits",
+     "body": "The CFTC's position limits rule covers 25 core referenced futures, from NYMEX WTI and Henry Hub to COMEX copper, plus linked contracts.",
+     "source": "CFTC, 2020"
+    },
+    "4": {
+     "kind": "number",
+     "value": ">$2bn",
+     "title": "Fines for off-channel chats",
+     "body": "Since 2021 US regulators, led by the SEC and CFTC, have fined banks and brokers more than $2bn for staff using WhatsApp and other unrecorded apps for business.",
+     "source": "SEC; CFTC, 2024"
+    },
+    "5": {
+     "kind": "figure",
+     "figure": "legal-info-barrier",
+     "title": "The wall",
+     "body": "Information about outages, client orders or asset plans stays on its side of the barrier. Compliance monitors chats and trading for leaks."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "REMIT applies to:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Wholesale gas and power in the EU"
+      },
+      {
+       "key": "B",
+       "text": "US crude oil futures"
+      },
+      {
+       "key": "C",
+       "text": "Retail fuel prices in the UK"
+      },
+      {
+       "key": "D",
+       "text": "LME metal warrants"
+      }
+     ],
+     "answer": "A",
+     "why": "REMIT is the EU regulation on wholesale energy market integrity and transparency."
+    },
+    {
+     "type": "mc",
+     "prompt": "Spoofing is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Placing orders you mean to cancel"
+      },
+      {
+       "key": "B",
+       "text": "Trading ahead of a client order"
+      },
+      {
+       "key": "C",
+       "text": "Reporting trades late to ACER"
+      },
+      {
+       "key": "D",
+       "text": "Using a voice broker to keep your name hidden"
+      }
+     ],
+     "answer": "A",
+     "why": "Fake orders create a false picture of supply or demand."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which US regulator polices physical gas and power markets?",
+     "options": [
+      {
+       "key": "A",
+       "text": "FERC"
+      },
+      {
+       "key": "B",
+       "text": "CFTC"
+      },
+      {
+       "key": "C",
+       "text": "SEC"
+      },
+      {
+       "key": "D",
+       "text": "OFAC"
+      }
+     ],
+     "answer": "A",
+     "why": "The Federal Energy Regulatory Commission; the CFTC covers futures and swaps."
+    },
+    {
+     "type": "mc",
+     "prompt": "Under REMIT, a firm with a power plant outage must:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Publish it promptly"
+      },
+      {
+       "key": "B",
+       "text": "Keep it secret until month end"
+      },
+      {
+       "key": "C",
+       "text": "Tell its best clients first"
+      },
+      {
+       "key": "D",
+       "text": "Report it only to its auditors"
+      }
+     ],
+     "answer": "A",
+     "why": "Outages are inside information; publication levels the field."
+    },
+    {
+     "type": "mc",
+     "prompt": "Position limits mainly restrict:",
+     "options": [
+      {
+       "key": "A",
+       "text": "How many contracts one firm holds"
+      },
+      {
+       "key": "B",
+       "text": "How many trades a desk does daily"
+      },
+      {
+       "key": "C",
+       "text": "The price of each futures contract"
+      },
+      {
+       "key": "D",
+       "text": "Which counterparties can trade"
+      }
+     ],
+     "answer": "A",
+     "why": "They stop one firm from cornering a contract, especially near expiry."
+    },
+    {
+     "type": "mc",
+     "prompt": "An information barrier:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Keeps inside information from traders"
+      },
+      {
+       "key": "B",
+       "text": "Separates physical and paper books"
+      },
+      {
+       "key": "C",
+       "text": "Blocks phone calls after hours"
+      },
+      {
+       "key": "D",
+       "text": "Limits a desk's credit lines"
+      }
+     ],
+     "answer": "A",
+     "why": "It manages conflicts and the risk of insider dealing."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A broker messages you on WhatsApp about a deal. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Move it to an approved, recorded channel"
+      },
+      {
+       "key": "B",
+       "text": "Reply briefly, then delete the chat"
+      },
+      {
+       "key": "C",
+       "text": "Screenshot it and carry on there"
+      },
+      {
+       "key": "D",
+       "text": "Forward it to the trader's personal phone for later"
+      }
+     ],
+     "answer": "A",
+     "why": "Business talk must be recorded. Deleting messages makes it worse."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Ops learns a refinery the firm supplies will shut a unit next week. It is not public. The gasoline trader asks for details. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Do not share it; check with compliance"
+      },
+      {
+       "key": "B",
+       "text": "Share it: the trader is a colleague"
+      },
+      {
+       "key": "C",
+       "text": "Share only the date, not the unit"
+      },
+      {
+       "key": "D",
+       "text": "Share it once the physical hedge has been booked"
+      }
+     ],
+     "answer": "A",
+     "why": "Non-public, price-moving information must stay behind the barrier."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A trader asks you to put a large bid in the Platts window that he plans to pull before it trades, to lift the assessment. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Refuse and raise it with compliance"
+      },
+      {
+       "key": "B",
+       "text": "Place it, but cancel it within seconds"
+      },
+      {
+       "key": "C",
+       "text": "Place it through a broker"
+      },
+      {
+       "key": "D",
+       "text": "Place it slightly lower"
+      }
+     ],
+     "answer": "A",
+     "why": "That is manipulation of a benchmark; the method of placing it does not change that."
+    },
+    {
+     "type": "scenario",
+     "prompt": "In a chat, a trader at another firm suggests you both keep offers high this week. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Refuse and report it to compliance"
+      },
+      {
+       "key": "B",
+       "text": "Agree, as it is informal"
+      },
+      {
+       "key": "C",
+       "text": "Ignore it and keep chatting"
+      },
+      {
+       "key": "D",
+       "text": "Agree, but for one day only"
+      }
+     ],
+     "answer": "A",
+     "why": "Coordinating prices with a competitor is collusion and possibly manipulation."
+    },
+    {
+     "type": "tf",
+     "prompt": "MAR applies to commodity derivatives such as exchange-traded futures.",
+     "answer": "True",
+     "why": "MAR covers financial instruments, including commodity futures and options."
+    },
+    {
+     "type": "tf",
+     "prompt": "Physical trades cannot manipulate prices; only futures can.",
+     "answer": "False",
+     "why": "Physical deals feed PRA and index prices, as the BP and Glencore cases showed."
+    },
+    {
+     "type": "tf",
+     "prompt": "Using WhatsApp for business is fine if the trader saves the chat.",
+     "answer": "False",
+     "why": "Only approved, recorded channels are allowed; regulators fined firms heavily for this."
+    },
+    {
+     "type": "tf",
+     "prompt": "REMIT requires firms to report wholesale energy trades to ACER.",
+     "answer": "True",
+     "why": "Trade reporting lets ACER monitor for abuse across the EU."
+    },
+    {
+     "type": "fill",
+     "prompt": "In the EU, wholesale energy market abuse is covered by ____.",
+     "answer": "REMIT",
+     "bank": [
+      "REMIT",
+      "MiFID",
+      "EMIR",
+      "NAESB"
+     ],
+     "why": "MAR covers financial instruments; REMIT covers wholesale energy products."
+    },
+    {
+     "type": "fill",
+     "prompt": "Placing orders you plan to cancel, to move the price, is ____.",
+     "answer": "spoofing",
+     "bank": [
+      "spoofing",
+      "hedging",
+      "netting",
+      "scalping"
+     ],
+     "why": "Spoofing is a criminal offence in the US under the Dodd-Frank Act."
+    }
+   ]
+  },
+  {
+   "id": "11.6",
+   "title": "Responsible sourcing",
+   "category": 11,
+   "keyPoints": [
+    "**Responsible sourcing** means checking that metal was not produced with child or forced labour, conflict financing, bribery or severe environmental harm. Buyers, banks and exchanges now ask traders to prove it, cargo by cargo.",
+    "The **OECD Due Diligence Guidance** for minerals is the global standard. Its **five steps**: build management systems, identify risks in the supply chain, respond to them, get an **independent audit**, and report every year.",
+    "The **LME** requires every listed brand to show OECD-aligned due diligence. Brands that fail can be **delisted**, so their metal cannot go on warrant. The LME also stopped accepting Russian metal produced from 13 April 2024.",
+    "**Conflict minerals** are tin, tantalum, tungsten and gold (**3TG**). US Dodd-Frank (2010) makes listed users disclose their sources, and the EU Conflict Minerals Regulation (since 2021) makes importers carry out due diligence.",
+    "**Emissions reporting** splits into **Scope 1** (own operations), **Scope 2** (bought energy) and **Scope 3** (the value chain, such as burning the oil sold). Banks report financed emissions and buyers report Scope 3, so both ask traders for data.",
+    "The EU's **CBAM** (Carbon Border Adjustment Mechanism) puts a carbon cost on imports such as **aluminium** from 2026, based on embedded emissions. Verified low-carbon metal costs the importer less; missing data costs more."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "Who asks, and why",
+     "rows": [
+      [
+       "Carmakers, cable makers",
+       "Their own customers and laws"
+      ],
+      [
+       "Banks",
+       "Lending policies and financed emissions"
+      ],
+      [
+       "LME",
+       "Brand listing rules"
+      ],
+      [
+       "EU regulators",
+       "Conflict minerals, CBAM, due diligence laws"
+      ]
+     ],
+     "body": "A trader that cannot answer these questions loses buyers and finance, not just reputation."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "legal-oecd-steps",
+     "title": "The OECD five steps",
+     "body": "The framework is about managing risk: find it, respond, verify independently and report. It does not demand leaving high-risk areas."
+    },
+    "2": {
+     "kind": "case",
+     "title": "Brand rules with teeth",
+     "body": "After the US and UK banned Russian-origin aluminium, copper and nickel in April 2024, the LME stopped accepting metal produced by Russian producers on or after 13 April 2024. Brand status decides whether metal can be delivered.",
+     "source": "LME, 2024"
+    },
+    "3": {
+     "kind": "table",
+     "title": "Conflict minerals rules",
+     "rows": [
+      [
+       "3TG",
+       "Tin, tantalum, tungsten, gold"
+      ],
+      [
+       "US Dodd-Frank s.1502",
+       "Listed users disclose sources"
+      ],
+      [
+       "EU Regulation 2017/821",
+       "Importers do due diligence, from 2021"
+      ],
+      [
+       "Focus area",
+       "DRC and neighbouring countries"
+      ]
+     ],
+     "body": "Tin is the 3TG metal a base metals desk is most likely to trade."
+    },
+    "4": {
+     "kind": "example",
+     "title": "Scopes for a trading house",
+     "rows": [
+      [
+       "Scope 1",
+       "Fuel burnt by owned ships, plants"
+      ],
+      [
+       "Scope 2",
+       "Electricity bought for offices, terminals"
+      ],
+      [
+       "Scope 3",
+       "Emissions from using the oil, gas and metal sold"
+      ],
+      [
+       "Who asks",
+       "Banks, buyers, investors, regulators"
+      ]
+     ],
+     "body": "Illustrative. For a trader, Scope 3 is by far the biggest and the hardest to measure."
+    },
+    "5": {
+     "kind": "case",
+     "title": "CBAM goes live",
+     "body": "From 1 January 2026, EU importers of aluminium, steel, cement and other covered goods must account for the embedded emissions of what they import, with certificates bought from 2027 for 2026 imports. Importers bringing in less than 50 tonnes a year are exempt.",
+     "source": "European Commission; EU Regulation 2025/2083"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Which framework sets the global standard for minerals supply chain due diligence?",
+     "options": [
+      {
+       "key": "A",
+       "text": "OECD Due Diligence Guidance"
+      },
+      {
+       "key": "B",
+       "text": "GHG Protocol"
+      },
+      {
+       "key": "C",
+       "text": "LME Rulebook"
+      },
+      {
+       "key": "D",
+       "text": "Equator Principles for project finance"
+      }
+     ],
+     "answer": "A",
+     "why": "The OECD Guidance underpins LME rules and EU law."
+    },
+    {
+     "type": "mc",
+     "prompt": "How many steps does the OECD framework have?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Five"
+      },
+      {
+       "key": "B",
+       "text": "Three"
+      },
+      {
+       "key": "C",
+       "text": "Seven"
+      },
+      {
+       "key": "D",
+       "text": "Ten"
+      }
+     ],
+     "answer": "A",
+     "why": "Systems, identify, respond, audit, report."
+    },
+    {
+     "type": "mc",
+     "prompt": "3TG stands for:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tin, tantalum, tungsten and gold"
+      },
+      {
+       "key": "B",
+       "text": "Tin, titanium, tungsten and gold"
+      },
+      {
+       "key": "C",
+       "text": "Tin, tantalum, titanium and graphite"
+      },
+      {
+       "key": "D",
+       "text": "Tantalum, thorium, tungsten and gold"
+      }
+     ],
+     "answer": "A",
+     "why": "These are the minerals linked to conflict financing in the DRC region."
+    },
+    {
+     "type": "mc",
+     "prompt": "Emissions from customers burning the diesel a trader sells fall under:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Scope 3"
+      },
+      {
+       "key": "B",
+       "text": "Scope 1"
+      },
+      {
+       "key": "C",
+       "text": "Scope 2"
+      },
+      {
+       "key": "D",
+       "text": "Scope 4"
+      }
+     ],
+     "answer": "A",
+     "why": "Scope 3 covers the value chain outside the firm's own operations and bought energy."
+    },
+    {
+     "type": "mc",
+     "prompt": "What can happen to an LME brand that fails the responsible sourcing rules?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It can be delisted"
+      },
+      {
+       "key": "B",
+       "text": "It earns a price premium"
+      },
+      {
+       "key": "C",
+       "text": "It moves to SHFE automatically"
+      },
+      {
+       "key": "D",
+       "text": "It pays higher warehouse rent"
+      }
+     ],
+     "answer": "A",
+     "why": "A delisted brand cannot be delivered against LME contracts."
+    },
+    {
+     "type": "mc",
+     "prompt": "CBAM puts a carbon cost on EU imports of:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aluminium, steel and cement"
+      },
+      {
+       "key": "B",
+       "text": "Crude oil and LNG"
+      },
+      {
+       "key": "C",
+       "text": "Copper concentrate only"
+      },
+      {
+       "key": "D",
+       "text": "Every LME metal"
+      }
+     ],
+     "answer": "A",
+     "why": "Covered goods include iron and steel, aluminium, cement, fertilisers, electricity and hydrogen."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A new copper concentrate supplier is a small mine in a high-risk area, with reports of child labour nearby. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Run enhanced due diligence first"
+      },
+      {
+       "key": "B",
+       "text": "Buy: concentrate is not covered"
+      },
+      {
+       "key": "C",
+       "text": "Buy, but blend it to hide origin"
+      },
+      {
+       "key": "D",
+       "text": "Refuse all supply from that country"
+      }
+     ],
+     "answer": "A",
+     "why": "The OECD approach is to assess and manage risk, not to buy blind or drop a whole country."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A European carmaker buying aluminium asks for its carbon footprint per tonne. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Get the smelter's data and pass it on"
+      },
+      {
+       "key": "B",
+       "text": "Say traders have no emissions"
+      },
+      {
+       "key": "C",
+       "text": "Quote an average without checking"
+      },
+      {
+       "key": "D",
+       "text": "Refuse, as that data is commercially confidential"
+      }
+     ],
+     "answer": "A",
+     "why": "Buyers need product carbon data for their Scope 3 and CBAM."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your EU customer imports your aluminium in 2026 under CBAM, but you have no verified emissions data. What is likely?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They use default values and pay more"
+      },
+      {
+       "key": "B",
+       "text": "The import is banned at the EU border"
+      },
+      {
+       "key": "C",
+       "text": "Nothing changes until 2030"
+      },
+      {
+       "key": "D",
+       "text": "The LME pays the CBAM cost"
+      }
+     ],
+     "answer": "A",
+     "why": "Default values are set conservatively, so missing data usually costs the importer."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A bank financing your copper cathode deals asks for your supply chain due diligence. What do you send?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Your due diligence and audit reports"
+      },
+      {
+       "key": "B",
+       "text": "Nothing: the LME covers it"
+      },
+      {
+       "key": "C",
+       "text": "Only the invoices"
+      },
+      {
+       "key": "D",
+       "text": "A request that the bank audits the mine itself"
+      }
+     ],
+     "answer": "A",
+     "why": "Banks must check their own exposure, so traders keep evidence ready."
+    },
+    {
+     "type": "tf",
+     "prompt": "The OECD Guidance tells companies to stop buying from any high-risk area at once.",
+     "answer": "False",
+     "why": "It asks companies to manage risks, and to suspend or end only where risks cannot be fixed."
+    },
+    {
+     "type": "tf",
+     "prompt": "Banks ask for emissions data partly because they report their own financed emissions.",
+     "answer": "True",
+     "why": "A lender's footprint includes its borrowers' emissions."
+    },
+    {
+     "type": "tf",
+     "prompt": "Scope 2 covers emissions from burning the fuel a trader sells.",
+     "answer": "False",
+     "why": "That is Scope 3. Scope 2 is bought electricity and heat."
+    },
+    {
+     "type": "tf",
+     "prompt": "The LME stopped accepting Russian metal produced on or after 13 April 2024.",
+     "answer": "True",
+     "why": "It followed US and UK sanctions on Russian aluminium, copper and nickel."
+    },
+    {
+     "type": "fill",
+     "prompt": "The OECD framework ends with an independent ____ and annual reporting.",
+     "answer": "audit",
+     "bank": [
+      "audit",
+      "hedge",
+      "price",
+      "survey"
+     ],
+     "why": "Step 4 is a third-party audit of the due diligence."
+    },
+    {
+     "type": "fill",
+     "prompt": "Tin, tantalum, tungsten and gold are known as ____.",
+     "answer": "3TG",
+     "bank": [
+      "3TG",
+      "PGMs",
+      "REEs",
+      "base metals"
+     ],
+     "why": "The conflict minerals."
+    }
+   ]
+  }
+ ]
+}
