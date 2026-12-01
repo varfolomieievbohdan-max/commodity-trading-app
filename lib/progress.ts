@@ -13,13 +13,15 @@ export interface Progress {
   completed: Record<string, { best: number; at: string }>;
   streak: { count: number; last: string | null };
   review: Record<string, { box: number; due: string }>;
+  /** Lessons in progress: parts done so far and the running first-try score. */
+  parts: Record<string, { done: number; right: number; total: number; xp?: number }>;
   rank: number; // last rank the player has been shown (for promotion moments)
   demo: boolean;
 }
 
 const KEY = 'traders-book-progress-v1';
 const DEFAULT: Progress = {
-  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, rank: 1, demo: false,
+  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, rank: 1, demo: false,
 };
 
 let state: Progress | null = null;
@@ -84,16 +86,35 @@ export function startCareer() {
   update((p) => ({ ...p, started: true }));
 }
 
-export function finishLesson(lessonId: string, score: number, xp: number, missed: string[]) {
+/**
+ * Save one part of a lesson. Every question answered goes into spaced review:
+ * misses come back today, first-try rights after 3 days. Finishing the last part completes the lesson.
+ */
+export function finishPart(lessonId: string, partIndex: number, partCount: number, firstTry: Record<string, boolean>, xp: number) {
   const today = todayKey();
   update((p) => {
-    const prev = p.completed[lessonId];
     const review = { ...p.review };
-    for (const q of missed) review[q] = { box: 0, due: today };
+    for (const [q, ok] of Object.entries(firstTry)) {
+      if (!ok) review[q] = { box: 0, due: today };
+      else if (!review[q]) review[q] = { box: 2, due: addDays(today, INTERVALS[2]) };
+    }
+    const right = Object.values(firstTry).filter(Boolean).length;
+    const total = Object.keys(firstTry).length;
+    const zero = { done: 0, right: 0, total: 0, xp: 0 };
+    const acc = partIndex > 0 ? p.parts[lessonId] ?? zero : zero;
+    const run = { done: partIndex + 1, right: acc.right + right, total: acc.total + total, xp: (acc.xp ?? 0) + xp };
+    const parts = { ...p.parts };
+    let completed = p.completed;
+    if (run.done >= partCount) {
+      delete parts[lessonId];
+      const prev = p.completed[lessonId];
+      completed = { ...p.completed, [lessonId]: { best: Math.max(prev?.best ?? 0, run.total ? run.right / run.total : 0), at: today } };
+    } else parts[lessonId] = run;
     return {
       ...p,
       xp: p.xp + xp,
-      completed: { ...p.completed, [lessonId]: { best: Math.max(prev?.best ?? 0, score), at: today } },
+      completed,
+      parts,
       streak: { count: nextStreak(p.streak.last, p.streak.count, today), last: today },
       review,
     };

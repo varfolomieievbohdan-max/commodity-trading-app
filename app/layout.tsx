@@ -24,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${serif.variable} ${sans.variable} ${jp.variable}`}>
       <body className="font-sans">
-        <div className="mx-auto min-h-dvh w-full max-w-[430px] overflow-x-hidden bg-ink">
+        <div className="mx-auto min-h-dvh w-full max-w-[430px] overflow-x-clip bg-ink">
           <DoorProvider>{children}</DoorProvider>
         </div>
       </body>

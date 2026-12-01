@@ -1,0 +1,3573 @@
+{
+ "1.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "two-contracts",
+   "title": "One cargo, two private contracts",
+   "body": "The trader buys from a producer and sells to a refinery. Both deals are agreed directly between the two sides, by chat or phone, then confirmed in writing. No exchange sits in the middle."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "three-transformations",
+   "title": "Space, time, form",
+   "body": "Real life: in April 2020 demand collapsed and the contango got so steep that traders chartered tankers just to store crude at sea and sell it months later. That is a pure time trade."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Making money while prices crash",
+   "body": "2020 was the year oil briefly went below zero. Trafigura called it the best trading year in its 27-year history, and Vitol also posted a record. Hedged traders earned on volatility and contango, not on the price going up.",
+   "source": "Trafigura 2020 annual results; Vitol 2020 results"
+  },
+  "3": {
+   "kind": "math",
+   "title": "How thin is thin?",
+   "rows": [
+    [
+     "Cargo",
+     "2,000,000 bbl"
+    ],
+    [
+     "Margin",
+     "$0.20 / bbl"
+    ],
+    [
+     "Deal profit",
+     "$400,000"
+    ],
+    [
+     "4 days demurrage at $50,000",
+     "−$200,000"
+    ]
+   ],
+   "body": "Four days of waiting at the port and half the profit is gone. That is why operators chase every hour of laytime."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Owning the asset",
+   "body": "In 2019 Trafigura took control of Nyrstar, which runs zinc smelters in Europe and Australia. Owning the smelter gives the trader a steady home for the concentrate it buys from mines."
+  },
+  "5": {
+   "kind": "number",
+   "value": "≈ 8%",
+   "title": "of the world's oil, through one firm",
+   "body": "World oil demand is a little over 100 million barrels a day. Vitol's 8 mb/d of crude and products means roughly one barrel in twelve passes through a single trading house."
+  },
+  "6": {
+   "kind": "case",
+   "title": "When a prepay goes wrong",
+   "body": "In 2014 Glencore lent Chad and its state oil company more than $1 billion, to be repaid in crude. When oil prices fell, Chad could not keep up: the deal was reworked in 2015, 2018 and again in 2022. Prepays win supply, but they carry country and credit risk.",
+   "source": "Reuters 2018; Cleary Gottlieb 2022"
+  }
+ },
+ "1.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "founding-timeline",
+   "title": "Fifty years of the big independents",
+   "body": "Glencore began in 1974 as Marc Rich + Co. In 1993 a group of former Marc Rich traders led by Claude Dauphin left to found Trafigura. In October 2026 Gunvor renamed itself Centalion after a change of ownership, and plans to move its legal home from Cyprus to Singapore."
+  },
+  "1": {
+   "kind": "case",
+   "title": "The one that went public",
+   "body": "Glencore listed in London and Hong Kong in May 2011, one of the largest stock market debuts of its time. In 2013 it merged with the miner Xstrata, which made it a miner and a trader in one."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Banks leave the physical game",
+   "body": "After tighter rules following the 2008 crisis, banks sold their physical desks to traders. JPMorgan sold its physical commodities business to Mercuria in 2014: announced at $3.5 billion, the final price was about $800 million after the deal was cut back. Morgan Stanley sold its oil merchanting business to Castleton Commodities in 2015.",
+   "source": "JPMorgan and Morgan Stanley press releases; Argus"
+  },
+  "6": {
+   "kind": "case",
+   "title": "A buyer the size of a country",
+   "body": "JERA, a Japanese utility set up by TEPCO and Chubu Electric, is one of the world's largest LNG buyers. When a seller has a spare cargo, JERA's desk is one of the first calls."
+  },
+  "2": {
+   "kind": "case",
+   "title": "The bank that never left",
+   "body": "Macquarie, an Australian bank, still runs one of the largest physical gas marketing businesses in North America, moving gas through pipelines and storage every day. Most other banks quit physical trading after 2008."
+  },
+  "3": {
+   "kind": "case",
+   "title": "A buyer behind a country's refineries",
+   "body": "Unipec buys crude for Sinopec, China's largest refiner. That makes it one of the biggest crude buyers in the world: when Unipec books tankers, freight rates notice."
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "hedger-speculator",
+   "title": "Two sides of one trade",
+   "body": "A producer sells futures to lock in its price. Someone has to buy them: often a speculator taking a view. Without speculators, hedgers would struggle to find a partner."
+  }
+ },
+ "1.3": {
+  "0": {
+   "kind": "figure",
+   "figure": "value-chain",
+   "title": "Where the trader sits",
+   "body": "The trader connects the stages: buys from the well or mine, ships and stores, and sells to the refinery or smelter."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "distillation",
+   "title": "Inside a refinery",
+   "body": "Crude is heated and split in a column. Light products rise to the top, heavy ones stay at the bottom. Other units then convert and clean each cut."
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "copper-purity",
+   "title": "Copper gets purer at every step",
+   "body": "Each step adds value, and each one has its own traded product, price and contract terms."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "lng-chain",
+   "title": "How gas crosses an ocean",
+   "body": "Gas is cooled to about −162 °C, which shrinks it to around 1/600 of its volume. A tanker carries it as liquid and a terminal turns it back into gas at the other end."
+  },
+  "6": {
+   "kind": "case",
+   "title": "Texas, February 2021",
+   "body": "Winter Storm Uri knocked out power plants across Texas while demand for heating jumped. ERCOT wholesale prices sat at the $9,000/MWh cap for days. With no way to store power, supply and demand had to meet right then, at any price."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "primary-secondary",
+   "title": "Primary in, secondary out",
+   "body": "The raw material comes from the ground. The plant turns it into something a customer can use, and each side has its own market and price."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Blending around a rule",
+   "body": "China has long capped arsenic in imported copper concentrate at 0.5%. A high-arsenic concentrate from one mine can be blended with clean material from another until it fits under the cap. Traders earn on exactly that service.",
+   "source": "Fastmarkets"
+  }
+ },
+ "1.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "hub-map",
+   "title": "Where the desks are",
+   "body": "Most deals for a cargo in West Africa are struck in Geneva or London, and most US Gulf deals in Houston. The desk sits where the people, banks and time zone fit."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Houston becomes an export hub",
+   "body": "In December 2015 the US lifted its 40-year ban on crude exports. Shale barrels began flowing out of Houston and Corpus Christi, and Houston desks became global, not just domestic."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "storage-hubs",
+   "title": "Where the oil sits",
+   "body": "Physical hubs have tanks, pipelines and docks. Prices are often quoted at these points, such as Cushing for WTI or ARA for European diesel."
+  },
+  "2": {
+   "kind": "number",
+   "value": "1877",
+   "title": "The year the LME was founded",
+   "body": "The London Metal Exchange is almost 150 years old. It still runs the Ring, an open-outcry trading floor where traders shout prices on red sofas, the last of its kind in Europe."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Why a small Swiss town",
+   "body": "Zug has some of the lowest company taxes in Switzerland. That is a big reason why Glencore settled nearby in Baar, along with many other commodity firms."
+  }
+ },
+ "1.5": {
+  "2": {
+   "kind": "number",
+   "value": "−$37.63",
+   "title": "WTI on 20 April 2020",
+   "body": "The May WTI contract settled below zero the day before expiry. Holders who could not take delivery at Cushing, where tanks were filling up, paid others to take their contracts."
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "clearing",
+   "title": "The clearing house in the middle",
+   "body": "Real life: in March 2022 LME nickel more than doubled in hours to above $100,000 a tonne. Margin calls hit short holders, Tsingshan above all, and the LME halted trading and cancelled that morning's trades."
+  },
+  "0": {
+   "kind": "number",
+   "value": "1 billion+",
+   "title": "barrels of Brent futures on record days",
+   "body": "On its busiest days ICE Brent futures trade over a billion barrels, about ten days of the world's oil demand, while physical Brent-linked crude moves only a fraction of that. Futures are mostly for hedging and price discovery.",
+   "source": "ICE"
+  },
+  "1": {
+   "kind": "table",
+   "title": "Who trades what, where",
+   "rows": [
+    [
+     "ICE",
+     "Brent, gasoil, TTF"
+    ],
+    [
+     "NYMEX",
+     "WTI, Henry Hub, RBOB, ULSD"
+    ],
+    [
+     "COMEX",
+     "US copper"
+    ],
+    [
+     "LME",
+     "Base metals"
+    ],
+    [
+     "SHFE / INE",
+     "Chinese metals, crude"
+    ]
+   ],
+   "body": "Learn this table and half the morning meeting makes sense."
+  },
+  "4": {
+   "kind": "case",
+   "title": "How Brent futures end",
+   "body": "At expiry ICE Brent futures do not deliver oil. They settle in cash against the ICE Brent Index. NYMEX WTI and LME contracts, by contrast, can end in real barrels or real metal."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Europe's daily power auction",
+   "body": "Every day at noon Central European Time, the day-ahead auction matches bids and offers for every period of tomorrow across most of Europe. EPEX SPOT is one of the exchanges that runs it. Within minutes, tomorrow's power price is known."
+  }
+ },
+ "1.6": {
+  "0": {
+   "kind": "figure",
+   "figure": "platts-window",
+   "title": "The Platts window",
+   "body": "For about half an hour before the close, traders post bids and offers on Platts' screen. The deals done in that window feed the day's assessment, which millions of barrels of contracts then price from."
+  },
+  "1": {
+   "kind": "math",
+   "title": "A typical price clause",
+   "rows": [
+    [
+     "Basis",
+     "Dated Brent (Platts)"
+    ],
+    [
+     "Pricing",
+     "average of 5 days around B/L"
+    ],
+    [
+     "Differential",
+     "+ $1.20 / bbl"
+    ]
+   ],
+   "body": "The trader negotiates only the differential. The rest of the price comes from the PRA assessment on the pricing days."
+  },
+  "2": {
+   "kind": "case",
+   "title": "When US oil joined Brent",
+   "body": "In 2023 Platts added WTI Midland, a US crude, to the Dated Brent basket because North Sea output was shrinking. So the world's main oil benchmark is now often set by a cargo from Texas."
+  },
+  "3": {
+   "kind": "table",
+   "title": "Which PRA for what",
+   "rows": [
+    [
+     "Platts",
+     "Dated Brent, many oil products"
+    ],
+    [
+     "Argus",
+     "US crude, e.g. WTI Houston"
+    ],
+    [
+     "Fastmarkets",
+     "Metals premiums, concentrates"
+    ]
+   ],
+   "body": "Contracts name the PRA, so the desk knows exactly which screen to watch."
+  }
+ },
+ "2.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "office-map",
+   "title": "Front, middle, back",
+   "body": "Front office makes the money, middle office checks it, back office makes the deal happen and gets paid. A TA sits in the front but talks to all three every day."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Trader or originator?",
+   "rows": [
+    [
+     "Time horizon",
+     "days to weeks  |  years"
+    ],
+    [
+     "Typical deal",
+     "spot cargoes  |  offtakes, prepays"
+    ],
+    [
+     "Judged on",
+     "daily P&L  |  value over the deal's life"
+    ]
+   ],
+   "body": "Left of the bar is the trader, right is the originator. Many originators started as traders."
+  },
+  "2": {
+   "kind": "math",
+   "title": "What an operator looks after",
+   "rows": [
+    [
+     "One VLCC",
+     "2,000,000 bbl"
+    ],
+    [
+     "Crude at (illustrative)",
+     "$80 / bbl"
+    ],
+    [
+     "Cargo value",
+     "$160,000,000"
+    ]
+   ],
+   "body": "Operators are sometimes seen as back office, but one tanker they run can be worth more than many companies. A wrong date on one document can delay payment of the whole sum."
+  },
+  "3": {
+   "kind": "number",
+   "value": "1744",
+   "title": "Roots of the Baltic Exchange",
+   "body": "The Baltic Exchange in London, whose story began in 1744 at the Virginia and Baltick Coffee House, publishes the freight indices chartering teams watch every day. Freight itself is agreed between owners and charterers, usually through brokers.",
+   "source": "Baltic Exchange"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Why compliance has teeth",
+   "body": "In 2022 Glencore pleaded guilty in the US and UK to bribery and, in the US, market manipulation, and agreed to pay about $1.5 billion across the US, UK and Brazil. Vitol and Trafigura have also settled bribery cases. Compliance checks exist to stop this.",
+   "source": "US Department of Justice, 2022"
+  },
+  "5": {
+   "kind": "case",
+   "title": "What middle office is there to catch",
+   "body": "In 2008 a Société Générale trader hid huge unauthorised positions behind fake hedges, and the bank lost about €4.9 billion unwinding them. Independent confirmations and reconciliations, run by middle office, are how firms catch this early."
+  }
+ },
+ "2.2": {
+  "0": {
+   "kind": "table",
+   "title": "Common subjects",
+   "rows": [
+    [
+     "Sub vessel",
+     "the other side must accept the ship"
+    ],
+    [
+     "Sub credit",
+     "limit or LC must clear"
+    ],
+    [
+     "Sub management",
+     "internal sign-off"
+    ],
+    [
+     "Sub terminal",
+     "terminal must accept the ship"
+    ]
+   ],
+   "body": "Until every subject is lifted, either side can still walk away."
+  },
+  "1": {
+   "kind": "example",
+   "title": "A recap, short version",
+   "rows": [
+    [
+     "Product",
+     "ULSD 10 ppm"
+    ],
+    [
+     "Quantity",
+     "30,000 t ±10% buyer's option"
+    ],
+    [
+     "Laycan",
+     "12–14 March"
+    ],
+    [
+     "Price",
+     "ICE gasoil, March average + $15/t"
+    ],
+    [
+     "Terms",
+     "FOB Rotterdam"
+    ]
+   ],
+   "body": "Short, exact and sent straight after the deal. If the recap is wrong, every system downstream is wrong too."
+  },
+  "2": {
+   "kind": "case",
+   "title": "One typo, about $340 million",
+   "body": "In 2005 a Mizuho Securities trader meant to sell 1 share at ¥610,000 and instead sold 610,000 shares at ¥1. The loss was about ¥40bn (around $340m). A wrong field in an ETRM does not crash a stock market, but it spreads to risk, ops and invoicing just as fast.",
+   "source": "Reuters, December 2005"
+  },
+  "3": {
+   "kind": "example",
+   "title": "Matching the hedge to pricing",
+   "rows": [
+    [
+     "Physical",
+     "bought, priced on March average"
+    ],
+    [
+     "Hedge",
+     "sell futures evenly over March"
+    ],
+    [
+     "Result",
+     "both legs price on the same days"
+    ]
+   ],
+   "body": "If the hedge is done on different days from the pricing, the book carries price risk it did not mean to take."
+  },
+  "4": {
+   "kind": "number",
+   "value": "60–90 days",
+   "title": "a common deadline to file a claim",
+   "body": "Many contracts give the claimant about 60 to 90 days after discharge to submit a demurrage claim with full documents. Miss it and the claim can be lost, so the deal cannot be called closed until claims are done."
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "trade-lifecycle",
+   "title": "The life of a trade",
+   "body": "Two things start early: counterparty checks before you negotiate, and the hedge as soon as the price is fixed. Everything else follows the cargo."
+  }
+ },
+ "2.3": {
+  "0": {
+   "kind": "case",
+   "title": "Who owns the systems",
+   "body": "Endur was built by Openlink, which the ION group bought in 2018. Many trading houses run their books on it, while others build their own ETRM in-house.",
+   "source": "ION, 2018"
+  },
+  "1": {
+   "kind": "example",
+   "title": "A three-line arb check",
+   "rows": [
+    [
+     "Gasoline in Rotterdam",
+     "$750 / t"
+    ],
+    [
+     "Freight + costs to New York",
+     "$30 / t"
+    ],
+    [
+     "Gasoline in New York",
+     "$795 / t"
+    ],
+    [
+     "Arb margin",
+     "+$15 / t: open"
+    ]
+   ],
+   "body": "Real arb sheets add many more lines, but they all start here: buy price, costs, sell price."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Chats become evidence",
+   "body": "In the foreign exchange scandal of the 2010s, regulators built their cases from traders' chat-room messages, and banks paid billions in fines. Every desk chat is recorded and kept, so write as if it will be read out in court."
+  },
+  "3": {
+   "kind": "case",
+   "title": "The screen behind the window",
+   "body": "Bids and offers in the Platts window are entered on Platts' own eWindow system. Traders watch the screen as the close nears, because those last minutes set the price for millions of barrels."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Ships that go dark",
+   "body": "Since 2022 a 'shadow fleet' of hundreds of older tankers has carried sanctioned oil, often switching off AIS to hide their routes. That is why vetting tools and compliance checks look closely at gaps in a ship's tracking history."
+  }
+ },
+ "2.4": {
+  "0": {
+   "kind": "table",
+   "title": "A typical morning meeting",
+   "rows": [
+    [
+     "1",
+     "Overnight moves and news"
+    ],
+    [
+     "2",
+     "Positions and P&L"
+    ],
+    [
+     "3",
+     "Ships and ops issues"
+    ],
+    [
+     "4",
+     "Today's plan and trades"
+    ]
+   ],
+   "body": "Fifteen minutes, numbers on the screen, and the TA's sheet is usually what everyone is looking at."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "time-zones",
+   "title": "Follow the sun",
+   "body": "Singapore hands to Geneva and London, which hand to Houston. With good handovers, a book is watched for most of the 24 hours."
+  },
+  "2": {
+   "kind": "example",
+   "title": "End-of-day marks",
+   "rows": [
+    [
+     "Position",
+     "long 500,000 bbl"
+    ],
+    [
+     "Market move today",
+     "+$1.20 / bbl"
+    ],
+    [
+     "Unrealised P&L",
+     "+$600,000"
+    ]
+   ],
+   "body": "The P&L is only on paper until the barrels are sold, and tomorrow it can go the other way."
+  },
+  "3": {
+   "kind": "case",
+   "title": "A handover that saves a cargo",
+   "body": "A problem at a US Gulf port that blows up at 17:30 in Geneva is only mid-morning in Houston. A clear handover, with the ship, the issue and who to call, lets Houston fix it while Europe sleeps."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "position-report",
+   "title": "Reading a position report",
+   "body": "Bars above the line are long, below are short. Here the book is long March and short May. Because those two roughly offset, it is mainly a spread position, not a bet on the flat price."
+  }
+ },
+ "3.1": {
+  "0": {
+   "kind": "example",
+   "title": "How a long position moves",
+   "rows": [
+    [
+     "Bought",
+     "600,000 bbl, unhedged"
+    ],
+    [
+     "Market",
+     "+$1.00 / bbl"
+    ],
+    [
+     "P&L",
+     "+$600,000"
+    ]
+   ],
+   "body": "The same move down would cost the same amount. That is why most physical longs are hedged."
+  },
+  "1": {
+   "kind": "case",
+   "title": "When a short could not cover",
+   "body": "In March 2022 Tsingshan, a Chinese nickel giant, held a huge short, partly on the LME and partly with banks. Its own output was not LME-deliverable, and when prices spiked above $100,000/t it faced massive margin calls. The LME suspended trading. A short is only safe if you can find the supply."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "flat-spread",
+   "title": "Flat on price, exposed on spread",
+   "body": "Long March and short April of the same size: a parallel move in the curve does nothing, but if March weakens against April, the book loses."
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "position-report",
+   "title": "The book, month by month",
+   "body": "Each bar is the net exposure for one month. The trader reads this every morning to see where the risk sits."
+  }
+ },
+ "3.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "bid-offer",
+   "title": "Bid, offer and the gap",
+   "body": "The buyer's best price is on the left, the seller's on the right. A deal happens when one side crosses the gap."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Firm or indicative?",
+   "rows": [
+    [
+     "'Indic 70.20'",
+     "a guide, no commitment"
+    ],
+    [
+     "'Firm 70.20 for 15 min'",
+     "accept in time and it is a deal"
+    ]
+   ],
+   "body": "Desks are careful to say which is which, because a firm price on a recorded line can be held against you."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Subs can save you",
+   "body": "A buyer agrees a cargo subject to vessel acceptance, then finds the proposed ship failed a recent inspection. Because the subject never cleared, the buyer can walk away without a dispute."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A negotiation in four lines",
+   "rows": [
+    [
+     "Seller",
+     "offers Dated +1.50"
+    ],
+    [
+     "Buyer",
+     "counters +1.10"
+    ],
+    [
+     "Seller",
+     "counters +1.30"
+    ],
+    [
+     "Buyer",
+     "'+1.30 mine'"
+    ]
+   ],
+   "body": "Each counter replaces the last price. The final 'mine' lifts the offer and makes the deal."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Tenders set the tone",
+   "body": "State buyers and sellers, such as Indian refiners or Middle East NOCs, often trade through tenders. When the results are known, the winning price is watched by the whole market as a signal of value."
+  },
+  "5": {
+   "kind": "table",
+   "title": "Spot or term?",
+   "rows": [
+    [
+     "Spot",
+     "one cargo, priced now"
+    ],
+    [
+     "Term",
+     "regular cargoes, months or years"
+    ],
+    [
+     "Why term",
+     "secure supply or outlet"
+    ],
+    [
+     "Why spot",
+     "flexibility and opportunity"
+    ]
+   ],
+   "body": "Most desks run a mix: term deals as the base, spot deals around them."
+  }
+ },
+ "3.3": {
+  "0": {
+   "kind": "figure",
+   "figure": "physical-paper",
+   "title": "Same price, two worlds",
+   "body": "The physical cargo and the paper hedge are linked by price, not by barrels. The paper is usually settled in cash and never touches a ship."
+  },
+  "1": {
+   "kind": "math",
+   "title": "Lots to barrels",
+   "rows": [
+    [
+     "Cargo",
+     "1,000,000 bbl"
+    ],
+    [
+     "One Brent lot",
+     "1,000 bbl"
+    ],
+    [
+     "Lots to hedge",
+     "1,000"
+    ]
+   ],
+   "body": "Getting this number wrong by a zero is a classic junior mistake, so always check lots against barrels."
+  },
+  "2": {
+   "kind": "example",
+   "title": "How a swap works",
+   "rows": [
+    [
+     "You pay",
+     "fixed $78 / bbl"
+    ],
+    [
+     "You receive",
+     "average of March"
+    ],
+    [
+     "March averages",
+     "$81"
+    ],
+    [
+     "You receive net",
+     "$3 / bbl"
+    ]
+   ],
+   "body": "Paired with a physical purchase priced on the March average, your cost is locked at about $78."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Why EFPs exist",
+   "body": "A trader with a long futures position wants real barrels instead. With an EFP, both sides swap futures for a physical deal at an agreed difference, without moving the futures market."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "call-payoff",
+   "title": "A call option's payoff",
+   "body": "Below the strike the buyer lets it expire and loses only the premium. Above it, each dollar of rise adds a dollar of payoff, and the option is in profit once that covers the premium."
+  }
+ },
+ "3.4": {
+  "0": {
+   "kind": "figure",
+   "figure": "forward-curves",
+   "title": "Two shapes of the curve",
+   "body": "The same commodity can flip between shapes as supply and demand change."
+  },
+  "1": {
+   "kind": "case",
+   "title": "2022: a very tight market",
+   "body": "After Russia invaded Ukraine in 2022, Brent swung into steep backwardation and European diesel cracks hit record highs. Prompt barrels were worth far more than later ones, so no one wanted to store."
+  },
+  "2": {
+   "kind": "case",
+   "title": "2020: super contango",
+   "body": "In April 2020 demand collapsed and later months traded far above prompt. Traders filled onshore tanks and chartered tankers just to store crude, earning the contango."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Reading a time spread",
+   "rows": [
+    [
+     "March",
+     "$80.00"
+    ],
+    [
+     "April",
+     "$79.40"
+    ],
+    [
+     "Mar/Apr spread",
+     "+$0.60 backwardation"
+    ]
+   ],
+   "body": "A positive prompt-minus-later spread means backwardation. Traders quote it as 'Mar/Apr 60 cents'."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "crack-321",
+   "title": "The 3-2-1 crack",
+   "body": "A classic refining margin: three barrels of crude make about two of gasoline and one of distillate. The value of the products minus the crude cost is the crack."
+  },
+  "5": {
+   "kind": "case",
+   "title": "When rolling hurts",
+   "body": "In 1993 a US unit of Metallgesellschaft hedged long-term fixed-price sales with short-dated futures it kept rolling. When the market fell and moved into contango, the margin calls and roll costs led to losses of about $1.3 billion. Rolling is never free."
+  },
+  "6": {
+   "kind": "math",
+   "title": "A simple spark spread",
+   "rows": [
+    [
+     "Power",
+     "€90 / MWh"
+    ],
+    [
+     "Gas",
+     "€35 / MWh of gas"
+    ],
+    [
+     "Efficiency 50%",
+     "2 MWh gas per MWh power"
+    ],
+    [
+     "Spark spread",
+     "90 − 70 = €20 / MWh"
+    ]
+   ],
+   "body": "Real spreads also take off carbon costs: then it is called a clean spark spread."
+  }
+ },
+ "3.5": {
+  "0": {
+   "kind": "example",
+   "title": "MTM in one line",
+   "rows": [
+    [
+     "Long",
+     "300,000 bbl bought at $78"
+    ],
+    [
+     "Today's mark",
+     "$80"
+    ],
+    [
+     "MTM",
+     "+$600,000"
+    ]
+   ],
+   "body": "Marked every evening, so the number changes daily until the barrels are sold."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Realised vs unrealised",
+   "rows": [
+    [
+     "Realised",
+     "position closed, P&L locked"
+    ],
+    [
+     "Unrealised",
+     "position open, P&L can change"
+    ]
+   ],
+   "body": "Traders care about both, but only realised P&L turns into cash."
+  },
+  "2": {
+   "kind": "example",
+   "title": "Flat price vs differential",
+   "rows": [
+    [
+     "Dated Brent",
+     "$80.00"
+    ],
+    [
+     "Differential",
+     "−$0.50"
+    ],
+    [
+     "Cargo price",
+     "$79.50"
+    ]
+   ],
+   "body": "The trader hedges the $80 and lives on the −$0.50. That 50 cents is where the skill shows."
+  },
+  "3": {
+   "kind": "table",
+   "title": "A P&L explain",
+   "rows": [
+    [
+     "Price moves on old positions",
+     "+$120k"
+    ],
+    [
+     "New deals today",
+     "+$40k"
+    ],
+    [
+     "Basis move",
+     "−$30k"
+    ],
+    [
+     "Costs (freight, demurrage)",
+     "−$10k"
+    ],
+    [
+     "Total change",
+     "+$120k"
+    ]
+   ],
+   "body": "If the pieces do not add up to the total, something is booked wrong."
+  },
+  "4": {
+   "kind": "figure",
+   "figure": "basis",
+   "title": "Why a hedged book still moves",
+   "body": "The physical price and the hedge usually move together, but not exactly. The gap between them, the basis, is what is left."
+  }
+ },
+ "3.6": {
+  "0": {
+   "kind": "table",
+   "title": "Tanker sizes",
+   "rows": [
+    [
+     "VLCC",
+     "about 2 million bbl crude"
+    ],
+    [
+     "Suezmax",
+     "about 1 million bbl"
+    ],
+    [
+     "Aframax",
+     "about 600–750 kb"
+    ],
+    [
+     "MR",
+     "about 30–50 kt products"
+    ]
+   ],
+   "body": "When a trader says 'a cargo', the ship size tells you how big it is."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Liftings under a term deal",
+   "body": "A refinery with a 12-month term contract might lift one cargo a month. Each lifting gets its own nomination, laycan and documents, so one term deal creates twelve sets of work for Ops."
+  },
+  "2": {
+   "kind": "math",
+   "title": "Tolerance in barrels",
+   "rows": [
+    [
+     "Nominal",
+     "600,000 bbl"
+    ],
+    [
+     "Tolerance",
+     "±5%"
+    ],
+    [
+     "Range",
+     "570,000 – 630,000 bbl"
+    ]
+   ],
+   "body": "The side holding the option picks the final quantity. That option has real value when prices move."
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "laycan",
+   "title": "Laycan on a calendar",
+   "body": "The ship must arrive inside the window. Arrive late and the other side may cancel."
+  },
+  "4": {
+   "kind": "table",
+   "title": "Units by market",
+   "rows": [
+    [
+     "Crude",
+     "barrels (bbl, kb, Mb)"
+    ],
+    [
+     "European products",
+     "tonnes"
+    ],
+    [
+     "Metals",
+     "tonnes"
+    ],
+    [
+     "US gas",
+     "MMBtu"
+    ],
+    [
+     "Power",
+     "MWh"
+    ]
+   ],
+   "body": "One barrel is about 159 litres. For diesel, roughly 7.5 barrels make a tonne."
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "load-curve",
+   "title": "Baseload and peakload",
+   "body": "Baseload covers every hour. Peakload covers the busy weekday hours when demand, and usually prices, are higher."
+  }
+ },
+ "3.7": {
+  "0": {
+   "kind": "example",
+   "title": "A deal in one word",
+   "rows": [
+    [
+     "Broker",
+     "'May/Jun 0.35 offered'"
+    ],
+    [
+     "You",
+     "'mine'"
+    ],
+    [
+     "Broker",
+     "'done, recap to follow'"
+    ]
+   ],
+   "body": "That single word on a recorded chat is a binding trade. Read twice, type once."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Who did what",
+   "rows": [
+    [
+     "'Paid 0.40'",
+     "a buyer lifted the offer"
+    ],
+    [
+     "'Given 0.30'",
+     "a seller hit the bid"
+    ]
+   ],
+   "body": "Paid prints tell you buyers are keen; given prints say sellers are pushing."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Why 'off' matters",
+   "body": "Prices can move fast. A trader who forgets to pull a stale offer can be held to it when someone types 'mine'. Typing 'off' the moment you no longer want the price avoids that."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Size and legs",
+   "rows": [
+    [
+     "Outright",
+     "'Brent Mar, 50 lots'"
+    ],
+    [
+     "Spread",
+     "'Mar/Apr, 50 lots'"
+    ],
+    [
+     "Clip",
+     "'what clip?' = how many lots?"
+    ]
+   ],
+   "body": "A spread trade is quoted as one number, but books as two legs."
+  },
+  "4": {
+   "kind": "example",
+   "title": "Working an order",
+   "rows": [
+    [
+     "You",
+     "'Buy 100 kt at +12 or better, good till 5pm'"
+    ],
+    [
+     "Broker",
+     "works it on the screen"
+    ],
+    [
+     "Fill",
+     "'Done 100 kt at +12'"
+    ]
+   ],
+   "body": "The order stays live until it fills, expires or you cancel it."
+  }
+ },
+ "3.8": {
+  "0": {
+   "kind": "table",
+   "title": "Tight vs long",
+   "rows": [
+    [
+     "Tight",
+     "low stocks, backwardation, high premiums"
+    ],
+    [
+     "Long",
+     "high stocks, contango, discounts"
+    ]
+   ],
+   "body": "Traders read the curve and differentials to tell which one they are in."
+  },
+  "1": {
+   "kind": "number",
+   "value": "$6 → $50",
+   "title": "Silver, 1979–1980",
+   "body": "The Hunt brothers bought silver until the price rose from about $6 an ounce in early 1979 to nearly $50 in January 1980. When exchange rules changed and the price crashed, their attempted corner failed. Squeezes work both ways."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Afloat and distressed",
+   "body": "A cargo afloat with no buyer burns money every day in freight and financing. As discharge gets closer, the seller's position weakens and buyers bid lower: that is a distressed cargo."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Daisy chains",
+   "body": "In the old 15-day Brent market of the 1980s, a single North Sea cargo could be bought and sold many times before it loaded, in long 'daisy chains'. Every link had to pass on nominations and documents."
+  }
+ },
+ "4.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "benchmark-map",
+   "title": "Three benchmarks, three regions",
+   "body": "A cargo's benchmark depends mostly on where it is sold. The same Iraqi crude can price off Dubai/Oman in Asia and off Brent in Europe."
+  },
+  "1": {
+   "kind": "table",
+   "title": "What is in the Dated Brent basket",
+   "rows": [
+    [
+     "B",
+     "Brent"
+    ],
+    [
+     "F",
+     "Forties"
+    ],
+    [
+     "O",
+     "Oseberg"
+    ],
+    [
+     "E",
+     "Ekofisk"
+    ],
+    [
+     "T",
+     "Troll"
+    ],
+    [
+     "M",
+     "WTI Midland (since 2023)"
+    ]
+   ],
+   "body": "Traders call it BFOETM. Dated is set by the most competitive grade in the basket, which is often WTI Midland."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Inland vs the coast",
+   "body": "WTI Midland sits in the Permian basin; WTI Houston is on the coast near export docks. The spread between them roughly reflects the cost of moving crude down the pipelines. When new pipes open, the spread narrows."
+  },
+  "3": {
+   "kind": "case",
+   "title": "The OSP everyone waits for",
+   "body": "Saudi Aramco publishes its official selling prices early each month. When it raises the Arab Light OSP to Asia, Asian refiners pay more for the next month's cargoes, and other Gulf producers often follow."
+  },
+  "4": {
+   "kind": "number",
+   "value": "€300+/MWh",
+   "title": "TTF in August 2022",
+   "body": "After Russia cut back pipeline gas to Europe, Dutch TTF gas went above €300/MWh in late August 2022, more than ten times its usual level before 2021. Every European gas and power desk felt it."
+  },
+  "5": {
+   "kind": "number",
+   "value": "$0",
+   "title": "the 2026 copper TC/RC benchmark",
+   "body": "In December 2025 Antofagasta agreed 2026 treatment and refining charges of $0/t and 0¢/lb with a Chinese smelter, down from $21.25/t and 2.125¢/lb for 2025. Concentrate was so scarce that smelters gave up their processing fee and relied on by-product income such as sulphuric acid. By mid-2026 some deals were moving to index-linked TC/RCs. In October 2026 an Antofagasta spot auction cleared at TCs below −$300/t: smelters paid the miner to take its concentrate.",
+   "source": "Reuters, December 2025 and October 2026"
+  },
+  "6": {
+   "kind": "table",
+   "title": "Product benchmarks",
+   "rows": [
+    [
+     "US gasoline",
+     "NYMEX RBOB"
+    ],
+    [
+     "US diesel",
+     "NYMEX ULSD"
+    ],
+    [
+     "European diesel",
+     "ICE gasoil"
+    ],
+    [
+     "NW Europe cargoes",
+     "Platts CIF NWE"
+    ],
+    [
+     "Asia",
+     "MOPS (Singapore)"
+    ]
+   ],
+   "body": "A product cargo nearly always prices off one of these plus a differential."
+  },
+  "7": {
+   "kind": "case",
+   "title": "A new Gulf benchmark",
+   "body": "Abu Dhabi launched Murban futures on ICE Futures Abu Dhabi in 2021, so its flagship crude could be priced by a futures market instead of only by a set OSP."
+  },
+  "8": {
+   "kind": "table",
+   "title": "Power hubs to know",
+   "rows": [
+    [
+     "Texas",
+     "ERCOT hubs, e.g. North"
+    ],
+    [
+     "US Mid-Atlantic",
+     "PJM West"
+    ],
+    [
+     "Europe",
+     "German baseload on EEX"
+    ]
+   ],
+   "body": "Power prices are local: a megawatt-hour in Texas and one in Germany are different products."
+  }
+ },
+ "4.2": {
+  "0": {
+   "kind": "example",
+   "title": "A formula price",
+   "rows": [
+    [
+     "Benchmark",
+     "Dated Brent average"
+    ],
+    [
+     "Days",
+     "5 quotes around B/L"
+    ],
+    [
+     "Differential",
+     "+ $1.20"
+    ],
+    [
+     "Final price",
+     "known only after pricing"
+    ]
+   ],
+   "body": "On deal day both sides only know the differential. The rest is set by the market later."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "pricing-period",
+   "title": "Fixed today, priced later",
+   "body": "The differential is agreed on deal day. The benchmark is averaged over the pricing days, which can be weeks later."
+  },
+  "2": {
+   "kind": "case",
+   "title": "When the B/L date moves",
+   "body": "If loading slips by three days, a B/L-anchored pricing period slips with it. The TA must move the hedge too, or the book is exposed on the days in between."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Provisional, then final",
+   "rows": [
+    [
+     "Provisional invoice",
+     "90% of value at an early price"
+    ],
+    [
+     "QP (M+1)",
+     "LME averaged over next month"
+    ],
+    [
+     "Final invoice",
+     "full QP price, final weights and assays"
+    ]
+   ],
+   "body": "The final invoice settles the difference, which can go either way."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Why buyers like triggers",
+   "body": "With trigger pricing a buyer, often a fabricator buying copper, can fix the price on days it chooses, for example when the LME dips. The seller usually hedges each trigger as it is pulled."
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "convergence",
+   "title": "Futures meet physical at delivery",
+   "body": "Far from delivery, futures and physical prices can drift apart. As delivery nears, arbitrage pulls them together."
+  },
+  "6": {
+   "kind": "math",
+   "title": "Valuing a copper concentrate (simplified)",
+   "rows": [
+    [
+     "Copper content",
+     "25% of 10,000 dmt = 2,500 t"
+    ],
+    [
+     "Payable (96.5%, min. 1 unit deducted)",
+     "24 units → 2,400 t × LME"
+    ],
+    [
+     "Minus TC",
+     "$/dmt × 10,000"
+    ],
+    [
+     "Minus RC and penalties",
+     "per payable lb, per impurity"
+    ]
+   ],
+   "body": "Real contracts add deductions and price participation, but the logic is always the same: payable metal minus charges."
+  }
+ },
+ "4.3": {
+  "0": {
+   "kind": "figure",
+   "figure": "platts-window",
+   "title": "Half an hour that sets the price",
+   "body": "For Brent the window runs 16:00 to 16:30 London time. Desks clear their schedules for it."
+  },
+  "1": {
+   "kind": "example",
+   "title": "What the window looks like",
+   "rows": [
+    [
+     "16:21",
+     "Trader A bids Forties, 10–12 May, Dated +0.40"
+    ],
+    [
+     "16:27",
+     "Trader B offers, Dated +0.55"
+    ],
+    [
+     "16:29",
+     "A lifts B's offer at +0.55"
+    ]
+   ],
+   "body": "That last trade is evidence of value, and the assessment for that grade moves toward it."
+  },
+  "2": {
+   "kind": "case",
+   "title": "The 2013 raids",
+   "body": "In May 2013 the European Commission raided the offices of Shell, BP, Statoil and Platts over suspected manipulation of reported oil prices. The case was dropped in 2015, but it showed how closely window trading is watched.",
+   "source": "Bloomberg, 2015"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Platts vs Argus",
+   "rows": [
+    [
+     "Platts",
+     "price at the close, from the MOC window"
+    ],
+    [
+     "Argus",
+     "no MOC window; US crude is volume-weighted over the day"
+    ]
+   ],
+   "body": "For the same crude on the same day, the two can differ by cents, which on a 1 Mb cargo is real money."
+  }
+ },
+ "4.4": {
+  "0": {
+   "kind": "math",
+   "title": "A netback",
+   "rows": [
+    [
+     "Delivered price",
+     "$82.00 / bbl"
+    ],
+    [
+     "Freight",
+     "−$3.00"
+    ],
+    [
+     "Insurance and losses",
+     "−$0.40"
+    ],
+    [
+     "Port, inspection, financing",
+     "−$0.60"
+    ],
+    [
+     "Netback",
+     "$78.00 / bbl"
+    ]
+   ],
+   "body": "This is what the cargo is worth to you at the load port if sold to that buyer."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Choosing an outlet",
+   "rows": [
+    [
+     "Europe",
+     "netback $78.00"
+    ],
+    [
+     "India",
+     "netback $78.40"
+    ],
+    [
+     "China",
+     "netback $77.90"
+    ]
+   ],
+   "body": "India pays the most at origin, so that is where the cargo goes, even if China's delivered price is higher."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "arb",
+   "title": "An arb in one picture",
+   "body": "If the price in B beats the price in A plus freight and costs, the arb is open and cargoes flow."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Arbs close themselves",
+   "body": "When an arb opens, many traders send cargoes at once. Supply rises at the destination, prices there fall, freight rates climb, and within weeks the gap is gone."
+  },
+  "4": {
+   "kind": "table",
+   "title": "Spreads that move cargoes",
+   "rows": [
+    [
+     "Brent-WTI",
+     "US crude exports"
+    ],
+    [
+     "Brent-Dubai EFS",
+     "Atlantic crude to Asia"
+    ],
+    [
+     "TTF vs JKM",
+     "US LNG to Europe or Asia"
+    ],
+    [
+     "SHFE vs LME",
+     "copper into China"
+    ]
+   ],
+   "body": "Learn these four and you can explain most big trade flows."
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "products-arbs",
+   "title": "Classic products routes",
+   "body": "Europe has spare gasoline and sends it to New York. The US Gulf has spare diesel and sends it to Latin America and Europe."
+  },
+  "6": {
+   "kind": "math",
+   "title": "A time arb",
+   "rows": [
+    [
+     "Buy prompt",
+     "$75.00"
+    ],
+    [
+     "Sell 6 months forward",
+     "$78.00"
+    ],
+    [
+     "Storage and financing",
+     "−$2.20"
+    ],
+    [
+     "Locked-in margin",
+     "$0.80 / bbl"
+    ]
+   ],
+   "body": "Only works when contango is wider than the cost of carry."
+  },
+  "7": {
+   "kind": "example",
+   "title": "Gross product worth",
+   "rows": [
+    [
+     "Gasoline 30% × $95",
+     "$28.50"
+    ],
+    [
+     "Diesel 35% × $100",
+     "$35.00"
+    ],
+    [
+     "Jet 10% × $98",
+     "$9.80"
+    ],
+    [
+     "Fuel oil 25% × $70",
+     "$17.50"
+    ],
+    [
+     "GPW",
+     "$90.80 / bbl"
+    ]
+   ],
+   "body": "Compare GPW to the crude price and refining cost to see if the crude makes sense for that refinery. Numbers are illustrative."
+  }
+ },
+ "4.5": {
+  "0": {
+   "kind": "figure",
+   "figure": "brent-complex",
+   "title": "The Brent complex",
+   "body": "Four linked layers: futures, forward (cash BFOE), CFDs and Dated. Traders hedge each piece with the next."
+  },
+  "1": {
+   "kind": "example",
+   "title": "WTI CMA plus roll",
+   "rows": [
+    [
+     "CMA",
+     "calendar-month average of NYMEX WTI front month"
+    ],
+    [
+     "Roll",
+     "adjusts for the futures roll during the month"
+    ],
+    [
+     "Differential",
+     "e.g. +$0.75 for the location"
+    ]
+   ],
+   "body": "It looks complex, but it is just a way to price barrels delivered evenly through a month."
+  },
+  "2": {
+   "kind": "number",
+   "value": "≈ $0",
+   "title": "Waha gas, average for 2024",
+   "body": "Too little pipeline space out of the Permian meant Waha gas prices were negative on many days in 2024 and averaged about zero for the year. Producers paid buyers to take gas so they could keep pumping oil.",
+   "source": "IEA; S&P Global"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Pricing a US LNG cargo",
+   "rows": [
+    [
+     "Henry Hub",
+     "$3.00"
+    ],
+    [
+     "× 115%",
+     "$3.45"
+    ],
+    [
+     "+ liquefaction fee",
+     "$2.50"
+    ],
+    [
+     "FOB price",
+     "$5.95 / MMBtu"
+    ]
+   ],
+   "body": "Then add shipping and regasification to see if Europe or Asia pays more. Fee shown is illustrative."
+  },
+  "4": {
+   "kind": "math",
+   "title": "FOB to CIF",
+   "rows": [
+    [
+     "FOB",
+     "$78.00"
+    ],
+    [
+     "Freight",
+     "+$2.50"
+    ],
+    [
+     "Insurance",
+     "+$0.10"
+    ],
+    [
+     "CIF",
+     "$80.60"
+    ]
+   ],
+   "body": "Same cargo, two ways to quote it. Who pays freight and insurance is what changes."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Singapore sets Asia's price",
+   "body": "MOPS, the Mean of Platts Singapore, is the reference for oil products across Asia. A cargo of gasoil loading in South Korea will usually price off MOPS plus a premium."
+  },
+  "6": {
+   "kind": "number",
+   "value": "$5,000",
+   "title": "per MWh: the ERCOT price cap",
+   "body": "Real-time power in Texas can jump from about $30 to the $5,000/MWh cap within hours when supply is short. That is why real-time is far more volatile than day-ahead."
+  },
+  "7": {
+   "kind": "case",
+   "title": "Bidweek",
+   "body": "In the last days of each month, US gas traders agree volumes and prices for the next month. Those trades set the monthly index prices that many contracts use for the whole month."
+  }
+ },
+ "5.1": {
+  "0": {
+   "kind": "example",
+   "title": "A morning report, in five lines",
+   "rows": [
+    [
+     "Overnight",
+     "Brent +$1.10 on a Libya outage"
+    ],
+    [
+     "Curve",
+     "Dec/Jan backwardation +12¢"
+    ],
+    [
+     "Freight",
+     "TD3C (Gulf to China) up 8 WS points"
+    ],
+    [
+     "News",
+     "OPEC+ meets Sunday"
+    ],
+    [
+     "Open issues",
+     "Cargo 2 B/L still not issued"
+    ]
+   ],
+   "body": "Illustrative. The trader should be able to read it in a minute and know what changed for the book."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Keep or cut?",
+   "rows": [
+    [
+     "Fire at a refinery that buys our cargo",
+     "Keep"
+    ],
+    [
+     "Port strike where we load next week",
+     "Keep"
+    ],
+    [
+     "CEO interview with no new numbers",
+     "Cut"
+    ],
+    [
+     "Rumour already denied by the company",
+     "Cut"
+    ],
+    [
+     "Weather in a region we do not trade",
+     "Cut"
+    ]
+   ],
+   "body": "The test is simple: does it change the value or the risk of our book today?"
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "data-week",
+   "title": "The data week",
+   "body": "The same releases come every week, and the market moves on them. EIA is out on Wednesday at 10:30 New York time, usually 16:30 in Geneva (15:30 when the clocks change on different dates, and later in US holiday weeks)."
+  },
+  "3": {
+   "kind": "case",
+   "title": "The expiry nobody could ignore",
+   "body": "On 20 April 2020, the day before it expired, the May NYMEX WTI contract settled at −$37.63 a barrel. Storage at Cushing was nearly full and holders of long contracts had nowhere to take the oil. An expiry on the calendar is a risk date, not just a date.",
+   "source": "CME Group; EIA"
+  },
+  "4": {
+   "kind": "math",
+   "title": "Yesterday vs today",
+   "rows": [
+    [
+     "Dec Brent",
+     "72.40 → 73.10 (+0.70)"
+    ],
+    [
+     "Jan Brent",
+     "71.95 → 72.50 (+0.55)"
+    ],
+    [
+     "Dec/Jan spread",
+     "0.45 → 0.60 (+0.15)"
+    ]
+   ],
+   "body": "Illustrative. With a saved snapshot you can say in one line: flat price up 70 cents, and the backwardation got steeper."
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "platts-window",
+   "title": "Prepare before the window",
+   "body": "The Platts London window for North Sea crude runs 16:00–16:30 London time (17:00–17:30 Geneva). New physical bids and offers must be in by 15:45 London, so the TA preps well before that."
+  },
+  "6": {
+   "kind": "number",
+   "value": "4,530",
+   "title": "US oil and gas rigs in December 1981",
+   "body": "That is the all-time peak in the Baker Hughes count, which started weekly US counts in 1944. In 2025 the count was around 550, yet the US pumps far more oil than in 1981. Each shale rig drills much faster.",
+   "source": "Baker Hughes"
+  },
+  "7": {
+   "kind": "number",
+   "value": "1877",
+   "title": "the year the London Metal Exchange was founded",
+   "body": "The LME Ring is the last open-outcry trading floor in Europe. Most LME Official prices are still found there around midday, and much of the world's physical metal prices off them.",
+   "source": "LME"
+  },
+  "8": {
+   "kind": "number",
+   "value": "$920m",
+   "title": "JPMorgan penalty for spoofing in 2020",
+   "body": "JPMorgan traders placed hundreds of thousands of orders in precious-metals and Treasury futures that they meant to cancel, to move prices. The CFTC called it its largest-ever penalty, and two traders were convicted at trial in 2022.",
+   "source": "CFTC, September 2020"
+  }
+ },
+ "5.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "position-report",
+   "title": "Exposure by pricing month",
+   "body": "A cargo loading in March but pricing in April belongs in the April column. The report must follow the pricing days, not the ship."
+  },
+  "1": {
+   "kind": "math",
+   "title": "A size check",
+   "rows": [
+    [
+     "Cargo",
+     "750,000 bbl"
+    ],
+    [
+     "ICE Brent lot",
+     "1,000 bbl"
+    ],
+    [
+     "Hedge needed",
+     "750 lots"
+    ],
+    [
+     "Hedge booked",
+     "700 lots"
+    ],
+    [
+     "Unhedged",
+     "50,000 bbl → $100,000 per $2 move"
+    ]
+   ],
+   "body": "Illustrative. One wrong digit and part of the cargo is a bet nobody chose."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "pnl-explain",
+   "title": "Where did today's P&L come from?",
+   "body": "Illustrative. Each bar is one cause. If the bars do not add up to the total, something is booked wrong."
+  },
+  "3": {
+   "kind": "case",
+   "title": "The copper trader nobody checked",
+   "body": "At Sumitomo, copper trader Yasuo Hamanaka hid unauthorised trading for about ten years. When it came out in 1996 the loss was about $2.6 billion. Independent risk teams that rebuild the P&L every day exist because of cases like this.",
+   "source": "Sumitomo Corporation, 1996–97"
+  },
+  "4": {
+   "kind": "number",
+   "value": "14:28–14:30",
+   "title": "the two minutes that set the WTI settlement",
+   "body": "NYMEX WTI settles on the average of trades between 2:28 and 2:30 pm New York time. That settlement becomes the official mark for every WTI position on the desk that night.",
+   "source": "CME Group"
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "pricing-period",
+   "title": "When the B/L moves",
+   "body": "If the B/L moves from 30 March to 2 April, the five pricing days move with it. Most of the pricing (four of the five days instead of one) now falls in April, so the QP tracker and the hedge must be updated."
+  },
+  "6": {
+   "kind": "math",
+   "title": "What a roll locks in",
+   "rows": [
+    [
+     "Short hedge",
+     "100 lots Brent Mar"
+    ],
+    [
+     "Buy back Mar",
+     "75.50"
+    ],
+    [
+     "Sell Apr",
+     "75.00"
+    ],
+    [
+     "Spread realised",
+     "$0.50 × 100,000 bbl = $50,000"
+    ]
+   ],
+   "body": "Illustrative. The spread was already in your P&L as the curve moved, so the roll realises it rather than creating a new cost. What matters is rolling into the month that matches the cargo's pricing."
+  },
+  "7": {
+   "kind": "case",
+   "title": "The margin-call crisis of 2022",
+   "body": "When European gas and power prices spiked in 2022, energy companies with hedges on exchanges faced margin calls of billions within days. Governments had to step in. Germany offered emergency credit through its state bank KfW. Cash, not profit, was what ran out.",
+   "source": "Reuters, 2022"
+  }
+ },
+ "5.3": {
+  "0": {
+   "kind": "example",
+   "title": "A trade ticket",
+   "rows": [
+    [
+     "Counterparty",
+     "Refinery X (onboarded, limit ok)"
+    ],
+    [
+     "Product",
+     "ULSD 10 ppm"
+    ],
+    [
+     "Quantity",
+     "30,000 t ±5% seller's option"
+    ],
+    [
+     "Delivery",
+     "FOB Amsterdam, laycan 12–14 Mar"
+    ],
+    [
+     "Price",
+     "ICE gasoil, 3 days around B/L + $12/t"
+    ],
+    [
+     "Payment",
+     "LC, 30 days after B/L"
+    ],
+    [
+     "GT&Cs",
+     "BP 2015"
+    ]
+   ],
+   "body": "Illustrative. Every field drives something downstream: credit, nomination, invoice or hedge."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Why same day matters",
+   "body": "Attacks on Saudi Arabia's Abqaiq plant over a weekend in September 2019 knocked out about half of Saudi output. On Monday Brent rose about 15%, its largest one-day jump in decades. A cargo booked late would have been an unhedged position nobody in risk could see.",
+   "source": "Reuters, 16 September 2019"
+  },
+  "2": {
+   "kind": "table",
+   "title": "Words that start disputes",
+   "rows": [
+    [
+     "\"Early March\"",
+     "Laycan 1–3 March"
+    ],
+    [
+     "\"About 30 kt\"",
+     "30,000 t ±5% seller's option"
+    ],
+    [
+     "\"Platts\"",
+     "Platts Dated Brent, 5 days around B/L"
+    ],
+    [
+     "\"Usual terms\"",
+     "BP GT&Cs 2015 edition"
+    ]
+   ],
+   "body": "A recap replaces every loose word with a fixed term."
+  },
+  "3": {
+   "kind": "figure",
+   "figure": "confirm-match",
+   "title": "Line by line",
+   "body": "Their confirmation must match our booking field by field. One mismatch (here, the pricing days) is raised with the counterparty at once, in writing."
+  },
+  "4": {
+   "kind": "example",
+   "title": "Version history",
+   "rows": [
+    [
+     "v1, 2 Mar",
+     "Laycan 10–12 Mar"
+    ],
+    [
+     "v2, 3 Mar",
+     "Laycan 14–16 Mar (chat with buyer, 09:14)"
+    ],
+    [
+     "v3, 5 Mar",
+     "Quantity 30 → 32 kt, hedge +2 kt linked"
+    ]
+   ],
+   "body": "Illustrative. Each change says what, when and why, and the hedge moves with the deal."
+  },
+  "5": {
+   "kind": "number",
+   "value": "~$3.5bn",
+   "title": "owed by Hin Leong when it collapsed in 2020",
+   "body": "The Singapore oil trader owed more than 20 banks around $3.5bn. Its founder admitted it had hidden about $800m of futures losses. Credit checks and security such as LCs are how a desk avoids being on the wrong end.",
+   "source": "Reuters, April 2020"
+  },
+  "6": {
+   "kind": "math",
+   "title": "A copper fixation",
+   "rows": [
+    [
+     "Customer fixes",
+     "500 t at LME Official"
+    ],
+    [
+     "LME lot",
+     "25 t"
+    ],
+    [
+     "Hedge to place now",
+     "20 lots"
+    ],
+    [
+     "If done one hour late",
+     "a $50/t move = $25,000"
+    ]
+   ],
+   "body": "Illustrative. Book and hedge every fixation at the moment it is made."
+  }
+ },
+ "5.4": {
+  "0": {
+   "kind": "number",
+   "value": "<2% → ~35%",
+   "title": "Russian crude in India's imports, 2021 vs 2023",
+   "body": "Ship-tracking data showed Russian barrels moving from Europe to India within months of the 2022 sanctions. Desks that watched the ships saw the new flows before the official customs data.",
+   "source": "Kpler; Reuters"
+  },
+  "1": {
+   "kind": "case",
+   "title": "One pipeline, half a coast",
+   "body": "In May 2021 a ransomware attack shut the Colonial Pipeline for about six days. It carries roughly 45% of the fuel used on the US East Coast. Gasoline stations ran dry and Gulf Coast to New York spreads jumped.",
+   "source": "US Energy Department; Colonial Pipeline"
+  },
+  "2": {
+   "kind": "table",
+   "title": "The three monthly reports",
+   "rows": [
+    [
+     "EIA STEO",
+     "US government, early month"
+    ],
+    [
+     "IEA Oil Market Report",
+     "Paris, mid-month"
+    ],
+    [
+     "OPEC MOMR",
+     "Vienna, mid-month"
+    ]
+   ],
+   "body": "They often disagree on demand growth. The gap between them is itself a talking point at the desk."
+  },
+  "3": {
+   "kind": "number",
+   "value": "~55%",
+   "title": "of the world's refined copper is used in China",
+   "body": "China is also the largest crude importer, at around 11 million barrels a day. One month of weak Chinese imports can move both copper and oil.",
+   "source": "ICSG; China customs"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Colour you can share, colour you cannot",
+   "rows": [
+    [
+     "\"Asian buyers are active for April\"",
+     "OK to share"
+    ],
+    [
+     "\"Freight is firming in the Gulf\"",
+     "OK to share"
+    ],
+    [
+     "\"Refinery X bid $1.20 for our cargo\"",
+     "Never pass on"
+    ],
+    [
+     "\"Their refinery runs are cut next month\" (told in confidence)",
+     "Never pass on"
+    ]
+   ],
+   "body": "Illustrative. General market colour flows freely. One firm's confidential bids, offers or plans stay private."
+  }
+ },
+ "5.5": {
+  "0": {
+   "kind": "math",
+   "title": "A gasoline arb, US Gulf to Europe",
+   "rows": [
+    [
+     "Europe delivered price",
+     "$720/t"
+    ],
+    [
+     "US Gulf FOB price",
+     "−$690/t"
+    ],
+    [
+     "Freight",
+     "−$22/t"
+    ],
+    [
+     "Insurance, losses, fees",
+     "−$5/t"
+    ],
+    [
+     "Margin",
+     "+$3/t"
+    ]
+   ],
+   "body": "Illustrative. On 37,000 t that is about $110,000, and a $3 freight move wipes it out."
+  },
+  "1": {
+   "kind": "number",
+   "value": "WS 100",
+   "title": "the Worldscale flat rate",
+   "body": "Worldscale publishes a flat rate in dollars per tonne for each route, updated every 1 January. WS 60 means 60% of that rate. So if the flat rate is $20/t, WS 60 is $12/t.",
+   "source": "Worldscale Association"
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "sensitivity",
+   "title": "Which input matters most?",
+   "body": "Illustrative. The widest bar is the input that moves the margin most. Here it is freight, so the trader wants a fresh freight quote before deciding."
+  },
+  "3": {
+   "kind": "math",
+   "title": "Does storage pay?",
+   "rows": [
+    [
+     "Contango (6 months)",
+     "+$4.00/bbl"
+    ],
+    [
+     "Tank rent ($0.40/month)",
+     "−$2.40"
+    ],
+    [
+     "Financing",
+     "−$0.80"
+    ],
+    [
+     "Insurance, losses",
+     "−$0.20"
+    ],
+    [
+     "Margin",
+     "+$0.60/bbl"
+    ]
+   ],
+   "body": "Illustrative. In April 2020 the contango was so wide that traders filled tankers at sea just to store oil."
+  },
+  "4": {
+   "kind": "case",
+   "title": "A spreadsheet error worth billions",
+   "body": "JPMorgan's 'London Whale' loss of about $6.2bn in 2012 was helped by a risk model built in spreadsheets with manual copy and paste. One formula divided by a sum instead of an average, which made the risk look smaller.",
+   "source": "JPMorgan Task Force report, 2013"
+  }
+ },
+ "5.6": {
+  "0": {
+   "kind": "example",
+   "title": "The read-back",
+   "rows": [
+    [
+     "Trader",
+     "\"Sell 50 Brent March at 75.20\""
+    ],
+    [
+     "TA",
+     "\"Selling 50 lots ICE Brent March at 75.20, confirm?\""
+    ],
+    [
+     "Trader",
+     "\"Yes\""
+    ]
+   ],
+   "body": "Number, unit, month, price. Saying it back takes two seconds and catches most mistakes."
+  },
+  "1": {
+   "kind": "table",
+   "title": "A TA's day, before being asked",
+   "rows": [
+    [
+     "07:00",
+     "Morning report out"
+    ],
+    [
+     "09:00",
+     "Check expiries and pricing days"
+    ],
+    [
+     "16:00",
+     "Window prep: levels and plan (window 17:00 Geneva)"
+    ],
+    [
+     "After the close",
+     "P&L explain and snapshot saved"
+    ]
+   ],
+   "body": "Illustrative Geneva times. Doing these unprompted is how trust starts."
+  },
+  "2": {
+   "kind": "case",
+   "title": "$900m by mistake",
+   "body": "In August 2020 Citibank meant to pay about $8m of interest to Revlon's lenders. A confusing screen and a missed check sent around $900m of its own money instead. Recovering it took years of court fights. A second look before you press send is cheap.",
+   "source": "Reuters, 2020–2022"
+  },
+  "3": {
+   "kind": "case",
+   "title": "Hiding makes it worse",
+   "body": "At Société Générale, Jérôme Kerviel hid about €50bn of unauthorised positions behind fake offsetting trades. Unwinding them in January 2008 cost €4.9bn. Mistakes flagged in the first hour are usually small. Hidden ones grow.",
+   "source": "Société Générale, 2008"
+  },
+  "4": {
+   "kind": "number",
+   "value": "5 years",
+   "title": "how long MiFID investment firms keep recorded calls and chats",
+   "body": "Under MiFID II, investment firms must record trading phone calls and electronic messages and keep them for at least five years, and up to seven if the regulator asks. Trading houses outside MiFID usually record anyway. Assume everything on the desk can be read later.",
+   "source": "MiFID II, Article 16(7)"
+  },
+  "5": {
+   "kind": "table",
+   "title": "Who to ask",
+   "rows": [
+    [
+     "Vessel, documents",
+     "Operations"
+    ],
+    [
+     "Freight rates",
+     "Chartering"
+    ],
+    [
+     "Marks, P&L breaks",
+     "Risk"
+    ],
+    [
+     "Limits, LCs",
+     "Credit"
+    ],
+    [
+     "Market levels",
+     "Brokers"
+    ],
+    [
+     "Is this allowed?",
+     "Compliance"
+    ]
+   ],
+   "body": "Asking the right person first saves the trader's time."
+  },
+  "6": {
+   "kind": "case",
+   "title": "From coal desk to CEO",
+   "body": "Ivan Glasenberg joined Marc Rich + Co in 1984 trading coal in South Africa. He ran the coal business, became CEO of Glencore in 2002 and led it until 2021. Many heads of desk started on small books in one product.",
+   "source": "Glencore"
+  },
+  "7": {
+   "kind": "figure",
+   "figure": "time-zones",
+   "title": "The handover",
+   "body": "Geneva hands to Houston in the afternoon, and Houston hands to Singapore at night. Each note lists actions, owners and times, so nothing waits for a reply from someone asleep."
+  }
+ },
+ "6.1": {
+  "0": {
+   "kind": "example",
+   "title": "Reading a recap like an operator",
+   "rows": [
+    [
+     "Laycan 12–14 Mar",
+     "Vessel nomination due 5 days before"
+    ],
+    [
+     "Laytime 36 hours",
+     "Watch the SOF from NOR"
+    ],
+    [
+     "Payment by LC",
+     "LC must be open before loading"
+    ],
+    [
+     "Documents",
+     "3/3 original B/Ls plus quality and quantity certificates"
+    ]
+   ],
+   "body": "Illustrative. Every term in the recap turns into a task with a date."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Terms worth a flag",
+   "rows": [
+    [
+     "Time bar of 30 days",
+     "Shorter than usual; claims need speed"
+    ],
+    [
+     "NOR only in office hours",
+     "Laytime may start later"
+    ],
+    [
+     "Demurrage capped",
+     "Long delays cost us, not them"
+    ],
+    [
+     "Destination limits",
+     "Fewer places to resell"
+    ]
+   ],
+   "body": "Illustrative. If a term looks unusual, tell the trader before it costs money."
+  },
+  "2": {
+   "kind": "math",
+   "title": "A back-to-back gap",
+   "rows": [
+    [
+     "Laytime in our purchase",
+     "24 hours"
+    ],
+    [
+     "Laytime in our sale",
+     "36 hours"
+    ],
+    [
+     "Discharge takes",
+     "60 hours"
+    ],
+    [
+     "We owe our seller",
+     "36 h of demurrage"
+    ],
+    [
+     "We recover from our buyer",
+     "24 h"
+    ],
+    [
+     "Unrecovered at $50,000/day",
+     "12 h = $25,000"
+    ]
+   ],
+   "body": "Illustrative. Same cargo, same port, but different terms leave the gap with us."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A deal timeline",
+   "rows": [
+    [
+     "1 Mar",
+     "LC opened; laycan narrowed to 12–14 Mar"
+    ],
+    [
+     "7 Mar",
+     "Vessel nominated"
+    ],
+    [
+     "13 Mar",
+     "Loading, B/L issued"
+    ],
+    [
+     "12 Apr",
+     "Payment due (30 days after B/L)"
+    ]
+   ],
+   "body": "Illustrative. Every date sits in one place, so nothing depends on memory."
+  },
+  "4": {
+   "kind": "case",
+   "title": "When the cargo pays for the ship",
+   "body": "When the Ever Given blocked the Suez Canal in March 2021, its owner declared general average. Owners of the cargo on board had to post security for their share of the costs before they could get their goods. A cargo declared to the insurer is covered for that share.",
+   "source": "Reuters, 2021"
+  },
+  "5": {
+   "kind": "example",
+   "title": "A QP declaration",
+   "rows": [
+    [
+     "Contract",
+     "Buyer chooses QP: M, M+1 or M+2"
+    ],
+    [
+     "Deadline",
+     "Declare before the shipment month starts"
+    ],
+    [
+     "Buyer forgets",
+     "Contract default (say M+1) applies"
+    ],
+    [
+     "Ops task",
+     "Remind, record the choice, tell the hedge desk"
+    ]
+   ],
+   "body": "Illustrative. A missed declaration changes which month prices, and the hedge must follow."
+  }
+ },
+ "6.2": {
+  "0": {
+   "kind": "number",
+   "value": "7 digits",
+   "title": "an IMO number, and it never changes",
+   "body": "A ship can change its name, flag and owner many times, but its IMO number stays for life. That is why sanctions screening and vetting search by IMO number, not by name.",
+   "source": "International Maritime Organization"
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "laycan",
+   "title": "From wide to narrow",
+   "body": "A sale might start with a 10-day window. The party with the right narrows it, step by step, to a final laycan of two or three days."
+  },
+  "2": {
+   "kind": "table",
+   "title": "How ships are named in a deal",
+   "rows": [
+    [
+     "\"TBN\"",
+     "To be nominated later"
+    ],
+    [
+     "\"MT Example or sub\"",
+     "This ship or a similar substitute"
+    ],
+    [
+     "Sub accepted",
+     "Only if the other side agrees, as the contract says"
+    ]
+   ],
+   "body": "Illustrative. The nomination is not final until the named ship is accepted."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Documentary instructions",
+   "rows": [
+    [
+     "Shipper",
+     "Our supplier"
+    ],
+    [
+     "Consignee",
+     "To order"
+    ],
+    [
+     "Notify party",
+     "Our buyer"
+    ],
+    [
+     "Originals",
+     "3/3 B/Ls"
+    ],
+    [
+     "Discharge port",
+     "As per contract"
+    ]
+   ],
+   "body": "Illustrative. These go to the agent and terminal so the B/L is issued exactly as the chain needs."
+  },
+  "4": {
+   "kind": "case",
+   "title": "The Brent daisy chain",
+   "body": "In the 1980s and 1990s, one forward Brent cargo could be sold many times before loading. Each seller had to pass the nomination to the next buyer by a deadline. Whoever held the cargo when the clock ran out had to take the oil. Traders called it a daisy chain.",
+   "source": "Oxford Institute for Energy Studies"
+  },
+  "5": {
+   "kind": "number",
+   "value": "~174,000 m³",
+   "title": "the size of a typical modern LNG carrier",
+   "body": "One cargo delivers roughly 3.6–3.8 million MMBtu of gas. At $10/MMBtu that is about $37m, so a missed regas slot is a very expensive mistake.",
+   "source": "GIIGNL annual report"
+  }
+ },
+ "6.3": {
+  "0": {
+   "kind": "case",
+   "title": "Why vetting exists",
+   "body": "In 1989 the Exxon Valdez ran aground in Alaska and spilled about 11 million gallons of crude. Afterwards oil companies pushed for shared inspection reports, and OCIMF launched SIRE in 1993. Today no major charterer takes a tanker without checking it.",
+   "source": "OCIMF; NOAA"
+  },
+  "1": {
+   "kind": "table",
+   "title": "Typical terminal limits",
+   "rows": [
+    [
+     "Length overall",
+     "Max set by the berth"
+    ],
+    [
+     "Arrival draft",
+     "Max set by the channel depth"
+    ],
+    [
+     "Age",
+     "Many terminals limit ships over 15–20 years"
+    ],
+    [
+     "Manifold",
+     "Size and position must fit the hoses"
+    ]
+   ],
+   "body": "Illustrative. A ship can pass vetting and still be too long or too deep for one berth."
+  },
+  "2": {
+   "kind": "example",
+   "title": "A few lines from a Q88",
+   "rows": [
+    [
+     "Name, IMO",
+     "MT Example, 9xxxxxx"
+    ],
+    [
+     "Built",
+     "2012"
+    ],
+    [
+     "Deadweight",
+     "115,000 t (Aframax)"
+    ],
+    [
+     "LOA / beam",
+     "250 m / 44 m"
+    ],
+    [
+     "Last three cargoes",
+     "Crude, crude, crude"
+    ]
+   ],
+   "body": "Illustrative. The Q88 answers the standard questions once, so every charterer does not have to ask."
+  },
+  "3": {
+   "kind": "case",
+   "title": "When AIS lies",
+   "body": "Ship trackers have caught tankers broadcasting a false position at sea while actually loading at a sanctioned port. Screening checks the owner, manager, flag and gaps or jumps in the AIS track, not just the name on the nomination.",
+   "source": "Windward; Lloyd's List"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Good and bad reasons to reject a ship",
+   "rows": [
+    [
+     "Fails vetting",
+     "Valid"
+    ],
+    [
+     "Terminal will not accept it",
+     "Valid"
+    ],
+    [
+     "Sanctions concern",
+     "Valid"
+    ],
+    [
+     "Freight fell and we want to renegotiate",
+     "Not valid"
+    ]
+   ],
+   "body": "Illustrative. Rejecting for a bad reason can be a breach of contract."
+  },
+  "5": {
+   "kind": "case",
+   "title": "SIRE 2.0",
+   "body": "OCIMF's new inspection regime records findings in more detail, with photos, and looks at how the crew on board actually works. An old report may describe a different crew, so recent inspections carry more weight.",
+   "source": "OCIMF"
+  }
+ },
+ "6.4a": {
+  "0": {
+   "kind": "table",
+   "title": "Who does what at the port",
+   "rows": [
+    [
+     "Ship's agent",
+     "Port call, notices, customs"
+    ],
+    [
+     "Master",
+     "Tenders NOR, signs documents"
+    ],
+    [
+     "Terminal",
+     "Berth, hoses, shore tanks"
+    ],
+    [
+     "Inspector",
+     "Samples and measures the cargo"
+    ],
+    [
+     "Operator",
+     "Coordinates everyone for the deal"
+    ]
+   ],
+   "body": "The agent is the operator's eyes and ears at the port."
+  },
+  "1": {
+   "kind": "number",
+   "value": "60°F",
+   "title": "the standard temperature US barrels are corrected to",
+   "body": "Oil expands when warm, so inspectors correct every volume to a standard temperature: 60°F in the US, 15°C in most other places. Without it, the same cargo would be 'bigger' in summer.",
+   "source": "API MPMS"
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "nor-laytime",
+   "title": "When laytime starts",
+   "body": "After a valid NOR, the notice period runs (often 6 hours), then laytime counts. Many contracts start it at all fast if that comes first. Time beyond laytime becomes demurrage."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A few lines of an SOF",
+   "rows": [
+    [
+     "06:00",
+     "Arrived anchorage, NOR tendered"
+    ],
+    [
+     "14:12",
+     "Free pratique granted"
+    ],
+    [
+     "18:00",
+     "All fast"
+    ],
+    [
+     "20:00",
+     "Commenced loading"
+    ],
+    [
+     "18:40 (next day)",
+     "Completed loading"
+    ],
+    [
+     "21:00",
+     "Documents on board"
+    ]
+   ],
+   "body": "Illustrative. Every demurrage claim is argued line by line from this log."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Why ships meet at sea off Texas",
+   "body": "Most US Gulf ports are too shallow for a fully loaded VLCC. Big crude cargoes are often loaded or discharged by smaller ships alongside, called lightering. The LOOP offshore terminal in Louisiana is the main exception.",
+   "source": "EIA"
+  },
+  "5": {
+   "kind": "example",
+   "title": "Voyage orders",
+   "rows": [
+    [
+     "Load port",
+     "Ras Tanura"
+    ],
+    [
+     "Quantity",
+     "2,000,000 bbl ±5%"
+    ],
+    [
+     "Discharge",
+     "Rotterdam"
+    ],
+    [
+     "Notices",
+     "ETA at 72, 48 and 24 hours"
+    ],
+    [
+     "Other",
+     "Do not tender NOR before 12 May"
+    ]
+   ],
+   "body": "Illustrative. The ship does what the voyage orders say, so mistakes here travel with the cargo."
+  },
+  "6": {
+   "kind": "math",
+   "title": "Ship vs shore with the VEF",
+   "rows": [
+    [
+     "Ship figure after loading",
+     "1,996,000 bbl"
+    ],
+    [
+     "Vessel experience factor",
+     "0.998"
+    ],
+    [
+     "Ship figure ÷ VEF",
+     "2,000,000 bbl"
+    ],
+    [
+     "Shore figure",
+     "2,001,000 bbl"
+    ],
+    [
+     "Gap",
+     "0.05%, within tolerance"
+    ]
+   ],
+   "body": "Illustrative. The VEF corrects for the ship's usual measuring bias."
+  },
+  "7": {
+   "kind": "example",
+   "title": "The daily line-up",
+   "rows": [
+    [
+     "Cargo 1",
+     "MT A, loading Rotterdam, B/L tonight"
+    ],
+    [
+     "Cargo 2",
+     "MT B, ETA Houston 14:00, NOR due"
+    ],
+    [
+     "Cargo 3",
+     "LC not yet received, flag to credit"
+    ]
+   ],
+   "body": "Illustrative. One line per live cargo: where it is, what is next, what is stuck."
+  },
+  "8": {
+   "kind": "number",
+   "value": "≈0.1%",
+   "title": "of an LNG cargo boils off each day at sea",
+   "body": "LNG is kept at about −162°C. Some always warms and turns back into gas. Modern ships burn it as fuel or reliquefy it, but a long voyage still delivers less than it loaded.",
+   "source": "GIIGNL"
+  }
+ },
+ "6.4b": {
+  "0": {
+   "kind": "case",
+   "title": "When cargo turns to liquid",
+   "body": "In January 2015 the bulk carrier Bulk Jupiter sank off Vietnam with a bauxite cargo. Investigators said the cargo likely liquefied and shifted. 18 of the 19 crew died. This is why masters refuse any cargo that can liquefy, such as concentrates, when its moisture is above the TML.",
+   "source": "Bahamas Maritime Authority, 2015"
+  },
+  "1": {
+   "kind": "case",
+   "title": "The longest queue in metals",
+   "body": "In 2013–14 the queue to take aluminium out of some Detroit warehouses passed 600 days. Owners paid rent the whole time. The LME later changed its rules to cut queues and cap rent in very long ones.",
+   "source": "LME; Reuters"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Nickel that wasn't",
+   "body": "In early 2023 Trafigura found that containers of nickel it had bought in 2022 held cheaper, low-value material. It booked a loss of about $577m. Checking receipts, warehouses and the metal itself is now standard.",
+   "source": "Trafigura, 2023"
+  },
+  "3": {
+   "kind": "number",
+   "value": "1 July 2016",
+   "title": "when VGM became mandatory",
+   "body": "Since then, every packed export container needs a verified gross mass before loading. Wrong container weights had caused ship accidents, so the IMO made the declaration a SOLAS rule.",
+   "source": "IMO, SOLAS VI/2"
+  }
+ },
+ "6.5": {
+  "0": {
+   "kind": "figure",
+   "figure": "pipeline-batches",
+   "title": "Batches in a line",
+   "body": "Colonial moves gasoline, jet and diesel one after another in the same pipe. Shippers book space in each cycle, and missing a cycle means waiting for the next one."
+  },
+  "1": {
+   "kind": "math",
+   "title": "Prorationing",
+   "rows": [
+    [
+     "Total nominations",
+     "1,200 kb/d"
+    ],
+    [
+     "Capacity",
+     "1,000 kb/d"
+    ],
+    [
+     "Everyone gets",
+     "1,000 ÷ 1,200 ≈ 83%"
+    ],
+    [
+     "You nominated",
+     "120 kb/d"
+    ],
+    [
+     "You ship",
+     "≈ 100 kb/d"
+    ]
+   ],
+   "body": "Illustrative. The extra 20 kb/d must find another route or wait."
+  },
+  "2": {
+   "kind": "table",
+   "title": "US gas nomination cycles (Central time)",
+   "rows": [
+    [
+     "Timely",
+     "13:00 the day before"
+    ],
+    [
+     "Evening",
+     "18:00 the day before"
+    ],
+    [
+     "Intraday 1",
+     "10:00 on the gas day"
+    ],
+    [
+     "Intraday 2",
+     "14:30"
+    ],
+    [
+     "Intraday 3",
+     "19:00"
+    ]
+   ],
+   "body": "Five chances a day to adjust, but changes later in the day can be limited."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Imbalances in a freeze",
+   "body": "During Winter Storm Uri in February 2021, gas at one Oklahoma hub (Oneok) averaged about $1,190/MMBtu on 17 February, and Henry Hub hit $23.86. Pipelines issued strict warnings, and anyone whose flows did not match nominations faced huge imbalance charges.",
+   "source": "EIA, 2021"
+  },
+  "4": {
+   "kind": "case",
+   "title": "From the Copperbelt to the sea",
+   "body": "Copper and cobalt from Congo and Zambia travel more than 2,000 km by truck and rail to ports such as Dar es Salaam, Durban and Walvis Bay. The Lobito rail corridor to Angola's coast is being upgraded to shorten the trip.",
+   "source": "Reuters; US State Department"
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "gas-day",
+   "title": "Two gas days",
+   "body": "US and European gas days start at different times. Nominations that miss the deadline do not flow."
+  },
+  "6": {
+   "kind": "math",
+   "title": "A book-out",
+   "rows": [
+    [
+     "You buy from X",
+     "10,000 MMBtu at $3.00"
+    ],
+    [
+     "You sell to X",
+     "10,000 MMBtu at $3.10, same day and point"
+    ],
+    [
+     "Gas flowed",
+     "None"
+    ],
+    [
+     "Cash settled",
+     "+$1,000"
+    ]
+   ],
+   "body": "Illustrative. Offsetting trades are booked out and only the difference is paid."
+  },
+  "7": {
+   "kind": "case",
+   "title": "Texas runs its own grid",
+   "body": "Most of Texas is on the ERCOT grid, which has only a few small links to the rest of North America. That keeps it outside most federal power regulation, but it also meant little help from neighbours during the 2021 freeze.",
+   "source": "ERCOT; FERC"
+  },
+  "8": {
+   "kind": "example",
+   "title": "One parcel, three owners, no movement",
+   "rows": [
+    [
+     "Monday",
+     "Trader A sells 20 kt gasoline in tank to B"
+    ],
+    [
+     "Wednesday",
+     "B sells to C"
+    ],
+    [
+     "Friday",
+     "C loads it onto a barge"
+    ]
+   ],
+   "body": "Illustrative. In big hubs like ARA, product often changes hands in the tank by in-tank transfer before it moves."
+  },
+  "9": {
+   "kind": "table",
+   "title": "A European gas day",
+   "rows": [
+    [
+     "Day before, 14:00 CET",
+     "Nominations to the TSO"
+    ],
+    [
+     "Day before, 16:00 CET",
+     "Confirmations back"
+    ],
+    [
+     "Gas day",
+     "06:00 to 06:00 CET"
+    ],
+    [
+     "During the day",
+     "Renominations, within limits"
+    ]
+   ],
+   "body": "Miss the window and the gas does not move as planned."
+  },
+  "10": {
+   "kind": "number",
+   "value": "5 minutes",
+   "title": "how often ERCOT re-dispatches the grid",
+   "body": "ERCOT's day-ahead market closes at 10:00 Central. Then SCED re-dispatches the grid every five minutes, and deviations settle at 15-minute real-time settlement point prices.",
+   "source": "ERCOT"
+  },
+  "11": {
+   "kind": "number",
+   "value": "15 minutes",
+   "title": "the trading unit of Europe's day-ahead auction since 2025",
+   "body": "The SDAC auction used hourly products for years. In October 2025 it switched to 15-minute products, which fit solar and wind better. Bids are still due by 12:00 CET the day before.",
+   "source": "NEMO Committee"
+  }
+ },
+ "6.6": {
+  "0": {
+   "kind": "math",
+   "title": "B/L vs outturn",
+   "rows": [
+    [
+     "B/L quantity",
+     "1,000,000 bbl"
+    ],
+    [
+     "Outturn",
+     "997,000 bbl"
+    ],
+    [
+     "Price",
+     "$75/bbl"
+    ],
+    [
+     "Difference in the invoice",
+     "$225,000"
+    ]
+   ],
+   "body": "Illustrative. The contract decides which figure is invoiced, so read it before you send numbers."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Provisional then final",
+   "rows": [
+    [
+     "At loading",
+     "Provisional invoice: 90% of estimated value"
+    ],
+    [
+     "After the QP",
+     "Price known"
+    ],
+    [
+     "After assays",
+     "Quality known"
+    ],
+    [
+     "Final invoice",
+     "Balance due or refunded"
+    ]
+   ],
+   "body": "Illustrative. Common in metals and concentrates, where the price and quality settle later."
+  },
+  "2": {
+   "kind": "example",
+   "title": "Payment terms in a recap",
+   "rows": [
+    [
+     "Due",
+     "30 days after B/L date"
+    ],
+    [
+     "Method",
+     "Telegraphic transfer"
+    ],
+    [
+     "Against",
+     "Commercial invoice and full documents"
+    ],
+    [
+     "Or",
+     "Seller's LOI if documents are late"
+    ]
+   ],
+   "body": "Illustrative. The due date drives cash planning, so Ops and Settlements track it together."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A credit note",
+   "rows": [
+    [
+     "Problem",
+     "Sulphur 0.12% vs 0.10% max"
+    ],
+    [
+     "Agreed discount",
+     "$0.30/bbl"
+    ],
+    [
+     "Volume",
+     "700,000 bbl"
+    ],
+    [
+     "Credit note",
+     "$210,000 to the buyer"
+    ]
+   ],
+   "body": "Illustrative. Adjust the invoice with a note; do not reissue the cargo's paperwork."
+  },
+  "4": {
+   "kind": "table",
+   "title": "What Settlements needs from Ops",
+   "rows": [
+    [
+     "Bill of lading",
+     "Quantity and date"
+    ],
+    [
+     "Quantity certificate",
+     "Inspector's figures"
+    ],
+    [
+     "Quality certificate",
+     "Spec results"
+    ],
+    [
+     "Certificate of origin",
+     "Customs and sanctions"
+    ],
+    [
+     "Insurance certificate",
+     "CIF deals"
+    ]
+   ],
+   "body": "No complete set, no invoice. Late documents mean late cash."
+  },
+  "5": {
+   "kind": "example",
+   "title": "Counting the days",
+   "rows": [
+    [
+     "B/L date",
+     "10 March = day 0"
+    ],
+    [
+     "Day 30",
+     "9 April"
+    ],
+    [
+     "Weekend rule",
+     "Check the contract: the day before or the day after"
+    ]
+   ],
+   "body": "Illustrative. A one-day difference on a $70m cargo is real interest money."
+  },
+  "6": {
+   "kind": "case",
+   "title": "Paper is slower than ships",
+   "body": "An oil tanker can cross an ocean in two weeks, but original B/Ls passing through banks can take longer. So most oil buyers pay against the seller's letter of indemnity and the documents follow. After several trader collapses in 2020, banks became stricter about LOIs.",
+   "source": "Reuters, 2020"
+  },
+  "7": {
+   "kind": "example",
+   "title": "A monthly gas statement",
+   "rows": [
+    [
+     "Nominated",
+     "300,000 MMBtu"
+    ],
+    [
+     "Actual flow",
+     "296,500 MMBtu"
+    ],
+    [
+     "Invoiced",
+     "Actual flow × price"
+    ],
+    [
+     "Netted",
+     "Against our sales to the same counterparty"
+    ]
+   ],
+   "body": "Illustrative. Gas and power pay on what actually flowed, once a month."
+  },
+  "8": {
+   "kind": "math",
+   "title": "Assays and the splitting limit",
+   "rows": [
+    [
+     "Our assay",
+     "25.10% Cu"
+    ],
+    [
+     "Buyer's assay",
+     "24.80% Cu"
+    ],
+    [
+     "Difference",
+     "0.30%, above the 0.20% limit"
+    ],
+    [
+     "Next step",
+     "Umpire lab tests the sealed sample"
+    ],
+    [
+     "Wet 10,000 t at 8% moisture",
+     "9,200 dmt paid"
+    ]
+   ],
+   "body": "Illustrative. Payment is on dry tonnes, so moisture matters as much as grade."
+  }
+ },
+ "6.7": {
+  "0": {
+   "kind": "math",
+   "title": "A demurrage claim",
+   "rows": [
+    [
+     "Laytime allowed",
+     "36 hours"
+    ],
+    [
+     "Time used (from the SOF)",
+     "84 hours"
+    ],
+    [
+     "Excess",
+     "48 hours = 2 days"
+    ],
+    [
+     "Rate",
+     "$40,000/day"
+    ],
+    [
+     "Claim",
+     "$80,000"
+    ]
+   ],
+   "body": "Illustrative. The NOR, SOF and timesheet are the evidence."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "time-bar-chain",
+   "title": "Time bars in a chain",
+   "body": "If our buyer has 90 days to claim but we have only 60 days against our supplier, a late claim stops with us."
+  },
+  "2": {
+   "kind": "number",
+   "value": "0.5%",
+   "title": "a common transit loss allowance for crude",
+   "body": "Some oil always disappears in transit: clingage, evaporation and measuring error. Contracts often allow around 0.2–0.5%. Only losses above the allowance become a claim.",
+   "source": "Illustrative industry practice"
+  },
+  "3": {
+   "kind": "example",
+   "title": "Passing a claim on",
+   "rows": [
+    [
+     "Day 20",
+     "Buyer's quality claim received"
+    ],
+    [
+     "Day 21",
+     "Sent on to our supplier with all documents"
+    ],
+    [
+     "Day 60",
+     "Supplier's time bar ends"
+    ]
+   ],
+   "body": "Illustrative. Pass claims on at once; do not wait to agree with the buyer first."
+  },
+  "4": {
+   "kind": "math",
+   "title": "Despatch",
+   "rows": [
+    [
+     "Laytime allowed",
+     "48 hours"
+    ],
+    [
+     "Time used",
+     "36 hours"
+    ],
+    [
+     "Saved",
+     "12 hours"
+    ],
+    [
+     "Despatch at half the $40,000 rate",
+     "$20,000/day × 0.5 day = $10,000"
+    ]
+   ],
+   "body": "Illustrative, and only where the contract allows despatch."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Final and binding at load",
+   "body": "Most oil sale contracts make the load-port inspector's results final and binding. If the buyer tests the cargo at discharge and finds it off-spec, it usually has no claim unless it proves fraud or manifest error.",
+   "source": "Common GT&C wording"
+  }
+ },
+ "6.8": {
+  "0": {
+   "kind": "example",
+   "title": "The ship will miss the laycan",
+   "rows": [
+    [
+     "Today",
+     "Delay seen in the line-up"
+    ],
+    [
+     "Same hour",
+     "Trader and counterparty told"
+    ],
+    [
+     "Options",
+     "Extend laycan, substitute ship, or price change"
+    ],
+    [
+     "Record",
+     "Agreement in writing"
+    ]
+   ],
+   "body": "Illustrative. Early notice keeps the options open."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Contaminated pipeline crude",
+   "body": "In April 2019 Russian crude in the Druzhba pipeline to Europe was found with high levels of organic chlorides. Flows were stopped and millions of tonnes had to be blended, stored or returned. Buyers and sellers then argued over discounts for months.",
+   "source": "Reuters, 2019"
+  },
+  "2": {
+   "kind": "table",
+   "title": "What an LOI usually promises",
+   "rows": [
+    [
+     "Indemnity",
+     "Charterer covers the owner's loss from delivering without B/L"
+    ],
+    [
+     "Delivery",
+     "Originals handed over when found"
+    ],
+    [
+     "Signature",
+     "Charterer (backed by the receiver's LOI), sometimes countersigned by a bank"
+    ]
+   ],
+   "body": "Illustrative. An LOI is only as good as the company that signs it."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Change of destination",
+   "rows": [
+    [
+     "Request",
+     "Buyer wants Antwerp, not Rotterdam"
+    ],
+    [
+     "Owner",
+     "Must agree, often against an LOI"
+    ],
+    [
+     "Documents",
+     "B/L and cargo papers updated"
+    ],
+    [
+     "Costs",
+     "Extra freight and time agreed"
+    ]
+   ],
+   "body": "Illustrative. A new port needs new paperwork before the ship turns."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Force majeure in 2020",
+   "body": "In February 2020 China's CNOOC declared force majeure on some LNG deliveries, citing COVID-19. Shell and Total rejected the claim. A drop in demand or price alone usually does not count.",
+   "source": "Reuters, February 2020"
+  },
+  "5": {
+   "kind": "table",
+   "title": "Escalate early",
+   "rows": [
+    [
+     "Delay or off-spec",
+     "Trader first"
+    ],
+    [
+     "Contract wording",
+     "Legal"
+    ],
+    [
+     "Sanctions doubt",
+     "Compliance"
+    ],
+    [
+     "Payment or LC issue",
+     "Credit"
+    ]
+   ],
+   "body": "Illustrative. Escalating early is usually cheaper than escalating late."
+  },
+  "6": {
+   "kind": "number",
+   "value": "100+",
+   "title": "container ships waiting off Los Angeles and Long Beach",
+   "body": "In late 2021 and early 2022 more than 100 ships queued at once to enter the two ports. Liner carriers mostly absorbed the waiting; for tankers and bulkers, laytime and charter terms decide who pays.",
+   "source": "Marine Exchange of Southern California"
+  }
+ },
+ "7.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "incoterms-risk",
+   "title": "Where risk passes",
+   "body": "Under FOB, CFR and CIF the buyer carries the sea voyage risk. Under DES or DAP the seller does. Who pays freight is a separate question."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Why oil writes its own rules",
+   "body": "Incoterms were written for all goods. Oil needs more: laycan, nominations, laytime, measurement. So oil deals often name a major's GT&Cs. BP's 2015 General Terms are one of the most widely used sets.",
+   "source": "ICC; BP Oil International GTCs 2015"
+  },
+  "2": {
+   "kind": "table",
+   "title": "FOB: who does what",
+   "rows": [
+    [
+     "Charters the ship",
+     "Buyer"
+    ],
+    [
+     "Loads the cargo",
+     "Seller"
+    ],
+    [
+     "Pays freight",
+     "Buyer"
+    ],
+    [
+     "Insures the voyage",
+     "Buyer"
+    ],
+    [
+     "Risk passes",
+     "On board at load port"
+    ]
+   ],
+   "body": "Typical split under FOB. Oil GT&Cs often move risk and title at the vessel's permanent hose connection rather than \"on board\"."
+  },
+  "3": {
+   "kind": "table",
+   "title": "CFR and CIF side by side",
+   "rows": [
+    [
+     "Charters and pays freight",
+     "Seller (both)"
+    ],
+    [
+     "Buys insurance",
+     "Buyer (CFR) / Seller (CIF)"
+    ],
+    [
+     "CIF minimum cover",
+     "Clauses C, 110% of value"
+    ],
+    [
+     "Risk passes",
+     "On board at load port (both)"
+    ]
+   ],
+   "body": "The seller pays for the voyage but does not carry its risk. That gap is why CIF insurance is bought for the buyer."
+  },
+  "4": {
+   "kind": "case",
+   "title": "LNG sold DES",
+   "body": "Many LNG contracts into Japan, Korea and Europe are DES: the seller ships the LNG and delivers at the buyer's regas terminal. Portfolio sellers like Shell or TotalEnergies like DES because they control the ships and can divert cargoes.",
+   "source": "GIIGNL"
+  },
+  "5": {
+   "kind": "math",
+   "title": "Who claims from whom",
+   "rows": [
+    [
+     "FOB sale, buyer's ship waits at our berth",
+     "Buyer claims from us"
+    ],
+    [
+     "CFR sale, our ship waits at buyer's berth",
+     "We claim from buyer"
+    ],
+    [
+     "Our ship's owner",
+     "Claims from us under the charter"
+    ],
+    [
+     "Gap if terms differ",
+     "Ours to keep or pay"
+    ]
+   ],
+   "body": "Illustrative. The delivery term decides who meets whom, and so who chases whom for demurrage."
+  }
+ },
+ "7.2": {
+  "0": {
+   "kind": "figure",
+   "figure": "risk-title",
+   "title": "Risk and title can split",
+   "body": "Risk and title usually pass together at loading, but some sellers keep title until paid. Then, between the two, the buyer bears loss of a cargo it does not own yet."
+  },
+  "1": {
+   "kind": "example",
+   "title": "How the pieces fit",
+   "rows": [
+    [
+     "Recap",
+     "Price, quantity, laycan, ports, payment"
+    ],
+    [
+     "GT&Cs",
+     "Laytime rules, claims, liability, law"
+    ],
+    [
+     "Long-form contract",
+     "Records the whole deal, if used"
+    ],
+    [
+     "Conflict",
+     "Recap usually prevails"
+    ]
+   ],
+   "body": "Illustrative. Ops works from the recap first, then the GT&Cs for everything it does not say."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Swiss desks, English law",
+   "body": "A Geneva trader selling Nigerian crude to an Indian refiner will usually agree English law and London arbitration. Courts and arbitrators worldwide know English commercial law, and awards can be enforced in over 170 countries under the New York Convention.",
+   "source": "UNCITRAL"
+  },
+  "3": {
+   "kind": "table",
+   "title": "Clauses you will open weekly",
+   "rows": [
+    [
+     "Laytime and demurrage",
+     "Who pays for waiting"
+    ],
+    [
+     "Quantity and quality",
+     "Whose figures count"
+    ],
+    [
+     "Payment and security",
+     "When and how we get paid"
+    ],
+    [
+     "Claims and time bars",
+     "How long we have to claim"
+    ]
+   ],
+   "body": "These four cover most daily questions from the trader and the counterparty."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Force majeure in a pandemic",
+   "body": "In February 2020 China's CNOOC declared force majeure on some LNG import contracts as Covid-19 cut demand. Shell and TotalEnergies rejected the notices. Whether FM works depends on the exact clause, not on how bad things look.",
+   "source": "Reuters, 2020"
+  }
+ },
+ "8.1": {
+  "0": {
+   "kind": "figure",
+   "figure": "bl-functions",
+   "title": "One paper, three jobs",
+   "body": "Receipt for the cargo, evidence of the carriage contract, and title to the goods. The third job is why originals matter so much."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Who holds the originals",
+   "rows": [
+    [
+     "Day 0",
+     "Master signs 3/3 originals at loading"
+    ],
+    [
+     "Day 2",
+     "Seller presents them to its bank under the LC"
+    ],
+    [
+     "Day 9",
+     "Buyer's bank releases them to the buyer"
+    ],
+    [
+     "Day 12",
+     "Buyer shows one original to take the cargo"
+    ]
+   ],
+   "body": "Illustrative. In a chain, the same set may pass through several banks and traders."
+  },
+  "2": {
+   "kind": "table",
+   "title": "Order or straight",
+   "rows": [
+    [
+     "\"To order\" / \"to order of X Bank\"",
+     "Can be endorsed down a chain"
+    ],
+    [
+     "Named consignee only",
+     "Straight B/L, not tradable"
+    ],
+    [
+     "Endorsed in blank",
+     "Holder can take delivery"
+    ]
+   ],
+   "body": "Traders want order B/Ls so cargoes can be resold afloat."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Clean means clean",
+   "body": "A remark such as \"cargo discoloured\" on the B/L can make a bank refuse to pay under an LC, even if the buyer is happy with the oil. That is why sellers push for clean B/Ls and inspectors' reports are checked before signing."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Backdated bills",
+   "body": "Backdating B/Ls to fit a pricing period or LC deadline is a classic fraud. English courts treat a falsely dated B/L as a misrepresentation, and a shipowner that knowingly signs a misdated B/L loses its P&I cover for the resulting claims.",
+   "source": "UK P&I Club guidance"
+  },
+  "5": {
+   "kind": "number",
+   "value": "2023",
+   "title": "Electronic B/Ls gain full legal standing in English law",
+   "body": "The UK Electronic Trade Documents Act came into force on 20 September 2023. Qualifying electronic B/Ls can now be possessed and endorsed like paper ones.",
+   "source": "UK Government, 2023"
+  }
+ },
+ "8.2": {
+  "0": {
+   "kind": "example",
+   "title": "A crude cargo's document set",
+   "rows": [
+    [
+     "Commercial invoice",
+     "Seller"
+    ],
+    [
+     "3/3 original B/Ls",
+     "Master"
+    ],
+    [
+     "Quantity and quality certificates",
+     "Inspector"
+    ],
+    [
+     "Certificate of origin",
+     "Chamber of commerce or authority"
+    ],
+    [
+     "Insurance certificate (CIF)",
+     "Insurer"
+    ]
+   ],
+   "body": "Illustrative. The contract or LC lists the exact set."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "paper-vs-ship",
+   "title": "Paper is slower than ships",
+   "body": "Originals pass through several banks and traders. A short voyage can finish long before they arrive, so the seller is paid against an LOI instead."
+  },
+  "2": {
+   "kind": "table",
+   "title": "What a payment LOI promises",
+   "rows": [
+    [
+     "Seller has good title",
+     "Warranty"
+    ],
+    [
+     "Originals will follow",
+     "Undertaking"
+    ],
+    [
+     "Any loss will be covered",
+     "Indemnity"
+    ],
+    [
+     "Bank countersign",
+     "Optional, if asked"
+    ]
+   ],
+   "body": "Standard wording. Most majors' GT&Cs include a form to use."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Delivery without originals",
+   "body": "Shipowners release cargo without original B/Ls only against an LOI, usually on the International Group of P&I Clubs' standard wording. If the wrong party takes the cargo, the owner claims under the LOI.",
+   "source": "International Group of P&I Clubs"
+  },
+  "4": {
+   "kind": "case",
+   "title": "Hin Leong",
+   "body": "Singapore's Hin Leong collapsed in April 2020 owing banks about $3.5bn. Some cargoes behind its financing did not exist or were pledged twice. In November 2024 founder OK Lim was sentenced to 17.5 years for cheating HSBC and abetting forgery; on appeal in 2026 the term was cut to 13.5 years.",
+   "source": "Singapore Police Force, 2024; Singapore High Court, 2026"
+  }
+ },
+ "8.3": {
+  "0": {
+   "kind": "figure",
+   "figure": "lc-flow",
+   "title": "How an LC pays",
+   "body": "The buyer's bank promises to pay. The seller ships, presents compliant documents, and is paid by the bank, not the buyer."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Who is who in an LC",
+   "rows": [
+    [
+     "Applicant",
+     "Buyer"
+    ],
+    [
+     "Issuing bank",
+     "Buyer's bank, makes the promise"
+    ],
+    [
+     "Beneficiary",
+     "Seller"
+    ],
+    [
+     "Advising bank",
+     "Passes the LC to the seller"
+    ],
+    [
+     "Nominated bank",
+     "Where the seller presents; checks and may pay"
+    ],
+    [
+     "Confirming bank",
+     "Adds its own promise"
+    ]
+   ],
+   "body": "One bank can play two roles, such as advising and confirming."
+  },
+  "2": {
+   "kind": "case",
+   "title": "Documents, not goods",
+   "body": "In February 2023 Trafigura said nickel cargoes it had bought held lower-value material instead, and booked a charge of about $577m. A bank paying under an LC would have paid anyway if the papers complied. LCs protect against non-payment, not against what is in the container.",
+   "source": "Trafigura, February 2023"
+  },
+  "3": {
+   "kind": "math",
+   "title": "Counting the LC deadlines",
+   "rows": [
+    [
+     "B/L date",
+     "1 March"
+    ],
+    [
+     "Latest presentation (21 days)",
+     "22 March"
+    ],
+    [
+     "LC expiry",
+     "20 March"
+    ],
+    [
+     "Real deadline",
+     "20 March, the earlier date"
+    ]
+   ],
+   "body": "Illustrative. Present by whichever comes first: 21 days after shipment or the LC expiry."
+  },
+  "4": {
+   "kind": "number",
+   "value": "≈ 70%",
+   "title": "of LC presentations are often said to be discrepant the first time",
+   "body": "Bankers have long quoted figures between 60% and 75%. Most are small errors: spelling, dates, a missing signature. Each one gives the buyer a chance to delay.",
+   "source": "Industry estimates, ICC Banking Commission"
+  },
+  "5": {
+   "kind": "table",
+   "title": "LC or SBLC",
+   "rows": [
+    [
+     "Documentary LC",
+     "Paid on every cargo, against documents"
+    ],
+    [
+     "Standby LC",
+     "Drawn only if the buyer defaults"
+    ],
+    [
+     "Rules",
+     "UCP 600 / ISP98"
+    ],
+    [
+     "Common in",
+     "Risky buyers / regular oil flows"
+    ]
+   ],
+   "body": "SBLCs cost less work per cargo, which suits repeat business."
+  }
+ }
+}

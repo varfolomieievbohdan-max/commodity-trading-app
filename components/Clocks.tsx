@@ -21,7 +21,7 @@ export function Clocks() {
   if (!now) return <div className="h-4" />;
   const open = genevaOpen(now);
   return (
-    <div className="flex items-center gap-3 text-[10px] tracking-[0.16em] text-dim">
+    <div className="flex items-center gap-3 text-[11.5px] tracking-[0.16em] text-dim">
       <span className="flex items-center gap-1.5">
         <span className={`h-1.5 w-1.5 rounded-full ${open ? 'bg-brass shadow-[0_0_6px_#C9A961]' : 'bg-line3'}`} />
         {open ? 'MARKET OPEN' : 'MARKET CLOSED'}

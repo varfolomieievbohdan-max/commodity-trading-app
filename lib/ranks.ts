@@ -10,7 +10,7 @@ export const RANKS = [
 ];
 
 export const PROMOTION_RULES = {
-  toRank2: { room: 'trading-floor' as RoomId, share: 0.7 },
+  toRank2: { room: 'trading-floor' as RoomId, lessons: 6 },
   toRank3: { rooms: ['traders-desk', 'operations-room'] as RoomId[], share: 0.5 },
 };
 
@@ -24,7 +24,7 @@ export function roomShare(p: Progress, id: RoomId) {
 
 /** Earned rank from completed lessons (max 3 until rank 4 content exists). */
 export function earnedRank(p: Progress): number {
-  const r2 = roomShare(p, PROMOTION_RULES.toRank2.room).share >= PROMOTION_RULES.toRank2.share;
+  const r2 = roomShare(p, PROMOTION_RULES.toRank2.room).done >= PROMOTION_RULES.toRank2.lessons;
   if (!r2) return 1;
   const r3 = PROMOTION_RULES.toRank3.rooms.every((id) => roomShare(p, id).share >= PROMOTION_RULES.toRank3.share);
   return r3 ? 3 : 2;
@@ -38,7 +38,7 @@ export function nextRankNeeds(p: Progress) {
   const rank = earnedRank(p);
   if (rank === 1) {
     const s = roomShare(p, 'trading-floor');
-    const need = Math.ceil(s.total * PROMOTION_RULES.toRank2.share);
+    const need = Math.min(s.total, PROMOTION_RULES.toRank2.lessons);
     return [{ label: 'Trading Floor lessons', done: Math.min(s.done, need), need }];
   }
   if (rank === 2) {

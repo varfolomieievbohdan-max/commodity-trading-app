@@ -44,6 +44,38 @@ CURATED = {
 }
 
 src = json.load(open(sys.argv[1]))
+
+# Extra questions written straight for the app live in data/more/cat*.json, keyed by lesson id.
+import glob
+RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops', 7: 'senior', 8: 'senior'}
+for f in sorted(glob.glob('data/more/cat*.json')):
+    more = json.load(open(f))
+    for l in src:
+        for q in more.get(l['id'], []):
+            n = len(l['questions']) + 1
+            q = {**q, 'id': f"{l['id']}-q{n}", 'rank': RANK[l['category']], '_curated_bank': 'bank' in q}
+            if q.get('options'):
+                # Drafts list the right option first; shuffle per question (stable seed) and re-letter.
+                opts = list(q['options'])
+                right = next(o['text'] for o in opts if o['key'] == q['answer'])
+                random.Random(q['id']).shuffle(opts)
+                q['options'] = [{'key': k, 'text': o['text']} for k, o in zip('ABCDE', opts)]
+                q['answer'] = next(o['key'] for o in q['options'] if o['text'] == right)
+            l['questions'].append(q)
+# Fixes keyed by question id (data/fixes): believable wrong options, and True/False statements flipped to False.
+OPT_FIX = json.load(open('data/fixes/options.json'))
+TF_FIX = json.load(open('data/fixes/tf.json'))
+ANS_FIX = json.load(open('data/fixes/answers.json'))
+for l in src:
+    for q in l['questions']:
+        if q['id'] in OPT_FIX and q.get('options'):
+            right = ANS_FIX.get(q['id']) or next(o['text'] for o in q['options'] if o['key'] == q['answer'])
+            opts = [right] + OPT_FIX[q['id']]
+            random.Random('opt' + q['id']).shuffle(opts)
+            q['options'] = [{'key': k, 'text': t} for k, t in zip('ABCDE', opts)]
+            q['answer'] = 'ABCDE'[opts.index(right)]
+        if q['id'] in TF_FIX and q['type'] == 'tf':
+            q.update(TF_FIX[q['id']], answer='False')
 fills = [q for l in src for q in l['questions'] if q['type'] == 'fill']
 for q in fills:
     q['answer'] = CLEAN.get(q['answer'], q['answer'])
@@ -53,6 +85,8 @@ rng = random.Random(42)
 for l in src:
     for q in l['questions']:
         q.pop('_bad', None)
+        if q.pop('_curated_bank', False):
+            continue
         if q['type'] != 'fill':
             continue
         same_cat = [f['answer'] for f in fills if f['answer'] != q['answer'] and f['id'].split('.')[0] == q['id'].split('.')[0]]
@@ -62,6 +96,29 @@ for l in src:
         bank = (CURATED.get(q['id']) or (pool + rest)[:3]) + [q['answer']]
         rng.shuffle(bank)
         q['bank'] = bank
+
+
+# Tie each question to the key point it tests (word overlap with the point and its real-world card),
+# so lessons can ask 1-2 questions right after each point.
+STOP = set("""a an the and or of to in on for at by with from is are be was were it its this that these those as
+not no yes true false which what who when where why how than then so if into out over under can may will
+would should usually often most more less your you our we they their there here do does did per each one two
+three also only just about after before between within all any some other same such very""".split())
+def toks(t):
+    t = re.sub(r"[*_`]", " ", t.lower())
+    return {w[:6] for w in re.findall(r"[a-z0-9$%/.-]+", t) if len(w) > 2 and w not in STOP}
+extras = json.load(open('data/extras.json'))
+for l in src:
+    pts = []
+    for i, k in enumerate(l['keyPoints']):
+        card = extras.get(l['id'], {}).get(str(i), {})
+        ctext = ' '.join([card.get('title', ''), card.get('body', '')] + [' '.join(r) for r in card.get('rows', [])])
+        pts.append((toks(k), toks(ctext)))
+    for q in l['questions']:
+        opt = ' '.join(o['text'] for o in q.get('options', []) if o['key'] == q['answer'])
+        qt = toks(' '.join([q['prompt'], q['why'], q['answer'] if q['type'] in ('fill', 'tf') else '', opt]))
+        scores = [len(qt & kp) * 2 + len(qt & ct) for kp, ct in pts]
+        q['point'] = max(range(len(pts)), key=lambda i: (scores[i], -i))
 
 json.dump(src, open('data/lessons.json', 'w'), ensure_ascii=False, indent=1)
 print('lessons', len(src), 'questions', sum(len(l['questions']) for l in src))

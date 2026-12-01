@@ -50,7 +50,7 @@ export default function Welcome() {
         </motion.h1>
         <motion.div {...rise(2)} className="flex items-center gap-3">
           <motion.div className="h-px w-8 origin-right bg-brass" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ delay: 0.6, duration: 0.6 }} />
-          <span className="text-[10px] tracking-[0.3em] text-brass">EST. 2026</span>
+          <span className="text-[11.5px] tracking-[0.3em] text-brass">EST. 2026</span>
           <motion.div className="h-px w-8 origin-left bg-brass" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ delay: 0.6, duration: 0.6 }} />
         </motion.div>
         <motion.p {...rise(3)} className="m-0 max-w-[290px] font-serif text-[22px] italic leading-[1.3] text-paper">

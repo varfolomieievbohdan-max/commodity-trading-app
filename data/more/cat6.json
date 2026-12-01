@@ -1,0 +1,1204 @@
+{
+ "6.1": [
+  {
+   "type": "scenario",
+   "prompt": "The recap says 36 hours laytime, but the trader remembers 48. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the trader to correct the recap if needed, and work from the written terms"
+    },
+    {
+     "key": "B",
+     "text": "Use 48 hours"
+    },
+    {
+     "key": "C",
+     "text": "Use the average"
+    }
+   ],
+   "answer": "A",
+   "why": "Ops works from the written terms; any change goes into the recap."
+  },
+  {
+   "type": "tf",
+   "prompt": "A 30-day time bar where 90 days is normal is worth flagging.",
+   "answer": "True",
+   "why": "A short time bar means claims must be prepared much faster."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You buy FOB with a 10-day vessel nomination deadline and sell CFR, where your buyer only names the discharge port 5 days before loading. What is the risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You may not know the discharge port when you must nominate the ship"
+    },
+    {
+     "key": "B",
+     "text": "None"
+    },
+    {
+     "key": "C",
+     "text": "Higher interest costs"
+    }
+   ],
+   "answer": "A",
+   "why": "In a back-to-back deal the two sets of deadlines must fit together."
+  },
+  {
+   "type": "fill",
+   "prompt": "Buying and selling the same cargo, with each contract mirroring the other, is a ____ deal.",
+   "answer": "back-to-back",
+   "bank": [
+    "back-to-back",
+    "spot",
+    "term",
+    "swap"
+   ],
+   "why": "Back-to-back means the sale mirrors the purchase."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The buyer's LC expires on 10 March, but the B/L is expected on 14 March. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask for the LC to be extended before loading"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, the bank will pay anyway"
+    },
+    {
+     "key": "C",
+     "text": "Change the B/L date"
+    }
+   ],
+   "answer": "A",
+   "why": "Documents presented after LC expiry can be refused."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under an open cargo policy, Ops need not declare each shipment to the insurer.",
+   "answer": "False",
+   "why": "Each shipment is declared under the open cover."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The buyer must declare its QP 5 days before the shipment month and has not. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remind them before the deadline and record what is declared or defaulted"
+    },
+    {
+     "key": "B",
+     "text": "Pick a QP for them"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it"
+    }
+   ],
+   "answer": "A",
+   "why": "Missed declarations trigger the contract default, which changes pricing and hedging."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is a non-standard term?",
+   "options": [
+    {
+     "key": "A",
+     "text": "NOR can only be tendered in office hours"
+    },
+    {
+     "key": "B",
+     "text": "Payment 30 days after B/L"
+    },
+    {
+     "key": "C",
+     "text": "Laycan of 3 days"
+    }
+   ],
+   "answer": "A",
+   "why": "Office-hours NOR delays laytime and is worth a flag."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your purchase allows 24 hours laytime, your sale 36 hours. Discharge takes 60 hours at $50,000/day. How much demurrage can you not pass on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$25,000"
+    },
+    {
+     "key": "B",
+     "text": "$50,000"
+    },
+    {
+     "key": "C",
+     "text": "$0"
+    }
+   ],
+   "answer": "A",
+   "why": "You pay 36 h to your seller and recover 24 h from your buyer: 12 h = half a day = $25,000."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who must hear the buyer's QP choice besides Ops?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The hedge desk"
+    },
+    {
+     "key": "B",
+     "text": "The ship's master"
+    },
+    {
+     "key": "C",
+     "text": "The port agent"
+    }
+   ],
+   "answer": "A",
+   "why": "The QP decides which month prices, so the hedge must follow."
+  }
+ ],
+ "6.2": [
+  {
+   "type": "fill",
+   "prompt": "A vessel nomination gives the ship's name, IMO number, size and ____.",
+   "answer": "ETA",
+   "bank": [
+    "ETA",
+    "B/L",
+    "LC",
+    "OSP"
+   ],
+   "why": "The ETA tells the other side when to expect the ship."
+  },
+  {
+   "type": "mc",
+   "prompt": "A seller nominated 'TBN'. When must the ship be named?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By the deadline in the contract"
+    },
+    {
+     "key": "B",
+     "text": "Only on arrival"
+    },
+    {
+     "key": "C",
+     "text": "Never"
+    }
+   ],
+   "answer": "A",
+   "why": "TBN must be replaced by a named ship within the contract's deadline."
+  },
+  {
+   "type": "mc",
+   "prompt": "On an FOB deal, how do you know who narrows the laycan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The contract says; often the seller, from the terminal programme"
+    },
+    {
+     "key": "B",
+     "text": "Always the buyer"
+    },
+    {
+     "key": "C",
+     "text": "The inspector decides"
+    }
+   ],
+   "answer": "A",
+   "why": "Narrowing rights are contractual and vary by grade and GT&C."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your nominated ship breaks down. The contract allows a substitute 'not to be unreasonably refused'. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nominate a similar ship and ask the other side to accept it"
+    },
+    {
+     "key": "B",
+     "text": "Send any ship without telling them"
+    },
+    {
+     "key": "C",
+     "text": "Cancel the deal"
+    }
+   ],
+   "answer": "A",
+   "why": "Substitution needs a similar ship and normally the other side's acceptance."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does 'TBN' on a nomination mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To be nominated"
+    },
+    {
+     "key": "B",
+     "text": "To be negotiated"
+    },
+    {
+     "key": "C",
+     "text": "Tonnes by number"
+    }
+   ],
+   "answer": "A",
+   "why": "The ship will be named later."
+  },
+  {
+   "type": "fill",
+   "prompt": "Instructions telling the agent how to issue the B/L are ____ instructions.",
+   "answer": "documentary",
+   "bank": [
+    "documentary",
+    "voyage",
+    "loading",
+    "payment"
+   ],
+   "why": "Documentary instructions fix the shipper, consignee and notify party."
+  },
+  {
+   "type": "mc",
+   "prompt": "In documentary instructions, a consignee 'to order' means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The B/L can be transferred by endorsement"
+    },
+    {
+     "key": "B",
+     "text": "The cargo goes to the shipowner"
+    },
+    {
+     "key": "C",
+     "text": "The buyer is unknown forever"
+    }
+   ],
+   "answer": "A",
+   "why": "An order B/L lets title pass down the chain."
+  },
+  {
+   "type": "tf",
+   "prompt": "A terminal berth should be booked before the ship arrives.",
+   "answer": "True",
+   "why": "Without a berth the ship waits, and someone pays for it."
+  },
+  {
+   "type": "mc",
+   "prompt": "What happens to an unused LNG regas slot?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can be lost"
+    },
+    {
+     "key": "B",
+     "text": "It is refunded automatically"
+    },
+    {
+     "key": "C",
+     "text": "It moves to next year"
+    }
+   ],
+   "answer": "A",
+   "why": "Many regas terminals use 'use it or lose it' rules."
+  },
+  {
+   "type": "tf",
+   "prompt": "An unused regas slot can often be released or lost if it is not given up by the terminal's deadline.",
+   "answer": "True",
+   "why": "Regas terminals use 'use it or lose it' rules with notice deadlines."
+  }
+ ],
+ "6.3": [
+  {
+   "type": "tf",
+   "prompt": "The shipowner does its own vetting for the charterer.",
+   "answer": "False",
+   "why": "Vetting is done by the charterer's team or a third party."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which service is widely used to vet dry bulk ships?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RightShip"
+    },
+    {
+     "key": "B",
+     "text": "SIRE"
+    },
+    {
+     "key": "C",
+     "text": "Q88"
+    }
+   ],
+   "answer": "A",
+   "why": "RightShip is the main dry bulk vetting tool; SIRE is the tanker inspection database."
+  },
+  {
+   "type": "tf",
+   "prompt": "A SIRE 2.0 report says more about the current crew than an old report does.",
+   "answer": "True",
+   "why": "SIRE 2.0 looks at how the crew on board actually works."
+  },
+  {
+   "type": "scenario",
+   "prompt": "An Aframax with a 44 m beam is nominated, and the berth limit is 42 m. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reject it for the berth and ask for another ship"
+    },
+    {
+     "key": "B",
+     "text": "Accept it, vetting passed"
+    },
+    {
+     "key": "C",
+     "text": "Ask for a discount"
+    }
+   ],
+   "answer": "A",
+   "why": "Terminal limits are physical; a ship that does not fit cannot berth."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is checked in sanctions screening?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Owner, manager, flag and AIS history"
+    },
+    {
+     "key": "B",
+     "text": "Crew names only"
+    },
+    {
+     "key": "C",
+     "text": "The cargo's colour"
+    }
+   ],
+   "answer": "A",
+   "why": "Screening looks at who controls the ship and where it has been."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A nominated tanker's AIS went dark for 5 days near a sanctioned port. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Escalate to compliance before accepting"
+    },
+    {
+     "key": "B",
+     "text": "Accept, AIS gaps are normal"
+    },
+    {
+     "key": "C",
+     "text": "Ask for a discount"
+    }
+   ],
+   "answer": "A",
+   "why": "Unexplained AIS gaps are a sanctions red flag."
+  },
+  {
+   "type": "tf",
+   "prompt": "A SIRE report from two years ago carries the same weight as last month's.",
+   "answer": "False",
+   "why": "Older reports say less about the ship and crew today."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why is screening done by IMO number rather than ship name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Names change; the IMO number stays for life"
+    },
+    {
+     "key": "B",
+     "text": "Names are secret"
+    },
+    {
+     "key": "C",
+     "text": "IMO numbers show the cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "Ships are renamed often, especially in the shadow fleet."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A terminal's age limit is 20 years and the nominated ship is 22 years old. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The terminal can refuse it, so a substitute is needed"
+    },
+    {
+     "key": "B",
+     "text": "It loads anyway"
+    },
+    {
+     "key": "C",
+     "text": "Only the freight changes"
+    }
+   ],
+   "answer": "A",
+   "why": "Age limits are part of terminal acceptance."
+  },
+  {
+   "type": "tf",
+   "prompt": "Terminals can set a maximum ship age.",
+   "answer": "True",
+   "why": "Many terminals refuse ships older than a set age."
+  },
+  {
+   "type": "tf",
+   "prompt": "RightShip is mainly used for dry bulk ships, though it also rates tankers.",
+   "answer": "True",
+   "why": "RightShip is the main dry bulk vetting tool and also scores tankers; SIRE is the tanker inspection database."
+  }
+ ],
+ "6.4a": [
+  {
+   "type": "fill",
+   "prompt": "A NOR is valid only when the ship has arrived and is ____.",
+   "answer": "ready",
+   "bank": [
+    "ready",
+    "insured",
+    "empty",
+    "chartered"
+   ],
+   "why": "NOR means the ship is truly ready to load or discharge."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does free pratique mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health clearance from the port"
+    },
+    {
+     "key": "B",
+     "text": "Free berth time"
+    },
+    {
+     "key": "C",
+     "text": "A waived freight cost"
+    }
+   ],
+   "answer": "A",
+   "why": "Some contracts require it before NOR is valid."
+  },
+  {
+   "type": "tf",
+   "prompt": "ETA notices are usually sent at 72, 48 and 24 hours before arrival.",
+   "answer": "True",
+   "why": "These notices let the terminal and agent prepare."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A seller's cargo was moved ship-to-ship in a designated STS area at the discharge port. AIS was on throughout and documents are clean. What is it most likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal STS, though still screened"
+    },
+    {
+     "key": "B",
+     "text": "Certainly a sanctions breach"
+    },
+    {
+     "key": "C",
+     "text": "An LNG heel"
+    }
+   ],
+   "answer": "A",
+   "why": "STS has normal uses, such as lightering, but it is always screened."
+  },
+  {
+   "type": "mc",
+   "prompt": "A daily ops line-up lists, for each cargo:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Position, ETA, next deadline and open issues"
+    },
+    {
+     "key": "B",
+     "text": "Only the price"
+    },
+    {
+     "key": "C",
+     "text": "Only the counterparty"
+    }
+   ],
+   "answer": "A",
+   "why": "The line-up shows where every cargo is and what comes next."
+  },
+  {
+   "type": "fill",
+   "prompt": "LNG kept in tanks after discharge to keep them cold is the ____.",
+   "answer": "heel",
+   "bank": [
+    "heel",
+    "boil-off",
+    "ullage",
+    "slops"
+   ],
+   "why": "The heel keeps tanks cold for the next loading."
+  }
+ ],
+ "6.4b": [
+  {
+   "type": "fill",
+   "prompt": "TML stands for transportable moisture ____.",
+   "answer": "limit",
+   "bank": [
+    "limit",
+    "level",
+    "loss",
+    "load"
+   ],
+   "why": "Above the TML, a concentrate can liquefy at sea."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Metal waits 100 days in an LME load-out queue at $0.50/t a day. What does 1,000 t cost in rent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$50,000"
+    },
+    {
+     "key": "B",
+     "text": "$5,000"
+    },
+    {
+     "key": "C",
+     "text": "$500"
+    }
+   ],
+   "answer": "A",
+   "why": "100 × $0.50 × 1,000 t = $50,000."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why is liquefaction dangerous?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cargo can shift and capsize the ship"
+    },
+    {
+     "key": "B",
+     "text": "It changes the price"
+    },
+    {
+     "key": "C",
+     "text": "It slows unloading"
+    }
+   ],
+   "answer": "A",
+   "why": "Wet cargo can act like liquid and make the ship unstable."
+  },
+  {
+   "type": "tf",
+   "prompt": "While metal waits in an LME load-out queue, rent is usually still paid.",
+   "answer": "True",
+   "why": "Rent runs in the queue, though LME rules cap it in very long queues."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a release order do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tells the warehouse to release metal to a named party"
+    },
+    {
+     "key": "B",
+     "text": "Releases the price"
+    },
+    {
+     "key": "C",
+     "text": "Cancels the trade"
+    }
+   ],
+   "answer": "A",
+   "why": "Release orders move metal in private warehouses."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A container's VGM was never sent. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The box is not loaded on the ship"
+    },
+    {
+     "key": "B",
+     "text": "It loads with an estimate"
+    },
+    {
+     "key": "C",
+     "text": "The ship waits for it"
+    }
+   ],
+   "answer": "A",
+   "why": "No VGM, no loading under SOLAS."
+  },
+  {
+   "type": "fill",
+   "prompt": "The period before container demurrage and detention start is free ____.",
+   "answer": "time",
+   "bank": [
+    "time",
+    "laytime",
+    "rent",
+    "float"
+   ],
+   "why": "After free time, charges run."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does VGM stand for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Verified gross mass"
+    },
+    {
+     "key": "B",
+     "text": "Vessel general manifest"
+    },
+    {
+     "key": "C",
+     "text": "Variable grade metal"
+    }
+   ],
+   "answer": "A",
+   "why": "VGM is the container's verified weight, required before loading."
+  },
+  {
+   "type": "tf",
+   "prompt": "Container detention is charged for keeping a container outside the terminal too long.",
+   "answer": "True",
+   "why": "Demurrage is inside the terminal; detention is outside."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your copper cathode containers are stuck at port for 10 days with 5 days free time. What do you expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Container demurrage charges for the extra days"
+    },
+    {
+     "key": "B",
+     "text": "No charges"
+    },
+    {
+     "key": "C",
+     "text": "Vessel demurrage"
+    }
+   ],
+   "answer": "A",
+   "why": "After free time, container charges apply."
+  }
+ ],
+ "6.5": [
+  {
+   "type": "tf",
+   "prompt": "Colonial ships gasoline, jet and diesel in the same pipe, one batch after another.",
+   "answer": "True",
+   "why": "Products pipelines move batches in cycles."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Nominations total 1,200 kb/d on a 1,000 kb/d line. You nominated 120 kb/d. Roughly what do you ship?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 100 kb/d"
+    },
+    {
+     "key": "B",
+     "text": "120 kb/d"
+    },
+    {
+     "key": "C",
+     "text": "60 kb/d"
+    }
+   ],
+   "answer": "A",
+   "why": "Prorationing cuts everyone by the same share: 1,000/1,200 ≈ 83%."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is the first US gas nomination cycle for the next day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Timely"
+    },
+    {
+     "key": "B",
+     "text": "Evening"
+    },
+    {
+     "key": "C",
+     "text": "Intraday 3"
+    }
+   ],
+   "answer": "A",
+   "why": "Timely is due at 13:00 Central the day before."
+  },
+  {
+   "type": "fill",
+   "prompt": "The European gas day starts at ____ CET.",
+   "answer": "06:00",
+   "bank": [
+    "06:00",
+    "09:00",
+    "00:00",
+    "14:00"
+   ],
+   "why": "It runs 06:00 to 06:00 CET."
+  },
+  {
+   "type": "tf",
+   "prompt": "ERCOT is the main grid operator for most of Texas.",
+   "answer": "True",
+   "why": "ERCOT runs the Texas grid and its power markets."
+  }
+ ],
+ "6.6": [
+  {
+   "type": "scenario",
+   "prompt": "A buyer is given $0.30/bbl off a 700,000 bbl cargo. What is the credit note?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$210,000"
+    },
+    {
+     "key": "B",
+     "text": "$21,000"
+    },
+    {
+     "key": "C",
+     "text": "$2,100,000"
+    }
+   ],
+   "answer": "A",
+   "why": "0.30 × 700,000 = $210,000."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who must send Settlements complete figures and documents?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Operations"
+    },
+    {
+     "key": "B",
+     "text": "The broker"
+    },
+    {
+     "key": "C",
+     "text": "The inspector directly to the buyer"
+    }
+   ],
+   "answer": "A",
+   "why": "Ops passes figures and documents so Settlements can invoice."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A B/L of 1,000,000 bbl, outturn 997,000 bbl, price $75. The contract invoices on outturn. What is invoiced?",
+   "options": [
+    {
+     "key": "A",
+     "text": "997,000 × $75"
+    },
+    {
+     "key": "B",
+     "text": "1,000,000 × $75"
+    },
+    {
+     "key": "C",
+     "text": "The average of the two"
+    }
+   ],
+   "answer": "A",
+   "why": "The contract decides; here it is outturn."
+  },
+  {
+   "type": "fill",
+   "prompt": "A note that increases what the buyer owes is a ____ note.",
+   "answer": "debit",
+   "bank": [
+    "debit",
+    "credit",
+    "delivery",
+    "release"
+   ],
+   "why": "Debit notes add; credit notes subtract."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under 'B/L date is day 0', a 10 March B/L makes day 30:",
+   "options": [
+    {
+     "key": "A",
+     "text": "9 April"
+    },
+    {
+     "key": "B",
+     "text": "10 April"
+    },
+    {
+     "key": "C",
+     "text": "8 April"
+    }
+   ],
+   "answer": "A",
+   "why": "Counting 30 days from 10 March as day 0 gives 9 April."
+  },
+  {
+   "type": "scenario",
+   "prompt": "10,000 wet tonnes of concentrate at 8% moisture. How many dry tonnes are paid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "9,200 dmt"
+    },
+    {
+     "key": "B",
+     "text": "10,000 dmt"
+    },
+    {
+     "key": "C",
+     "text": "10,800 dmt"
+    }
+   ],
+   "answer": "A",
+   "why": "10,000 × (1 − 0.08) = 9,200."
+  }
+ ],
+ "6.7": [
+  {
+   "type": "fill",
+   "prompt": "Time used beyond laytime is paid as ____.",
+   "answer": "demurrage",
+   "bank": [
+    "demurrage",
+    "despatch",
+    "freight",
+    "rent"
+   ],
+   "why": "Demurrage compensates for delay."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Laytime 36 hours, time used 84 hours, demurrage $40,000/day. What is the claim?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$80,000"
+    },
+    {
+     "key": "B",
+     "text": "$140,000"
+    },
+    {
+     "key": "C",
+     "text": "$60,000"
+    }
+   ],
+   "answer": "A",
+   "why": "48 excess hours = 2 days × $40,000."
+  },
+  {
+   "type": "tf",
+   "prompt": "A claim sent before the time bar but without the documents the contract requires may still fail.",
+   "answer": "True",
+   "why": "Many contracts need full documents within the time bar."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Transit loss is 0.4% and the contract allows 0.5%. Is there a quantity claim?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No, it is within the allowance"
+    },
+    {
+     "key": "B",
+     "text": "Yes, for 0.4%"
+    },
+    {
+     "key": "C",
+     "text": "Yes, for 0.9%"
+    }
+   ],
+   "answer": "A",
+   "why": "Only losses above the allowance can be claimed."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your buyer files a claim on day 20. Your supplier's time bar is 60 days. When do you pass it on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At once, with all documents"
+    },
+    {
+     "key": "B",
+     "text": "On day 59"
+    },
+    {
+     "key": "C",
+     "text": "After you settle with the buyer"
+    }
+   ],
+   "answer": "A",
+   "why": "Pass claims on quickly so the time bar does not run out."
+  },
+  {
+   "type": "fill",
+   "prompt": "The deadline to bring a claim with full documents is the time ____.",
+   "answer": "bar",
+   "bank": [
+    "bar",
+    "limit",
+    "line",
+    "window"
+   ],
+   "why": "Miss the time bar and the claim is lost."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Laytime 48 hours, time used 36 hours, demurrage $40,000/day, despatch at half rate. What is the despatch?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$10,000"
+    },
+    {
+     "key": "B",
+     "text": "$20,000"
+    },
+    {
+     "key": "C",
+     "text": "$40,000"
+    }
+   ],
+   "answer": "A",
+   "why": "12 h = 0.5 day × $20,000 = $10,000."
+  },
+  {
+   "type": "tf",
+   "prompt": "Every oil charter pays despatch.",
+   "answer": "False",
+   "why": "Many oil charters have no despatch at all."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A buyer finds off-spec at discharge, but the contract says load-port inspection is final and binding. What is likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The claim usually fails unless fraud or manifest error is shown"
+    },
+    {
+     "key": "B",
+     "text": "The buyer is paid in full"
+    },
+    {
+     "key": "C",
+     "text": "The cargo is returned"
+    }
+   ],
+   "answer": "A",
+   "why": "Final and binding load results normally win."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under 'final and binding' load-port terms, a discharge-port test alone rarely wins a quality claim.",
+   "answer": "True",
+   "why": "Load results normally decide quality."
+  }
+ ],
+ "6.8": [
+  {
+   "type": "tf",
+   "prompt": "If a ship misses the laycan, the buyer may have the right to cancel.",
+   "answer": "True",
+   "why": "Missing the laycan can give the other side cancellation rights."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is NOT a usual way to handle off-spec cargo?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change the B/L to show on-spec"
+    },
+    {
+     "key": "B",
+     "text": "Discount the price"
+    },
+    {
+     "key": "C",
+     "text": "Blend it"
+    }
+   ],
+   "answer": "A",
+   "why": "Falsifying documents is fraud; discount, blend or reject are the options."
+  },
+  {
+   "type": "fill",
+   "prompt": "The contaminant found in Druzhba crude in 2019 was organic ____.",
+   "answer": "chlorides",
+   "bank": [
+    "chlorides",
+    "sulphides",
+    "metals",
+    "waxes"
+   ],
+   "why": "Organic chlorides damage refinery units."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Originals are still at the bank and the ship is at the discharge port. What usually happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Discharge against a delivery LOI from the charterer to the owner, as the contracts allow"
+    },
+    {
+     "key": "B",
+     "text": "The ship waits until the originals arrive, always"
+    },
+    {
+     "key": "C",
+     "text": "The cargo is sold again"
+    }
+   ],
+   "answer": "A",
+   "why": "The delivery LOI protects the owner who releases without B/Ls."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who must usually agree to a change of discharge port?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The shipowner, under the charter"
+    },
+    {
+     "key": "B",
+     "text": "The inspector"
+    },
+    {
+     "key": "C",
+     "text": "The port agent alone"
+    }
+   ],
+   "answer": "A",
+   "why": "The owner agrees, often against an LOI."
+  },
+  {
+   "type": "tf",
+   "prompt": "Force majeure notice can be given in any form, at any time.",
+   "answer": "False",
+   "why": "It must follow the contract's form and timing exactly."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A strike closes the load port for a week. The contract has a force majeure clause. What do you do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the trader and legal, and check the notice rules"
+    },
+    {
+     "key": "B",
+     "text": "Declare force majeure yourself by phone"
+    },
+    {
+     "key": "C",
+     "text": "Wait until the strike ends"
+    }
+   ],
+   "answer": "A",
+   "why": "Escalate early and follow the contract's notice steps."
+  },
+  {
+   "type": "mc",
+   "prompt": "In 2020 CNOOC declared force majeure on LNG cargoes. How did Shell and Total respond?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They rejected it"
+    },
+    {
+     "key": "B",
+     "text": "They accepted it at once"
+    },
+    {
+     "key": "C",
+     "text": "They cancelled all contracts"
+    }
+   ],
+   "answer": "A",
+   "why": "Lower demand alone usually does not qualify."
+  },
+  {
+   "type": "mc",
+   "prompt": "You doubt whether a ship's owner is sanctioned. Who do you escalate to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Compliance"
+    },
+    {
+     "key": "B",
+     "text": "Chartering"
+    },
+    {
+     "key": "C",
+     "text": "The broker"
+    }
+   ],
+   "answer": "A",
+   "why": "Sanctions questions go to compliance."
+  },
+  {
+   "type": "tf",
+   "prompt": "A ship that misses its laycan can be given a new laycan if both sides agree in writing.",
+   "answer": "True",
+   "why": "Extensions are common if agreed and recorded."
+  }
+ ]
+}

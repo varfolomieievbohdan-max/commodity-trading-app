@@ -13,7 +13,7 @@ import { RoomDecor } from '@/components/RoomDecor';
 import { StreakFlame } from '@/components/StreakFlame';
 import { nextLesson, roomHasContent, roomOpen } from '@/lib/access';
 import { RANKS, earnedRank, roomShare } from '@/lib/ranks';
-import { didShiftToday, liveStreak, markRankSeen, useHydrated, useProgress } from '@/lib/progress';
+import { didShiftToday, dueReview, liveStreak, markRankSeen, useHydrated, useProgress } from '@/lib/progress';
 import { ROOMS, type Room, type RoomId } from '@/lib/rooms';
 
 const pct = (v: number, of: number) => `${(v / of) * 100}%`;
@@ -40,6 +40,7 @@ export default function Office() {
     openDoor(`/room/${room.id}/`, room.name);
   };
 
+  const due = ready ? dueReview(p).length : 0;
   const upNext = ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r))
     .map((r) => nextLesson(p, r))
     .find(Boolean);
@@ -62,15 +63,28 @@ export default function Office() {
       </div>
 
       <h1 className="mb-1 mt-5 font-serif text-[38px] font-medium leading-none">The Office</h1>
-      <p className="mb-4 text-[13px] text-muted">
-        {!ready
-          ? ' '
-          : didShiftToday(p)
-            ? 'Shift logged for today. Keep going or come back tomorrow.'
-            : upNext
-              ? `Today's shift: Lesson ${upNext.id}, ${upNext.title}.`
-              : 'Step through an open door to start a lesson.'}
+      <p className="mb-3 text-[13px] text-muted">
+        {!ready ? ' ' : didShiftToday(p) ? 'Shift logged for today. Keep going or come back tomorrow.' : 'Step through an open door, or pick up where you left off.'}
       </p>
+
+      {ready && (upNext || due > 0) && (
+        <div className="mb-4 flex flex-col gap-2">
+          {upNext && (
+            <Link href={`/lesson/${upNext.id}/`} className="flex items-center justify-between gap-3 border border-brass bg-panel2 px-4 py-3">
+              <span className="flex min-w-0 flex-col">
+                <span className="text-[12px] tracking-[0.14em] text-brass">CONTINUE · LESSON {upNext.id}{p.parts?.[upNext.id] ? ` · PART ${p.parts[upNext.id].done + 1}` : ''}</span>
+                <span className="truncate font-serif text-[20px] leading-tight text-cream">{upNext.title}</span>
+              </span>
+              <span aria-hidden className="text-xl text-brass">→</span>
+            </Link>
+          )}
+          {due > 0 && (
+            <Link href="/review/" className="w-fit border border-line3 px-3 py-1.5 text-[12px] tracking-[0.1em] text-paper">
+              REVIEW · {due} DUE
+            </Link>
+          )}
+        </div>
+      )}
 
       <div className="relative mx-auto w-full max-w-[350px]" style={{ aspectRatio: '350 / 520' }}>
         {ROOMS.map((room) => {
@@ -91,7 +105,7 @@ export default function Office() {
               <RoomDecor id={room.id} open={open} />
               {open ? (
                 <>
-                  {isFloor && <span className="absolute left-4 top-3 text-[10px] tracking-[0.2em] text-brass">OPEN</span>}
+                  {isFloor && <span className="absolute left-4 top-3 text-[11.5px] tracking-[0.2em] text-brass">OPEN</span>}
                   <span className={`absolute flex items-end justify-between ${isFloor ? 'bottom-3 left-4 right-4' : 'bottom-3 left-3.5 right-3'}`}>
                     <span className="flex flex-col gap-0.5">
                       <span className={`font-serif leading-[1.1] text-cream ${isFloor ? 'text-2xl' : 'text-xl'}`}>{room.name}</span>

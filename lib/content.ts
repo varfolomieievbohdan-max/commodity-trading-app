@@ -1,6 +1,6 @@
 import raw from '@/data/lessons.json';
 
-export type Rank = 'intern' | 'ta' | 'ops';
+export type Rank = 'intern' | 'ta' | 'ops' | 'senior';
 export type QType = 'mc' | 'scenario' | 'tf' | 'fill';
 
 export interface Question {
@@ -12,6 +12,8 @@ export interface Question {
   answer: string;
   why: string;
   rank: Rank;
+  /** Index of the key point this question tests. */
+  point: number;
 }
 
 export interface Lesson {
@@ -32,6 +34,8 @@ export const CATEGORY_TITLES: Record<number, string> = {
   4: 'Pricing and benchmarks',
   5: 'Trader Assistant work',
   6: 'Operator workflow',
+  7: 'Delivery terms and contracts',
+  8: 'Documents and payment',
 };
 
 const byId = new Map(LESSONS.map((l) => [l.id, l]));
@@ -40,3 +44,27 @@ const byQ = new Map(LESSONS.flatMap((l) => l.questions.map((q) => [q.id, q] as c
 export const getLesson = (id: string) => byId.get(id);
 export const getQuestion = (id: string) => byQ.get(id);
 export const lessonOfQuestion = (qid: string) => qid.split('-q')[0];
+
+/** A lesson is played in short parts of up to 4 key points, each saved on its own. */
+export interface Part {
+  index: number;
+  points: number[];
+  questions: Question[];
+}
+
+export function lessonParts(lesson: Lesson): Part[] {
+  const n = lesson.keyPoints.length;
+  const count = Math.max(1, Math.ceil(n / 4));
+  const parts: Part[] = [];
+  let start = 0;
+  for (let k = 0; k < count; k++) {
+    const size = Math.floor(n / count) + (k < n % count ? 1 : 0);
+    const points = Array.from({ length: size }, (_, i) => start + i);
+    parts.push({ index: k, points, questions: lesson.questions.filter((q) => points.includes(q.point)) });
+    start += size;
+  }
+  return parts;
+}
+
+/** Questions asked right after a point: up to 2, leaving the rest for the part recap. */
+export const checksFor = (qs: Question[]) => qs.slice(0, Math.min(2, Math.ceil(qs.length / 2)));

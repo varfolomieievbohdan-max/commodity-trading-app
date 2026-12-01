@@ -1,0 +1,714 @@
+{
+ "2.1": [
+  {
+   "type": "mc",
+   "prompt": "Who runs a trading book day to day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The trader"
+    },
+    {
+     "key": "B",
+     "text": "The originator"
+    },
+    {
+     "key": "C",
+     "text": "The settlements team"
+    }
+   ],
+   "answer": "A",
+   "why": "The trader manages the book's positions and P&L every day."
+  },
+  {
+   "type": "tf",
+   "prompt": "Trader Assistants are part of the front office.",
+   "answer": "True",
+   "why": "Front office covers traders, originators, TAs and analysts: the people who make and manage deals."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who executes a deal after it has been agreed: nominations, ships, inspectors, documents?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The operator"
+    },
+    {
+     "key": "B",
+     "text": "The trader"
+    },
+    {
+     "key": "C",
+     "text": "Compliance"
+    }
+   ],
+   "answer": "A",
+   "why": "The operator turns the agreed deal into a real movement of product."
+  },
+  {
+   "type": "fill",
+   "prompt": "The team that hires ships is ____.",
+   "answer": "chartering",
+   "bank": [
+    "chartering",
+    "credit",
+    "contracts",
+    "compliance"
+   ],
+   "why": "Chartering fixes vessels for the desk's cargoes."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who invoices the buyer and chases payment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Settlements"
+    },
+    {
+     "key": "B",
+     "text": "Risk"
+    },
+    {
+     "key": "C",
+     "text": "Originators"
+    }
+   ],
+   "answer": "A",
+   "why": "Settlements issues invoices and makes sure the money arrives."
+  },
+  {
+   "type": "tf",
+   "prompt": "Compliance checks counterparties, vessels and sanctions.",
+   "answer": "True",
+   "why": "Compliance screens who you trade with and which ships you use, including sanctions checks."
+  },
+  {
+   "type": "mc",
+   "prompt": "A ship was delayed at the discharge port and the desk wants to recover demurrage from the buyer. Which team handles it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Claims"
+    },
+    {
+     "key": "B",
+     "text": "Chartering"
+    },
+    {
+     "key": "C",
+     "text": "Credit"
+    }
+   ],
+   "answer": "A",
+   "why": "The claims team builds and recovers demurrage and quality claims."
+  },
+  {
+   "type": "fill",
+   "prompt": "The ____ drafts and checks the contract paperwork against the agreed terms.",
+   "answer": "contracts team",
+   "bank": [
+    "contracts team",
+    "chartering team",
+    "credit team",
+    "claims team"
+   ],
+   "why": "Contracts drafts and checks the paperwork so it matches the deal."
+  },
+  {
+   "type": "tf",
+   "prompt": "Risk tracks positions and P&L.",
+   "answer": "True",
+   "why": "Risk monitors the book's exposure and P&L independently of the traders."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A new buyer wants a cargo on open credit for $40 million. The trader is keen. Who must agree before the deal is done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Credit, and compliance for KYC"
+    },
+    {
+     "key": "B",
+     "text": "Only the operator"
+    },
+    {
+     "key": "C",
+     "text": "Only the TA"
+    }
+   ],
+   "answer": "A",
+   "why": "Credit must approve the limit and compliance must clear the new counterparty before any deal."
+  },
+  {
+   "type": "tf",
+   "prompt": "An originator mainly trades spot cargoes day to day.",
+   "answer": "False",
+   "why": "Originators build long-term supply and offtake deals. Day-to-day spot trading is the trader's job."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which team checks a new vessel against sanctions lists?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Compliance"
+    },
+    {
+     "key": "B",
+     "text": "Settlements"
+    },
+    {
+     "key": "C",
+     "text": "Risk"
+    }
+   ],
+   "answer": "A",
+   "why": "Compliance screens counterparties and vessels, including sanctions checks."
+  }
+ ],
+ "2.2": [
+  {
+   "type": "mc",
+   "prompt": "What does 'on subs' mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The deal is agreed but not binding until conditions clear"
+    },
+    {
+     "key": "B",
+     "text": "The deal is cancelled"
+    },
+    {
+     "key": "C",
+     "text": "The cargo is being substituted"
+    }
+   ],
+   "answer": "A",
+   "why": "Subjects are conditions, such as vessel acceptance or credit approval, that must clear before the deal binds."
+  },
+  {
+   "type": "tf",
+   "prompt": "The recap is the full, final contract.",
+   "answer": "False",
+   "why": "The recap is the first written record of the main terms. The full contract follows."
+  },
+  {
+   "type": "fill",
+   "prompt": "The first written record of a deal's main terms is the ____.",
+   "answer": "recap",
+   "bank": [
+    "recap",
+    "invoice",
+    "B/L",
+    "nomination"
+   ],
+   "why": "The recap summarises what was agreed: product, quantity, price, dates and terms."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is deal capture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Booking the deal in the ETRM"
+    },
+    {
+     "key": "B",
+     "text": "Winning a deal from a competitor"
+    },
+    {
+     "key": "C",
+     "text": "Loading the cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "Deal capture is entering the trade into the ETRM, which feeds risk, ops and invoicing."
+  },
+  {
+   "type": "mc",
+   "prompt": "A cargo is priced on the average of March. When should the hedge be executed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Across March, in line with the pricing days"
+    },
+    {
+     "key": "B",
+     "text": "All on 1 January"
+    },
+    {
+     "key": "C",
+     "text": "After the invoice is paid"
+    }
+   ],
+   "answer": "A",
+   "why": "The hedge must match the pricing period so the physical price and the hedge move together."
+  },
+  {
+   "type": "fill",
+   "prompt": "A deal is \"done, subject to ____ approval\" until the firm's credit team signs off.",
+   "answer": "credit",
+   "bank": [
+    "credit",
+    "vessel",
+    "terminal",
+    "board"
+   ],
+   "why": "A credit subject means the deal waits for the counterparty limit to be approved."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which order is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Negotiate, recap, deal capture, operations, invoice, claims"
+    },
+    {
+     "key": "B",
+     "text": "Invoice, recap, negotiate, claims"
+    },
+    {
+     "key": "C",
+     "text": "Operations, negotiate, recap, deal capture"
+    }
+   ],
+   "answer": "A",
+   "why": "That is the basic life of a trade, from talking to the counterparty to closing the last claim."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You buy a cargo priced on the March average and sell it to a customer at a fixed price agreed today. What is your price risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You are short the March average until you hedge"
+    },
+    {
+     "key": "B",
+     "text": "None, the deals offset"
+    },
+    {
+     "key": "C",
+     "text": "You are long the flat price today"
+    }
+   ],
+   "answer": "A",
+   "why": "Your cost floats with March while your sale is fixed. If March prices rise, you lose, so you buy a March swap or futures to hedge."
+  },
+  {
+   "type": "tf",
+   "prompt": "A recap should go out as soon as possible after the deal is done.",
+   "answer": "True",
+   "why": "A quick recap catches misunderstandings while they are cheap to fix."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is a typical subject in an oil deal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Subject to vessel acceptance"
+    },
+    {
+     "key": "B",
+     "text": "Subject to the weather"
+    },
+    {
+     "key": "C",
+     "text": "Subject to the trader's mood"
+    }
+   ],
+   "answer": "A",
+   "why": "Vessel acceptance, credit and management approval are common subjects."
+  },
+  {
+   "type": "tf",
+   "prompt": "Once a deal is booked in the ETRM, operations, risk and invoicing all work from that booking.",
+   "answer": "True",
+   "why": "The ETRM is the single source each team reads, which is why the booking must be right."
+  }
+ ],
+ "2.3": [
+  {
+   "type": "fill",
+   "prompt": "ETRM stands for energy trading and ____ management.",
+   "answer": "risk",
+   "bank": [
+    "risk",
+    "revenue",
+    "route",
+    "resource"
+   ],
+   "why": "An ETRM holds deals, positions, risk and P&L in one system."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is an ETRM?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Endur"
+    },
+    {
+     "key": "B",
+     "text": "Kpler"
+    },
+    {
+     "key": "C",
+     "text": "Q88"
+    },
+    {
+     "key": "D",
+     "text": "ICE Chat"
+    }
+   ],
+   "answer": "A",
+   "why": "Endur is an ETRM. Kpler tracks ships, Q88 holds tanker data, ICE Chat is messaging."
+  },
+  {
+   "type": "tf",
+   "prompt": "Python is increasingly used on desks alongside Excel.",
+   "answer": "True",
+   "why": "Many desks now use Python for reports, data and analysis next to Excel."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where does a TA usually build an arb sheet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excel or Python"
+    },
+    {
+     "key": "B",
+     "text": "The PRA's website"
+    },
+    {
+     "key": "C",
+     "text": "The bill of lading"
+    }
+   ],
+   "answer": "A",
+   "why": "Arb and economics sheets are spreadsheet or Python models fed by prices."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where does a trader look for price reporting agency (PRA) assessments and market news?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Platts or Argus screens"
+    },
+    {
+     "key": "B",
+     "text": "The ETRM only"
+    },
+    {
+     "key": "C",
+     "text": "Q88"
+    }
+   ],
+   "answer": "A",
+   "why": "PRA screens carry the daily assessments and news."
+  },
+  {
+   "type": "fill",
+   "prompt": "Ships broadcast their position through ____.",
+   "answer": "AIS",
+   "bank": [
+    "AIS",
+    "SIRE",
+    "ETRM",
+    "Q88"
+   ],
+   "why": "AIS (Automatic Identification System) transponders broadcast a ship's position, speed and identity."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which tool helps vet a tanker's inspection history?",
+   "options": [
+    {
+     "key": "A",
+     "text": "SIRE"
+    },
+    {
+     "key": "B",
+     "text": "Bloomberg"
+    },
+    {
+     "key": "C",
+     "text": "Endur"
+    }
+   ],
+   "answer": "A",
+   "why": "SIRE holds tanker inspection reports used in vetting."
+  },
+  {
+   "type": "mc",
+   "prompt": "Kpler and Vortexa are mainly used to:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Track cargo flows and ships"
+    },
+    {
+     "key": "B",
+     "text": "Book deals"
+    },
+    {
+     "key": "C",
+     "text": "Publish benchmark prices"
+    }
+   ],
+   "answer": "A",
+   "why": "They combine AIS and other data to track where cargoes are going."
+  },
+  {
+   "type": "tf",
+   "prompt": "RightShip is mainly used to vet dry bulk ships.",
+   "answer": "True",
+   "why": "RightShip is the main vetting platform for dry bulk vessels; SIRE is the tanker equivalent."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A broker messages your trader a price on ICE Chat, and the trader replies 'done'. What should the TA do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send or check the recap and book the deal in the ETRM"
+    },
+    {
+     "key": "B",
+     "text": "Delete the chat for privacy"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Chat 'done' is a deal. The TA makes sure it is recapped and booked straight away."
+  },
+  {
+   "type": "tf",
+   "prompt": "Big trading houses always use an off-the-shelf ETRM.",
+   "answer": "False",
+   "why": "Some use Endur, Allegro or RightAngle, but others build in-house systems."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which tool is the main vetting platform for dry bulk ships?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RightShip"
+    },
+    {
+     "key": "B",
+     "text": "SIRE"
+    },
+    {
+     "key": "C",
+     "text": "Allegro"
+    }
+   ],
+   "answer": "A",
+   "why": "RightShip is used for dry bulk; SIRE is the tanker inspection database."
+  },
+  {
+   "type": "tf",
+   "prompt": "A gap in a tanker's AIS history is a red flag for compliance.",
+   "answer": "True",
+   "why": "Switching off AIS can hide ship-to-ship transfers or calls at sanctioned ports."
+  }
+ ],
+ "2.4": [
+  {
+   "type": "tf",
+   "prompt": "The desk day usually starts with a morning meeting.",
+   "answer": "True",
+   "why": "The morning meeting reviews overnight moves, positions, P&L and the plan for the day."
+  },
+  {
+   "type": "mc",
+   "prompt": "When does a Geneva desk's day typically end?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As the US opens"
+    },
+    {
+     "key": "B",
+     "text": "When Asia opens"
+    },
+    {
+     "key": "C",
+     "text": "At noon"
+    }
+   ],
+   "answer": "A",
+   "why": "Geneva starts with Asia's close and ends as the US market opens."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does a Houston desk start early?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To overlap with Europe"
+    },
+    {
+     "key": "B",
+     "text": "Because NYMEX opens at 4 AM"
+    },
+    {
+     "key": "C",
+     "text": "To catch the Asian close"
+    }
+   ],
+   "answer": "A",
+   "why": "An early start gives Houston some hours of overlap with European markets."
+  },
+  {
+   "type": "fill",
+   "prompt": "Houston desks work around NYMEX and gas ____ deadlines.",
+   "answer": "nomination",
+   "bank": [
+    "nomination",
+    "invoice",
+    "laycan",
+    "vetting"
+   ],
+   "why": "Pipeline gas has fixed nomination deadlines each day that the desk must hit."
+  },
+  {
+   "type": "tf",
+   "prompt": "At end of day, positions and P&L go to risk.",
+   "answer": "True",
+   "why": "After the marks are set, the book's positions and P&L are reported to risk."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is a handover?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Passing open issues to the next time zone's desk"
+    },
+    {
+     "key": "B",
+     "text": "Transferring title to the buyer"
+    },
+    {
+     "key": "C",
+     "text": "Giving the ship to the charterer"
+    }
+   ],
+   "answer": "A",
+   "why": "Handovers keep issues moving around the clock as Asia, Europe and the US take turns."
+  },
+  {
+   "type": "scenario",
+   "prompt": "It is 17:30 in Geneva. A ship has a problem at a US Gulf port that will not be fixed today. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write a clear handover to the Houston team"
+    },
+    {
+     "key": "B",
+     "text": "Leave it until tomorrow morning"
+    },
+    {
+     "key": "C",
+     "text": "Tell the trader to cancel the deal"
+    }
+   ],
+   "answer": "A",
+   "why": "Houston is awake and nearer the problem. A good handover lets them act tonight."
+  },
+  {
+   "type": "tf",
+   "prompt": "The position report is one of the TA's top daily outputs.",
+   "answer": "True",
+   "why": "Traders and risk rely on it every day, so it must be right and on time."
+  },
+  {
+   "type": "mc",
+   "prompt": "When a Geneva desk starts its morning, what is Singapore doing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Singapore is in its afternoon, near its close"
+    },
+    {
+     "key": "B",
+     "text": "Singapore has not opened yet"
+    },
+    {
+     "key": "C",
+     "text": "Singapore is in the middle of its night"
+    }
+   ],
+   "answer": "A",
+   "why": "Geneva's morning is Singapore's afternoon, so Singapore hands over open issues as its day ends."
+  },
+  {
+   "type": "tf",
+   "prompt": "A handover only matters for urgent problems.",
+   "answer": "False",
+   "why": "Handovers pass every open issue, so nothing is dropped between time zones."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who uses the TA's morning numbers most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The trader, to plan the day"
+    },
+    {
+     "key": "B",
+     "text": "The ship's captain"
+    },
+    {
+     "key": "C",
+     "text": "The PRA"
+    }
+   ],
+   "answer": "A",
+   "why": "Traders use the morning numbers to decide what to do that day."
+  },
+  {
+   "type": "mc",
+   "prompt": "On a position report, a bar below the zero line in May means the book is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Short May"
+    },
+    {
+     "key": "B",
+     "text": "Long May"
+    },
+    {
+     "key": "C",
+     "text": "Flat May"
+    }
+   ],
+   "answer": "A",
+   "why": "Below zero is net sold for that month."
+  },
+  {
+   "type": "tf",
+   "prompt": "End-of-day marks usually come from official settlement or PRA prices.",
+   "answer": "True",
+   "why": "Using official prices makes the P&L objective and checkable by risk."
+  }
+ ]
+}

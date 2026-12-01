@@ -1,0 +1,564 @@
+{
+ "7.1": [
+  {
+   "type": "mc",
+   "prompt": "Under FOB, who usually charters the ship?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The buyer"
+    },
+    {
+     "key": "B",
+     "text": "The seller"
+    },
+    {
+     "key": "C",
+     "text": "The load terminal"
+    },
+    {
+     "key": "D",
+     "text": "The seller's insurer"
+    }
+   ],
+   "answer": "A",
+   "why": "FOB means the buyer brings the ship to the seller's load port."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under CFR, where does risk pass from seller to buyer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "When the cargo is on board at loading"
+    },
+    {
+     "key": "B",
+     "text": "When the ship arrives at discharge"
+    },
+    {
+     "key": "C",
+     "text": "When the cargo is discharged"
+    },
+    {
+     "key": "D",
+     "text": "When the buyer pays"
+    }
+   ],
+   "answer": "A",
+   "why": "CFR moves freight cost to the seller, but risk still passes at loading."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does CIF add to CFR?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Insurance the seller buys for the buyer"
+    },
+    {
+     "key": "B",
+     "text": "The seller's risk until discharge"
+    },
+    {
+     "key": "C",
+     "text": "Customs clearance at destination"
+    },
+    {
+     "key": "D",
+     "text": "Demurrage at the discharge port"
+    }
+   ],
+   "answer": "A",
+   "why": "Cost, Insurance and Freight: the seller insures, though risk passes at loading."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under DES, who carries the risk during the voyage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The seller"
+    },
+    {
+     "key": "B",
+     "text": "The buyer"
+    },
+    {
+     "key": "C",
+     "text": "The shipowner alone"
+    },
+    {
+     "key": "D",
+     "text": "The cargo insurer alone"
+    }
+   ],
+   "answer": "A",
+   "why": "On a delivered term the seller owns the voyage risk until the cargo arrives."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You sell a crude cargo FOB. The buyer's ship arrives and waits 2 days for your terminal's berth. Who might claim demurrage from you?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The buyer, for its ship's waiting time"
+    },
+    {
+     "key": "B",
+     "text": "The shipowner, directly from you"
+    },
+    {
+     "key": "C",
+     "text": "Nobody, the buyer chartered the ship"
+    },
+    {
+     "key": "D",
+     "text": "The terminal, for berth fees"
+    }
+   ],
+   "answer": "A",
+   "why": "On FOB the buyer's ship meets the seller's terminal, so the buyer can pass its demurrage to the seller under the sale contract."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You sell CIF Rotterdam. Mid-voyage the cargo is damaged in a storm. Who bears the loss?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The buyer, though it can claim on the CIF insurance"
+    },
+    {
+     "key": "B",
+     "text": "The seller, as it chartered the ship"
+    },
+    {
+     "key": "C",
+     "text": "The shipowner in every case"
+    },
+    {
+     "key": "D",
+     "text": "Seller and buyer half each"
+    }
+   ],
+   "answer": "A",
+   "why": "Risk passed at loading. The buyer claims on the policy the seller had to buy for it."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A buyer wants the seller to carry the voyage risk and deliver at its refinery port, without chartering ships itself. Which term fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DES (or DAP)"
+    },
+    {
+     "key": "B",
+     "text": "FOB"
+    },
+    {
+     "key": "C",
+     "text": "FCA"
+    },
+    {
+     "key": "D",
+     "text": "EXW"
+    }
+   ],
+   "answer": "A",
+   "why": "On a delivered term the seller handles shipping and delivers at the discharge port."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under CFR, the seller pays the freight but risk passes at the load port.",
+   "answer": "True",
+   "why": "Cost and risk split at different points: a classic exam trap."
+  },
+  {
+   "type": "tf",
+   "prompt": "Incoterms 2020 still include DES.",
+   "answer": "False",
+   "why": "DES and DEQ were dropped in 2010 and replaced by DAP and DAT (now DPU). Oil and LNG contracts still use DES."
+  },
+  {
+   "type": "tf",
+   "prompt": "Where a contract uses BP's GT&Cs, their FOB definition can differ from Incoterms and wins.",
+   "answer": "True",
+   "why": "Industry GT&Cs define the terms in detail and usually say they prevail over Incoterms."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under CIF Incoterms 2020, the seller must buy the widest insurance cover (Institute Cargo Clauses A).",
+   "answer": "False",
+   "why": "CIF only needs the minimum, Clauses C, for 110% of value. CIP needs Clauses A."
+  },
+  {
+   "type": "tf",
+   "prompt": "On a DES sale, laytime at the discharge port is between the seller's ship and the buyer's terminal.",
+   "answer": "True",
+   "why": "The seller brings the ship, so delays at the buyer's berth fall under the sale contract's laytime."
+  },
+  {
+   "type": "fill",
+   "prompt": "On FOB, risk passes when the cargo is on ____ at the load port.",
+   "answer": "board",
+   "bank": [
+    "arrival",
+    "discharge",
+    "payment",
+    "board"
+   ],
+   "why": "Incoterms 2020 FOB: risk passes when the goods are placed on board the vessel."
+  },
+  {
+   "type": "fill",
+   "prompt": "The ICC's standard delivery terms are called ____.",
+   "answer": "Incoterms",
+   "bank": [
+    "GT&Cs",
+    "UCP 600",
+    "Worldscale",
+    "Incoterms"
+   ],
+   "why": "Incoterms are published by the International Chamber of Commerce; the current set is from 2020."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which delivery term makes the seller carry the risk for the whole sea voyage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DAP"
+    },
+    {
+     "key": "B",
+     "text": "CFR"
+    },
+    {
+     "key": "C",
+     "text": "CIF"
+    },
+    {
+     "key": "D",
+     "text": "FOB"
+    }
+   ],
+   "answer": "A",
+   "why": "DAP (or DES in oil) delivers at destination. Under CFR and CIF risk passes at loading."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your FOB buyer is late nominating its ship, and your terminal needs a name. What do you rely on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nomination deadline and remedies in the contract"
+    },
+    {
+     "key": "B",
+     "text": "The terminal's choice of ship"
+    },
+    {
+     "key": "C",
+     "text": "Your trader's memory of the call"
+    },
+    {
+     "key": "D",
+     "text": "Incoterms, which set the deadline"
+    }
+   ],
+   "answer": "A",
+   "why": "Incoterms do not set nomination deadlines; the sale contract or GT&Cs do."
+  }
+ ],
+ "7.2": [
+  {
+   "type": "mc",
+   "prompt": "What is title?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ownership of the cargo"
+    },
+    {
+     "key": "B",
+     "text": "Responsibility for damage"
+    },
+    {
+     "key": "C",
+     "text": "The right to charter the ship"
+    },
+    {
+     "key": "D",
+     "text": "The cargo's insurance cover"
+    }
+   ],
+   "answer": "A",
+   "why": "Title is ownership; risk is who bears loss or damage."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where the recap and the named GT&Cs say different things, which usually wins?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The recap"
+    },
+    {
+     "key": "B",
+     "text": "The GT&Cs"
+    },
+    {
+     "key": "C",
+     "text": "Incoterms"
+    },
+    {
+     "key": "D",
+     "text": "Whichever is older"
+    }
+   ],
+   "answer": "A",
+   "why": "The recap holds the specific deal terms; GT&Cs fill the gaps."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which law governs most international oil and metals deals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "English law"
+    },
+    {
+     "key": "B",
+     "text": "Swiss law"
+    },
+    {
+     "key": "C",
+     "text": "Singapore law"
+    },
+    {
+     "key": "D",
+     "text": "Delaware law"
+    }
+   ],
+   "answer": "A",
+   "why": "Even deals done in Geneva usually choose English law and London arbitration."
+  },
+  {
+   "type": "mc",
+   "prompt": "A sanctions clause lets a party:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Suspend or exit a deal that becomes unlawful"
+    },
+    {
+     "key": "B",
+     "text": "Raise the price if sanctions rise"
+    },
+    {
+     "key": "C",
+     "text": "Skip KYC on known counterparties"
+    },
+    {
+     "key": "D",
+     "text": "Use any ship it likes"
+    }
+   ],
+   "answer": "A",
+   "why": "Sanctions can change mid-deal; the clause gives a lawful way out."
+  },
+  {
+   "type": "mc",
+   "prompt": "A limitation of liability clause usually excludes:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Indirect and consequential losses, such as lost profit"
+    },
+    {
+     "key": "B",
+     "text": "Demurrage claims"
+    },
+    {
+     "key": "C",
+     "text": "Quality claims"
+    },
+    {
+     "key": "D",
+     "text": "Payment of the price"
+    }
+   ],
+   "answer": "A",
+   "why": "Direct losses are paid; lost profits and knock-on losses usually are not."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A seller keeps title until it is paid, but risk passed at loading. The ship sinks before payment. Who bears the loss?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The buyer, because risk had passed"
+    },
+    {
+     "key": "B",
+     "text": "The seller, because it still owned the cargo"
+    },
+    {
+     "key": "C",
+     "text": "The shipowner in every case"
+    },
+    {
+     "key": "D",
+     "text": "The bank financing the cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "Risk and title split: loss follows risk, not ownership."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A port strike stops loading. Your supplier says force majeure. What does Ops check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The FM clause's definition, notice time limits and effects"
+    },
+    {
+     "key": "B",
+     "text": "Whether the price has gone up"
+    },
+    {
+     "key": "C",
+     "text": "Whether the ship is vetted"
+    },
+    {
+     "key": "D",
+     "text": "Whether the LC is confirmed"
+    }
+   ],
+   "answer": "A",
+   "why": "Force majeure only works as the clause says, and notice deadlines are strict."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your counterparty files for insolvency mid-deal. Which clause matters most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Termination on insolvency or default"
+    },
+    {
+     "key": "B",
+     "text": "Laytime and demurrage"
+    },
+    {
+     "key": "C",
+     "text": "Quality and inspection"
+    },
+    {
+     "key": "D",
+     "text": "Governing law alone"
+    }
+   ],
+   "answer": "A",
+   "why": "It lets you close out the deal and limit exposure."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader asks if a deal is binding before the long-form contract is signed. What is the usual answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes, once agreed and recapped, unless subjects are open"
+    },
+    {
+     "key": "B",
+     "text": "No, only the signed contract binds"
+    },
+    {
+     "key": "C",
+     "text": "Only if the price is fixed"
+    },
+    {
+     "key": "D",
+     "text": "Only once the ship is nominated"
+    }
+   ],
+   "answer": "A",
+   "why": "Most deals bind at agreement; the long form records them."
+  },
+  {
+   "type": "tf",
+   "prompt": "Risk and title always pass at the same moment.",
+   "answer": "False",
+   "why": "The contract sets each separately. They often pass together, but title can be kept until payment."
+  },
+  {
+   "type": "tf",
+   "prompt": "A seller can keep title until it is paid, to protect itself if the buyer fails.",
+   "answer": "True",
+   "why": "Retention of title is a common seller protection."
+  },
+  {
+   "type": "tf",
+   "prompt": "A force majeure clause usually covers a rise in market prices.",
+   "answer": "False",
+   "why": "Price moves are a normal business risk, not force majeure."
+  },
+  {
+   "type": "tf",
+   "prompt": "London arbitration is a common way to settle oil trading disputes.",
+   "answer": "True",
+   "why": "It is private, specialist and widely enforceable abroad."
+  },
+  {
+   "type": "fill",
+   "prompt": "A clause that excuses a party when events beyond its control stop performance is called ____ majeure.",
+   "answer": "force",
+   "bank": [
+    "vis",
+    "act",
+    "event",
+    "force"
+   ],
+   "why": "Force majeure; the contract lists the events and the notice rules."
+  },
+  {
+   "type": "fill",
+   "prompt": "The recap plus the ____ it names make up the contract.",
+   "answer": "GT&Cs",
+   "bank": [
+    "Incoterms",
+    "Q88",
+    "SOF",
+    "GT&Cs"
+   ],
+   "why": "General terms and conditions fill everything the recap leaves out."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which clause decides how long you have to bring a claim?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The time bar"
+    },
+    {
+     "key": "B",
+     "text": "Force majeure"
+    },
+    {
+     "key": "C",
+     "text": "Governing law"
+    },
+    {
+     "key": "D",
+     "text": "The sanctions clause"
+    }
+   ],
+   "answer": "A",
+   "why": "Miss the time bar and the claim is lost."
+  }
+ ]
+}
