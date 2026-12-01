@@ -2215,15 +2215,11 @@
    "rows": [
     [
      "1 Mar",
-     "LC opened by buyer"
+     "LC opened; laycan narrowed to 12–14 Mar"
     ],
     [
      "7 Mar",
      "Vessel nominated"
-    ],
-    [
-     "10 Mar",
-     "Laycan narrowed to 12–14 Mar"
     ],
     [
      "13 Mar",
@@ -2336,7 +2332,7 @@
    "kind": "number",
    "value": "~174,000 m³",
    "title": "the size of a typical modern LNG carrier",
-   "body": "One cargo delivers roughly 3.5 million MMBtu of gas. At $10/MMBtu that is about $35m, so a missed regas slot is a very expensive mistake.",
+   "body": "One cargo delivers roughly 3.6–3.8 million MMBtu of gas. At $10/MMBtu that is about $37m, so a missed regas slot is a very expensive mistake.",
    "source": "GIIGNL annual report"
   }
  },
@@ -2464,7 +2460,7 @@
   "1": {
    "kind": "number",
    "value": "60°F",
-   "title": "the temperature a US barrel is measured at",
+   "title": "the standard temperature US barrels are corrected to",
    "body": "Oil expands when warm, so inspectors correct every volume to a standard temperature: 60°F in the US, 15°C in most other places. Without it, the same cargo would be 'bigger' in summer.",
    "source": "API MPMS"
   },
@@ -2596,7 +2592,7 @@
   "0": {
    "kind": "case",
    "title": "When cargo turns to liquid",
-   "body": "In January 2015 the bulk carrier Bulk Jupiter sank off Vietnam with a bauxite cargo. Investigators said the cargo likely liquefied and shifted. 18 of the 19 crew died. This is why masters refuse concentrate above its TML.",
+   "body": "In January 2015 the bulk carrier Bulk Jupiter sank off Vietnam with a bauxite cargo. Investigators said the cargo likely liquefied and shifted. 18 of the 19 crew died. This is why masters refuse any cargo that can liquefy, such as concentrates, when its moisture is above the TML.",
    "source": "Bahamas Maritime Authority, 2015"
   },
   "1": {
@@ -2607,8 +2603,8 @@
   },
   "2": {
    "kind": "case",
-   "title": "Bags of stones",
-   "body": "In 2022 Trafigura found that containers of nickel it had bought were full of cheaper material, not nickel. It booked a loss of about $577m. Checking receipts, warehouses and the metal itself is now standard.",
+   "title": "Nickel that wasn't",
+   "body": "In early 2023 Trafigura found that containers of nickel it had bought in 2022 held cheaper, low-value material. It booked a loss of about $577m. Checking receipts, warehouses and the metal itself is now standard.",
    "source": "Trafigura, 2023"
   },
   "3": {
@@ -2683,8 +2679,8 @@
   "3": {
    "kind": "case",
    "title": "Imbalances in a freeze",
-   "body": "During Winter Storm Uri in February 2021, gas at some Midcontinent hubs traded above $1,000/MMBtu. Pipelines issued strict warnings, and anyone whose flows did not match nominations faced huge imbalance charges.",
-   "source": "EIA; FERC report, 2021"
+   "body": "During Winter Storm Uri in February 2021, gas at one Oklahoma hub (Oneok) averaged about $1,190/MMBtu on 17 February, and Henry Hub hit $23.86. Pipelines issued strict warnings, and anyone whose flows did not match nominations faced huge imbalance charges.",
+   "source": "EIA, 2021"
   },
   "4": {
    "kind": "case",
@@ -2772,8 +2768,8 @@
   "10": {
    "kind": "number",
    "value": "5 minutes",
-   "title": "how often ERCOT sets real-time prices",
-   "body": "ERCOT's day-ahead market closes at 10:00 Central, then the real-time market runs every five minutes. A plant that does not perform gets paid or charged at those real-time prices.",
+   "title": "how often ERCOT re-dispatches the grid",
+   "body": "ERCOT's day-ahead market closes at 10:00 Central. Then SCED re-dispatches the grid every five minutes, and deviations settle at 15-minute real-time settlement point prices.",
    "source": "ERCOT"
   },
   "11": {
@@ -3106,7 +3102,7 @@
    "rows": [
     [
      "Indemnity",
-     "Seller covers any loss from releasing cargo without B/L"
+     "Charterer covers the owner's loss from delivering without B/L"
     ],
     [
      "Delivery",
@@ -3114,7 +3110,7 @@
     ],
     [
      "Signature",
-     "Seller, sometimes countersigned by a bank"
+     "Charterer (backed by the receiver's LOI), sometimes countersigned by a bank"
     ]
    ],
    "body": "Illustrative. An LOI is only as good as the company that signs it."
@@ -3175,7 +3171,7 @@
    "kind": "number",
    "value": "100+",
    "title": "container ships waiting off Los Angeles and Long Beach",
-   "body": "In late 2021 and early 2022 more than 100 ships queued at once to enter the two ports. Who paid for waiting depended on each contract's laytime and charter terms.",
+   "body": "In late 2021 and early 2022 more than 100 ships queued at once to enter the two ports. Liner carriers mostly absorbed the waiting; for tankers and bulkers, laytime and charter terms decide who pays.",
    "source": "Marine Exchange of Southern California"
   }
  }

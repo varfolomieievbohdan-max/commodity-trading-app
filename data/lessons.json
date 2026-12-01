@@ -74,10 +74,10 @@
     "answer": "form",
     "rank": "intern",
     "bank": [
-     "time",
-     "form",
      "value",
-     "space"
+     "time",
+     "space",
+     "form"
     ]
    },
    {
@@ -633,9 +633,9 @@
     "rank": "intern",
     "bank": [
      "1 to 2",
-     "60 to 70",
+     "20 to 30",
      "95 to 99",
-     "20 to 30"
+     "60 to 70"
     ]
    },
    {
@@ -1213,10 +1213,10 @@
     "answer": "Cushing",
     "rank": "intern",
     "bank": [
-     "Midland",
      "Cushing",
-     "Houston",
-     "St. James"
+     "St. James",
+     "Midland",
+     "Houston"
     ]
    },
    {
@@ -1799,10 +1799,10 @@
     "answer": "scheduler",
     "rank": "intern",
     "bank": [
-     "planner",
-     "controller",
+     "dispatcher",
      "scheduler",
-     "dispatcher"
+     "controller",
+     "planner"
     ]
    },
    {
@@ -1821,10 +1821,10 @@
     "answer": "middle",
     "rank": "intern",
     "bank": [
-     "back",
+     "risk",
      "front",
      "middle",
-     "risk"
+     "back"
     ]
    },
    {
@@ -2095,10 +2095,10 @@
     "answer": "vessel",
     "rank": "intern",
     "bank": [
+     "terminal",
      "vessel",
-     "buyer",
      "credit",
-     "terminal"
+     "buyer"
     ]
    },
    {
@@ -2675,10 +2675,10 @@
     "answer": "marked",
     "rank": "intern",
     "bank": [
+     "marked",
      "booked",
-     "priced",
      "settled",
-     "marked"
+     "priced"
     ]
    },
    {
@@ -2963,10 +2963,10 @@
     "answer": "flat",
     "rank": "intern",
     "bank": [
-     "flat",
-     "short",
      "long",
-     "open"
+     "open",
+     "short",
+     "flat"
     ]
    },
    {
@@ -3252,9 +3252,9 @@
     "rank": "intern",
     "bank": [
      "0.20",
+     "0.40",
      "0.50",
-     "1.00",
-     "0.40"
+     "1.00"
     ]
    },
    {
@@ -3500,10 +3500,10 @@
     "answer": "1,000",
     "rank": "intern",
     "bank": [
-     "1,000",
+     "100",
      "5,000",
      "10,000",
-     "100"
+     "1,000"
     ]
    },
    {
@@ -3867,9 +3867,9 @@
     "answer": "time",
     "rank": "intern",
     "bank": [
-     "time",
      "location",
      "quality",
+     "time",
      "crack"
     ]
    },
@@ -4086,10 +4086,10 @@
     "answer": "explain",
     "rank": "intern",
     "bank": [
-     "statement",
      "summary",
-     "forecast",
-     "explain"
+     "explain",
+     "statement",
+     "forecast"
     ]
    },
    {
@@ -4330,10 +4330,10 @@
     "answer": "950,000 and 1,050,000",
     "rank": "intern",
     "bank": [
-     "995,000 and 1,005,000",
-     "900,000 and 1,100,000",
+     "950,000 and 1,050,000",
      "950,000 and 1,000,000",
-     "950,000 and 1,050,000"
+     "900,000 and 1,100,000",
+     "995,000 and 1,005,000"
     ]
    },
    {
@@ -5525,10 +5525,10 @@
     "answer": "QP",
     "rank": "intern",
     "bank": [
-     "laycan",
-     "prompt",
+     "QP",
      "tenor",
-     "QP"
+     "prompt",
+     "laycan"
     ]
    },
    {
@@ -6341,10 +6341,10 @@
     "answer": "insurance",
     "rank": "intern",
     "bank": [
-     "duty",
-     "insurance",
+     "demurrage",
      "margin",
-     "demurrage"
+     "insurance",
+     "duty"
     ]
    },
    {
@@ -6408,9 +6408,9 @@
     "rank": "intern",
     "bank": [
      "roll",
-     "premium",
      "freight",
-     "crack"
+     "crack",
+     "premium"
     ]
    },
    {
@@ -6944,9 +6944,9 @@
     "answer": "marks",
     "rank": "ta",
     "bank": [
+     "marks",
      "offers",
      "quotes",
-     "marks",
      "bids"
     ]
    },
@@ -8391,10 +8391,10 @@
     "answer": "timeline",
     "rank": "ops",
     "bank": [
-     "ledger",
-     "timeline",
+     "ticket",
      "recap",
-     "ticket"
+     "timeline",
+     "ledger"
     ]
    },
    {
@@ -8405,9 +8405,9 @@
     "answer": "declared",
     "rank": "ops",
     "bank": [
+     "chartered",
      "declared",
      "invoiced",
-     "chartered",
      "nominated"
     ]
    },
@@ -8420,24 +8420,24 @@
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "What is the operator's first source for the deal terms?",
+    "type": "scenario",
+    "prompt": "The recap says 36 hours laytime, but the trader remembers 48. What do you do?",
     "options": [
      {
       "key": "A",
-      "text": "The trader's memory"
+      "text": "Use 48 hours"
      },
      {
       "key": "B",
-      "text": "The broker's chat"
+      "text": "Use the average"
      },
      {
       "key": "C",
-      "text": "The recap and contract"
+      "text": "Ask the trader to correct the recap if needed, and work from the written terms"
      }
     ],
     "answer": "C",
-    "why": "The recap is the written record; Ops works from it.",
+    "why": "Ops works from the written terms; any change goes into the recap.",
     "id": "6.1-q6",
     "rank": "ops"
    },
@@ -8473,7 +8473,7 @@
    },
    {
     "type": "fill",
-    "prompt": "A purchase and a sale of the same cargo on matching terms is a ____ deal.",
+    "prompt": "Buying and selling the same cargo, with each contract mirroring the other, is a ____ deal.",
     "answer": "back-to-back",
     "bank": [
      "back-to-back",
@@ -8486,32 +8486,32 @@
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "Where should every deal deadline live?",
+    "type": "scenario",
+    "prompt": "The buyer's LC expires on 10 March, but the B/L is expected on 14 March. What do you do?",
     "options": [
      {
       "key": "A",
-      "text": "In a sticky note"
+      "text": "Change the B/L date"
      },
      {
       "key": "B",
-      "text": "In the operator's head"
+      "text": "Nothing, the bank will pay anyway"
      },
      {
       "key": "C",
-      "text": "In the deal timeline and the ETRM record"
+      "text": "Ask for the LC to be extended before loading"
      }
     ],
     "answer": "C",
-    "why": "A complete record lets anyone pick up the deal.",
+    "why": "Documents presented after LC expiry can be refused.",
     "id": "6.1-q10",
     "rank": "ops"
    },
    {
     "type": "tf",
-    "prompt": "Under an open cargo policy, cargoes are covered without being declared.",
+    "prompt": "Under an open cargo policy, Ops need not declare each shipment to the insurer.",
     "answer": "False",
-    "why": "Each cargo must be declared to the insurer under the open policy.",
+    "why": "Each shipment is declared under the open cover.",
     "id": "6.1-q11",
     "rank": "ops"
    },
@@ -8560,24 +8560,46 @@
     "rank": "ops"
    },
    {
-    "type": "tf",
-    "prompt": "If the purchase and sale have different laytime, the difference in demurrage can stay with the trader.",
-    "answer": "True",
-    "why": "Costs you cannot pass on are yours.",
+    "type": "scenario",
+    "prompt": "Your purchase allows 24 hours laytime, your sale 36 hours. Discharge takes 60 hours at $50,000/day. How much demurrage can you not pass on?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$25,000"
+     },
+     {
+      "key": "B",
+      "text": "$0"
+     },
+     {
+      "key": "C",
+      "text": "$50,000"
+     }
+    ],
+    "answer": "A",
+    "why": "You pay 36 h to your seller and recover 24 h from your buyer: 12 h = half a day = $25,000.",
     "id": "6.1-q14",
     "rank": "ops"
    },
    {
-    "type": "fill",
-    "prompt": "If a buyer misses its QP declaration, the contract's ____ QP applies.",
-    "answer": "default",
-    "bank": [
-     "default",
-     "shortest",
-     "latest",
-     "average"
+    "type": "mc",
+    "prompt": "Who must hear the buyer's QP choice besides Ops?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The hedge desk"
+     },
+     {
+      "key": "B",
+      "text": "The port agent"
+     },
+     {
+      "key": "C",
+      "text": "The ship's master"
+     }
     ],
-    "why": "Contracts name a default QP for this case.",
+    "answer": "A",
+    "why": "The QP decides which month prices, so the hedge must follow.",
     "id": "6.1-q15",
     "rank": "ops"
    }
@@ -8657,10 +8679,10 @@
     "answer": "narrowing",
     "rank": "ops",
     "bank": [
-     "extension",
      "narrowing",
+     "fixing",
      "nomination",
-     "fixing"
+     "extension"
     ]
    },
    {
@@ -8700,32 +8722,46 @@
     "rank": "ops"
    },
    {
-    "type": "tf",
-    "prompt": "A ship's IMO number changes when it is sold.",
-    "answer": "False",
-    "why": "The IMO number stays with the hull for life.",
+    "type": "mc",
+    "prompt": "A seller nominated 'TBN'. When must the ship be named?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Only on arrival"
+     },
+     {
+      "key": "B",
+      "text": "By the deadline in the contract"
+     },
+     {
+      "key": "C",
+      "text": "Never"
+     }
+    ],
+    "answer": "B",
+    "why": "TBN must be replaced by a named ship within the contract's deadline.",
     "id": "6.2-q7",
     "rank": "ops"
    },
    {
     "type": "mc",
-    "prompt": "Who usually narrows the laycan on an FOB sale?",
+    "prompt": "On an FOB deal, how do you know who narrows the laycan?",
     "options": [
      {
       "key": "A",
-      "text": "The inspector"
+      "text": "The inspector decides"
      },
      {
       "key": "B",
-      "text": "The buyer, who provides the ship"
+      "text": "The contract says; often the seller, from the terminal programme"
      },
      {
       "key": "C",
-      "text": "The terminal"
+      "text": "Always the buyer"
      }
     ],
     "answer": "B",
-    "why": "Under FOB the buyer brings the ship, so it usually narrows.",
+    "why": "Narrowing rights are contractual and vary by grade and GT&C.",
     "id": "6.2-q8",
     "rank": "ops"
    },
@@ -8788,24 +8824,24 @@
     "rank": "ops"
    },
    {
-    "type": "scenario",
-    "prompt": "You sell a cargo you bought, and your supplier narrows the laycan. What next?",
+    "type": "mc",
+    "prompt": "In documentary instructions, a consignee 'to order' means:",
     "options": [
      {
       "key": "A",
-      "text": "Narrow it again yourself"
+      "text": "The buyer is unknown forever"
      },
      {
       "key": "B",
-      "text": "Pass the narrowed laycan to your buyer at once"
+      "text": "The B/L can be transferred by endorsement"
      },
      {
       "key": "C",
-      "text": "Wait for the B/L"
+      "text": "The cargo goes to the shipowner"
      }
     ],
     "answer": "B",
-    "why": "In a chain, every nomination is passed on quickly.",
+    "why": "An order B/L lets title pass down the chain.",
     "id": "6.2-q12",
     "rank": "ops"
    },
@@ -8840,16 +8876,10 @@
     "rank": "ops"
    },
    {
-    "type": "fill",
-    "prompt": "ADP stands for annual delivery ____.",
-    "answer": "programme",
-    "bank": [
-     "programme",
-     "plan",
-     "price",
-     "period"
-    ],
-    "why": "The ADP schedules a year of LNG term cargoes.",
+    "type": "tf",
+    "prompt": "An unused regas slot can often be released or lost if it is not given up by the terminal's deadline.",
+    "answer": "True",
+    "why": "Regas terminals use 'use it or lose it' rules with notice deadlines.",
     "id": "6.2-q15",
     "rank": "ops"
    }
@@ -8974,38 +9004,32 @@
     "rank": "ops"
    },
    {
-    "type": "fill",
-    "prompt": "The OCIMF tanker inspection programme is called ____.",
-    "answer": "SIRE",
-    "bank": [
-     "SIRE",
-     "SOLAS",
-     "MARPOL",
-     "ISM"
-    ],
-    "why": "SIRE is the Ship Inspection Report Programme.",
+    "type": "tf",
+    "prompt": "A SIRE 2.0 report says more about the current crew than an old report does.",
+    "answer": "True",
+    "why": "SIRE 2.0 looks at how the crew on board actually works.",
     "id": "6.3-q7",
     "rank": "ops"
    },
    {
     "type": "scenario",
-    "prompt": "A ship passes vetting but is 5 m too long for the discharge berth. What happens?",
+    "prompt": "An Aframax with a 44 m beam is nominated, and the berth limit is 42 m. What happens?",
     "options": [
      {
       "key": "A",
-      "text": "The terminal can refuse it, so find another ship"
+      "text": "Reject it for the berth and ask for another ship"
      },
      {
       "key": "B",
-      "text": "Only the price changes"
+      "text": "Ask for a discount"
      },
      {
       "key": "C",
-      "text": "It discharges anyway"
+      "text": "Accept it, vetting passed"
      }
     ],
     "answer": "A",
-    "why": "Terminal acceptance is a separate check from vetting.",
+    "why": "Terminal limits are physical; a ship that does not fit cannot berth.",
     "id": "6.3-q8",
     "rank": "ops"
    },
@@ -9062,38 +9086,46 @@
     "rank": "ops"
    },
    {
-    "type": "fill",
-    "prompt": "The standard tanker questionnaire is the ____.",
-    "answer": "Q88",
-    "bank": [
-     "Q88",
-     "SOF",
-     "NOR",
-     "VGM"
+    "type": "mc",
+    "prompt": "Why is screening done by IMO number rather than ship name?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Names change; the IMO number stays for life"
+     },
+     {
+      "key": "B",
+      "text": "Names are secret"
+     },
+     {
+      "key": "C",
+      "text": "IMO numbers show the cargo"
+     }
     ],
-    "why": "The Q88 gives a tanker's particulars in one standard form.",
+    "answer": "A",
+    "why": "Ships are renamed often, especially in the shadow fleet.",
     "id": "6.3-q12",
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "Under 'not to be unreasonably withheld', which is a fair reason to reject a ship?",
+    "type": "scenario",
+    "prompt": "A terminal's age limit is 20 years and the nominated ship is 22 years old. What happens?",
     "options": [
      {
       "key": "A",
-      "text": "Freight rates fell"
+      "text": "It loads anyway"
      },
      {
       "key": "B",
-      "text": "It failed vetting"
+      "text": "The terminal can refuse it, so a substitute is needed"
      },
      {
       "key": "C",
-      "text": "The trader dislikes the owner's name"
+      "text": "Only the freight changes"
      }
     ],
     "answer": "B",
-    "why": "Rejections need a real operational or legal reason.",
+    "why": "Age limits are part of terminal acceptance.",
     "id": "6.3-q13",
     "rank": "ops"
    },
@@ -9106,24 +9138,10 @@
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "Who usually does the vetting for a trading house?",
-    "options": [
-     {
-      "key": "A",
-      "text": "The port agent"
-     },
-     {
-      "key": "B",
-      "text": "The ship's master"
-     },
-     {
-      "key": "C",
-      "text": "Its own vetting team or a third-party service"
-     }
-    ],
-    "answer": "C",
-    "why": "Vetting is independent of the shipowner.",
+    "type": "tf",
+    "prompt": "RightShip ratings are used for dry bulk ships, not tankers.",
+    "answer": "True",
+    "why": "RightShip covers bulkers; SIRE covers tankers.",
     "id": "6.3-q15",
     "rank": "ops"
    }
@@ -9176,10 +9194,10 @@
     "answer": "facts",
     "rank": "ops",
     "bank": [
-     "loading",
      "readiness",
+     "account",
      "facts",
-     "account"
+     "loading"
     ]
    },
    {
@@ -9272,9 +9290,9 @@
     "answer": "factor",
     "rank": "ops",
     "bank": [
+     "margin",
      "index",
      "gap",
-     "margin",
      "factor"
     ]
    },
@@ -9346,7 +9364,7 @@
    },
    {
     "type": "scenario",
-    "prompt": "A seller's cargo arrives by ship-to-ship transfer off Malaysia. AIS was on throughout and documents are clean. What is it most likely?",
+    "prompt": "A seller's cargo was moved ship-to-ship in a designated STS area at the discharge port. AIS was on throughout and documents are clean. What is it most likely?",
     "options": [
      {
       "key": "A",
@@ -9362,7 +9380,7 @@
      }
     ],
     "answer": "C",
-    "why": "STS has normal uses, but it is always screened.",
+    "why": "STS has normal uses, such as lightering, but it is always screened.",
     "id": "6.4a-q13",
     "rank": "ops"
    },
@@ -9454,10 +9472,10 @@
     "answer": "queue",
     "rank": "ops",
     "bank": [
+     "window",
      "ledger",
      "list",
-     "queue",
-     "window"
+     "queue"
     ]
    },
    {
@@ -9519,10 +9537,24 @@
     "rank": "ops"
    },
    {
-    "type": "tf",
-    "prompt": "A concentrate above its TML can be loaded if the trader agrees.",
-    "answer": "False",
-    "why": "The master can refuse; the cargo must be dried or re-tested.",
+    "type": "scenario",
+    "prompt": "Metal waits 100 days in an LME load-out queue at $0.50/t a day. What does 1,000 t cost in rent?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$5,000"
+     },
+     {
+      "key": "B",
+      "text": "$500"
+     },
+     {
+      "key": "C",
+      "text": "$50,000"
+     }
+    ],
+    "answer": "C",
+    "why": "100 × $0.50 × 1,000 t = $50,000.",
     "id": "6.4b-q7",
     "rank": "ops"
    },
@@ -9580,37 +9612,37 @@
    },
    {
     "type": "scenario",
-    "prompt": "A warehouse receipt looks fine, but the warehouse refuses to confirm it. What do you do?",
+    "prompt": "A container's VGM was never sent. What happens?",
     "options": [
      {
       "key": "A",
-      "text": "Do not pay until the warehouse confirms and the metal is inspected"
+      "text": "The box is not loaded on the ship"
      },
      {
       "key": "B",
-      "text": "Pay, the receipt is enough"
+      "text": "It loads with an estimate"
      },
      {
       "key": "C",
-      "text": "Ask the seller for a photo"
+      "text": "The ship waits for it"
      }
     ],
     "answer": "A",
-    "why": "Fake receipts have caused major frauds.",
+    "why": "No VGM, no loading under SOLAS.",
     "id": "6.4b-q11",
     "rank": "ops"
    },
    {
     "type": "fill",
-    "prompt": "The free days before container charges start are called free ____.",
+    "prompt": "The period before container demurrage and detention start is free ____.",
     "answer": "time",
     "bank": [
      "time",
-     "days",
+     "laytime",
      "rent",
-     "laytime"
+     "float"
     ],
-    "why": "After free time, demurrage and detention run.",
+    "why": "After free time, charges run.",
     "id": "6.4b-q12",
     "rank": "ops"
    },
@@ -9778,9 +9810,9 @@
     "answer": "e-Tag",
     "rank": "ops",
     "bank": [
+     "code",
      "e-Tag",
      "ticket",
-     "code",
      "ID"
     ]
    },
@@ -9816,8 +9848,8 @@
     "bank": [
      "Eastern",
      "Mountain",
-     "Pacific",
-     "Central"
+     "Central",
+     "Pacific"
     ]
    },
    {
@@ -9995,10 +10027,10 @@
     "answer": "B/L",
     "rank": "ops",
     "bank": [
+     "NOR",
      "B/L",
-     "laycan",
      "invoice",
-     "NOR"
+     "laycan"
     ]
    },
    {
@@ -10054,8 +10086,8 @@
     "rank": "ops",
     "bank": [
      "estimated",
-     "nominated",
      "scheduled",
+     "nominated",
      "actual"
     ]
    },
@@ -10112,10 +10144,24 @@
     "rank": "ops"
    },
    {
-    "type": "tf",
-    "prompt": "Off-spec cargo can be settled with a credit note to the buyer.",
-    "answer": "True",
-    "why": "Credit notes adjust the invoice for agreed discounts.",
+    "type": "scenario",
+    "prompt": "A buyer is given $0.30/bbl off a 700,000 bbl cargo. What is the credit note?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$2,100,000"
+     },
+     {
+      "key": "B",
+      "text": "$21,000"
+     },
+     {
+      "key": "C",
+      "text": "$210,000"
+     }
+    ],
+    "answer": "C",
+    "why": "0.30 × 700,000 = $210,000.",
     "id": "6.6-q10",
     "rank": "ops"
    },
@@ -10200,10 +10246,24 @@
     "rank": "ops"
    },
    {
-    "type": "tf",
-    "prompt": "Concentrates are paid on wet tonnes.",
-    "answer": "False",
-    "why": "Payment is on dry metric tonnes.",
+    "type": "scenario",
+    "prompt": "10,000 wet tonnes of concentrate at 8% moisture. How many dry tonnes are paid?",
+    "options": [
+     {
+      "key": "A",
+      "text": "10,800 dmt"
+     },
+     {
+      "key": "B",
+      "text": "9,200 dmt"
+     },
+     {
+      "key": "C",
+      "text": "10,000 dmt"
+     }
+    ],
+    "answer": "B",
+    "why": "10,000 × (1 − 0.08) = 9,200.",
     "id": "6.6-q15",
     "rank": "ops"
    }
@@ -10350,24 +10410,24 @@
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "What usually makes a quantity claim valid?",
+    "type": "scenario",
+    "prompt": "Transit loss is 0.4% and the contract allows 0.5%. Is there a quantity claim?",
     "options": [
      {
       "key": "A",
-      "text": "A loss beyond the agreed tolerance"
+      "text": "No, it is within the allowance"
      },
      {
       "key": "B",
-      "text": "Any loss at all"
+      "text": "Yes, for 0.4%"
      },
      {
       "key": "C",
-      "text": "A price drop"
+      "text": "Yes, for 0.9%"
      }
     ],
     "answer": "A",
-    "why": "Small transit losses are normal and within tolerance.",
+    "why": "Only losses above the allowance can be claimed.",
     "id": "6.7-q9",
     "rank": "ops"
    },
@@ -10408,24 +10468,24 @@
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "Despatch is usually paid at:",
+    "type": "scenario",
+    "prompt": "Laytime 48 hours, time used 36 hours, demurrage $40,000/day, despatch at half rate. What is the despatch?",
     "options": [
      {
       "key": "A",
-      "text": "Double the demurrage rate"
+      "text": "$20,000"
      },
      {
       "key": "B",
-      "text": "The freight rate"
+      "text": "$40,000"
      },
      {
       "key": "C",
-      "text": "Half the demurrage rate"
+      "text": "$10,000"
      }
     ],
     "answer": "C",
-    "why": "Where it applies, despatch is often half demurrage.",
+    "why": "12 h = 0.5 day × $20,000 = $10,000.",
     "id": "6.7-q12",
     "rank": "ops"
    },
@@ -10460,24 +10520,10 @@
     "rank": "ops"
    },
    {
-    "type": "mc",
-    "prompt": "Which document records the times used in a demurrage claim?",
-    "options": [
-     {
-      "key": "A",
-      "text": "The VGM"
-     },
-     {
-      "key": "B",
-      "text": "The Q88"
-     },
-     {
-      "key": "C",
-      "text": "The SOF"
-     }
-    ],
-    "answer": "C",
-    "why": "The statement of facts logs every step of the port call.",
+    "type": "tf",
+    "prompt": "Under 'final and binding' load-port terms, a discharge-port test alone rarely wins a quality claim.",
+    "answer": "True",
+    "why": "Load results normally decide quality.",
     "id": "6.7-q15",
     "rank": "ops"
    }
@@ -10626,21 +10672,21 @@
    },
    {
     "type": "fill",
-    "prompt": "When original B/Ls are not available, cargo is usually released against a letter of ____.",
-    "answer": "indemnity",
+    "prompt": "The contaminant found in Druzhba crude in 2019 was organic ____.",
+    "answer": "chlorides",
     "bank": [
-     "indemnity",
-     "credit",
-     "intent",
-     "protest"
+     "chlorides",
+     "sulphides",
+     "metals",
+     "waxes"
     ],
-    "why": "The LOI protects the owner who releases without B/Ls.",
+    "why": "Organic chlorides damage refinery units.",
     "id": "6.8-q8",
     "rank": "ops"
    },
    {
     "type": "scenario",
-    "prompt": "Originals are still at the bank, and the ship is at the discharge port. What usually happens?",
+    "prompt": "Originals are still at the bank and the ship is at the discharge port. What usually happens?",
     "options": [
      {
       "key": "A",
@@ -10652,11 +10698,11 @@
      },
      {
       "key": "C",
-      "text": "Discharge against the seller's LOI, as the contract allows"
+      "text": "Discharge against a delivery LOI from the charterer to the owner, as the contracts allow"
      }
     ],
     "answer": "C",
-    "why": "LOIs keep cargoes moving when paper is slow.",
+    "why": "The delivery LOI protects the owner who releases without B/Ls.",
     "id": "6.8-q9",
     "rank": "ops"
    },
@@ -10714,45 +10760,53 @@
    },
    {
     "type": "mc",
-    "prompt": "A buyer says weak demand is force majeure. Usually this is:",
+    "prompt": "In 2020 CNOOC declared force majeure on LNG cargoes. How did Shell and Total respond?",
     "options": [
      {
       "key": "A",
-      "text": "Force majeure only on Fridays"
+      "text": "They cancelled all contracts"
      },
      {
       "key": "B",
-      "text": "Not force majeure"
+      "text": "They rejected it"
      },
      {
       "key": "C",
-      "text": "Always force majeure"
+      "text": "They accepted it at once"
      }
     ],
     "answer": "B",
-    "why": "Lower demand or price alone rarely qualifies.",
+    "why": "Lower demand alone usually does not qualify.",
     "id": "6.8-q13",
     "rank": "ops"
    },
    {
-    "type": "fill",
-    "prompt": "Waiting outside a busy port is caused by port ____.",
-    "answer": "congestion",
-    "bank": [
-     "congestion",
-     "closure",
-     "pricing",
-     "vetting"
+    "type": "mc",
+    "prompt": "You doubt whether a ship's owner is sanctioned. Who do you escalate to?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Chartering"
+     },
+     {
+      "key": "B",
+      "text": "The broker"
+     },
+     {
+      "key": "C",
+      "text": "Compliance"
+     }
     ],
-    "why": "Who pays depends on laytime and charter terms.",
+    "answer": "C",
+    "why": "Sanctions questions go to compliance.",
     "id": "6.8-q14",
     "rank": "ops"
    },
    {
     "type": "tf",
-    "prompt": "Escalating a problem early usually leaves more options open.",
+    "prompt": "A ship that misses its laycan can be given a new laycan if both sides agree in writing.",
     "answer": "True",
-    "why": "Early notice gives time to fix, substitute or renegotiate.",
+    "why": "Extensions are common if agreed and recorded.",
     "id": "6.8-q15",
     "rank": "ops"
    }
