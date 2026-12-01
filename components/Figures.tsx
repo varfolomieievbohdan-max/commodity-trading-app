@@ -528,6 +528,101 @@ function LoadCurve() {
   );
 }
 
+function BenchmarkMap() {
+  const regions: [string, number, number, string][] = [['WTI', 60, 58, 'Americas'], ['Brent', 150, 50, 'Europe, Africa'], ['Dubai/Oman', 230, 70, 'Middle East → Asia']];
+  return (
+    <WorldFrame>
+      {regions.map(([n, x, y, s]) => (
+        <g key={n}>
+          <circle cx={x} cy={y} r="16" fill="#1C1A12" stroke={B} strokeDasharray="3 2" />
+          <T x={x} y={y + 3} fill={B} size={9} weight={600}>{n}</T>
+          <T x={x} y={y + 28} fill={C} size={8}>{s}</T>
+        </g>
+      ))}
+    </WorldFrame>
+  );
+}
+
+function PricingPeriod() {
+  const days = Array.from({ length: 13 }, (_, i) => i);
+  return (
+    <svg viewBox="0 0 300 100">
+      <line x1="12" y1="50" x2="290" y2="50" stroke={D} />
+      {days.map((i) => {
+        const x = 20 + i * 22;
+        const priced = i >= 7 && i <= 11;
+        return <rect key={i} x={x - 6} y={42} width="12" height="16" fill={priced ? '#1C1A12' : 'none'} stroke={priced ? B : D} />;
+      })}
+      <circle cx="20" cy="50" r="4" fill={C} />
+      <T x={20} y={32} fill={C} size={8.5}>deal day</T>
+      <T x={12} y={76} anchor="start" size={8}>differential fixed</T>
+      <line x1={218} y1={36} x2={218} y2={64} stroke={B} strokeWidth="1.5" />
+      <T x={218} y={30} fill={B} size={8.5}>B/L</T>
+      <T x={218} y={80} size={8} fill={B}>pricing days: B/L ± 2</T>
+    </svg>
+  );
+}
+
+function Convergence() {
+  return (
+    <svg viewBox="0 0 300 100">
+      <Curve pts={[[24, 30], [100, 38], [180, 46], [250, 52], [276, 54]]} color={B} />
+      <Curve pts={[[24, 72], [100, 66], [180, 60], [250, 56], [276, 54]]} color={C} dash />
+      <circle cx="276" cy="54" r="4" fill={B} />
+      <T x={30} y={22} anchor="start" size={8.5} fill={B}>futures</T>
+      <T x={30} y={86} anchor="start" size={8.5} fill={C}>physical</T>
+      <T x={276} y={74} anchor="end" size={8} fill={D}>delivery</T>
+    </svg>
+  );
+}
+
+function ArbFig() {
+  return (
+    <svg viewBox="0 0 300 104">
+      <Box x={4} y={36} w={76} h={36} label="Market A" sub="buy at $700" />
+      <Box x={220} y={36} w={76} h={36} label="Market B" sub="sell at $745" hi />
+      <Arrow x1={82} y1={54} x2={218} y2={54} dash />
+      <T x={150} y={46} size={8.5} fill={C}>freight + costs $30</T>
+      <T x={150} y={92} size={9} fill={B} weight={600}>745 − 700 − 30 = +$15: arb open</T>
+    </svg>
+  );
+}
+
+function ProductsArbs() {
+  return (
+    <WorldFrame>
+      <circle cx="146" cy="36" r="3" fill={C} />
+      <T x={152} y={30} anchor="start" size={8.5} fill={C}>Europe</T>
+      <circle cx="78" cy="42" r="3" fill={C} />
+      <T x={72} y={36} anchor="end" size={8.5} fill={C}>New York</T>
+      <circle cx="62" cy="62" r="3" fill={C} />
+      <T x={56} y={66} anchor="end" size={8.5} fill={C}>US Gulf</T>
+      <circle cx="90" cy="96" r="3" fill={C} />
+      <T x={98} y={106} anchor="start" size={8.5} fill={C}>Latin America</T>
+      <path d="M142 38 Q 110 28 82 42" fill="none" stroke={B} strokeWidth="1.4" />
+      <T x={112} y={24} size={8} fill={B}>gasoline</T>
+      <path d="M66 64 Q 70 86 88 94" fill="none" stroke={R} strokeWidth="1.4" />
+      <path d="M66 60 Q 110 70 142 40" fill="none" stroke={R} strokeWidth="1.4" strokeDasharray="3 2" />
+      <T x={118} y={70} size={8} fill={R}>diesel</T>
+    </WorldFrame>
+  );
+}
+
+function BrentComplex() {
+  const rows: [string, string][] = [['ICE Brent futures', 'cash-settled, monthly'], ['Forward Brent (cash BFOE)', 'physical, month-ahead'], ['CFDs', 'weekly Dated vs forward'], ['Dated Brent', 'cargoes loading soon']];
+  return (
+    <svg viewBox="0 0 300 116">
+      {rows.map(([a, b], i) => (
+        <g key={a}>
+          <rect x={20} y={6 + i * 27} width={260} height={22} fill={i === 3 ? '#1C1A12' : 'none'} stroke={i === 3 ? B : D} />
+          <T x={30} y={21 + i * 27} anchor="start" fill={C} size={9} weight={500}>{a}</T>
+          <T x={270} y={21 + i * 27} anchor="end" size={8}>{b}</T>
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 export const FIGURES: Record<string, () => React.ReactElement> = {
   'two-contracts': TwoContracts,
   'three-transformations': ThreeTransformations,
@@ -555,4 +650,10 @@ export const FIGURES: Record<string, () => React.ReactElement> = {
   basis: Basis,
   laycan: Laycan,
   'load-curve': LoadCurve,
+  'benchmark-map': BenchmarkMap,
+  'pricing-period': PricingPeriod,
+  convergence: Convergence,
+  arb: ArbFig,
+  'products-arbs': ProductsArbs,
+  'brent-complex': BrentComplex,
 };

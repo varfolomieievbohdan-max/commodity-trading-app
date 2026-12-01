@@ -75,9 +75,9 @@
     "rank": "intern",
     "bank": [
      "form",
+     "space",
      "time",
-     "value",
-     "space"
+     "value"
     ]
    },
    {
@@ -632,10 +632,10 @@
     "answer": "20 to 30",
     "rank": "intern",
     "bank": [
+     "20 to 30",
      "95 to 99",
-     "1 to 2",
      "60 to 70",
-     "20 to 30"
+     "1 to 2"
     ]
    },
    {
@@ -1214,8 +1214,8 @@
     "rank": "intern",
     "bank": [
      "Cushing",
-     "Houston",
      "St. James",
+     "Houston",
      "Midland"
     ]
    },
@@ -1821,10 +1821,10 @@
     "answer": "middle",
     "rank": "intern",
     "bank": [
-     "risk",
      "middle",
-     "back",
-     "front"
+     "front",
+     "risk",
+     "back"
     ]
    },
    {
@@ -2095,10 +2095,10 @@
     "answer": "vessel",
     "rank": "intern",
     "bank": [
-     "terminal",
-     "credit",
      "vessel",
-     "buyer"
+     "buyer",
+     "credit",
+     "terminal"
     ]
    },
    {
@@ -2675,8 +2675,8 @@
     "answer": "marked",
     "rank": "intern",
     "bank": [
-     "marked",
      "priced",
+     "marked",
      "booked",
      "settled"
     ]
@@ -2964,8 +2964,8 @@
     "rank": "intern",
     "bank": [
      "long",
-     "open",
      "short",
+     "open",
      "flat"
     ]
    },
@@ -3088,14 +3088,6 @@
     "rank": "intern"
    },
    {
-    "type": "tf",
-    "prompt": "Being flat on price means your book cannot lose money.",
-    "answer": "False",
-    "why": "You can still lose on spreads, such as time spreads or differentials.",
-    "id": "3.1-q11",
-    "rank": "intern"
-   },
-   {
     "type": "mc",
     "prompt": "What is the book?",
     "options": [
@@ -3114,7 +3106,7 @@
     ],
     "answer": "A",
     "why": "A book holds all of a desk's positions in one view.",
-    "id": "3.1-q12",
+    "id": "3.1-q11",
     "rank": "intern"
    },
    {
@@ -3136,7 +3128,7 @@
     ],
     "answer": "A",
     "why": "Exposure measures sensitivity to price moves, usually shown by month.",
-    "id": "3.1-q13",
+    "id": "3.1-q12",
     "rank": "intern"
    },
    {
@@ -3150,7 +3142,7 @@
      "country"
     ],
     "why": "Positions are bucketed by delivery or pricing month, because each month's price can move differently.",
-    "id": "3.1-q14",
+    "id": "3.1-q13",
     "rank": "intern"
    },
    {
@@ -3172,7 +3164,7 @@
     ],
     "answer": "A",
     "why": "1,000 lots of 1,000 bbl is 1 Mb sold, which offsets the 1 Mb bought.",
-    "id": "3.1-q15",
+    "id": "3.1-q14",
     "rank": "intern"
    },
    {
@@ -3180,7 +3172,7 @@
     "prompt": "If you are long and the market falls, your unrealised P&L drops.",
     "answer": "True",
     "why": "Your position is worth less at the lower price.",
-    "id": "3.1-q16",
+    "id": "3.1-q15",
     "rank": "intern"
    }
   ]
@@ -3259,10 +3251,10 @@
     "answer": "0.20",
     "rank": "intern",
     "bank": [
-     "0.20",
-     "0.50",
+     "1.00",
      "0.40",
-     "1.00"
+     "0.20",
+     "0.50"
     ]
    },
    {
@@ -3464,10 +3456,24 @@
     "rank": "intern"
    },
    {
-    "type": "tf",
-    "prompt": "Saying 'indicative' means you are committed to trade at that price.",
-    "answer": "False",
-    "why": "Indicative means a guide price with no commitment.",
+    "type": "mc",
+    "prompt": "A broker says 'indic 70.20'. You type 'mine'. Is there a deal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "No, an indicative price is not firm, so ask for a firm price"
+     },
+     {
+      "key": "B",
+      "text": "Yes at 70.20"
+     },
+     {
+      "key": "C",
+      "text": "Yes at the bid"
+     }
+    ],
+    "answer": "A",
+    "why": "Indicative prices cannot be lifted. Ask the broker to firm it up.",
     "id": "3.2-q16",
     "rank": "intern"
    }
@@ -3495,9 +3501,9 @@
     "rank": "intern",
     "bank": [
      "5,000",
-     "100",
+     "1,000",
      "10,000",
-     "1,000"
+     "100"
     ]
    },
    {
@@ -3584,15 +3590,15 @@
    },
    {
     "type": "fill",
-    "prompt": "One lot of NYMEX WTI futures is ____ barrels.",
-    "answer": "1,000",
+    "prompt": "A 600 kb cargo is hedged with ____ lots of Brent.",
+    "answer": "600",
     "bank": [
-     "1,000",
-     "100",
-     "10,000",
-     "42"
+     "600",
+     "60",
+     "6,000",
+     "6"
     ],
-    "why": "Like Brent, one WTI futures lot is 1,000 barrels.",
+    "why": "600,000 barrels ÷ 1,000 barrels per lot = 600 lots.",
     "id": "3.3-q7",
     "rank": "intern"
    },
@@ -3628,15 +3634,15 @@
    },
    {
     "type": "fill",
-    "prompt": "A swap exchanges a fixed price for an average ____ price.",
+    "prompt": "A swap's fixed side is paid against the ____ side, the average over the period.",
     "answer": "floating",
     "bank": [
      "floating",
-     "fixed",
-     "spot",
-     "forward"
+     "strike",
+     "premium",
+     "lot"
     ],
-    "why": "One side pays fixed, the other pays the floating average over the period.",
+    "why": "One side pays a fixed price, the other the floating average of the period.",
     "id": "3.3-q10",
     "rank": "intern"
    },
@@ -3715,14 +3721,6 @@
     "rank": "intern"
    },
    {
-    "type": "tf",
-    "prompt": "Physical traders use paper mainly to hedge price risk.",
-    "answer": "True",
-    "why": "Paper lets them remove flat price risk and keep the physical margin.",
-    "id": "3.3-q15",
-    "rank": "intern"
-   },
-   {
     "type": "mc",
     "prompt": "An airline wants protection if jet fuel rises but still wants to benefit if it falls. Which fits?",
     "options": [
@@ -3741,7 +3739,7 @@
     ],
     "answer": "A",
     "why": "A call caps the cost if prices rise; if prices fall the airline just lets it expire.",
-    "id": "3.3-q16",
+    "id": "3.3-q15",
     "rank": "intern"
    }
   ]
@@ -3869,10 +3867,10 @@
     "answer": "time",
     "rank": "intern",
     "bank": [
+     "crack",
      "quality",
      "time",
-     "location",
-     "crack"
+     "location"
     ]
    },
    {
@@ -3986,10 +3984,16 @@
     "rank": "intern"
    },
    {
-    "type": "tf",
-    "prompt": "Contango can pay for storage.",
-    "answer": "True",
-    "why": "If later months are high enough, buying now, storing and selling forward locks in a profit.",
+    "type": "fill",
+    "prompt": "Front month Brent 80, second month 80.90. A tank costs $0.50/bbl/month. The storage play makes roughly $____/bbl.",
+    "answer": "0.40",
+    "bank": [
+     "0.40",
+     "0.90",
+     "1.40",
+     "0.50"
+    ],
+    "why": "80.90 − 80 − 0.50 = 0.40, before financing.",
     "id": "3.4-q14",
     "rank": "intern"
    },
@@ -4016,10 +4020,16 @@
     "rank": "intern"
    },
    {
-    "type": "tf",
-    "prompt": "The spark spread compares the power price with the cost of gas used to make it.",
-    "answer": "True",
-    "why": "It is the power version of a crack spread.",
+    "type": "fill",
+    "prompt": "Taking carbon costs off a spark spread gives the ____ spark spread.",
+    "answer": "clean",
+    "bank": [
+     "clean",
+     "dark",
+     "crack",
+     "time"
+    ],
+    "why": "The clean spark spread subtracts the cost of carbon allowances too.",
     "id": "3.4-q16",
     "rank": "intern"
    }
@@ -4077,9 +4087,9 @@
     "rank": "intern",
     "bank": [
      "forecast",
-     "summary",
      "statement",
-     "explain"
+     "explain",
+     "summary"
     ]
    },
    {
@@ -4245,14 +4255,6 @@
     "rank": "intern"
    },
    {
-    "type": "tf",
-    "prompt": "A discount means the cargo is priced below its benchmark.",
-    "answer": "True",
-    "why": "Minus to the benchmark is a discount.",
-    "id": "3.5-q14",
-    "rank": "intern"
-   },
-   {
     "type": "mc",
     "prompt": "Long 200 kb, the price rises $0.50. Unrealised P&L changes by:",
     "options": [
@@ -4271,7 +4273,7 @@
     ],
     "answer": "A",
     "why": "200,000 × $0.50 = $100,000 gain on a long position.",
-    "id": "3.5-q15",
+    "id": "3.5-q14",
     "rank": "intern"
    },
    {
@@ -4279,7 +4281,7 @@
     "prompt": "Unrealised P&L is cash in the bank.",
     "answer": "False",
     "why": "It is a paper value that only turns into cash when the position is closed.",
-    "id": "3.5-q16",
+    "id": "3.5-q15",
     "rank": "intern"
    }
   ]
@@ -4328,10 +4330,10 @@
     "answer": "950,000 and 1,050,000",
     "rank": "intern",
     "bank": [
-     "995,000 and 1,005,000",
-     "950,000 and 1,050,000",
      "900,000 and 1,100,000",
-     "950,000 and 1,000,000"
+     "950,000 and 1,000,000",
+     "995,000 and 1,005,000",
+     "950,000 and 1,050,000"
     ]
    },
    {
@@ -4401,33 +4403,11 @@
     "rank": "intern"
    },
    {
-    "type": "mc",
-    "prompt": "What is laycan?",
-    "options": [
-     {
-      "key": "A",
-      "text": "The window in which the ship must arrive to load"
-     },
-     {
-      "key": "B",
-      "text": "The time allowed to discharge"
-     },
-     {
-      "key": "C",
-      "text": "The price period"
-     }
-    ],
-    "answer": "A",
-    "why": "Laycan (laydays/cancelling) is the arrival window. Arrive after it and the charterer can cancel.",
-    "id": "3.6-q7",
-    "rank": "intern"
-   },
-   {
     "type": "tf",
     "prompt": "Quantity tolerance lets the final volume vary within a set range.",
     "answer": "True",
     "why": "For example ±5%, at the buyer's or seller's option.",
-    "id": "3.6-q8",
+    "id": "3.6-q7",
     "rank": "intern"
    },
    {
@@ -4441,7 +4421,7 @@
      "invoice"
     ],
     "why": "The contract says which side chooses the final quantity within the range.",
-    "id": "3.6-q9",
+    "id": "3.6-q8",
     "rank": "intern"
    },
    {
@@ -4463,7 +4443,7 @@
     ],
     "answer": "A",
     "why": "kb is a thousand barrels; Mb is a million barrels.",
-    "id": "3.6-q10",
+    "id": "3.6-q9",
     "rank": "intern"
    },
    {
@@ -4485,7 +4465,7 @@
     ],
     "answer": "A",
     "why": "Henry Hub gas is priced in dollars per million British thermal units.",
-    "id": "3.6-q11",
+    "id": "3.6-q10",
     "rank": "intern"
    },
    {
@@ -4493,7 +4473,7 @@
     "prompt": "Diesel cargoes in Europe are usually traded in tonnes.",
     "answer": "True",
     "why": "European oil products are mostly priced per metric tonne.",
-    "id": "3.6-q12",
+    "id": "3.6-q11",
     "rank": "intern"
    },
    {
@@ -4515,7 +4495,7 @@
     ],
     "answer": "A",
     "why": "Peakload covers busy weekday hours; baseload covers every hour.",
-    "id": "3.6-q13",
+    "id": "3.6-q12",
     "rank": "intern"
    },
    {
@@ -4529,12 +4509,12 @@
      "tonne"
     ],
     "why": "Power is priced per megawatt-hour.",
-    "id": "3.6-q14",
+    "id": "3.6-q13",
     "rank": "intern"
    },
    {
     "type": "scenario",
-    "prompt": "Laycan is 10 to 12 May. The ship arrives on 14 May. What can the buyer usually do on an FOB deal?",
+    "prompt": "Laycan is 10 to 12 May. The buyer's FOB vessel arrives on 14 May. What usually follows?",
     "options": [
      {
       "key": "A",
@@ -4551,7 +4531,7 @@
     ],
     "answer": "A",
     "why": "On FOB the buyer sends the ship. Missing laycan gives the seller rights under the contract, often to cancel or claim costs.",
-    "id": "3.6-q15",
+    "id": "3.6-q14",
     "rank": "intern"
    },
    {
@@ -4559,7 +4539,7 @@
     "prompt": "A 1 Mb cargo is one million barrels.",
     "answer": "True",
     "why": "Mb means a million barrels.",
-    "id": "3.6-q16",
+    "id": "3.6-q15",
     "rank": "intern"
    }
   ]
@@ -4665,7 +4645,7 @@
     "type": "tf",
     "prompt": "One word on a recorded chat can make a binding trade.",
     "answer": "True",
-    "why": "'Mine' or 'yours' on a firm price is a deal.",
+    "why": "'Mine' or 'yours' against a firm price is a deal.",
     "id": "3.7-q6",
     "rank": "intern"
    },
@@ -4833,9 +4813,9 @@
    },
    {
     "type": "tf",
-    "prompt": "'Given' means the trade happened at the bid.",
+    "prompt": "'Paid' prints suggest buyers are keen.",
     "answer": "True",
-    "why": "Given means someone hit the bid.",
+    "why": "Trades at the offer mean buyers are willing to pay up.",
     "id": "3.7-q16",
     "rank": "intern"
    }
@@ -5053,9 +5033,9 @@
    },
    {
     "type": "tf",
-    "prompt": "A book-out cancels offsetting deals and settles the difference in cash.",
+    "prompt": "On a co-load, several parcels share one ship.",
     "answer": "True",
-    "why": "Common in US pipeline markets, it avoids moving barrels that would just cancel out.",
+    "why": "Co-loading splits a ship between parcels, often for different owners or grades.",
     "id": "3.8-q12",
     "rank": "intern"
    },
@@ -5105,31 +5085,31 @@
    },
    {
     "type": "tf",
-    "prompt": "A long market is one where traders hold long positions.",
-    "answer": "False",
-    "why": "A long market means there is too much supply.",
+    "prompt": "A long market usually shows contango and weak differentials.",
+    "answer": "True",
+    "why": "Too much supply pushes prompt prices and premiums down.",
     "id": "3.8-q15",
     "rank": "intern"
    },
    {
     "type": "mc",
-    "prompt": "Why do Ops dislike long chains?",
+    "prompt": "In a chain, your seller's documents arrive late. What is the knock-on effect?",
     "options": [
      {
       "key": "A",
-      "text": "Documents and nominations must pass through every party"
+      "text": "You cannot pass documents to your buyer on time"
      },
      {
       "key": "B",
-      "text": "Chains are illegal"
+      "text": "The cargo price resets"
      },
      {
       "key": "C",
-      "text": "Ships go slower"
+      "text": "Nothing, only the first seller is affected"
      }
     ],
     "answer": "A",
-    "why": "Every link adds delay and risk to nominations, documents and payment.",
+    "why": "Each party depends on the one before it, so one delay travels down the whole chain.",
     "id": "3.8-q16",
     "rank": "intern"
    }
@@ -5277,6 +5257,218 @@
     ],
     "answer": "B",
     "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which benchmark is the main reference for Middle East crude sold to Asia?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dubai/Oman"
+     },
+     {
+      "key": "B",
+      "text": "WTI"
+     },
+     {
+      "key": "C",
+      "text": "Henry Hub"
+     }
+    ],
+    "answer": "A",
+    "why": "Middle East grades going east mostly price off Dubai and Oman.",
+    "id": "4.1-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Dated Brent is assessed by ____.",
+    "answer": "Platts",
+    "bank": [
+     "Platts",
+     "Argus",
+     "the LME",
+     "NYMEX"
+    ],
+    "why": "Dated Brent is Platts' assessment of physical North Sea cargoes.",
+    "id": "4.1-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Since 2023 the Dated Brent basket includes a US crude.",
+    "answer": "True",
+    "why": "WTI Midland was added to the basket in 2023.",
+    "id": "4.1-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Where does Gulf Coast physical WTI trade?",
+    "options": [
+     {
+      "key": "A",
+      "text": "WTI Houston and WTI Midland"
+     },
+     {
+      "key": "B",
+      "text": "Fujairah"
+     },
+     {
+      "key": "C",
+      "text": "ARA"
+     }
+    ],
+    "answer": "A",
+    "why": "Physical US crude on the Gulf Coast trades at WTI Houston and Midland.",
+    "id": "4.1-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Monthly differentials that NOCs publish for their grades are called ____.",
+    "answer": "OSPs",
+    "bank": [
+     "OSPs",
+     "CFDs",
+     "EFPs",
+     "TC/RCs"
+    ],
+    "why": "Official selling prices are set monthly as differentials to a benchmark.",
+    "id": "4.1-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which gas benchmark is for Europe?",
+    "options": [
+     {
+      "key": "A",
+      "text": "TTF"
+     },
+     {
+      "key": "B",
+      "text": "Henry Hub"
+     },
+     {
+      "key": "C",
+      "text": "JKM"
+     }
+    ],
+    "answer": "A",
+    "why": "TTF, the Dutch hub, is Europe's main gas benchmark. NBP is the UK one.",
+    "id": "4.1-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "NBP is the main UK gas benchmark.",
+    "answer": "True",
+    "why": "The National Balancing Point is the UK's gas trading hub.",
+    "id": "4.1-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Copper cathode sold in Rotterdam usually prices at:",
+    "options": [
+     {
+      "key": "A",
+      "text": "LME plus a regional physical premium"
+     },
+     {
+      "key": "B",
+      "text": "Dated Brent plus a premium"
+     },
+     {
+      "key": "C",
+      "text": "TC/RC only"
+     }
+    ],
+    "answer": "A",
+    "why": "Metals price off the LME plus a premium for that location and brand.",
+    "id": "4.1-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Murban futures trade on:",
+    "options": [
+     {
+      "key": "A",
+      "text": "ICE Futures Abu Dhabi (IFAD)"
+     },
+     {
+      "key": "B",
+      "text": "NYMEX"
+     },
+     {
+      "key": "C",
+      "text": "The LME"
+     }
+    ],
+    "answer": "A",
+    "why": "Murban futures launched on IFAD in 2021.",
+    "id": "4.1-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Imported sour crude in Houston prices off ____.",
+    "answer": "ASCI",
+    "bank": [
+     "ASCI",
+     "MOPS",
+     "JKM",
+     "NBP"
+    ],
+    "why": "ASCI, the Argus Sour Crude Index, is the US reference for sour crude.",
+    "id": "4.1-q17",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which is a European power benchmark?",
+    "options": [
+     {
+      "key": "A",
+      "text": "German baseload on EEX"
+     },
+     {
+      "key": "B",
+      "text": "PJM West"
+     },
+     {
+      "key": "C",
+      "text": "ERCOT North"
+     }
+    ],
+    "answer": "A",
+    "why": "German baseload is Europe's most watched power price. PJM and ERCOT are US.",
+    "id": "4.1-q18",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "A Nigerian crude cargo is sold to a European refinery. Which benchmark will the price most likely use?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dated Brent"
+     },
+     {
+      "key": "B",
+      "text": "Dubai"
+     },
+     {
+      "key": "C",
+      "text": "WTI Cushing"
+     }
+    ],
+    "answer": "A",
+    "why": "West African crude into Europe prices off Dated Brent.",
+    "id": "4.1-q19",
+    "rank": "intern"
    }
   ]
  },
@@ -5333,9 +5525,9 @@
     "answer": "QP",
     "rank": "intern",
     "bank": [
+     "laycan",
      "QP",
      "prompt",
-     "laycan",
      "tenor"
     ]
    },
@@ -5367,6 +5559,176 @@
     "why": "Only the payable share is paid, minus TC/RC and penalties.",
     "prompt": "A copper mine is paid for 100% of the copper in its concentrate.",
     "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Most physical deals use a floating, formula price.",
+    "answer": "True",
+    "why": "A benchmark average plus or minus a differential is the norm.",
+    "id": "4.2-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "In a formula price, when is the benchmark average known?",
+    "options": [
+     {
+      "key": "A",
+      "text": "After the pricing period"
+     },
+     {
+      "key": "B",
+      "text": "At deal time"
+     },
+     {
+      "key": "C",
+      "text": "When the contract is signed"
+     }
+    ],
+    "answer": "A",
+    "why": "The differential is fixed at deal time; the benchmark average is only known once the pricing days pass.",
+    "id": "4.2-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "The pricing period is anchored to a pricing ____, such as the B/L date.",
+    "answer": "event",
+    "bank": [
+     "event",
+     "window",
+     "tender",
+     "lot"
+    ],
+    "why": "The contract ties the pricing days to an event, usually the bill of lading date.",
+    "id": "4.2-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "QP M+1 for a May shipment means the LME price is averaged over:",
+    "options": [
+     {
+      "key": "A",
+      "text": "June"
+     },
+     {
+      "key": "B",
+      "text": "May"
+     },
+     {
+      "key": "C",
+      "text": "April"
+     }
+    ],
+    "answer": "A",
+    "why": "M+1 is the month after the shipment month.",
+    "id": "4.2-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A metals deal is usually invoiced provisionally first, then finally.",
+    "answer": "True",
+    "why": "The provisional invoice uses an early price; the final one uses the full QP average and final weights and assays.",
+    "id": "4.2-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What does trigger pricing allow?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The buyer chooses when to fix the price"
+     },
+     {
+      "key": "B",
+      "text": "The seller can cancel"
+     },
+     {
+      "key": "C",
+      "text": "The ship can arrive late"
+     }
+    ],
+    "answer": "A",
+    "why": "With trigger pricing the buyer can 'pull the trigger' and fix the price on chosen days.",
+    "id": "4.2-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Futures and physical prices tend to converge near delivery.",
+    "answer": "True",
+    "why": "At delivery a futures contract becomes a claim on the physical commodity, so the two prices meet.",
+    "id": "4.2-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A concentrate is valued as:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Payable metal at the LME price, minus TC/RC and penalties"
+     },
+     {
+      "key": "B",
+      "text": "Total weight times the cathode price"
+     },
+     {
+      "key": "C",
+      "text": "The mine's cost plus a margin"
+     }
+    ],
+    "answer": "A",
+    "why": "The smelter pays for the payable metal and deducts its processing charges and any penalties.",
+    "id": "4.2-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Charges for impurities such as arsenic in a concentrate are called ____.",
+    "answer": "penalties",
+    "bank": [
+     "penalties",
+     "premiums",
+     "payables",
+     "credits"
+    ],
+    "why": "Penalties reduce the value when impurities exceed set limits.",
+    "id": "4.2-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Pricing is 'B/L date and 2 days either side'. The B/L is dated 10 March. Which days price?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 to 12 March"
+     },
+     {
+      "key": "B",
+      "text": "10 to 14 March"
+     },
+     {
+      "key": "C",
+      "text": "6 to 10 March"
+     }
+    ],
+    "answer": "A",
+    "why": "Two quotes before and two after the B/L, plus the B/L day, ignoring weekends and holidays.",
+    "id": "4.2-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "If the hedge does not match the pricing period, the book carries price risk.",
+    "answer": "True",
+    "why": "Physical and hedge would price on different days, so they would not offset.",
+    "id": "4.2-q16",
     "rank": "intern"
    }
   ]
@@ -5419,6 +5781,198 @@
     "why": "Argus mostly uses volume-weighted averages of the day's trades.",
     "prompt": "Every PRA sets its prices from a closing window, like Platts.",
     "answer": "False",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "How long is the Platts window for Brent?",
+    "options": [
+     {
+      "key": "A",
+      "text": "About 30 minutes"
+     },
+     {
+      "key": "B",
+      "text": "About 4 hours"
+     },
+     {
+      "key": "C",
+      "text": "All day"
+     }
+    ],
+    "answer": "A",
+    "why": "For Brent it runs from 16:00 to 16:30 London time.",
+    "id": "4.3-q4",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "MOC stands for Market on ____.",
+    "answer": "Close",
+    "bank": [
+     "Close",
+     "Contract",
+     "Credit",
+     "Cargo"
+    ],
+    "why": "The Market on Close window is near the end of the trading day.",
+    "id": "4.3-q5",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Bids, offers and trades in the window feed the day's assessment.",
+    "answer": "True",
+    "why": "Platts uses window activity to set the price.",
+    "id": "4.3-q6",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why are window trades monitored for manipulation?",
+    "options": [
+     {
+      "key": "A",
+      "text": "They move published prices that many contracts use"
+     },
+     {
+      "key": "B",
+      "text": "They are always loss-making"
+     },
+     {
+      "key": "C",
+      "text": "They happen at night"
+     }
+    ],
+    "answer": "A",
+    "why": "Pushing the price in the window would change the value of contracts priced off it.",
+    "id": "4.3-q7",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "How does Argus mostly set its crude assessments?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Volume-weighted averages of the day's trades"
+     },
+     {
+      "key": "B",
+      "text": "A 30-minute closing window"
+     },
+     {
+      "key": "C",
+      "text": "Exchange settlement prices"
+     }
+    ],
+    "answer": "A",
+    "why": "Argus mainly uses volume-weighted averages across the trading day.",
+    "id": "4.3-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Two contracts for the same crude can price differently if one uses Platts and one uses Argus.",
+    "answer": "True",
+    "why": "Different methods and timing can give different numbers, so check which PRA the contract names.",
+    "id": "4.3-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your cargo prices on Platts Dated Brent today. In the window, someone bids aggressively and the assessment rises. You are the seller. What happens?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Your cargo price rises with the assessment"
+     },
+     {
+      "key": "B",
+      "text": "Nothing, the window does not affect physical deals"
+     },
+     {
+      "key": "C",
+      "text": "Your deal is cancelled"
+     }
+    ],
+    "answer": "A",
+    "why": "Your price follows the assessment, which the window helped set.",
+    "id": "4.3-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What should a TA check first when a new contract mentions a benchmark?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Which PRA and which assessment it names"
+     },
+     {
+      "key": "B",
+      "text": "The ship's flag"
+     },
+     {
+      "key": "C",
+      "text": "The weather at the load port"
+     }
+    ],
+    "answer": "A",
+    "why": "The PRA and assessment decide exactly which number the deal prices on.",
+    "id": "4.3-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Platts runs windows only for crude.",
+    "answer": "False",
+    "why": "Platts runs MOC windows for many markets, including oil products.",
+    "id": "4.3-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "For Brent, the window runs from 16:00 to ____ London time.",
+    "answer": "16:30",
+    "bank": [
+     "16:30",
+     "17:00",
+     "18:00",
+     "12:00"
+    ],
+    "why": "The Brent MOC window is 16:00 to 16:30.",
+    "id": "4.3-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who can see bids and offers in the Platts window?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Market participants watching the Platts screens"
+     },
+     {
+      "key": "B",
+      "text": "Nobody until the next day"
+     },
+     {
+      "key": "C",
+      "text": "Only the exchange"
+     }
+    ],
+    "answer": "A",
+    "why": "The window is transparent: bids, offers and trades are published live.",
+    "id": "4.3-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Regulators have investigated oil price reporting in the past.",
+    "answer": "True",
+    "why": "In 2013 the European Commission raided oil companies and Platts over suspected manipulation. The case was closed in 2015.",
+    "id": "4.3-q15",
     "rank": "intern"
    }
   ]
@@ -5568,6 +6122,168 @@
     ],
     "answer": "A",
     "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "A cargo's value back at origin after all costs is its ____.",
+    "answer": "netback",
+    "bank": [
+     "netback",
+     "crack",
+     "basis",
+     "GPW"
+    ],
+    "why": "Netback = delivered price minus all costs of getting there.",
+    "id": "4.4-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Delivered price $82. Freight $3, insurance and losses $0.40, other costs $0.60. What is the netback?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$78"
+     },
+     {
+      "key": "B",
+      "text": "$79"
+     },
+     {
+      "key": "C",
+      "text": "$82"
+     }
+    ],
+    "answer": "A",
+    "why": "82 − 3 − 0.40 − 0.60 = $78.",
+    "id": "4.4-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "A trader sells where the delivered price is highest, whatever the costs.",
+    "answer": "False",
+    "why": "The trader picks the highest netback, which accounts for costs.",
+    "id": "4.4-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Which is a quality arbitrage?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Blending two grades into one worth more"
+     },
+     {
+      "key": "B",
+      "text": "Moving diesel from Europe to Africa"
+     },
+     {
+      "key": "C",
+      "text": "Storing crude for six months"
+     }
+    ],
+    "answer": "A",
+    "why": "A quality arb earns from differences in specification.",
+    "id": "4.4-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "Freight rates jump. What happens to arbs?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Long-haul arbs tend to close"
+     },
+     {
+      "key": "B",
+      "text": "All arbs widen"
+     },
+     {
+      "key": "C",
+      "text": "No effect"
+     }
+    ],
+    "answer": "A",
+    "why": "Higher freight eats the price gap, especially on long voyages.",
+    "id": "4.4-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "The Brent-Dubai ____ helps decide whether Atlantic crude goes east.",
+    "answer": "EFS",
+    "bank": [
+     "EFS",
+     "CFD",
+     "OSP",
+     "MOC"
+    ],
+    "why": "When the Brent-Dubai EFS is narrow, Brent-linked crude is cheap enough to ship to Asia.",
+    "id": "4.4-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "SHFE copper trades far above LME copper. What happens?",
+    "options": [
+     {
+      "key": "A",
+      "text": "More copper flows into China"
+     },
+     {
+      "key": "B",
+      "text": "China exports more copper"
+     },
+     {
+      "key": "C",
+      "text": "Nothing changes"
+     }
+    ],
+    "answer": "A",
+    "why": "A strong SHFE premium opens the import arb into China.",
+    "id": "4.4-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "European gasoline shipped to the US East Coast is a classic products arb.",
+    "answer": "True",
+    "why": "Europe has spare gasoline and New York Harbor often pays more.",
+    "id": "4.4-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What is GPW?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The value of all products a crude yields"
+     },
+     {
+      "key": "B",
+      "text": "The weight of the cargo"
+     },
+     {
+      "key": "C",
+      "text": "The freight rate"
+     }
+    ],
+    "answer": "A",
+    "why": "Gross product worth tells a refiner what a crude is worth to it.",
+    "id": "4.4-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "The time arb uses contango to pay for storage.",
+    "answer": "True",
+    "why": "If later months pay more than storage and financing, buying now and selling forward locks in a margin.",
+    "id": "4.4-q17",
+    "rank": "intern"
    }
   ]
  },
@@ -5625,9 +6341,9 @@
     "answer": "insurance",
     "rank": "intern",
     "bank": [
-     "duty",
-     "margin",
      "insurance",
+     "margin",
+     "duty",
      "demurrage"
     ]
    },
@@ -5692,10 +6408,186 @@
     "rank": "intern",
     "bank": [
      "premium",
-     "roll",
      "freight",
-     "crack"
+     "crack",
+     "roll"
     ]
+   },
+   {
+    "type": "mc",
+    "prompt": "What is a CFD in the Brent complex?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A weekly swap between Dated and forward Brent"
+     },
+     {
+      "key": "B",
+      "text": "A futures contract on WTI"
+     },
+     {
+      "key": "C",
+      "text": "A shipping document"
+     }
+    ],
+    "answer": "A",
+    "why": "Contracts for difference let traders hedge the gap between Dated and forward Brent week by week.",
+    "id": "4.5-q8",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "In US gas, the gap between a local hub and Henry Hub is the ____.",
+    "answer": "basis",
+    "bank": [
+     "basis",
+     "crack",
+     "spark",
+     "roll"
+    ],
+    "why": "Local gas trades at a basis to Henry Hub.",
+    "id": "4.5-q9",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Pipeline bottlenecks can push local gas prices below zero.",
+    "answer": "True",
+    "why": "When gas cannot get out, producers pay others to take it, as at Waha in West Texas.",
+    "id": "4.5-q10",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "An oil-indexed LNG contract prices as:",
+    "options": [
+     {
+      "key": "A",
+      "text": "A slope times Brent"
+     },
+     {
+      "key": "B",
+      "text": "Henry Hub plus a fee"
+     },
+     {
+      "key": "C",
+      "text": "TTF minus freight"
+     }
+    ],
+    "answer": "A",
+    "why": "Oil-indexed LNG uses a percentage, the slope, of the oil price.",
+    "id": "4.5-q11",
+    "rank": "intern"
+   },
+   {
+    "type": "scenario",
+    "prompt": "A US LNG contract: 115% of Henry Hub plus a $2.50 fee. Henry Hub is $3.00. What is the price per MMBtu?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$5.95"
+     },
+     {
+      "key": "B",
+      "text": "$5.50"
+     },
+     {
+      "key": "C",
+      "text": "$6.45"
+     }
+    ],
+    "answer": "A",
+    "why": "1.15 × 3.00 = 3.45, plus 2.50 = $5.95.",
+    "id": "4.5-q12",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What does a wide positive LME cash-to-3s spread (cash above 3-month) show?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A tight metal market"
+     },
+     {
+      "key": "B",
+      "text": "A well-supplied market"
+     },
+     {
+      "key": "C",
+      "text": "Low freight rates"
+     }
+    ],
+    "answer": "A",
+    "why": "Cash over 3-month is backwardation: metal is wanted now.",
+    "id": "4.5-q13",
+    "rank": "intern"
+   },
+   {
+    "type": "fill",
+    "prompt": "Asian oil products price off ____.",
+    "answer": "MOPS",
+    "bank": [
+     "MOPS",
+     "CIF NWE",
+     "ASCI",
+     "NBP"
+    ],
+    "why": "Mean of Platts Singapore is the Asian products reference.",
+    "id": "4.5-q14",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "What is US gas bidweek?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The last days of the month, when next month's gas is traded"
+     },
+     {
+      "key": "B",
+      "text": "A week of tenders by NOCs"
+     },
+     {
+      "key": "C",
+      "text": "The first week of a ship's voyage"
+     }
+    ],
+    "answer": "A",
+    "why": "Bidweek sets monthly index prices for the coming month.",
+    "id": "4.5-q15",
+    "rank": "intern"
+   },
+   {
+    "type": "tf",
+    "prompt": "Day-ahead power is traded the day before delivery.",
+    "answer": "True",
+    "why": "Day-ahead auctions fix prices for each period of the next day.",
+    "id": "4.5-q16",
+    "rank": "intern"
+   },
+   {
+    "type": "mc",
+    "prompt": "A cargo is sold FOB at $78. Freight is $2.50 and insurance $0.10. The CIF equivalent is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "$80.60"
+     },
+     {
+      "key": "B",
+      "text": "$80.50"
+     },
+     {
+      "key": "C",
+      "text": "$75.40"
+     }
+    ],
+    "answer": "A",
+    "why": "CIF = FOB + freight + insurance = 78 + 2.50 + 0.10.",
+    "id": "4.5-q17",
+    "rank": "intern"
    }
   ]
  },
@@ -5892,10 +6784,10 @@
     "answer": "marks",
     "rank": "ta",
     "bank": [
-     "bids",
+     "marks",
      "offers",
-     "quotes",
-     "marks"
+     "bids",
+     "quotes"
     ]
    },
    {
@@ -6388,9 +7280,9 @@
     "rank": "ops",
     "bank": [
      "recap",
-     "ticket",
      "ledger",
-     "timeline"
+     "timeline",
+     "ticket"
     ]
    },
    {
@@ -6402,9 +7294,9 @@
     "rank": "ops",
     "bank": [
      "invoiced",
+     "declared",
      "chartered",
-     "nominated",
-     "declared"
+     "nominated"
     ]
    },
    {
@@ -6491,10 +7383,10 @@
     "answer": "narrowing",
     "rank": "ops",
     "bank": [
-     "extension",
      "fixing",
+     "nomination",
      "narrowing",
-     "nomination"
+     "extension"
     ]
    },
    {
@@ -6658,9 +7550,9 @@
     "answer": "facts",
     "rank": "ops",
     "bank": [
-     "loading",
-     "facts",
      "account",
+     "facts",
+     "loading",
      "readiness"
     ]
    },
@@ -6754,10 +7646,10 @@
     "answer": "factor",
     "rank": "ops",
     "bank": [
+     "gap",
      "factor",
      "index",
-     "margin",
-     "gap"
+     "margin"
     ]
    },
    {
@@ -6834,10 +7726,10 @@
     "answer": "queue",
     "rank": "ops",
     "bank": [
-     "queue",
-     "ledger",
      "window",
-     "list"
+     "list",
+     "queue",
+     "ledger"
     ]
    },
    {
@@ -6996,10 +7888,10 @@
     "answer": "e-Tag",
     "rank": "ops",
     "bank": [
-     "ID",
      "code",
+     "ticket",
      "e-Tag",
-     "ticket"
+     "ID"
     ]
    },
    {
@@ -7034,8 +7926,8 @@
     "bank": [
      "Mountain",
      "Pacific",
-     "Central",
-     "Eastern"
+     "Eastern",
+     "Central"
     ]
    },
    {
@@ -7139,10 +8031,10 @@
     "answer": "B/L",
     "rank": "ops",
     "bank": [
-     "invoice",
-     "B/L",
      "laycan",
-     "NOR"
+     "NOR",
+     "B/L",
+     "invoice"
     ]
    },
    {
@@ -7197,10 +8089,10 @@
     "answer": "actual",
     "rank": "ops",
     "bank": [
-     "estimated",
+     "nominated",
      "scheduled",
-     "actual",
-     "nominated"
+     "estimated",
+     "actual"
     ]
    },
    {

@@ -564,7 +564,7 @@
     "1": {
       "kind": "case",
       "title": "When a short could not cover",
-      "body": "In March 2022 Tsingshan, a Chinese nickel giant, held a huge short on the LME. When prices spiked it could not easily deliver the right metal or pay the margin, and the price more than doubled in hours. A short is only safe if you can find the supply."
+      "body": "In March 2022 Tsingshan, a Chinese nickel giant, held a huge short, partly on the LME and partly with banks. Its own output was not LME-deliverable, and when prices spiked above $100,000/t it faced massive margin calls. The LME suspended trading. A short is only safe if you can find the supply."
     },
     "2": {
       "kind": "figure",
@@ -663,7 +663,7 @@
       "kind": "figure",
       "figure": "physical-paper",
       "title": "Same price, two worlds",
-      "body": "The physical cargo and the paper hedge are linked by price, not by barrels. The paper is settled in cash and never touches a ship."
+      "body": "The physical cargo and the paper hedge are linked by price, not by barrels. The paper is usually settled in cash and never touches a ship."
     },
     "1": {
       "kind": "math",
@@ -716,7 +716,7 @@
       "kind": "figure",
       "figure": "call-payoff",
       "title": "A call option's payoff",
-      "body": "Below the strike the buyer lets it expire and loses only the premium. Above it, every dollar of price rise is a dollar of gain."
+      "body": "Below the strike the buyer lets it expire and loses only the premium. Above it, each dollar of rise adds a dollar of payoff, and the option is in profit once that covers the premium."
     }
   },
   "3.4": {
@@ -1076,6 +1076,490 @@
       "kind": "case",
       "title": "Daisy chains",
       "body": "In the old 15-day Brent market of the 1980s, a single North Sea cargo could be bought and sold many times before it loaded, in long 'daisy chains'. Every link had to pass on nominations and documents."
+    }
+  },
+  "4.1": {
+    "0": {
+      "kind": "figure",
+      "figure": "benchmark-map",
+      "title": "Three benchmarks, three regions",
+      "body": "A cargo's benchmark depends mostly on where it is sold. The same Iraqi crude can price off Dubai/Oman in Asia and off Brent in Europe."
+    },
+    "1": {
+      "kind": "table",
+      "title": "What is in the Dated Brent basket",
+      "rows": [
+        [
+          "B",
+          "Brent"
+        ],
+        [
+          "F",
+          "Forties"
+        ],
+        [
+          "O",
+          "Oseberg"
+        ],
+        [
+          "E",
+          "Ekofisk"
+        ],
+        [
+          "T",
+          "Troll"
+        ],
+        [
+          "M",
+          "WTI Midland (since 2023)"
+        ]
+      ],
+      "body": "Traders call it BFOETM. Dated is set by the most competitive grade in the basket, which is often WTI Midland."
+    },
+    "2": {
+      "kind": "case",
+      "title": "Inland vs the coast",
+      "body": "WTI Midland sits in the Permian basin; WTI Houston is on the coast near export docks. The spread between them roughly reflects the cost of moving crude down the pipelines. When new pipes open, the spread narrows."
+    },
+    "3": {
+      "kind": "case",
+      "title": "The OSP everyone waits for",
+      "body": "Saudi Aramco publishes its official selling prices early each month. When it raises the Arab Light OSP to Asia, Asian refiners pay more for the next month's cargoes, and other Gulf producers often follow."
+    },
+    "4": {
+      "kind": "number",
+      "value": "€300+/MWh",
+      "title": "TTF in August 2022",
+      "body": "After Russian pipeline gas to Europe was cut, Dutch TTF gas went above €300/MWh in late August 2022, more than ten times its usual level before 2021. Every European gas and power desk felt it."
+    },
+    "5": {
+      "kind": "number",
+      "value": "$0",
+      "title": "the 2026 copper TC/RC benchmark",
+      "body": "In December 2025 Antofagasta and Chinese smelters agreed treatment and refining charges of $0/t and 0¢/lb for 2026 term deals. Mines had so much bargaining power that smelters agreed to process concentrate for free.",
+      "source": "Reuters, December 2025"
+    },
+    "6": {
+      "kind": "table",
+      "title": "Product benchmarks",
+      "rows": [
+        [
+          "US gasoline",
+          "NYMEX RBOB"
+        ],
+        [
+          "US diesel",
+          "NYMEX ULSD"
+        ],
+        [
+          "European diesel",
+          "ICE gasoil"
+        ],
+        [
+          "NW Europe cargoes",
+          "Platts CIF NWE"
+        ],
+        [
+          "Asia",
+          "MOPS (Singapore)"
+        ]
+      ],
+      "body": "A product cargo nearly always prices off one of these plus a differential."
+    },
+    "7": {
+      "kind": "case",
+      "title": "A new Gulf benchmark",
+      "body": "Abu Dhabi launched Murban futures on ICE Futures Abu Dhabi in 2021, so its flagship crude could be priced by a futures market instead of only by a set OSP."
+    },
+    "8": {
+      "kind": "table",
+      "title": "Power hubs to know",
+      "rows": [
+        [
+          "Texas",
+          "ERCOT hubs, e.g. North"
+        ],
+        [
+          "US Mid-Atlantic",
+          "PJM West"
+        ],
+        [
+          "Europe",
+          "German baseload on EEX"
+        ]
+      ],
+      "body": "Power prices are local: a megawatt-hour in Texas and one in Germany are different products."
+    }
+  },
+  "4.2": {
+    "0": {
+      "kind": "example",
+      "title": "A formula price",
+      "rows": [
+        [
+          "Benchmark",
+          "Dated Brent average"
+        ],
+        [
+          "Days",
+          "5 quotes around B/L"
+        ],
+        [
+          "Differential",
+          "+ $1.20"
+        ],
+        [
+          "Final price",
+          "known only after pricing"
+        ]
+      ],
+      "body": "On deal day both sides only know the differential. The rest is set by the market later."
+    },
+    "1": {
+      "kind": "figure",
+      "figure": "pricing-period",
+      "title": "Fixed today, priced later",
+      "body": "The differential is agreed on deal day. The benchmark is averaged over the pricing days, which can be weeks later."
+    },
+    "2": {
+      "kind": "case",
+      "title": "When the B/L date moves",
+      "body": "If loading slips by three days, a B/L-anchored pricing period slips with it. The TA must move the hedge too, or the book is exposed on the days in between."
+    },
+    "3": {
+      "kind": "example",
+      "title": "Provisional, then final",
+      "rows": [
+        [
+          "Provisional invoice",
+          "90% of value at an early price"
+        ],
+        [
+          "QP (M+1)",
+          "LME averaged over next month"
+        ],
+        [
+          "Final invoice",
+          "full QP price, final weights and assays"
+        ]
+      ],
+      "body": "The final invoice settles the difference, which can go either way."
+    },
+    "4": {
+      "kind": "case",
+      "title": "Why buyers like triggers",
+      "body": "With trigger pricing a buyer, often a fabricator buying copper, can fix the price on days it chooses, for example when the LME dips. The seller usually hedges each trigger as it is pulled."
+    },
+    "5": {
+      "kind": "figure",
+      "figure": "convergence",
+      "title": "Futures meet physical at delivery",
+      "body": "Far from delivery, futures and physical prices can drift apart. As delivery nears, arbitrage pulls them together."
+    },
+    "6": {
+      "kind": "math",
+      "title": "Valuing a copper concentrate (simplified)",
+      "rows": [
+        [
+          "Copper content",
+          "25% of 10,000 dmt = 2,500 t"
+        ],
+        [
+          "Payable (≈96.5%)",
+          "≈ 2,412 t × LME"
+        ],
+        [
+          "Minus TC",
+          "$/dmt × 10,000"
+        ],
+        [
+          "Minus RC and penalties",
+          "per payable lb, per impurity"
+        ]
+      ],
+      "body": "Real contracts add deductions and price participation, but the logic is always the same: payable metal minus charges."
+    }
+  },
+  "4.3": {
+    "0": {
+      "kind": "figure",
+      "figure": "platts-window",
+      "title": "Half an hour that sets the price",
+      "body": "For Brent the window runs 16:00 to 16:30 London time. Desks clear their schedules for it."
+    },
+    "1": {
+      "kind": "example",
+      "title": "What the window looks like",
+      "rows": [
+        [
+          "16:21",
+          "Trader A bids Forties, 10–12 May, Dated +0.40"
+        ],
+        [
+          "16:27",
+          "Trader B offers, Dated +0.55"
+        ],
+        [
+          "16:29",
+          "A lifts B's offer at +0.55"
+        ]
+      ],
+      "body": "That last trade is evidence of value, and the assessment for that grade moves toward it."
+    },
+    "2": {
+      "kind": "case",
+      "title": "The 2013 raids",
+      "body": "In May 2013 the European Commission raided the offices of Shell, BP, Statoil and Platts over suspected manipulation of reported oil prices. The case was dropped in 2015, but it showed how closely window trading is watched.",
+      "source": "Bloomberg, 2015"
+    },
+    "3": {
+      "kind": "table",
+      "title": "Platts vs Argus",
+      "rows": [
+        [
+          "Platts",
+          "price at the close, from the MOC window"
+        ],
+        [
+          "Argus",
+          "mostly volume-weighted over the day"
+        ]
+      ],
+      "body": "For the same crude on the same day, the two can differ by cents, which on a 1 Mb cargo is real money."
+    }
+  },
+  "4.4": {
+    "0": {
+      "kind": "math",
+      "title": "A netback",
+      "rows": [
+        [
+          "Delivered price",
+          "$82.00 / bbl"
+        ],
+        [
+          "Freight",
+          "−$3.00"
+        ],
+        [
+          "Insurance and losses",
+          "−$0.40"
+        ],
+        [
+          "Port, inspection, financing",
+          "−$0.60"
+        ],
+        [
+          "Netback",
+          "$78.00 / bbl"
+        ]
+      ],
+      "body": "This is what the cargo is worth to you at the load port if sold to that buyer."
+    },
+    "1": {
+      "kind": "table",
+      "title": "Choosing an outlet",
+      "rows": [
+        [
+          "Europe",
+          "netback $78.00"
+        ],
+        [
+          "India",
+          "netback $78.40"
+        ],
+        [
+          "China",
+          "netback $77.90"
+        ]
+      ],
+      "body": "India pays the most at origin, so that is where the cargo goes, even if China's delivered price is higher."
+    },
+    "2": {
+      "kind": "figure",
+      "figure": "arb",
+      "title": "An arb in one picture",
+      "body": "If the price in B beats the price in A plus freight and costs, the arb is open and cargoes flow."
+    },
+    "3": {
+      "kind": "case",
+      "title": "Arbs close themselves",
+      "body": "When an arb opens, many traders send cargoes at once. Supply rises at the destination, prices there fall, freight rates climb, and within weeks the gap is gone."
+    },
+    "4": {
+      "kind": "table",
+      "title": "Spreads that move cargoes",
+      "rows": [
+        [
+          "Brent-WTI",
+          "US crude exports"
+        ],
+        [
+          "Brent-Dubai EFS",
+          "Atlantic crude to Asia"
+        ],
+        [
+          "TTF vs JKM",
+          "US LNG to Europe or Asia"
+        ],
+        [
+          "SHFE vs LME",
+          "copper into China"
+        ]
+      ],
+      "body": "Learn these four and you can explain most big trade flows."
+    },
+    "5": {
+      "kind": "figure",
+      "figure": "products-arbs",
+      "title": "Classic products routes",
+      "body": "Europe has spare gasoline and sends it to New York. The US Gulf has spare diesel and sends it to Latin America and Europe."
+    },
+    "6": {
+      "kind": "math",
+      "title": "A time arb",
+      "rows": [
+        [
+          "Buy prompt",
+          "$75.00"
+        ],
+        [
+          "Sell 6 months forward",
+          "$78.00"
+        ],
+        [
+          "Storage and financing",
+          "−$2.20"
+        ],
+        [
+          "Locked-in margin",
+          "$0.80 / bbl"
+        ]
+      ],
+      "body": "Only works when contango is wider than the cost of carry."
+    },
+    "7": {
+      "kind": "example",
+      "title": "Gross product worth",
+      "rows": [
+        [
+          "Gasoline 30% × $95",
+          "$28.50"
+        ],
+        [
+          "Diesel 35% × $100",
+          "$35.00"
+        ],
+        [
+          "Jet 10% × $98",
+          "$9.80"
+        ],
+        [
+          "Fuel oil 25% × $70",
+          "$17.50"
+        ],
+        [
+          "GPW",
+          "$90.80 / bbl"
+        ]
+      ],
+      "body": "Compare GPW to the crude price and refining cost to see if the crude makes sense for that refinery. Numbers are illustrative."
+    }
+  },
+  "4.5": {
+    "0": {
+      "kind": "figure",
+      "figure": "brent-complex",
+      "title": "The Brent complex",
+      "body": "Four linked layers: futures, forward (cash BFOE), CFDs and Dated. Traders hedge each piece with the next."
+    },
+    "1": {
+      "kind": "example",
+      "title": "WTI CMA plus roll",
+      "rows": [
+        [
+          "CMA",
+          "calendar-month average of NYMEX WTI front month"
+        ],
+        [
+          "Roll",
+          "adjusts for the futures roll during the month"
+        ],
+        [
+          "Differential",
+          "e.g. +$0.75 for the location"
+        ]
+      ],
+      "body": "It looks complex, but it is just a way to price barrels delivered evenly through a month."
+    },
+    "2": {
+      "kind": "number",
+      "value": "≈ $0",
+      "title": "Waha gas, average for 2024",
+      "body": "Too little pipeline space out of the Permian meant Waha gas prices were negative on many days in 2024 and averaged about zero for the year. Producers paid buyers to take gas so they could keep pumping oil.",
+      "source": "IEA; S&P Global"
+    },
+    "3": {
+      "kind": "math",
+      "title": "Pricing a US LNG cargo",
+      "rows": [
+        [
+          "Henry Hub",
+          "$3.00"
+        ],
+        [
+          "× 115%",
+          "$3.45"
+        ],
+        [
+          "+ liquefaction fee",
+          "$2.50"
+        ],
+        [
+          "FOB price",
+          "$5.95 / MMBtu"
+        ]
+      ],
+      "body": "Then add shipping and regasification to see if Europe or Asia pays more. Fee shown is illustrative."
+    },
+    "4": {
+      "kind": "math",
+      "title": "FOB to CIF",
+      "rows": [
+        [
+          "FOB",
+          "$78.00"
+        ],
+        [
+          "Freight",
+          "+$2.50"
+        ],
+        [
+          "Insurance",
+          "+$0.10"
+        ],
+        [
+          "CIF",
+          "$80.60"
+        ]
+      ],
+      "body": "Same cargo, two ways to quote it. Who pays freight and insurance is what changes."
+    },
+    "5": {
+      "kind": "case",
+      "title": "Singapore sets Asia's price",
+      "body": "MOPS, the Mean of Platts Singapore, is the reference for oil products across Asia. A cargo of gasoil loading in South Korea will usually price off MOPS plus a premium."
+    },
+    "6": {
+      "kind": "number",
+      "value": "$5,000",
+      "title": "per MWh: the ERCOT price cap",
+      "body": "Real-time power in Texas can jump from about $30 to the $5,000/MWh cap within hours when supply is short. That is why real-time is far more volatile than day-ahead."
+    },
+    "7": {
+      "kind": "case",
+      "title": "Bidweek",
+      "body": "In the last days of each month, US gas traders agree volumes and prices for the next month. Those trades set the monthly index prices that many contracts use for the whole month."
     }
   }
 }

@@ -105,12 +105,6 @@
    "why": "You are flat price overall. Only a change in the March/April spread moves your P&L."
   },
   {
-   "type": "tf",
-   "prompt": "Being flat on price means your book cannot lose money.",
-   "answer": "False",
-   "why": "You can still lose on spreads, such as time spreads or differentials."
-  },
-  {
    "type": "mc",
    "prompt": "What is the book?",
    "options": [
@@ -327,10 +321,24 @@
    "why": "The recap records the agreed terms right away."
   },
   {
-   "type": "tf",
-   "prompt": "Saying 'indicative' means you are committed to trade at that price.",
-   "answer": "False",
-   "why": "Indicative means a guide price with no commitment."
+   "type": "mc",
+   "prompt": "A broker says 'indic 70.20'. You type 'mine'. Is there a deal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No, an indicative price is not firm, so ask for a firm price"
+    },
+    {
+     "key": "B",
+     "text": "Yes at 70.20"
+    },
+    {
+     "key": "C",
+     "text": "Yes at the bid"
+    }
+   ],
+   "answer": "A",
+   "why": "Indicative prices cannot be lifted. Ask the broker to firm it up."
   }
  ],
  "3.3": [
@@ -356,15 +364,15 @@
   },
   {
    "type": "fill",
-   "prompt": "One lot of NYMEX WTI futures is ____ barrels.",
-   "answer": "1,000",
+   "prompt": "A 600 kb cargo is hedged with ____ lots of Brent.",
+   "answer": "600",
    "bank": [
-    "1,000",
-    "100",
-    "10,000",
-    "42"
+    "600",
+    "60",
+    "6,000",
+    "6"
    ],
-   "why": "Like Brent, one WTI futures lot is 1,000 barrels."
+   "why": "600,000 barrels ÷ 1,000 barrels per lot = 600 lots."
   },
   {
    "type": "tf",
@@ -394,15 +402,15 @@
   },
   {
    "type": "fill",
-   "prompt": "A swap exchanges a fixed price for an average ____ price.",
+   "prompt": "A swap's fixed side is paid against the ____ side, the average over the period.",
    "answer": "floating",
    "bank": [
     "floating",
-    "fixed",
-    "spot",
-    "forward"
+    "strike",
+    "premium",
+    "lot"
    ],
-   "why": "One side pays fixed, the other pays the floating average over the period."
+   "why": "One side pays a fixed price, the other the floating average of the period."
   },
   {
    "type": "mc",
@@ -469,12 +477,6 @@
    ],
    "answer": "A",
    "why": "50 lots × 1,000 barrels = 50,000 barrels."
-  },
-  {
-   "type": "tf",
-   "prompt": "Physical traders use paper mainly to hedge price risk.",
-   "answer": "True",
-   "why": "Paper lets them remove flat price risk and keep the physical margin."
   },
   {
    "type": "mc",
@@ -597,10 +599,16 @@
    "why": "The price gap beats the costs by $15/t, so moving the cargo pays."
   },
   {
-   "type": "tf",
-   "prompt": "Contango can pay for storage.",
-   "answer": "True",
-   "why": "If later months are high enough, buying now, storing and selling forward locks in a profit."
+   "type": "fill",
+   "prompt": "Front month Brent 80, second month 80.90. A tank costs $0.50/bbl/month. The storage play makes roughly $____/bbl.",
+   "answer": "0.40",
+   "bank": [
+    "0.40",
+    "0.90",
+    "1.40",
+    "0.50"
+   ],
+   "why": "80.90 − 80 − 0.50 = 0.40, before financing."
   },
   {
    "type": "mc",
@@ -623,10 +631,16 @@
    "why": "The front month is the next contract to expire."
   },
   {
-   "type": "tf",
-   "prompt": "The spark spread compares the power price with the cost of gas used to make it.",
-   "answer": "True",
-   "why": "It is the power version of a crack spread."
+   "type": "fill",
+   "prompt": "Taking carbon costs off a spark spread gives the ____ spark spread.",
+   "answer": "clean",
+   "bank": [
+    "clean",
+    "dark",
+    "crack",
+    "time"
+   ],
+   "why": "The clean spark spread subtracts the cost of carbon allowances too."
   }
  ],
  "3.5": [
@@ -767,12 +781,6 @@
    "why": "An explain splits P&L into existing positions, new trades, costs and adjustments."
   },
   {
-   "type": "tf",
-   "prompt": "A discount means the cargo is priced below its benchmark.",
-   "answer": "True",
-   "why": "Minus to the benchmark is a discount."
-  },
-  {
    "type": "mc",
    "prompt": "Long 200 kb, the price rises $0.50. Unrealised P&L changes by:",
    "options": [
@@ -831,26 +839,6 @@
     "tender"
    ],
    "why": "Each scheduled loading under a term deal is a lifting."
-  },
-  {
-   "type": "mc",
-   "prompt": "What is laycan?",
-   "options": [
-    {
-     "key": "A",
-     "text": "The window in which the ship must arrive to load"
-    },
-    {
-     "key": "B",
-     "text": "The time allowed to discharge"
-    },
-    {
-     "key": "C",
-     "text": "The price period"
-    }
-   ],
-   "answer": "A",
-   "why": "Laycan (laydays/cancelling) is the arrival window. Arrive after it and the charterer can cancel."
   },
   {
    "type": "tf",
@@ -950,7 +938,7 @@
   },
   {
    "type": "scenario",
-   "prompt": "Laycan is 10 to 12 May. The ship arrives on 14 May. What can the buyer usually do on an FOB deal?",
+   "prompt": "Laycan is 10 to 12 May. The buyer's FOB vessel arrives on 14 May. What usually follows?",
    "options": [
     {
      "key": "A",
@@ -1012,7 +1000,7 @@
    "type": "tf",
    "prompt": "One word on a recorded chat can make a binding trade.",
    "answer": "True",
-   "why": "'Mine' or 'yours' on a firm price is a deal."
+   "why": "'Mine' or 'yours' against a firm price is a deal."
   },
   {
    "type": "mc",
@@ -1160,9 +1148,9 @@
   },
   {
    "type": "tf",
-   "prompt": "'Given' means the trade happened at the bid.",
+   "prompt": "'Paid' prints suggest buyers are keen.",
    "answer": "True",
-   "why": "Given means someone hit the bid."
+   "why": "Trades at the offer mean buyers are willing to pay up."
   }
  ],
  "3.8": [
@@ -1278,9 +1266,9 @@
   },
   {
    "type": "tf",
-   "prompt": "A book-out cancels offsetting deals and settles the difference in cash.",
+   "prompt": "On a co-load, several parcels share one ship.",
    "answer": "True",
-   "why": "Common in US pipeline markets, it avoids moving barrels that would just cancel out."
+   "why": "Co-loading splits a ship between parcels, often for different owners or grades."
   },
   {
    "type": "scenario",
@@ -1324,29 +1312,29 @@
   },
   {
    "type": "tf",
-   "prompt": "A long market is one where traders hold long positions.",
-   "answer": "False",
-   "why": "A long market means there is too much supply."
+   "prompt": "A long market usually shows contango and weak differentials.",
+   "answer": "True",
+   "why": "Too much supply pushes prompt prices and premiums down."
   },
   {
    "type": "mc",
-   "prompt": "Why do Ops dislike long chains?",
+   "prompt": "In a chain, your seller's documents arrive late. What is the knock-on effect?",
    "options": [
     {
      "key": "A",
-     "text": "Documents and nominations must pass through every party"
+     "text": "You cannot pass documents to your buyer on time"
     },
     {
      "key": "B",
-     "text": "Chains are illegal"
+     "text": "The cargo price resets"
     },
     {
      "key": "C",
-     "text": "Ships go slower"
+     "text": "Nothing, only the first seller is affected"
     }
    ],
    "answer": "A",
-   "why": "Every link adds delay and risk to nominations, documents and payment."
+   "why": "Each party depends on the one before it, so one delay travels down the whole chain."
   }
  ]
 }
