@@ -53,7 +53,15 @@ for f in sorted(glob.glob('data/more/cat*.json')):
     for l in src:
         for q in more.get(l['id'], []):
             n = len(l['questions']) + 1
-            l['questions'].append({**q, 'id': f"{l['id']}-q{n}", 'rank': RANK[l['category']], '_curated_bank': 'bank' in q})
+            q = {**q, 'id': f"{l['id']}-q{n}", 'rank': RANK[l['category']], '_curated_bank': 'bank' in q}
+            if q.get('options'):
+                # Drafts list the right option first; shuffle per question (stable seed) and re-letter.
+                opts = list(q['options'])
+                right = next(o['text'] for o in opts if o['key'] == q['answer'])
+                random.Random(q['id']).shuffle(opts)
+                q['options'] = [{'key': k, 'text': o['text']} for k, o in zip('ABCDE', opts)]
+                q['answer'] = next(o['key'] for o in q['options'] if o['text'] == right)
+            l['questions'].append(q)
 fills = [q for l in src for q in l['questions'] if q['type'] == 'fill']
 for q in fills:
     q['answer'] = CLEAN.get(q['answer'], q['answer'])

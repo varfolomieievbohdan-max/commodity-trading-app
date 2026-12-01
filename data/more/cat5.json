@@ -1,0 +1,980 @@
+{
+ "5.1": [
+  {
+   "type": "mc",
+   "prompt": "When does the morning report go out?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Before the morning meeting"
+    },
+    {
+     "key": "B",
+     "text": "After the close"
+    },
+    {
+     "key": "C",
+     "text": "Once a week"
+    }
+   ],
+   "answer": "A",
+   "why": "It sets up the meeting, so it must land before it."
+  },
+  {
+   "type": "tf",
+   "prompt": "The API weekly stock estimate is published by the US government.",
+   "answer": "False",
+   "why": "API is an industry group; the official numbers come from the EIA the next day."
+  },
+  {
+   "type": "fill",
+   "prompt": "ARA product stocks are published every ____.",
+   "answer": "Thursday",
+   "bank": [
+    "Thursday",
+    "Monday",
+    "Wednesday",
+    "Friday"
+   ],
+   "why": "Insights Global publishes ARA stocks on Thursdays."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which item belongs on the market calendar?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An OPEC+ meeting"
+    },
+    {
+     "key": "B",
+     "text": "The trader's lunch order"
+    },
+    {
+     "key": "C",
+     "text": "Yesterday's settlement"
+    }
+   ],
+   "answer": "A",
+   "why": "OPEC+ meetings, OSPs, expiries and holidays are dated events that can move the book."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Brent is up $1 since yesterday's close. How do you know the backwardation got steeper?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Compare today's spreads with yesterday's saved curve snapshot"
+    },
+    {
+     "key": "B",
+     "text": "Ask a broker if it feels steeper"
+    },
+    {
+     "key": "C",
+     "text": "You cannot know"
+    }
+   ],
+   "answer": "A",
+   "why": "A snapshot at the close is the baseline for every 'what changed' line."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader wants to sell a cargo in today's Platts window. What do you bring before 16:00?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Current levels, open pricing days and the planned offer"
+    },
+    {
+     "key": "B",
+     "text": "Last month's P&L"
+    },
+    {
+     "key": "C",
+     "text": "The vessel's crew list"
+    }
+   ],
+   "answer": "A",
+   "why": "Window prep means levels, exposure and the plan, ready before the window opens."
+  },
+  {
+   "type": "fill",
+   "prompt": "The weekly count of active US drilling rigs is published by ____.",
+   "answer": "Baker Hughes",
+   "bank": [
+    "Baker Hughes",
+    "the EIA",
+    "OPEC",
+    "the CFTC"
+   ],
+   "why": "Baker Hughes releases its rig count on Fridays."
+  },
+  {
+   "type": "tf",
+   "prompt": "LME Closing prices are mainly used to value positions, while Official prices are used to price physical contracts.",
+   "answer": "True",
+   "why": "Official prices set physical contract prices; Closing prices feed valuations."
+  },
+  {
+   "type": "mc",
+   "prompt": "Placing bids you plan to cancel, to move the price, is called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Spoofing"
+    },
+    {
+     "key": "B",
+     "text": "Hedging"
+    },
+    {
+     "key": "C",
+     "text": "Netting"
+    }
+   ],
+   "answer": "A",
+   "why": "Spoofing is banned under MAR, REMIT and US law, and desks are monitored for it."
+  }
+ ],
+ "5.2": [
+  {
+   "type": "tf",
+   "prompt": "A cargo's exposure always sits in the month it loads.",
+   "answer": "False",
+   "why": "Exposure follows the pricing days, which can fall in another month."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a hedge reconciliation check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each physical deal has a hedge in the right month and size"
+    },
+    {
+     "key": "B",
+     "text": "The vessel's speed"
+    },
+    {
+     "key": "C",
+     "text": "The counterparty's credit rating"
+    }
+   ],
+   "answer": "A",
+   "why": "Month and size must match, or the book carries price risk nobody chose."
+  },
+  {
+   "type": "fill",
+   "prompt": "Splitting the day's result into price, spreads, new deals and costs is called a P&L ____.",
+   "answer": "explain",
+   "bank": [
+    "explain",
+    "forecast",
+    "budget",
+    "audit"
+   ],
+   "why": "The P&L explain shows where every dollar came from."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your P&L is $40,000 higher than risk's. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Find the cause and explain the break to risk quickly"
+    },
+    {
+     "key": "B",
+     "text": "Use your number, it is better"
+    },
+    {
+     "key": "C",
+     "text": "Wait for month-end"
+    }
+   ],
+   "answer": "A",
+   "why": "Risk's P&L is the official one; breaks are explained, not ignored."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which price is a typical official mark for an oil futures position?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The exchange settlement price"
+    },
+    {
+     "key": "B",
+     "text": "The last broker quote you heard"
+    },
+    {
+     "key": "C",
+     "text": "The trader's view"
+    }
+   ],
+   "answer": "A",
+   "why": "Positions are marked to official settlements or PRA assessments."
+  },
+  {
+   "type": "fill",
+   "prompt": "The tracker of priced and unpriced days for each deal is the ____ tracker.",
+   "answer": "QP",
+   "bank": [
+    "QP",
+    "KYC",
+    "laycan",
+    "demurrage"
+   ],
+   "why": "The quotational period (QP) tracker shows how much of each deal is still floating."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The B/L date moves from 30 March to 2 April on a 5-days-around-B/L deal. What changes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Some pricing days move into April, so the tracker and hedge need updating"
+    },
+    {
+     "key": "B",
+     "text": "Nothing"
+    },
+    {
+     "key": "C",
+     "text": "Only the invoice date"
+    }
+   ],
+   "answer": "A",
+   "why": "Pricing days follow the B/L, so exposure shifts month."
+  },
+  {
+   "type": "tf",
+   "prompt": "Rolling a short futures hedge costs money when the market is in backwardation.",
+   "answer": "True",
+   "why": "You buy back the dearer near month and sell the cheaper next month."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why must margin calls be funded the same day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Otherwise the clearer can close out positions"
+    },
+    {
+     "key": "B",
+     "text": "They are optional"
+    },
+    {
+     "key": "C",
+     "text": "They only matter at month-end"
+    }
+   ],
+   "answer": "A",
+   "why": "Unfunded margin lets the clearer liquidate the hedge."
+  }
+ ],
+ "5.3": [
+  {
+   "type": "tf",
+   "prompt": "A trade ticket should include the GT&Cs that apply to the deal.",
+   "answer": "True",
+   "why": "GT&Cs fill every gap the recap leaves, so they must be named."
+  },
+  {
+   "type": "mc",
+   "prompt": "When should a deal be booked in the ETRM?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The same day"
+    },
+    {
+     "key": "B",
+     "text": "By the end of the week"
+    },
+    {
+     "key": "C",
+     "text": "When the invoice is sent"
+    }
+   ],
+   "answer": "A",
+   "why": "Same-day booking keeps risk, credit and Ops working from the real position."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader agreed a deal by phone with 'about 30 kt'. What goes in the recap?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An exact quantity with tolerance, such as 30,000 t ±5% seller's option"
+    },
+    {
+     "key": "B",
+     "text": "'About 30 kt'"
+    },
+    {
+     "key": "C",
+     "text": "Nothing until loading"
+    }
+   ],
+   "answer": "A",
+   "why": "Loose words become disputes; the recap fixes them."
+  },
+  {
+   "type": "fill",
+   "prompt": "Comparing the counterparty's confirmation with our booking is called confirmation ____.",
+   "answer": "matching",
+   "bank": [
+    "matching",
+    "netting",
+    "clearing",
+    "pricing"
+   ],
+   "why": "Each field is matched; mismatches are raised at once."
+  },
+  {
+   "type": "tf",
+   "prompt": "If a wrong confirmation arrives and nobody replies, it can count as accepted.",
+   "answer": "True",
+   "why": "Silence can bind the desk to the wrong terms."
+  },
+  {
+   "type": "mc",
+   "prompt": "A laycan changes after the deal is agreed. What happens in the system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A new version of the deal is saved with the change and its reason"
+    },
+    {
+     "key": "B",
+     "text": "The old deal is deleted"
+    },
+    {
+     "key": "C",
+     "text": "Nothing, the chat is enough"
+    }
+   ],
+   "answer": "A",
+   "why": "Amendments are versioned so the audit trail is complete."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why link a hedge to its physical deal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So risk sees what each hedge covers and the P&L is right"
+    },
+    {
+     "key": "B",
+     "text": "To save typing"
+    },
+    {
+     "key": "C",
+     "text": "Because the exchange asks"
+    }
+   ],
+   "answer": "A",
+   "why": "Linked hedges show the true net position per deal."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A new counterparty wants to buy a cargo today. They are not yet onboarded. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for KYC and credit approval before trading"
+    },
+    {
+     "key": "B",
+     "text": "Trade now and onboard later"
+    },
+    {
+     "key": "C",
+     "text": "Ask the broker to vouch for them"
+    }
+   ],
+   "answer": "A",
+   "why": "No trade without KYC and a credit limit or security."
+  },
+  {
+   "type": "fill",
+   "prompt": "A bank's promise to pay the seller if documents comply is a letter of ____.",
+   "answer": "credit",
+   "bank": [
+    "credit",
+    "intent",
+    "indemnity",
+    "authority"
+   ],
+   "why": "An LC replaces counterparty credit risk with bank risk."
+  },
+  {
+   "type": "fill",
+   "prompt": "In metals, when a customer locks the price on an average-price contract, it is called a ____.",
+   "answer": "fixation",
+   "bank": [
+    "fixation",
+    "nomination",
+    "declaration",
+    "fixture"
+   ],
+   "why": "Each fixation is booked and hedged at once."
+  }
+ ],
+ "5.4": [
+  {
+   "type": "tf",
+   "prompt": "Ship-tracking data is final once published.",
+   "answer": "False",
+   "why": "Kpler, Vortexa and AIS data get revised as cargoes are confirmed."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does AIS stand for in shipping?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Automatic Identification System"
+    },
+    {
+     "key": "B",
+     "text": "Average Index Spread"
+    },
+    {
+     "key": "C",
+     "text": "Arbitrage Information Sheet"
+    }
+   ],
+   "answer": "A",
+   "why": "Ships broadcast their position via AIS, which trackers collect."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A large refinery in Rotterdam has an unplanned outage. What might it mean for the desk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Less crude demand and tighter local products, so differentials may move"
+    },
+    {
+     "key": "B",
+     "text": "Nothing"
+    },
+    {
+     "key": "C",
+     "text": "Only freight changes"
+    }
+   ],
+   "answer": "A",
+   "why": "Outages shift both feedstock demand and product supply."
+  },
+  {
+   "type": "fill",
+   "prompt": "The IEA's monthly report on oil balances is the Oil Market ____.",
+   "answer": "Report",
+   "bank": [
+    "Report",
+    "Outlook",
+    "Review",
+    "Index"
+   ],
+   "why": "The IEA OMR comes out mid-month."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which report is published by the US EIA each month?",
+   "options": [
+    {
+     "key": "A",
+     "text": "STEO"
+    },
+    {
+     "key": "B",
+     "text": "MOMR"
+    },
+    {
+     "key": "C",
+     "text": "OMR"
+    }
+   ],
+   "answer": "A",
+   "why": "The Short-Term Energy Outlook is the EIA's monthly forecast."
+  },
+  {
+   "type": "tf",
+   "prompt": "Chinese customs data on copper concentrate imports can move metals prices.",
+   "answer": "True",
+   "why": "China is the largest buyer, so its import data is watched closely."
+  },
+  {
+   "type": "fill",
+   "prompt": "Copper stocks in Shanghai exchange warehouses are reported by the ____.",
+   "answer": "SHFE",
+   "bank": [
+    "SHFE",
+    "LME",
+    "CME",
+    "SGX"
+   ],
+   "why": "The Shanghai Futures Exchange reports warehouse stocks weekly."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A broker tells you Asian buyers are active for April cargoes. What can you do with it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pass it to the trader as market colour"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, broker colour is useless"
+    },
+    {
+     "key": "C",
+     "text": "Tell another counterparty it came from that broker's client"
+    }
+   ],
+   "answer": "A",
+   "why": "General colour is useful; names and confidential details are not passed on."
+  },
+  {
+   "type": "tf",
+   "prompt": "You may tell one counterparty the bid another counterparty made to you, if it closes a deal.",
+   "answer": "False",
+   "why": "Confidential bids and offers never pass between counterparties."
+  },
+  {
+   "type": "mc",
+   "prompt": "A smelter in Chile declares force majeure. Which market is most affected?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Copper"
+    },
+    {
+     "key": "B",
+     "text": "Natural gas"
+    },
+    {
+     "key": "C",
+     "text": "Gasoline"
+    }
+   ],
+   "answer": "A",
+   "why": "Chile is the biggest copper producer; smelter outages tighten cathode supply."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Tracking shows Russian crude cargoes going to India instead of Europe. What changed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trade flows shifted, so European buyers need other crude"
+    },
+    {
+     "key": "B",
+     "text": "Nothing changed"
+    },
+    {
+     "key": "C",
+     "text": "Freight fell everywhere"
+    }
+   ],
+   "answer": "A",
+   "why": "Ship data shows flow shifts before official statistics."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why do traders read the EIA, IEA and OPEC reports together?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They often disagree on demand, and the gap matters"
+    },
+    {
+     "key": "B",
+     "text": "They always say the same thing"
+    },
+    {
+     "key": "C",
+     "text": "Only one of them is legal"
+    }
+   ],
+   "answer": "A",
+   "why": "Different forecasts shape different market views."
+  }
+ ],
+ "5.5": [
+  {
+   "type": "fill",
+   "prompt": "The value of a cargo back at origin after freight and costs is its ____.",
+   "answer": "netback",
+   "bank": [
+    "netback",
+    "margin call",
+    "premium",
+    "laycan"
+   ],
+   "why": "The netback is destination price minus all costs to get there."
+  },
+  {
+   "type": "mc",
+   "prompt": "Where do freight inputs on an arb sheet usually come from?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chartering or shipbrokers"
+    },
+    {
+     "key": "B",
+     "text": "The trader's memory"
+    },
+    {
+     "key": "C",
+     "text": "Exchange settlements"
+    }
+   ],
+   "answer": "A",
+   "why": "Freight is quoted by chartering and brokers, often in Worldscale."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The flat rate is $20/t and the market is WS 60. What is the freight?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$12/t"
+    },
+    {
+     "key": "B",
+     "text": "$60/t"
+    },
+    {
+     "key": "C",
+     "text": "$20/t"
+    }
+   ],
+   "answer": "A",
+   "why": "WS 60 is 60% of the flat rate: 0.6 × $20 = $12."
+  },
+  {
+   "type": "tf",
+   "prompt": "Worldscale flat rates are updated once a year.",
+   "answer": "True",
+   "why": "The Worldscale Association publishes new flat rates each 1 January."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Europe pays $720/t, US Gulf FOB is $690/t, freight $22/t, other costs $5/t. Is the arb open?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes, barely, at +$3/t"
+    },
+    {
+     "key": "B",
+     "text": "No, it loses $27/t"
+    },
+    {
+     "key": "C",
+     "text": "Yes, at +$30/t"
+    }
+   ],
+   "answer": "A",
+   "why": "720 − 690 − 22 − 5 = +$3/t."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a sensitivity table on an arb sheet show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "How much the margin moves when each input changes"
+    },
+    {
+     "key": "B",
+     "text": "The trader's mood"
+    },
+    {
+     "key": "C",
+     "text": "Next month's prices"
+    }
+   ],
+   "answer": "A",
+   "why": "It shows which input matters most."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Contango is $4.00/bbl over six months. Storage costs $0.40/bbl a month, financing $0.80, insurance $0.20. What is the margin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$0.60/bbl"
+    },
+    {
+     "key": "B",
+     "text": "+$4.00/bbl"
+    },
+    {
+     "key": "C",
+     "text": "−$1.00/bbl"
+    }
+   ],
+   "answer": "A",
+   "why": "4.00 − 2.40 − 0.80 − 0.20 = +$0.60."
+  },
+  {
+   "type": "tf",
+   "prompt": "Storage pays as long as the market is in any contango at all.",
+   "answer": "False",
+   "why": "The contango must beat storage, financing and insurance."
+  },
+  {
+   "type": "fill",
+   "prompt": "Writing the source and update time next to each input is part of data ____.",
+   "answer": "hygiene",
+   "bank": [
+    "hygiene",
+    "mining",
+    "entry",
+    "science"
+   ],
+   "why": "Data hygiene means anyone can see where a number came from and how fresh it is."
+  },
+  {
+   "type": "mc",
+   "prompt": "Why save versions of an arb sheet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So you can see what changed and why a decision was made"
+    },
+    {
+     "key": "B",
+     "text": "To fill the disk"
+    },
+    {
+     "key": "C",
+     "text": "Because Excel requires it"
+    }
+   ],
+   "answer": "A",
+   "why": "Versions keep an audit trail of the numbers behind each decision."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A formula on your sheet was copied wrong and the margin looks $5/t better than it is. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fix it, tell the trader and note the change"
+    },
+    {
+     "key": "B",
+     "text": "Leave it, the trader likes the number"
+    },
+    {
+     "key": "C",
+     "text": "Delete the sheet"
+    }
+   ],
+   "answer": "A",
+   "why": "Errors are fixed and flagged; a wrong sheet can drive a wrong trade."
+  },
+  {
+   "type": "tf",
+   "prompt": "A wider contango makes floating storage on tankers more attractive.",
+   "answer": "True",
+   "why": "If the contango covers tanker hire and costs, storing at sea pays."
+  }
+ ],
+ "5.6": [
+  {
+   "type": "scenario",
+   "prompt": "The trader asks for the arb. Which answer is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Plus $3 a tonne for March, US Gulf to Europe\""
+    },
+    {
+     "key": "B",
+     "text": "\"It looks okay\""
+    },
+    {
+     "key": "C",
+     "text": "\"I'll send a sheet later\""
+    }
+   ],
+   "answer": "A",
+   "why": "Lead with the number, unit and period."
+  },
+  {
+   "type": "tf",
+   "prompt": "Reading back a trade's price and volume to the trader wastes time.",
+   "answer": "False",
+   "why": "A two-second read-back catches most mistakes."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does 'anticipate' mean for a TA?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Having sheets, window prep and reminders ready before being asked"
+    },
+    {
+     "key": "B",
+     "text": "Guessing market direction"
+    },
+    {
+     "key": "C",
+     "text": "Trading before the trader"
+    }
+   ],
+   "answer": "A",
+   "why": "The best TAs prepare what the trader will need next."
+  },
+  {
+   "type": "fill",
+   "prompt": "A record of who changed what and when is an audit ____.",
+   "answer": "trail",
+   "bank": [
+    "trail",
+    "path",
+    "note",
+    "map"
+   ],
+   "why": "An audit trail lets anyone trace each number back."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You spot that yesterday's P&L you sent had a $20,000 error. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the trader now, explain it and send the fix"
+    },
+    {
+     "key": "B",
+     "text": "Correct it quietly tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Hope nobody notices"
+    }
+   ],
+   "answer": "A",
+   "why": "Flag early, explain, bring a fix."
+  },
+  {
+   "type": "tf",
+   "prompt": "Desk phone lines and chats are recorded and can be reviewed by compliance.",
+   "answer": "True",
+   "why": "Recording is required by rules such as MiFID II."
+  },
+  {
+   "type": "mc",
+   "prompt": "You want to buy shares of an oil company personally. What first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get pre-approval under the firm's personal trading policy"
+    },
+    {
+     "key": "B",
+     "text": "Just buy them"
+    },
+    {
+     "key": "C",
+     "text": "Ask a broker friend"
+    }
+   ],
+   "answer": "A",
+   "why": "Personal trading needs approval to avoid conflicts and insider dealing."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You need to know if a counterparty's LC is acceptable. Who do you ask?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Credit"
+    },
+    {
+     "key": "B",
+     "text": "Chartering"
+    },
+    {
+     "key": "C",
+     "text": "The broker"
+    }
+   ],
+   "answer": "A",
+   "why": "Credit owns limits and security such as LCs."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which skill does a TA use almost every day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excel"
+    },
+    {
+     "key": "B",
+     "text": "Video editing"
+    },
+    {
+     "key": "C",
+     "text": "Mandarin"
+    }
+   ],
+   "answer": "A",
+   "why": "Sheets for arbs, P&L and positions live in Excel; Python helps too."
+  },
+  {
+   "type": "tf",
+   "prompt": "A TA usually becomes a junior trader by first running a small book.",
+   "answer": "True",
+   "why": "A small book, a market view and earned trust are the usual path."
+  },
+  {
+   "type": "fill",
+   "prompt": "A note passing open actions to the next office is a ____.",
+   "answer": "handover",
+   "bank": [
+    "handover",
+    "recap",
+    "nomination",
+    "ticket"
+   ],
+   "why": "Handovers move work between Geneva, Houston and Singapore."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You hand over to Houston. A customer fixation is still pending. What goes in the note?",
+   "options": [
+    {
+     "key": "A",
+     "text": "What is pending, who owns it and the time it is due"
+    },
+    {
+     "key": "B",
+     "text": "\"All fine\""
+    },
+    {
+     "key": "C",
+     "text": "Nothing, they will see it"
+    }
+   ],
+   "answer": "A",
+   "why": "Actions, owners and times."
+  }
+ ]
+}

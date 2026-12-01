@@ -623,6 +623,101 @@ function BrentComplex() {
   );
 }
 
+function DataWeek() {
+  const days: [string, string[]][] = [['Mon', ['']], ['Tue', ['API', '(unofficial)']], ['Wed', ['EIA stocks']], ['Thu', ['ARA stocks']], ['Fri', ['CFTC COT', 'Rig count']]];
+  return (
+    <svg viewBox="0 0 300 110">
+      {days.map(([d, items], i) => {
+        const x = 8 + i * 58;
+        return (
+          <g key={d}>
+            <rect x={x} y={8} width={52} height={70} fill={items[0] ? '#1C1A12' : 'none'} stroke={items[0] ? B : D} strokeWidth="1.2" />
+            <T x={x + 26} y={22} fill={C} size={10} weight={500}>{d}</T>
+            {items.map((it, j) => (
+              <T key={it} x={x + 26} y={42 + j * 14} size={7.5} fill={items[0] ? B : D}>{it}</T>
+            ))}
+          </g>
+        );
+      })}
+      <line x1="8" y1="92" x2="292" y2="92" stroke={M} strokeDasharray="3 3" />
+      <T x={150} y={106} size={8} fill={M}>LME warehouse stocks: every trading day</T>
+    </svg>
+  );
+}
+
+function PnlExplain() {
+  const steps: [string, number][] = [['Price', 180], ['Spreads', -40], ['New deals', 60], ['Costs', -25], ['FX', -5]];
+  const sc = 0.32;
+  const y0 = 92;
+  let run = 0;
+  return (
+    <svg viewBox="0 0 300 116">
+      <line x1="10" y1={y0} x2="292" y2={y0} stroke={D} />
+      {steps.map(([k, v], i) => {
+        const x = 12 + i * 47;
+        const a = run;
+        run += v;
+        const top = y0 - Math.max(a, run) * sc;
+        const h = Math.abs(v) * sc;
+        return (
+          <g key={k}>
+            <rect x={x} y={top} width={34} height={Math.max(h, 1)} fill={v >= 0 ? '#1C1A12' : 'none'} stroke={v >= 0 ? B : R} strokeWidth="1.2" />
+            <T x={x + 17} y={top - 4} size={7.5} fill={v >= 0 ? B : R}>{`${v > 0 ? '+' : ''}${v}`}</T>
+            <T x={x + 17} y={106} size={7.5} fill={C}>{k}</T>
+          </g>
+        );
+      })}
+      <rect x={12 + 5 * 47} y={y0 - run * sc} width={34} height={run * sc} fill={B} />
+      <T x={12 + 5 * 47 + 17} y={y0 - run * sc - 4} size={8} fill={C} weight={600}>{`+${run}`}</T>
+      <T x={12 + 5 * 47 + 17} y={106} size={7.5} fill={C}>Total</T>
+      <T x={12} y={12} anchor="start" size={7.5} fill={D}>$ thousands</T>
+    </svg>
+  );
+}
+
+function ConfirmMatch() {
+  const rows: [string, string, string, boolean][] = [['Quantity', '30 kt ±5%', '30 kt ±5%', true], ['Laycan', '12–14 Mar', '12–14 Mar', true], ['Pricing', '3 days around B/L', '5 days around B/L', false], ['Payment', '30 days after B/L', '30 days after B/L', true]];
+  return (
+    <svg viewBox="0 0 300 118">
+      <T x={130} y={12} size={8} fill={B}>our booking</T>
+      <T x={232} y={12} size={8} fill={B}>their confirmation</T>
+      {rows.map(([k, a, b, ok], i) => {
+        const y = 20 + i * 24;
+        return (
+          <g key={k}>
+            <rect x={4} y={y} width={292} height={20} fill={ok ? 'none' : '#2A1512'} stroke={ok ? D : R} />
+            <T x={10} y={y + 14} anchor="start" size={8.5} fill={C} weight={500}>{k}</T>
+            <T x={130} y={y + 14} size={8}>{a}</T>
+            <T x={232} y={y + 14} size={8} fill={ok ? M : R}>{b}</T>
+            <T x={290} y={y + 14} anchor="end" size={9} fill={ok ? B : R}>{ok ? '✓' : '✗'}</T>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+function Sensitivity() {
+  const rows: [string, number][] = [['Freight ±10%', 90], ['Destination price ±$1', 70], ['Origin price ±$1', 70], ['Insurance, losses', 18], ['FX', 10]];
+  const cx = 200;
+  return (
+    <svg viewBox="0 0 300 116">
+      <line x1={cx} y1="4" x2={cx} y2="104" stroke={D} />
+      {rows.map(([k, w], i) => {
+        const y = 8 + i * 20;
+        return (
+          <g key={k}>
+            <T x={4} y={y + 10} anchor="start" size={8} fill={i === 0 ? C : M} weight={i === 0 ? 600 : 400}>{k}</T>
+            <rect x={cx - w * 0.75} y={y} width={w * 0.75} height={13} fill="none" stroke={R} />
+            <rect x={cx} y={y} width={w * 0.75} height={13} fill={i === 0 ? B : '#1C1A12'} stroke={B} />
+          </g>
+        );
+      })}
+      <T x={cx} y={114} size={7.5} fill={D}>arb margin: worse ← → better</T>
+    </svg>
+  );
+}
+
 export const FIGURES: Record<string, () => React.ReactElement> = {
   'two-contracts': TwoContracts,
   'three-transformations': ThreeTransformations,
@@ -656,4 +751,8 @@ export const FIGURES: Record<string, () => React.ReactElement> = {
   arb: ArbFig,
   'products-arbs': ProductsArbs,
   'brent-complex': BrentComplex,
+  'data-week': DataWeek,
+  'pnl-explain': PnlExplain,
+  'confirm-match': ConfirmMatch,
+  sensitivity: Sensitivity,
 };
