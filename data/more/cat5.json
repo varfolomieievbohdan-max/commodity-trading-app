@@ -21,10 +21,16 @@
    "why": "It sets up the meeting, so it must land before it."
   },
   {
-   "type": "tf",
-   "prompt": "The API weekly stock estimate is published by the US government.",
-   "answer": "False",
-   "why": "API is an industry group; the official numbers come from the EIA the next day."
+   "type": "fill",
+   "prompt": "The EIA weekly US stocks report normally comes out on ____.",
+   "answer": "Wednesday",
+   "bank": [
+    "Wednesday",
+    "Monday",
+    "Tuesday",
+    "Friday"
+   ],
+   "why": "EIA publishes on Wednesday at 10:30 New York time, later in US holiday weeks."
   },
   {
    "type": "fill",
@@ -80,7 +86,7 @@
   },
   {
    "type": "scenario",
-   "prompt": "The trader wants to sell a cargo in today's Platts window. What do you bring before 16:00?",
+   "prompt": "The trader wants to sell a cargo in today's Platts window. What do you bring before the window opens?",
    "options": [
     {
      "key": "A",
@@ -112,9 +118,9 @@
   },
   {
    "type": "tf",
-   "prompt": "LME Closing prices are mainly used to value positions, while Official prices are used to price physical contracts.",
+   "prompt": "LME Official prices are set around midday London time in the Ring.",
    "answer": "True",
-   "why": "Official prices set physical contract prices; Closing prices feed valuations."
+   "why": "The Ring sessions around midday set the Official prices used in physical contracts."
   },
   {
    "type": "mc",
@@ -178,43 +184,43 @@
   },
   {
    "type": "scenario",
-   "prompt": "Your P&L is $40,000 higher than risk's. What do you do?",
+   "prompt": "The P&L explain shows a $15,000 loss with no price, spread or deal change. The book has a euro-priced cargo and the dollar moved. Where does it go?",
    "options": [
     {
      "key": "A",
-     "text": "Find the cause and explain the break to risk quickly"
+     "text": "FX"
     },
     {
      "key": "B",
-     "text": "Use your number, it is better"
+     "text": "New deals"
     },
     {
      "key": "C",
-     "text": "Wait for month-end"
+     "text": "Costs"
     }
    ],
    "answer": "A",
-   "why": "Risk's P&L is the official one; breaks are explained, not ignored."
+   "why": "Currency moves on non-dollar deals show up under FX."
   },
   {
    "type": "mc",
-   "prompt": "Which price is a typical official mark for an oil futures position?",
+   "prompt": "When is the month-end P&L deadline flexible?",
    "options": [
     {
      "key": "A",
-     "text": "The exchange settlement price"
+     "text": "Never; month-end deadlines are strict"
     },
     {
      "key": "B",
-     "text": "The last broker quote you heard"
+     "text": "Whenever the trader is busy"
     },
     {
      "key": "C",
-     "text": "The trader's view"
+     "text": "If the numbers look bad"
     }
    ],
    "answer": "A",
-   "why": "Positions are marked to official settlements or PRA assessments."
+   "why": "Month-end deadlines feed the firm's official accounts."
   },
   {
    "type": "fill",
@@ -284,23 +290,23 @@
   },
   {
    "type": "mc",
-   "prompt": "When should a deal be booked in the ETRM?",
+   "prompt": "Which team relies on the booked deal straight away to check exposure to the counterparty?",
    "options": [
     {
      "key": "A",
-     "text": "The same day"
+     "text": "Credit"
     },
     {
      "key": "B",
-     "text": "By the end of the week"
+     "text": "Chartering"
     },
     {
      "key": "C",
-     "text": "When the invoice is sent"
+     "text": "Marketing"
     }
    ],
    "answer": "A",
-   "why": "Same-day booking keeps risk, credit and Ops working from the real position."
+   "why": "Credit checks limits against what is booked, so late booking hides exposure."
   },
   {
    "type": "scenario",
@@ -486,23 +492,23 @@
   },
   {
    "type": "mc",
-   "prompt": "Which report is published by the US EIA each month?",
+   "prompt": "Which number from China is a key monthly read for oil demand?",
    "options": [
     {
      "key": "A",
-     "text": "STEO"
+     "text": "Refinery runs"
     },
     {
      "key": "B",
-     "text": "MOMR"
+     "text": "LME stocks"
     },
     {
      "key": "C",
-     "text": "OMR"
+     "text": "Henry Hub"
     }
    ],
    "answer": "A",
-   "why": "The Short-Term Energy Outlook is the EIA's monthly forecast."
+   "why": "Chinese refinery throughput shows how much crude the biggest importer is using."
   },
   {
    "type": "tf",
@@ -544,9 +550,9 @@
   },
   {
    "type": "tf",
-   "prompt": "You may tell one counterparty the bid another counterparty made to you, if it closes a deal.",
-   "answer": "False",
-   "why": "Confidential bids and offers never pass between counterparties."
+   "prompt": "A broker's general view that freight is firming may be passed on to your trader.",
+   "answer": "True",
+   "why": "General market colour is fine to share inside the desk."
   },
   {
    "type": "mc",
@@ -566,7 +572,7 @@
     }
    ],
    "answer": "A",
-   "why": "Chile is the biggest copper producer; smelter outages tighten cathode supply."
+   "why": "Chile is the biggest copper mine producer, and its smelter outages tighten supply."
   },
   {
    "type": "scenario",
@@ -690,27 +696,27 @@
   },
   {
    "type": "mc",
-   "prompt": "What does a sensitivity table on an arb sheet show?",
+   "prompt": "Which arb-sheet input is most likely to go stale within hours?",
    "options": [
     {
      "key": "A",
-     "text": "How much the margin moves when each input changes"
+     "text": "A freight quote"
     },
     {
      "key": "B",
-     "text": "The trader's mood"
+     "text": "The port distance"
     },
     {
      "key": "C",
-     "text": "Next month's prices"
+     "text": "The barrels-per-tonne factor"
     }
    ],
    "answer": "A",
-   "why": "It shows which input matters most."
+   "why": "Freight moves fast, so its timestamp matters most."
   },
   {
    "type": "scenario",
-   "prompt": "Contango is $4.00/bbl over six months. Storage costs $0.40/bbl a month, financing $0.80, insurance $0.20. What is the margin?",
+   "prompt": "Contango is $4.00/bbl over six months. Storage costs $0.40/bbl a month; financing is $0.80 and insurance $0.20 for the whole six months. What is the margin?",
    "options": [
     {
      "key": "A",
@@ -729,10 +735,16 @@
    "why": "4.00 − 2.40 − 0.80 − 0.20 = +$0.60."
   },
   {
-   "type": "tf",
-   "prompt": "Storage pays as long as the market is in any contango at all.",
-   "answer": "False",
-   "why": "The contango must beat storage, financing and insurance."
+   "type": "fill",
+   "prompt": "Tank rent is $0.50/bbl a month. Over 4 months it costs ____ per barrel.",
+   "answer": "$2.00",
+   "bank": [
+    "$2.00",
+    "$0.50",
+    "$1.50",
+    "$4.00"
+   ],
+   "why": "4 × $0.50 = $2.00."
   },
   {
    "type": "fill",
@@ -795,24 +807,24 @@
  ],
  "5.6": [
   {
-   "type": "scenario",
-   "prompt": "The trader asks for the arb. Which answer is best?",
+   "type": "mc",
+   "prompt": "Your P&L does not match risk's official number. Who do you work with?",
    "options": [
     {
      "key": "A",
-     "text": "\"Plus $3 a tonne for March, US Gulf to Europe\""
+     "text": "Risk"
     },
     {
      "key": "B",
-     "text": "\"It looks okay\""
+     "text": "Chartering"
     },
     {
      "key": "C",
-     "text": "\"I'll send a sheet later\""
+     "text": "The broker"
     }
    ],
    "answer": "A",
-   "why": "Lead with the number, unit and period."
+   "why": "Risk owns the official P&L and marks."
   },
   {
    "type": "tf",
@@ -854,29 +866,35 @@
   },
   {
    "type": "scenario",
-   "prompt": "You spot that yesterday's P&L you sent had a $20,000 error. What do you do?",
+   "prompt": "A broker asks what price your trader paid for yesterday's cargo. What do you say?",
    "options": [
     {
      "key": "A",
-     "text": "Tell the trader now, explain it and send the fix"
+     "text": "Nothing; deal terms are confidential"
     },
     {
      "key": "B",
-     "text": "Correct it quietly tomorrow"
+     "text": "The exact price"
     },
     {
      "key": "C",
-     "text": "Hope nobody notices"
+     "text": "A rough range"
     }
    ],
    "answer": "A",
-   "why": "Flag early, explain, bring a fix."
+   "why": "Deal terms stay inside the firm and with the counterparty."
   },
   {
-   "type": "tf",
-   "prompt": "Desk phone lines and chats are recorded and can be reviewed by compliance.",
-   "answer": "True",
-   "why": "Recording is required by rules such as MiFID II."
+   "type": "fill",
+   "prompt": "Under MiFID II, recorded calls and chats are kept for at least ____ years.",
+   "answer": "five",
+   "bank": [
+    "five",
+    "two",
+    "ten",
+    "one"
+   ],
+   "why": "MiFID II requires at least five years, up to seven if the regulator asks."
   },
   {
    "type": "mc",
@@ -957,24 +975,24 @@
    "why": "Handovers move work between Geneva, Houston and Singapore."
   },
   {
-   "type": "scenario",
-   "prompt": "You hand over to Houston. A customer fixation is still pending. What goes in the note?",
+   "type": "mc",
+   "prompt": "Which item does NOT belong in a handover note?",
    "options": [
     {
      "key": "A",
-     "text": "What is pending, who owns it and the time it is due"
+     "text": "Your opinion of the counterparty's trader"
     },
     {
      "key": "B",
-     "text": "\"All fine\""
+     "text": "Pending actions"
     },
     {
      "key": "C",
-     "text": "Nothing, they will see it"
+     "text": "Owners and deadlines"
     }
    ],
    "answer": "A",
-   "why": "Actions, owners and times."
+   "why": "Handovers are actions, owners and times."
   }
  ]
 }

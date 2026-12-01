@@ -1621,7 +1621,7 @@
    "kind": "figure",
    "figure": "data-week",
    "title": "The data week",
-   "body": "The same releases come every week, and the market moves on them. EIA is out on Wednesday at 10:30 New York time, which is 16:30 in Geneva."
+   "body": "The same releases come every week, and the market moves on them. EIA is out on Wednesday at 10:30 New York time, usually 16:30 in Geneva (15:30 when the clocks change on different dates, and later in US holiday weeks)."
   },
   "3": {
    "kind": "case",
@@ -1651,8 +1651,8 @@
   "5": {
    "kind": "figure",
    "figure": "platts-window",
-   "title": "Prepare before 16:00",
-   "body": "The Platts London window for North Sea crude runs from 16:00 to 16:30. The TA arrives with current levels, open pricing days and the trader's planned bids or offers."
+   "title": "Prepare before the window",
+   "body": "The Platts London window for North Sea crude runs 16:00–16:30 London time (17:00–17:30 Geneva). New physical bids and offers must be in by 15:45 London, so the TA preps well before that."
   },
   "6": {
    "kind": "number",
@@ -1672,7 +1672,7 @@
    "kind": "number",
    "value": "$920m",
    "title": "JPMorgan penalty for spoofing in 2020",
-   "body": "US regulators found JPMorgan traders placed thousands of orders in precious metals and Treasury futures that they meant to cancel, to push prices. It was the largest spoofing penalty ever, and several traders were convicted.",
+   "body": "JPMorgan traders placed hundreds of thousands of orders in precious-metals and Treasury futures that they meant to cancel, to move prices. The CFTC called it its largest-ever penalty, and two traders were convicted at trial in 2022.",
    "source": "CFTC, September 2020"
   }
  },
@@ -1708,7 +1708,7 @@
      "50,000 bbl → $100,000 per $2 move"
     ]
    ],
-   "body": "Illustrative. One missing digit and part of the cargo is a bet nobody chose."
+   "body": "Illustrative. One wrong digit and part of the cargo is a bet nobody chose."
   },
   "2": {
    "kind": "figure",
@@ -1733,7 +1733,7 @@
    "kind": "figure",
    "figure": "pricing-period",
    "title": "When the B/L moves",
-   "body": "If the B/L moves from 30 March to 2 April, the five pricing days move with it. Some pricing now falls in April, so the QP tracker and the hedge must be updated."
+   "body": "If the B/L moves from 30 March to 2 April, the five pricing days move with it. Most of the pricing (four of the five days instead of one) now falls in April, so the QP tracker and the hedge must be updated."
   },
   "6": {
    "kind": "math",
@@ -1939,7 +1939,7 @@
      "OK to share"
     ],
     [
-     "\"Shell bid $1.20 for our cargo\"",
+     "\"Refinery X bid $1.20 for our cargo\"",
      "Never pass on"
     ],
     [
@@ -2058,8 +2058,8 @@
      "Check expiries and pricing days"
     ],
     [
-     "15:30",
-     "Window prep: levels and plan"
+     "16:00",
+     "Window prep: levels and plan (window 17:00 Geneva)"
     ],
     [
      "After the close",
@@ -2077,14 +2077,14 @@
   "3": {
    "kind": "case",
    "title": "Hiding makes it worse",
-   "body": "At Société Générale, Jérôme Kerviel hid losing positions with fake hedges. When the bank unwound them in 2008 the loss was €4.9bn. Mistakes flagged in the first hour are usually small. Hidden ones grow.",
+   "body": "At Société Générale, Jérôme Kerviel hid about €50bn of unauthorised positions behind fake offsetting trades. Unwinding them in January 2008 cost €4.9bn. Mistakes flagged in the first hour are usually small. Hidden ones grow.",
    "source": "Société Générale, 2008"
   },
   "4": {
    "kind": "number",
    "value": "5 years",
-   "title": "how long EU firms keep recorded calls and chats",
-   "body": "Under MiFID II, firms must record trading phone calls and electronic messages and keep them for at least five years, and up to seven if the regulator asks. Assume everything on the desk can be read later.",
+   "title": "how long MiFID investment firms keep recorded calls and chats",
+   "body": "Under MiFID II, investment firms must record trading phone calls and electronic messages and keep them for at least five years, and up to seven if the regulator asks. Trading houses outside MiFID usually record anyway. Assume everything on the desk can be read later.",
    "source": "MiFID II, Article 16(7)"
   },
   "5": {
@@ -2129,6 +2129,1054 @@
    "figure": "time-zones",
    "title": "The handover",
    "body": "Geneva hands to Houston in the afternoon, and Houston hands to Singapore at night. Each note lists actions, owners and times, so nothing waits for a reply from someone asleep."
+  }
+ },
+ "6.1": {
+  "0": {
+   "kind": "example",
+   "title": "Reading a recap like an operator",
+   "rows": [
+    [
+     "Laycan 12–14 Mar",
+     "Vessel nomination due 5 days before"
+    ],
+    [
+     "Laytime 36 hours",
+     "Watch the SOF from NOR"
+    ],
+    [
+     "Payment by LC",
+     "LC must be open before loading"
+    ],
+    [
+     "Documents",
+     "3/3 original B/Ls plus quality and quantity certificates"
+    ]
+   ],
+   "body": "Illustrative. Every term in the recap turns into a task with a date."
+  },
+  "1": {
+   "kind": "table",
+   "title": "Terms worth a flag",
+   "rows": [
+    [
+     "Time bar of 30 days",
+     "Shorter than usual; claims need speed"
+    ],
+    [
+     "NOR only in office hours",
+     "Laytime may start later"
+    ],
+    [
+     "Demurrage capped",
+     "Long delays cost us, not them"
+    ],
+    [
+     "Destination limits",
+     "Fewer places to resell"
+    ]
+   ],
+   "body": "Illustrative. If a term looks unusual, tell the trader before it costs money."
+  },
+  "2": {
+   "kind": "math",
+   "title": "A back-to-back gap",
+   "rows": [
+    [
+     "Laytime in our purchase",
+     "24 hours"
+    ],
+    [
+     "Laytime in our sale",
+     "36 hours"
+    ],
+    [
+     "Discharge takes",
+     "60 hours"
+    ],
+    [
+     "We owe our seller",
+     "36 h of demurrage"
+    ],
+    [
+     "We recover from our buyer",
+     "24 h"
+    ],
+    [
+     "Unrecovered at $50,000/day",
+     "12 h = $25,000"
+    ]
+   ],
+   "body": "Illustrative. Same cargo, same port, but different terms leave the gap with us."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A deal timeline",
+   "rows": [
+    [
+     "1 Mar",
+     "LC opened by buyer"
+    ],
+    [
+     "7 Mar",
+     "Vessel nominated"
+    ],
+    [
+     "10 Mar",
+     "Laycan narrowed to 12–14 Mar"
+    ],
+    [
+     "13 Mar",
+     "Loading, B/L issued"
+    ],
+    [
+     "12 Apr",
+     "Payment due (30 days after B/L)"
+    ]
+   ],
+   "body": "Illustrative. Every date sits in one place, so nothing depends on memory."
+  },
+  "4": {
+   "kind": "case",
+   "title": "When the cargo pays for the ship",
+   "body": "When the Ever Given blocked the Suez Canal in March 2021, its owner declared general average. Owners of the cargo on board had to post security for their share of the costs before they could get their goods. A cargo declared to the insurer is covered for that share.",
+   "source": "Reuters, 2021"
+  },
+  "5": {
+   "kind": "example",
+   "title": "A QP declaration",
+   "rows": [
+    [
+     "Contract",
+     "Buyer chooses QP: M, M+1 or M+2"
+    ],
+    [
+     "Deadline",
+     "Declare before the shipment month starts"
+    ],
+    [
+     "Buyer forgets",
+     "Contract default (say M+1) applies"
+    ],
+    [
+     "Ops task",
+     "Remind, record the choice, tell the hedge desk"
+    ]
+   ],
+   "body": "Illustrative. A missed declaration changes which month prices, and the hedge must follow."
+  }
+ },
+ "6.2": {
+  "0": {
+   "kind": "number",
+   "value": "7 digits",
+   "title": "an IMO number, and it never changes",
+   "body": "A ship can change its name, flag and owner many times, but its IMO number stays for life. That is why sanctions screening and vetting search by IMO number, not by name.",
+   "source": "International Maritime Organization"
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "laycan",
+   "title": "From wide to narrow",
+   "body": "A sale might start with a 10-day window. The party with the right narrows it, step by step, to a final laycan of two or three days."
+  },
+  "2": {
+   "kind": "table",
+   "title": "How ships are named in a deal",
+   "rows": [
+    [
+     "\"TBN\"",
+     "To be nominated later"
+    ],
+    [
+     "\"MT Example or sub\"",
+     "This ship or a similar substitute"
+    ],
+    [
+     "Sub accepted",
+     "Only if the other side agrees, as the contract says"
+    ]
+   ],
+   "body": "Illustrative. The nomination is not final until the named ship is accepted."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Documentary instructions",
+   "rows": [
+    [
+     "Shipper",
+     "Our supplier"
+    ],
+    [
+     "Consignee",
+     "To order"
+    ],
+    [
+     "Notify party",
+     "Our buyer"
+    ],
+    [
+     "Originals",
+     "3/3 B/Ls"
+    ],
+    [
+     "Discharge port",
+     "As per contract"
+    ]
+   ],
+   "body": "Illustrative. These go to the agent and terminal so the B/L is issued exactly as the chain needs."
+  },
+  "4": {
+   "kind": "case",
+   "title": "The Brent daisy chain",
+   "body": "In the 1980s and 1990s, one forward Brent cargo could be sold many times before loading. Each seller had to pass the nomination to the next buyer by a deadline. Whoever held the cargo when the clock ran out had to take the oil. Traders called it a daisy chain.",
+   "source": "Oxford Institute for Energy Studies"
+  },
+  "5": {
+   "kind": "number",
+   "value": "~174,000 m³",
+   "title": "the size of a typical modern LNG carrier",
+   "body": "One cargo delivers roughly 3.5 million MMBtu of gas. At $10/MMBtu that is about $35m, so a missed regas slot is a very expensive mistake.",
+   "source": "GIIGNL annual report"
+  }
+ },
+ "6.3": {
+  "0": {
+   "kind": "case",
+   "title": "Why vetting exists",
+   "body": "In 1989 the Exxon Valdez ran aground in Alaska and spilled about 11 million gallons of crude. Afterwards oil companies pushed for shared inspection reports, and OCIMF launched SIRE in 1993. Today no major charterer takes a tanker without checking it.",
+   "source": "OCIMF; NOAA"
+  },
+  "1": {
+   "kind": "table",
+   "title": "Typical terminal limits",
+   "rows": [
+    [
+     "Length overall",
+     "Max set by the berth"
+    ],
+    [
+     "Arrival draft",
+     "Max set by the channel depth"
+    ],
+    [
+     "Age",
+     "Many terminals limit ships over 15–20 years"
+    ],
+    [
+     "Manifold",
+     "Size and position must fit the hoses"
+    ]
+   ],
+   "body": "Illustrative. A ship can pass vetting and still be too long or too deep for one berth."
+  },
+  "2": {
+   "kind": "example",
+   "title": "A few lines from a Q88",
+   "rows": [
+    [
+     "Name, IMO",
+     "MT Example, 9xxxxxx"
+    ],
+    [
+     "Built",
+     "2012"
+    ],
+    [
+     "Deadweight",
+     "115,000 t (Aframax)"
+    ],
+    [
+     "LOA / beam",
+     "250 m / 44 m"
+    ],
+    [
+     "Last three cargoes",
+     "Crude, crude, crude"
+    ]
+   ],
+   "body": "Illustrative. The Q88 answers the standard questions once, so every charterer does not have to ask."
+  },
+  "3": {
+   "kind": "case",
+   "title": "When AIS lies",
+   "body": "Ship trackers have caught tankers broadcasting a false position at sea while actually loading at a sanctioned port. Screening checks the owner, manager, flag and gaps or jumps in the AIS track, not just the name on the nomination.",
+   "source": "Windward; Lloyd's List"
+  },
+  "4": {
+   "kind": "table",
+   "title": "Good and bad reasons to reject a ship",
+   "rows": [
+    [
+     "Fails vetting",
+     "Valid"
+    ],
+    [
+     "Terminal will not accept it",
+     "Valid"
+    ],
+    [
+     "Sanctions concern",
+     "Valid"
+    ],
+    [
+     "Freight fell and we want to renegotiate",
+     "Not valid"
+    ]
+   ],
+   "body": "Illustrative. Rejecting for a bad reason can be a breach of contract."
+  },
+  "5": {
+   "kind": "case",
+   "title": "SIRE 2.0",
+   "body": "OCIMF's new inspection regime records findings in more detail, with photos, and looks at how the crew on board actually works. An old report may describe a different crew, so recent inspections carry more weight.",
+   "source": "OCIMF"
+  }
+ },
+ "6.4a": {
+  "0": {
+   "kind": "table",
+   "title": "Who does what at the port",
+   "rows": [
+    [
+     "Ship's agent",
+     "Port call, notices, customs"
+    ],
+    [
+     "Master",
+     "Tenders NOR, signs documents"
+    ],
+    [
+     "Terminal",
+     "Berth, hoses, shore tanks"
+    ],
+    [
+     "Inspector",
+     "Samples and measures the cargo"
+    ],
+    [
+     "Operator",
+     "Coordinates everyone for the deal"
+    ]
+   ],
+   "body": "The agent is the operator's eyes and ears at the port."
+  },
+  "1": {
+   "kind": "number",
+   "value": "60°F",
+   "title": "the temperature a US barrel is measured at",
+   "body": "Oil expands when warm, so inspectors correct every volume to a standard temperature: 60°F in the US, 15°C in most other places. Without it, the same cargo would be 'bigger' in summer.",
+   "source": "API MPMS"
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "nor-laytime",
+   "title": "When laytime starts",
+   "body": "After a valid NOR, the notice period runs (often 6 hours), then laytime counts. Many contracts start it at all fast if that comes first. Time beyond laytime becomes demurrage."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A few lines of an SOF",
+   "rows": [
+    [
+     "06:00",
+     "Arrived anchorage, NOR tendered"
+    ],
+    [
+     "14:12",
+     "Free pratique granted"
+    ],
+    [
+     "18:00",
+     "All fast"
+    ],
+    [
+     "20:00",
+     "Commenced loading"
+    ],
+    [
+     "18:40 (next day)",
+     "Completed loading"
+    ],
+    [
+     "21:00",
+     "Documents on board"
+    ]
+   ],
+   "body": "Illustrative. Every demurrage claim is argued line by line from this log."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Why ships meet at sea off Texas",
+   "body": "Most US Gulf ports are too shallow for a fully loaded VLCC. Big crude cargoes are often loaded or discharged by smaller ships alongside, called lightering. The LOOP offshore terminal in Louisiana is the main exception.",
+   "source": "EIA"
+  },
+  "5": {
+   "kind": "example",
+   "title": "Voyage orders",
+   "rows": [
+    [
+     "Load port",
+     "Ras Tanura"
+    ],
+    [
+     "Quantity",
+     "2,000,000 bbl ±5%"
+    ],
+    [
+     "Discharge",
+     "Rotterdam"
+    ],
+    [
+     "Notices",
+     "ETA at 72, 48 and 24 hours"
+    ],
+    [
+     "Other",
+     "Do not tender NOR before 12 May"
+    ]
+   ],
+   "body": "Illustrative. The ship does what the voyage orders say, so mistakes here travel with the cargo."
+  },
+  "6": {
+   "kind": "math",
+   "title": "Ship vs shore with the VEF",
+   "rows": [
+    [
+     "Ship figure after loading",
+     "1,996,000 bbl"
+    ],
+    [
+     "Vessel experience factor",
+     "0.998"
+    ],
+    [
+     "Ship figure ÷ VEF",
+     "2,000,000 bbl"
+    ],
+    [
+     "Shore figure",
+     "2,001,000 bbl"
+    ],
+    [
+     "Gap",
+     "0.05%, within tolerance"
+    ]
+   ],
+   "body": "Illustrative. The VEF corrects for the ship's usual measuring bias."
+  },
+  "7": {
+   "kind": "example",
+   "title": "The daily line-up",
+   "rows": [
+    [
+     "Cargo 1",
+     "MT A, loading Rotterdam, B/L tonight"
+    ],
+    [
+     "Cargo 2",
+     "MT B, ETA Houston 14:00, NOR due"
+    ],
+    [
+     "Cargo 3",
+     "LC not yet received, flag to credit"
+    ]
+   ],
+   "body": "Illustrative. One line per live cargo: where it is, what is next, what is stuck."
+  },
+  "8": {
+   "kind": "number",
+   "value": "≈0.1%",
+   "title": "of an LNG cargo boils off each day at sea",
+   "body": "LNG is kept at about −162°C. Some always warms and turns back into gas. Modern ships burn it as fuel or reliquefy it, but a long voyage still delivers less than it loaded.",
+   "source": "GIIGNL"
+  }
+ },
+ "6.4b": {
+  "0": {
+   "kind": "case",
+   "title": "When cargo turns to liquid",
+   "body": "In January 2015 the bulk carrier Bulk Jupiter sank off Vietnam with a bauxite cargo. Investigators said the cargo likely liquefied and shifted. 18 of the 19 crew died. This is why masters refuse concentrate above its TML.",
+   "source": "Bahamas Maritime Authority, 2015"
+  },
+  "1": {
+   "kind": "case",
+   "title": "The longest queue in metals",
+   "body": "In 2013–14 the queue to take aluminium out of some Detroit warehouses passed 600 days. Owners paid rent the whole time. The LME later changed its rules to cut queues and cap rent in very long ones.",
+   "source": "LME; Reuters"
+  },
+  "2": {
+   "kind": "case",
+   "title": "Bags of stones",
+   "body": "In 2022 Trafigura found that containers of nickel it had bought were full of cheaper material, not nickel. It booked a loss of about $577m. Checking receipts, warehouses and the metal itself is now standard.",
+   "source": "Trafigura, 2023"
+  },
+  "3": {
+   "kind": "number",
+   "value": "1 July 2016",
+   "title": "when VGM became mandatory",
+   "body": "Since then, every packed export container needs a verified gross mass before loading. Wrong container weights had caused ship accidents, so the IMO made the declaration a SOLAS rule.",
+   "source": "IMO, SOLAS VI/2"
+  }
+ },
+ "6.5": {
+  "0": {
+   "kind": "figure",
+   "figure": "pipeline-batches",
+   "title": "Batches in a line",
+   "body": "Colonial moves gasoline, jet and diesel one after another in the same pipe. Shippers book space in each cycle, and missing a cycle means waiting for the next one."
+  },
+  "1": {
+   "kind": "math",
+   "title": "Prorationing",
+   "rows": [
+    [
+     "Total nominations",
+     "1,200 kb/d"
+    ],
+    [
+     "Capacity",
+     "1,000 kb/d"
+    ],
+    [
+     "Everyone gets",
+     "1,000 ÷ 1,200 ≈ 83%"
+    ],
+    [
+     "You nominated",
+     "120 kb/d"
+    ],
+    [
+     "You ship",
+     "≈ 100 kb/d"
+    ]
+   ],
+   "body": "Illustrative. The extra 20 kb/d must find another route or wait."
+  },
+  "2": {
+   "kind": "table",
+   "title": "US gas nomination cycles (Central time)",
+   "rows": [
+    [
+     "Timely",
+     "13:00 the day before"
+    ],
+    [
+     "Evening",
+     "18:00 the day before"
+    ],
+    [
+     "Intraday 1",
+     "10:00 on the gas day"
+    ],
+    [
+     "Intraday 2",
+     "14:30"
+    ],
+    [
+     "Intraday 3",
+     "19:00"
+    ]
+   ],
+   "body": "Five chances a day to adjust, but changes later in the day can be limited."
+  },
+  "3": {
+   "kind": "case",
+   "title": "Imbalances in a freeze",
+   "body": "During Winter Storm Uri in February 2021, gas at some Midcontinent hubs traded above $1,000/MMBtu. Pipelines issued strict warnings, and anyone whose flows did not match nominations faced huge imbalance charges.",
+   "source": "EIA; FERC report, 2021"
+  },
+  "4": {
+   "kind": "case",
+   "title": "From the Copperbelt to the sea",
+   "body": "Copper and cobalt from Congo and Zambia travel more than 2,000 km by truck and rail to ports such as Dar es Salaam, Durban and Walvis Bay. The Lobito rail corridor to Angola's coast is being upgraded to shorten the trip.",
+   "source": "Reuters; US State Department"
+  },
+  "5": {
+   "kind": "figure",
+   "figure": "gas-day",
+   "title": "Two gas days",
+   "body": "US and European gas days start at different times. Nominations that miss the deadline do not flow."
+  },
+  "6": {
+   "kind": "math",
+   "title": "A book-out",
+   "rows": [
+    [
+     "You buy from X",
+     "10,000 MMBtu at $3.00"
+    ],
+    [
+     "You sell to X",
+     "10,000 MMBtu at $3.10, same day and point"
+    ],
+    [
+     "Gas flowed",
+     "None"
+    ],
+    [
+     "Cash settled",
+     "+$1,000"
+    ]
+   ],
+   "body": "Illustrative. Offsetting trades are booked out and only the difference is paid."
+  },
+  "7": {
+   "kind": "case",
+   "title": "Texas runs its own grid",
+   "body": "Most of Texas is on the ERCOT grid, which has only a few small links to the rest of North America. That keeps it outside most federal power regulation, but it also meant little help from neighbours during the 2021 freeze.",
+   "source": "ERCOT; FERC"
+  },
+  "8": {
+   "kind": "example",
+   "title": "One parcel, three owners, no movement",
+   "rows": [
+    [
+     "Monday",
+     "Trader A sells 20 kt gasoline in tank to B"
+    ],
+    [
+     "Wednesday",
+     "B sells to C"
+    ],
+    [
+     "Friday",
+     "C loads it onto a barge"
+    ]
+   ],
+   "body": "Illustrative. In big hubs like ARA, product often changes hands in the tank by in-tank transfer before it moves."
+  },
+  "9": {
+   "kind": "table",
+   "title": "A European gas day",
+   "rows": [
+    [
+     "Day before, 14:00 CET",
+     "Nominations to the TSO"
+    ],
+    [
+     "Day before, 16:00 CET",
+     "Confirmations back"
+    ],
+    [
+     "Gas day",
+     "06:00 to 06:00 CET"
+    ],
+    [
+     "During the day",
+     "Renominations, within limits"
+    ]
+   ],
+   "body": "Miss the window and the gas does not move as planned."
+  },
+  "10": {
+   "kind": "number",
+   "value": "5 minutes",
+   "title": "how often ERCOT sets real-time prices",
+   "body": "ERCOT's day-ahead market closes at 10:00 Central, then the real-time market runs every five minutes. A plant that does not perform gets paid or charged at those real-time prices.",
+   "source": "ERCOT"
+  },
+  "11": {
+   "kind": "number",
+   "value": "15 minutes",
+   "title": "the trading unit of Europe's day-ahead auction since 2025",
+   "body": "The SDAC auction used hourly products for years. In October 2025 it switched to 15-minute products, which fit solar and wind better. Bids are still due by 12:00 CET the day before.",
+   "source": "NEMO Committee"
+  }
+ },
+ "6.6": {
+  "0": {
+   "kind": "math",
+   "title": "B/L vs outturn",
+   "rows": [
+    [
+     "B/L quantity",
+     "1,000,000 bbl"
+    ],
+    [
+     "Outturn",
+     "997,000 bbl"
+    ],
+    [
+     "Price",
+     "$75/bbl"
+    ],
+    [
+     "Difference in the invoice",
+     "$225,000"
+    ]
+   ],
+   "body": "Illustrative. The contract decides which figure is invoiced, so read it before you send numbers."
+  },
+  "1": {
+   "kind": "example",
+   "title": "Provisional then final",
+   "rows": [
+    [
+     "At loading",
+     "Provisional invoice: 90% of estimated value"
+    ],
+    [
+     "After the QP",
+     "Price known"
+    ],
+    [
+     "After assays",
+     "Quality known"
+    ],
+    [
+     "Final invoice",
+     "Balance due or refunded"
+    ]
+   ],
+   "body": "Illustrative. Common in metals and concentrates, where the price and quality settle later."
+  },
+  "2": {
+   "kind": "example",
+   "title": "Payment terms in a recap",
+   "rows": [
+    [
+     "Due",
+     "30 days after B/L date"
+    ],
+    [
+     "Method",
+     "Telegraphic transfer"
+    ],
+    [
+     "Against",
+     "Commercial invoice and full documents"
+    ],
+    [
+     "Or",
+     "Seller's LOI if documents are late"
+    ]
+   ],
+   "body": "Illustrative. The due date drives cash planning, so Ops and Settlements track it together."
+  },
+  "3": {
+   "kind": "example",
+   "title": "A credit note",
+   "rows": [
+    [
+     "Problem",
+     "Sulphur 0.12% vs 0.10% max"
+    ],
+    [
+     "Agreed discount",
+     "$0.30/bbl"
+    ],
+    [
+     "Volume",
+     "700,000 bbl"
+    ],
+    [
+     "Credit note",
+     "$210,000 to the buyer"
+    ]
+   ],
+   "body": "Illustrative. Adjust the invoice with a note; do not reissue the cargo's paperwork."
+  },
+  "4": {
+   "kind": "table",
+   "title": "What Settlements needs from Ops",
+   "rows": [
+    [
+     "Bill of lading",
+     "Quantity and date"
+    ],
+    [
+     "Quantity certificate",
+     "Inspector's figures"
+    ],
+    [
+     "Quality certificate",
+     "Spec results"
+    ],
+    [
+     "Certificate of origin",
+     "Customs and sanctions"
+    ],
+    [
+     "Insurance certificate",
+     "CIF deals"
+    ]
+   ],
+   "body": "No complete set, no invoice. Late documents mean late cash."
+  },
+  "5": {
+   "kind": "example",
+   "title": "Counting the days",
+   "rows": [
+    [
+     "B/L date",
+     "10 March = day 0"
+    ],
+    [
+     "Day 30",
+     "9 April"
+    ],
+    [
+     "Weekend rule",
+     "Check the contract: the day before or the day after"
+    ]
+   ],
+   "body": "Illustrative. A one-day difference on a $70m cargo is real interest money."
+  },
+  "6": {
+   "kind": "case",
+   "title": "Paper is slower than ships",
+   "body": "An oil tanker can cross an ocean in two weeks, but original B/Ls passing through banks can take longer. So most oil buyers pay against the seller's letter of indemnity and the documents follow. After several trader collapses in 2020, banks became stricter about LOIs.",
+   "source": "Reuters, 2020"
+  },
+  "7": {
+   "kind": "example",
+   "title": "A monthly gas statement",
+   "rows": [
+    [
+     "Nominated",
+     "300,000 MMBtu"
+    ],
+    [
+     "Actual flow",
+     "296,500 MMBtu"
+    ],
+    [
+     "Invoiced",
+     "Actual flow × price"
+    ],
+    [
+     "Netted",
+     "Against our sales to the same counterparty"
+    ]
+   ],
+   "body": "Illustrative. Gas and power pay on what actually flowed, once a month."
+  },
+  "8": {
+   "kind": "math",
+   "title": "Assays and the splitting limit",
+   "rows": [
+    [
+     "Our assay",
+     "25.10% Cu"
+    ],
+    [
+     "Buyer's assay",
+     "24.80% Cu"
+    ],
+    [
+     "Difference",
+     "0.30%, above the 0.20% limit"
+    ],
+    [
+     "Next step",
+     "Umpire lab tests the sealed sample"
+    ],
+    [
+     "Wet 10,000 t at 8% moisture",
+     "9,200 dmt paid"
+    ]
+   ],
+   "body": "Illustrative. Payment is on dry tonnes, so moisture matters as much as grade."
+  }
+ },
+ "6.7": {
+  "0": {
+   "kind": "math",
+   "title": "A demurrage claim",
+   "rows": [
+    [
+     "Laytime allowed",
+     "36 hours"
+    ],
+    [
+     "Time used (from the SOF)",
+     "84 hours"
+    ],
+    [
+     "Excess",
+     "48 hours = 2 days"
+    ],
+    [
+     "Rate",
+     "$40,000/day"
+    ],
+    [
+     "Claim",
+     "$80,000"
+    ]
+   ],
+   "body": "Illustrative. The NOR, SOF and timesheet are the evidence."
+  },
+  "1": {
+   "kind": "figure",
+   "figure": "time-bar-chain",
+   "title": "Time bars in a chain",
+   "body": "If our buyer has 90 days to claim but we have only 60 days against our supplier, a late claim stops with us."
+  },
+  "2": {
+   "kind": "number",
+   "value": "0.5%",
+   "title": "a common transit loss allowance for crude",
+   "body": "Some oil always disappears in transit: clingage, evaporation and measuring error. Contracts often allow around 0.2–0.5%. Only losses above the allowance become a claim.",
+   "source": "Illustrative industry practice"
+  },
+  "3": {
+   "kind": "example",
+   "title": "Passing a claim on",
+   "rows": [
+    [
+     "Day 20",
+     "Buyer's quality claim received"
+    ],
+    [
+     "Day 21",
+     "Sent on to our supplier with all documents"
+    ],
+    [
+     "Day 60",
+     "Supplier's time bar ends"
+    ]
+   ],
+   "body": "Illustrative. Pass claims on at once; do not wait to agree with the buyer first."
+  },
+  "4": {
+   "kind": "math",
+   "title": "Despatch",
+   "rows": [
+    [
+     "Laytime allowed",
+     "48 hours"
+    ],
+    [
+     "Time used",
+     "36 hours"
+    ],
+    [
+     "Saved",
+     "12 hours"
+    ],
+    [
+     "Despatch at half the $40,000 rate",
+     "$20,000/day × 0.5 day = $10,000"
+    ]
+   ],
+   "body": "Illustrative, and only where the contract allows despatch."
+  },
+  "5": {
+   "kind": "case",
+   "title": "Final and binding at load",
+   "body": "Most oil sale contracts make the load-port inspector's results final and binding. If the buyer tests the cargo at discharge and finds it off-spec, it usually has no claim unless it proves fraud or manifest error.",
+   "source": "Common GT&C wording"
+  }
+ },
+ "6.8": {
+  "0": {
+   "kind": "example",
+   "title": "The ship will miss the laycan",
+   "rows": [
+    [
+     "Today",
+     "Delay seen in the line-up"
+    ],
+    [
+     "Same hour",
+     "Trader and counterparty told"
+    ],
+    [
+     "Options",
+     "Extend laycan, substitute ship, or price change"
+    ],
+    [
+     "Record",
+     "Agreement in writing"
+    ]
+   ],
+   "body": "Illustrative. Early notice keeps the options open."
+  },
+  "1": {
+   "kind": "case",
+   "title": "Contaminated pipeline crude",
+   "body": "In April 2019 Russian crude in the Druzhba pipeline to Europe was found with high levels of organic chlorides. Flows were stopped and millions of tonnes had to be blended, stored or returned. Buyers and sellers then argued over discounts for months.",
+   "source": "Reuters, 2019"
+  },
+  "2": {
+   "kind": "table",
+   "title": "What an LOI usually promises",
+   "rows": [
+    [
+     "Indemnity",
+     "Seller covers any loss from releasing cargo without B/L"
+    ],
+    [
+     "Delivery",
+     "Originals handed over when found"
+    ],
+    [
+     "Signature",
+     "Seller, sometimes countersigned by a bank"
+    ]
+   ],
+   "body": "Illustrative. An LOI is only as good as the company that signs it."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Change of destination",
+   "rows": [
+    [
+     "Request",
+     "Buyer wants Antwerp, not Rotterdam"
+    ],
+    [
+     "Owner",
+     "Must agree, often against an LOI"
+    ],
+    [
+     "Documents",
+     "B/L and cargo papers updated"
+    ],
+    [
+     "Costs",
+     "Extra freight and time agreed"
+    ]
+   ],
+   "body": "Illustrative. A new port needs new paperwork before the ship turns."
+  },
+  "4": {
+   "kind": "case",
+   "title": "Force majeure in 2020",
+   "body": "In February 2020 China's CNOOC declared force majeure on some LNG deliveries, citing COVID-19. Shell and Total rejected the claim. A drop in demand or price alone usually does not count.",
+   "source": "Reuters, February 2020"
+  },
+  "5": {
+   "kind": "table",
+   "title": "Escalate early",
+   "rows": [
+    [
+     "Delay or off-spec",
+     "Trader first"
+    ],
+    [
+     "Contract wording",
+     "Legal"
+    ],
+    [
+     "Sanctions doubt",
+     "Compliance"
+    ],
+    [
+     "Payment or LC issue",
+     "Credit"
+    ]
+   ],
+   "body": "Illustrative. Escalating early is usually cheaper than escalating late."
+  },
+  "6": {
+   "kind": "number",
+   "value": "100+",
+   "title": "container ships waiting off Los Angeles and Long Beach",
+   "body": "In late 2021 and early 2022 more than 100 ships queued at once to enter the two ports. Who paid for waiting depended on each contract's laytime and charter terms.",
+   "source": "Marine Exchange of Southern California"
   }
  }
 }

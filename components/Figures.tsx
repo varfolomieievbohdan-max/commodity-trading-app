@@ -698,7 +698,7 @@ function ConfirmMatch() {
 }
 
 function Sensitivity() {
-  const rows: [string, number][] = [['Freight ±10%', 90], ['Destination price ±$1', 70], ['Origin price ±$1', 70], ['Insurance, losses', 18], ['FX', 10]];
+  const rows: [string, number][] = [['Freight ±$2/t', 90], ['Destination price ±$1/t', 45], ['Origin price ±$1/t', 45], ['Insurance, losses', 18], ['FX', 10]];
   const cx = 200;
   return (
     <svg viewBox="0 0 300 116">
@@ -714,6 +714,78 @@ function Sensitivity() {
         );
       })}
       <T x={cx} y={114} size={7.5} fill={D}>arb margin: worse ← → better</T>
+    </svg>
+  );
+}
+
+function NorLaytime() {
+  const ev: [number, string, string][] = [[20, 'Arrives', 'NOR tendered'], [120, '+6 h', 'laytime starts'], [210, 'All fast', 'or earlier'], [282, 'Hoses off', 'laytime ends']];
+  return (
+    <svg viewBox="0 0 300 100">
+      <line x1="14" y1="44" x2="290" y2="44" stroke={D} strokeWidth="1.2" />
+      <rect x={20} y={38} width={100} height={12} fill="none" stroke={M} strokeDasharray="3 2" />
+      <rect x={120} y={38} width={162} height={12} fill="#1C1A12" stroke={B} />
+      <T x={70} y={34} size={7.5} fill={M}>notice period</T>
+      <T x={201} y={34} size={7.5} fill={B}>laytime counts → then demurrage</T>
+      {ev.map(([x, a, b]) => (
+        <g key={a}>
+          <line x1={x} y1={52} x2={x} y2={62} stroke={C} />
+          <T x={x} y={74} size={8.5} fill={C} weight={500} anchor={x > 260 ? 'end' : x < 30 ? 'start' : 'middle'}>{a}</T>
+          <T x={x} y={86} size={7.5} anchor={x > 260 ? 'end' : x < 30 ? 'start' : 'middle'}>{b}</T>
+        </g>
+      ))}
+      <T x={150} y={14} size={8} fill={M}>whichever comes first, as the contract says</T>
+    </svg>
+  );
+}
+
+function PipelineBatches() {
+  const b: [string, string][] = [['ULSD', B], ['Jet', C], ['Gasoline', M], ['ULSD', B], ['Gasoline', M], ['Jet', C]];
+  return (
+    <svg viewBox="0 0 300 96">
+      <rect x={10} y={30} width={280} height={30} rx={15} fill="none" stroke={D} strokeWidth="1.4" />
+      {b.map(([k, col], i) => (
+        <g key={i}>
+          <rect x={18 + i * 44} y={36} width={40} height={18} fill="#1C1A12" stroke={col} />
+          <T x={38 + i * 44} y={48} size={7.5} fill={col}>{k}</T>
+        </g>
+      ))}
+      <Arrow x1={20} y1={76} x2={280} y2={76} />
+      <T x={20} y={22} anchor="start" size={8} fill={C}>Houston</T>
+      <T x={280} y={22} anchor="end" size={8} fill={C}>New York</T>
+      <T x={150} y={92} size={8}>batches move one after another; a cycle repeats every few days</T>
+    </svg>
+  );
+}
+
+function GasDay() {
+  const row = (y: number, label: string, start: string, nom: string, x0: number) => (
+    <g>
+      <T x={4} y={y + 12} anchor="start" size={8.5} fill={C} weight={500}>{label}</T>
+      <rect x={x0} y={y} width={150} height={18} fill="#1C1A12" stroke={B} />
+      <T x={x0 + 75} y={y + 12} size={7.5} fill={B}>{`gas day ${start} → ${start}`}</T>
+      <T x={4} y={y + 32} anchor="start" size={7.5}>{nom}</T>
+    </g>
+  );
+  return (
+    <svg viewBox="0 0 300 100">
+      {row(10, 'US', '9:00 CT', 'Timely nomination 13:00 CT the day before', 110)}
+      {row(56, 'Europe', '06:00 CET', 'Nominate to the TSO by 14:00 CET the day before', 110)}
+    </svg>
+  );
+}
+
+function TimeBarChain() {
+  return (
+    <svg viewBox="0 0 300 104">
+      <line x1="14" y1="30" x2="290" y2="30" stroke={D} />
+      <line x1="14" y1="70" x2="290" y2="70" stroke={D} />
+      <T x={14} y={20} anchor="start" size={8} fill={C}>Our buyer can claim from us: 90 days</T>
+      <rect x={14} y={24} width={270} height={12} fill="#1C1A12" stroke={B} />
+      <T x={14} y={60} anchor="start" size={8} fill={C}>We can claim from our supplier: 60 days</T>
+      <rect x={14} y={64} width={180} height={12} fill="#1C1A12" stroke={B} />
+      <rect x={194} y={64} width={90} height={12} fill="#2A1512" stroke={R} />
+      <T x={284} y={92} anchor="end" size={8} fill={R}>a claim made here cannot be passed on</T>
     </svg>
   );
 }
@@ -755,4 +827,8 @@ export const FIGURES: Record<string, () => React.ReactElement> = {
   'pnl-explain': PnlExplain,
   'confirm-match': ConfirmMatch,
   sensitivity: Sensitivity,
+  'nor-laytime': NorLaytime,
+  'pipeline-batches': PipelineBatches,
+  'gas-day': GasDay,
+  'time-bar-chain': TimeBarChain,
 };
