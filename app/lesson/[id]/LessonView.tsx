@@ -10,6 +10,7 @@ import { RealWorldCard } from '@/components/RealWorldCard';
 import { RichText } from '@/components/RichText';
 import { extraFor } from '@/lib/extras';
 import { lessonOpen } from '@/lib/access';
+import { interviewOpen } from '@/lib/interview';
 import { checksFor, getLesson, lessonParts, type Part, type Question } from '@/lib/content';
 import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
 import { XP, finishPart, liveStreak, useHydrated, useProgress } from '@/lib/progress';
@@ -378,6 +379,11 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
       })()}
 
       <motion.div className="mt-auto flex w-full flex-col gap-3 pt-10" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2 }}>
+        {!next && !p.demo && interviewOpen(p, roomOfLesson(lesson)) && (
+          <Link href={`/interview/${roomOfLesson(lesson).id}/`} className="flex h-14 items-center justify-center rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
+            ROOM DONE: SIT THE INTERVIEW
+          </Link>
+        )}
         {next ? (
           <Link href={`/lesson/${next.id}/`} className="flex h-14 items-center justify-center rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
             NEXT: LESSON {next.id}
@@ -388,7 +394,7 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
             FIX {summary.total - summary.right} {summary.total - summary.right === 1 ? 'MISTAKE' : 'MISTAKES'} IN REVIEW
           </Link>
         )}
-        <Link href={roomHref} className={`flex h-14 items-center justify-center rounded-[2px] text-sm tracking-[0.08em] ${next ? 'text-muted' : 'bg-cream font-semibold text-ink'}`}>
+        <Link href={roomHref} className={`flex h-14 items-center justify-center rounded-[2px] text-sm tracking-[0.08em] ${next || interviewOpen(p, roomOfLesson(lesson)) ? 'text-muted' : 'bg-cream font-semibold text-ink'}`}>
           BACK TO THE ROOM
         </Link>
         <Link href="/office/" className="py-2 text-xs tracking-[0.14em] text-dim">

@@ -15,13 +15,15 @@ export interface Progress {
   review: Record<string, { box: number; due: string }>;
   /** Lessons in progress: parts done so far and the running first-try score. */
   parts: Record<string, { done: number; right: number; total: number; xp?: number }>;
+  /** Best interview score per room (0-1). */
+  interviews: Record<string, { best: number; at: string }>;
   rank: number; // last rank the player has been shown (for promotion moments)
   demo: boolean;
 }
 
 const KEY = 'traders-book-progress-v1';
 const DEFAULT: Progress = {
-  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, rank: 1, demo: false,
+  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, demo: false,
 };
 
 let state: Progress | null = null;
@@ -130,6 +132,15 @@ export function reviewAnswer(qid: string, correct: boolean) {
     else if (cur.box + 1 >= INTERVALS.length) delete review[qid];
     else review[qid] = { box: cur.box + 1, due: addDays(today, INTERVALS[cur.box + 1]) };
     return { ...p, review, xp: p.xp + (correct ? XP.review : 0) };
+  });
+}
+
+export function finishInterview(roomId: string, score: number, xp: number) {
+  const today = todayKey();
+  update((p) => {
+    const prev = p.interviews?.[roomId];
+    const interviews = { ...(p.interviews ?? {}), [roomId]: { best: Math.max(prev?.best ?? 0, score), at: today } };
+    return { ...p, interviews, xp: p.xp + xp, streak: { count: nextStreak(p.streak.last, p.streak.count, today), last: today } };
   });
 }
 
