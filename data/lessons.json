@@ -34,7 +34,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.1-q2",
@@ -56,7 +57,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "1.1-q3",
@@ -64,7 +66,8 @@
     "why": "The flat price is hedged; profit comes from differentials and logistics.",
     "prompt": "A fully hedged physical trader loses money whenever the oil price falls.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "1.1-q4",
@@ -78,7 +81,8 @@
      "time",
      "space",
      "form"
-    ]
+    ],
+    "point": 1
    },
    {
     "id": "1.1-q5",
@@ -100,7 +104,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "1.1-q6",
@@ -122,7 +127,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "tf",
@@ -130,7 +136,8 @@
     "answer": "True",
     "why": "Physical deals are bilateral and over the counter. Exchanges are used mainly to hedge the price.",
     "id": "1.1-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -152,7 +159,8 @@
     "answer": "B",
     "why": "Holding a product until it is worth more is transformation in time.",
     "id": "1.1-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -178,7 +186,8 @@
     "answer": "C",
     "why": "Traders hedge flat price with futures or swaps and keep the differential, where their edge is.",
     "id": "1.1-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -192,7 +201,8 @@
     ],
     "why": "The margin sits in differentials: location, time and quality spreads.",
     "id": "1.1-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -218,7 +228,8 @@
     "answer": "A",
     "why": "Profit is $250,000. Demurrage is 3 × $40,000 = $120,000, which leaves about $130,000.",
     "id": "1.1-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -226,7 +237,8 @@
     "answer": "True",
     "why": "Thin margins times huge volumes is the business model.",
     "id": "1.1-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -248,7 +260,8 @@
     "answer": "A",
     "why": "Assets lock in supply or outlets and give the trader options on how to use them.",
     "id": "1.1-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -256,7 +269,8 @@
     "answer": "False",
     "why": "Asset-light means owning few physical assets and relying on contracts, chartered ships and leased tanks.",
     "id": "1.1-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -278,7 +292,8 @@
     "answer": "A",
     "why": "Producers took control of their oil, so a spot market opened between them and refiners. Traders filled it.",
     "id": "1.1-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "tf",
@@ -286,7 +301,8 @@
     "answer": "False",
     "why": "If the producer cannot deliver, or prices fall, the trader is exposed to credit and country risk.",
     "id": "1.1-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "tf",
@@ -294,7 +310,8 @@
     "answer": "True",
     "why": "With cents per barrel of margin, extra costs eat profit fast.",
     "id": "1.1-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    }
   ]
  },
@@ -333,7 +350,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.2-q2",
@@ -341,7 +359,8 @@
     "why": "Brokers match parties and take no ownership or price risk.",
     "prompt": "A broker takes ownership of the cargo for a short time.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "1.2-q3",
@@ -363,7 +382,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "1.2-q4",
@@ -385,7 +405,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.2-q5",
@@ -393,7 +414,8 @@
     "why": "Hedgers need someone to take the other side.",
     "prompt": "Speculators such as hedge funds add liquidity that hedgers rely on.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -419,7 +441,8 @@
     "answer": "C",
     "why": "Vitol was founded in 1966. Glencore followed in 1974, Trafigura in 1993, Gunvor (now Centalion) in 2000 and Mercuria in 2004.",
     "id": "1.2-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -433,7 +456,8 @@
     ],
     "why": "Trafigura was founded in 1993 by former Marc Rich traders.",
     "id": "1.2-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -441,7 +465,8 @@
     "answer": "True",
     "why": "These houses are private. Glencore is the exception: it is listed.",
     "id": "1.2-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -463,7 +488,8 @@
     "answer": "A",
     "why": "IXM is a metals trader. Hartree and Castleton are mainly energy traders.",
     "id": "1.2-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -489,7 +515,8 @@
     "answer": "C",
     "why": "Both are trading arms of state-owned national oil companies (NOCs).",
     "id": "1.2-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -497,7 +524,8 @@
     "answer": "True",
     "why": "Majors trade their own output and third-party barrels, and compete with the independents.",
     "id": "1.2-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -519,7 +547,8 @@
     "answer": "C",
     "why": "Most banks left physical trading but still finance traders and offer hedging.",
     "id": "1.2-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -545,7 +574,8 @@
     "answer": "A",
     "why": "It offsets a real price risk in its business. That is hedging.",
     "id": "1.2-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "tf",
@@ -553,7 +583,8 @@
     "answer": "False",
     "why": "It is taking a price view with no physical exposure to offset, so it is a speculator.",
     "id": "1.2-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -575,7 +606,8 @@
     "answer": "B",
     "why": "JERA, a Japanese utility, is one of the world's largest LNG buyers.",
     "id": "1.2-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "tf",
@@ -583,7 +615,8 @@
     "answer": "False",
     "why": "Gunvor was founded in 2000; Glencore began as Marc Rich + Co in 1974.",
     "id": "1.2-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    }
   ]
  },
@@ -622,7 +655,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.3-q2",
@@ -636,7 +670,8 @@
      "20 to 30",
      "95 to 99",
      "60 to 70"
-    ]
+    ],
+    "point": 3
    },
    {
     "id": "1.3-q3",
@@ -644,7 +679,8 @@
     "why": "Cathode is refined, so it is secondary.",
     "prompt": "Copper cathode is a primary commodity.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "1.3-q4",
@@ -666,7 +702,8 @@
      }
     ],
     "answer": "C",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "1.3-q5",
@@ -688,7 +725,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "id": "1.3-q6",
@@ -696,7 +734,8 @@
     "why": "Power is hard to store, so tight moments cause sharp spikes.",
     "prompt": "Power can be stored cheaply, so its price rarely spikes.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "mc",
@@ -718,7 +757,8 @@
     "answer": "A",
     "why": "Upstream finds and produces the raw commodity.",
     "id": "1.3-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -740,7 +780,8 @@
     "answer": "C",
     "why": "Downstream processes and sells to end users.",
     "id": "1.3-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -748,7 +789,8 @@
     "answer": "True",
     "why": "Diesel is made by refining crude, so it is processed: a secondary commodity.",
     "id": "1.3-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "fill",
@@ -762,7 +804,8 @@
     ],
     "why": "Refining has three jobs: separate (distil), convert (crack) and purify (remove sulphur and other impurities).",
     "id": "1.3-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -784,7 +827,8 @@
     "answer": "A",
     "why": "Ore (under 2%), concentrate (20 to 30%), blister (98 to 99%), anode (about 99.5%), cathode (99.99%).",
     "id": "1.3-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -798,7 +842,8 @@
     ],
     "why": "Cathode is the refined end product, about 99.99% copper.",
     "id": "1.3-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -820,7 +865,8 @@
     "answer": "C",
     "why": "Cooling gas to liquid shrinks it by about 600 times, so tankers can carry it where pipelines cannot reach.",
     "id": "1.3-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -828,7 +874,8 @@
     "answer": "True",
     "why": "LNG trade reached a record of about 437 million tonnes in 2025, led by the US, Qatar and Australia.",
     "id": "1.3-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -850,7 +897,8 @@
     "answer": "B",
     "why": "Aggregating and blending small mines' output to suit a smelter is a core metals trading service.",
     "id": "1.3-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -872,7 +920,8 @@
     "answer": "A",
     "why": "Electricity is hard to store at scale, so the grid must balance in real time, which makes prices spiky.",
     "id": "1.3-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "tf",
@@ -880,7 +929,8 @@
     "answer": "False",
     "why": "Crude comes straight from the well, so it is a primary commodity.",
     "id": "1.3-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    }
   ]
  },
@@ -917,7 +967,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "1.4-q2",
@@ -939,7 +990,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "1.4-q3",
@@ -947,7 +999,8 @@
     "why": "It is in Baar, in the canton of Zug.",
     "prompt": "Glencore's headquarters is in Geneva.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "1.4-q4",
@@ -969,7 +1022,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -995,7 +1049,8 @@
     "answer": "B",
     "why": "Geneva hosts the oil books for Europe, Africa and the Middle East.",
     "id": "1.4-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -1003,7 +1058,8 @@
     "answer": "True",
     "why": "Houston sits next to Gulf Coast refining and export terminals, so it covers the whole US energy complex.",
     "id": "1.4-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "fill",
@@ -1017,7 +1073,8 @@
     ],
     "why": "Singapore hosts the Asian desks of most trading houses.",
     "id": "1.4-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -1039,7 +1096,8 @@
     "answer": "A",
     "why": "ICE Futures Europe, home of Brent futures, is based in London.",
     "id": "1.4-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "tf",
@@ -1047,7 +1105,8 @@
     "answer": "True",
     "why": "Many desks moved to or expanded in Dubai after 2022.",
     "id": "1.4-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -1069,7 +1128,8 @@
     "answer": "B",
     "why": "Glencore is headquartered in Baar, but its oil desk is in London.",
     "id": "1.4-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -1083,7 +1143,8 @@
     ],
     "why": "Glencore is based in Baar, canton of Zug.",
     "id": "1.4-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -1105,7 +1166,8 @@
     "answer": "C",
     "why": "Fujairah is a storage and bunkering hub. Desks sit in cities like Geneva and London.",
     "id": "1.4-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -1113,7 +1175,8 @@
     "answer": "True",
     "why": "Desks and physical hubs are separate. The desk trades oil that sits wherever it is stored.",
     "id": "1.4-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -1135,7 +1198,8 @@
     "answer": "B",
     "why": "That mix of US crude, gas and power is the classic Houston book.",
     "id": "1.4-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -1143,7 +1207,8 @@
     "answer": "False",
     "why": "Oil sits at physical hubs like ARA, Cushing or Fujairah. The desks are elsewhere.",
     "id": "1.4-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -1165,7 +1230,8 @@
     "answer": "C",
     "why": "Amsterdam-Rotterdam-Antwerp is the main storage and trading hub for European oil products.",
     "id": "1.4-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    }
   ]
  },
@@ -1203,7 +1269,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.5-q2",
@@ -1217,7 +1284,8 @@
      "St. James",
      "Midland",
      "Houston"
-    ]
+    ],
+    "point": 2
    },
    {
     "id": "1.5-q3",
@@ -1225,7 +1293,8 @@
     "why": "Grades, places and timing vary too much; physical trades are bilateral OTC.",
     "prompt": "Physical cargoes of crude are usually bought and sold on the exchange.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.5-q4",
@@ -1247,7 +1316,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "1.5-q5",
@@ -1269,7 +1339,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -1291,7 +1362,8 @@
     "answer": "A",
     "why": "Futures set a transparent price and let traders hedge. Most cargoes move under bilateral contracts.",
     "id": "1.5-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -1305,7 +1377,8 @@
     ],
     "why": "Henry Hub natural gas futures are listed on CME's NYMEX.",
     "id": "1.5-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -1327,7 +1400,8 @@
     "answer": "B",
     "why": "COMEX, part of CME Group, lists US copper futures.",
     "id": "1.5-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -1335,7 +1409,8 @@
     "answer": "True",
     "why": "The London Metal Exchange is the main global exchange for base metals.",
     "id": "1.5-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -1357,7 +1432,8 @@
     "answer": "B",
     "why": "INE, part of the Shanghai Futures Exchange group, lists China's crude oil futures.",
     "id": "1.5-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -1365,7 +1441,8 @@
     "answer": "False",
     "why": "Most positions are closed or rolled before expiry. Only a small share goes to delivery.",
     "id": "1.5-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -1379,7 +1456,8 @@
     ],
     "why": "Initial margin is posted upfront; variation margin moves cash each day as prices move.",
     "id": "1.5-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -1401,7 +1479,8 @@
     "answer": "B",
     "why": "The futures loss is paid in cash now, while the physical gain only turns into cash later. That is a liquidity squeeze.",
     "id": "1.5-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -1423,7 +1502,8 @@
     "answer": "A",
     "why": "The clearing house (CCP) becomes buyer to every seller and seller to every buyer.",
     "id": "1.5-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -1431,7 +1511,8 @@
     "answer": "True",
     "why": "WTI futures that are held to expiry are delivered at Cushing, Oklahoma.",
     "id": "1.5-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -1453,7 +1534,8 @@
     "answer": "A",
     "why": "ERCOT runs the Texas grid. PJM covers part of the US Mid-Atlantic and Midwest.",
     "id": "1.5-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    }
   ]
  },
@@ -1489,7 +1571,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "1.6-q2",
@@ -1497,7 +1580,8 @@
     "why": "PRAs assess physical deals; exchanges settle futures.",
     "prompt": "A PRA price is the same as an exchange settlement price.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "1.6-q3",
@@ -1519,7 +1603,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -1533,7 +1618,8 @@
     ],
     "why": "Price reporting agencies publish assessments of physical prices.",
     "id": "1.6-q4",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -1559,7 +1645,8 @@
     "answer": "A",
     "why": "Argus is a price reporting agency. ICE is an exchange, ERCOT a grid operator, Centalion (formerly Gunvor) a trader.",
     "id": "1.6-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -1567,7 +1654,8 @@
     "answer": "True",
     "why": "Physical oil deals usually reference a Platts or Argus price plus a differential. Copper and other metals often price off the LME official price instead.",
     "id": "1.6-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -1589,7 +1677,8 @@
     "answer": "C",
     "why": "PRAs assess prices every trading day.",
     "id": "1.6-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -1611,7 +1700,8 @@
     "answer": "C",
     "why": "The published methodology sets the rules for what goes into each assessment.",
     "id": "1.6-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "tf",
@@ -1619,7 +1709,8 @@
     "answer": "False",
     "why": "Assessments must follow the published methodology, so the market can trust and check them.",
     "id": "1.6-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -1633,7 +1724,8 @@
     ],
     "why": "Platts publishes Dated Brent, the main physical crude benchmark.",
     "id": "1.6-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -1655,7 +1747,8 @@
     "answer": "A",
     "why": "Argus is the main reference for many US crude grades.",
     "id": "1.6-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -1677,7 +1770,8 @@
     "answer": "B",
     "why": "The benchmark comes from the PRA. The parties agree the differential and which days to average.",
     "id": "1.6-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -1699,7 +1793,8 @@
     "answer": "B",
     "why": "Activity in the window sets the assessment that many physical contracts price from.",
     "id": "1.6-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -1721,7 +1816,8 @@
     "answer": "A",
     "why": "Metals usually price off the LME plus a physical premium, which PRAs such as Fastmarkets assess.",
     "id": "1.6-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -1729,7 +1825,8 @@
     "answer": "True",
     "why": "Platts added WTI Midland to the Dated Brent basket in 2023, and it is often the cheapest grade that sets the price.",
     "id": "1.6-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    }
   ]
  },
@@ -1767,7 +1864,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "2.1-q2",
@@ -1789,7 +1887,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "2.1-q3",
@@ -1803,7 +1902,8 @@
      "scheduler",
      "controller",
      "planner"
-    ]
+    ],
+    "point": 2
    },
    {
     "id": "2.1-q4",
@@ -1811,7 +1911,8 @@
     "why": "Risk is the official P&L, so mismatches must be explained.",
     "prompt": "The TA's P&L figures should match what Risk reports.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "2.1-q5",
@@ -1825,7 +1926,8 @@
      "front",
      "middle",
      "back"
-    ]
+    ],
+    "point": 5
    },
    {
     "type": "mc",
@@ -1847,7 +1949,8 @@
     "answer": "B",
     "why": "The trader manages the book's positions and P&L every day.",
     "id": "2.1-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -1855,7 +1958,8 @@
     "answer": "True",
     "why": "Front office covers traders, originators, TAs and analysts: the people who make and manage deals.",
     "id": "2.1-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -1877,7 +1981,8 @@
     "answer": "A",
     "why": "The operator turns the agreed deal into a real movement of product.",
     "id": "2.1-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -1891,7 +1996,8 @@
     ],
     "why": "Chartering fixes vessels for the desk's cargoes.",
     "id": "2.1-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -1913,7 +2019,8 @@
     "answer": "B",
     "why": "Settlements issues invoices and makes sure the money arrives.",
     "id": "2.1-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -1921,7 +2028,8 @@
     "answer": "True",
     "why": "Compliance screens who you trade with and which ships you use, including sanctions checks.",
     "id": "2.1-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -1943,7 +2051,8 @@
     "answer": "C",
     "why": "The claims team builds and recovers demurrage and quality claims.",
     "id": "2.1-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "fill",
@@ -1957,7 +2066,8 @@
     ],
     "why": "Contracts drafts and checks the paperwork so it matches the deal.",
     "id": "2.1-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -1965,7 +2075,8 @@
     "answer": "True",
     "why": "Risk monitors the book's exposure and P&L independently of the traders.",
     "id": "2.1-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -1987,7 +2098,8 @@
     "answer": "A",
     "why": "Credit must approve the limit and compliance must clear the new counterparty before any deal.",
     "id": "2.1-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -1995,7 +2107,8 @@
     "answer": "False",
     "why": "Originators build long-term supply and offtake deals. Day-to-day spot trading is the trader's job.",
     "id": "2.1-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -2017,7 +2130,8 @@
     "answer": "B",
     "why": "Compliance screens counterparties and vessels, including sanctions checks.",
     "id": "2.1-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    }
   ]
  },
@@ -2055,7 +2169,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "2.2-q2",
@@ -2063,7 +2178,8 @@
     "why": "Demurrage and quality claims can stay open for months.",
     "prompt": "Once the cargo is discharged, the deal is finished.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "2.2-q3",
@@ -2085,7 +2201,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "2.2-q4",
@@ -2099,7 +2216,8 @@
      "vessel",
      "credit",
      "buyer"
-    ]
+    ],
+    "point": 0
    },
    {
     "id": "2.2-q5",
@@ -2121,7 +2239,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "id": "2.2-q6",
@@ -2129,7 +2248,8 @@
     "why": "Counterparties are approved before trading; each deal is then checked against the limit.",
     "prompt": "Credit and KYC checks on a new counterparty only start after the deal is done.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -2151,7 +2271,8 @@
     "answer": "B",
     "why": "Subjects are conditions, such as vessel acceptance or credit approval, that must clear before the deal binds.",
     "id": "2.2-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -2159,7 +2280,8 @@
     "answer": "False",
     "why": "The recap is the first written record of the main terms. The full contract follows.",
     "id": "2.2-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "fill",
@@ -2173,7 +2295,8 @@
     ],
     "why": "The recap summarises what was agreed: product, quantity, price, dates and terms.",
     "id": "2.2-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -2195,7 +2318,8 @@
     "answer": "C",
     "why": "Deal capture is entering the trade into the ETRM, which feeds risk, ops and invoicing.",
     "id": "2.2-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -2217,7 +2341,8 @@
     "answer": "A",
     "why": "The hedge must match the pricing period so the physical price and the hedge move together.",
     "id": "2.2-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -2231,7 +2356,8 @@
     ],
     "why": "A credit subject means the deal waits for the counterparty limit to be approved.",
     "id": "2.2-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -2253,7 +2379,8 @@
     "answer": "A",
     "why": "That is the basic life of a trade, from talking to the counterparty to closing the last claim.",
     "id": "2.2-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -2275,7 +2402,8 @@
     "answer": "B",
     "why": "Your cost floats with March while your sale is fixed. If March prices rise, you lose, so you buy a March swap or futures to hedge.",
     "id": "2.2-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -2283,7 +2411,8 @@
     "answer": "True",
     "why": "A quick recap catches misunderstandings while they are cheap to fix.",
     "id": "2.2-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -2305,7 +2434,8 @@
     "answer": "A",
     "why": "Vessel acceptance, credit and management approval are common subjects.",
     "id": "2.2-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -2313,7 +2443,8 @@
     "answer": "True",
     "why": "The ETRM is the single source each team reads, which is why the booking must be right.",
     "id": "2.2-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    }
   ]
  },
@@ -2350,7 +2481,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "2.3-q2",
@@ -2358,7 +2490,8 @@
     "why": "Chats are recorded and reviewed by compliance.",
     "prompt": "Desk chats are private and not monitored.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "2.3-q3",
@@ -2380,7 +2513,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "2.3-q4",
@@ -2402,7 +2536,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "fill",
@@ -2416,7 +2551,8 @@
     ],
     "why": "An ETRM holds deals, positions, risk and P&L in one system.",
     "id": "2.3-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -2442,7 +2578,8 @@
     "answer": "B",
     "why": "Endur is an ETRM. Kpler tracks ships, Q88 holds tanker data, ICE Chat is messaging.",
     "id": "2.3-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -2450,7 +2587,8 @@
     "answer": "True",
     "why": "Many desks now use Python for reports, data and analysis next to Excel.",
     "id": "2.3-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -2472,7 +2610,8 @@
     "answer": "A",
     "why": "Arb and economics sheets are spreadsheet or Python models fed by prices.",
     "id": "2.3-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -2494,7 +2633,8 @@
     "answer": "A",
     "why": "PRA screens carry the daily assessments and news.",
     "id": "2.3-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -2508,7 +2648,8 @@
     ],
     "why": "AIS (Automatic Identification System) transponders broadcast a ship's position, speed and identity.",
     "id": "2.3-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -2530,7 +2671,8 @@
     "answer": "A",
     "why": "SIRE holds tanker inspection reports used in vetting.",
     "id": "2.3-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -2552,7 +2694,8 @@
     "answer": "B",
     "why": "They combine AIS and other data to track where cargoes are going.",
     "id": "2.3-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -2560,7 +2703,8 @@
     "answer": "True",
     "why": "RightShip is the main vetting platform for dry bulk vessels; SIRE is the tanker equivalent.",
     "id": "2.3-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -2582,7 +2726,8 @@
     "answer": "C",
     "why": "Chat 'done' is a deal. The TA makes sure it is recapped and booked straight away.",
     "id": "2.3-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "tf",
@@ -2590,7 +2735,8 @@
     "answer": "False",
     "why": "Some use Endur, Allegro or RightAngle, but others build in-house systems.",
     "id": "2.3-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -2612,7 +2758,8 @@
     "answer": "B",
     "why": "RightShip is used for dry bulk; SIRE is the tanker inspection database.",
     "id": "2.3-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -2620,7 +2767,8 @@
     "answer": "True",
     "why": "Switching off AIS can hide ship-to-ship transfers or calls at sanctioned ports.",
     "id": "2.3-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    }
   ]
  },
@@ -2657,7 +2805,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "2.4-q2",
@@ -2665,7 +2814,8 @@
     "why": "Asia's day ends as Geneva's begins.",
     "prompt": "A Geneva desk may receive a handover from Singapore in the morning.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "2.4-q3",
@@ -2679,7 +2829,8 @@
      "booked",
      "settled",
      "priced"
-    ]
+    ],
+    "point": 2
    },
    {
     "id": "2.4-q4",
@@ -2701,7 +2852,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -2709,7 +2861,8 @@
     "answer": "True",
     "why": "The morning meeting reviews overnight moves, positions, P&L and the plan for the day.",
     "id": "2.4-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -2731,7 +2884,8 @@
     "answer": "C",
     "why": "Geneva starts with Asia's close and ends as the US market opens.",
     "id": "2.4-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -2753,7 +2907,8 @@
     "answer": "C",
     "why": "An early start gives Houston some hours of overlap with European markets.",
     "id": "2.4-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "fill",
@@ -2767,7 +2922,8 @@
     ],
     "why": "Pipeline gas has fixed nomination deadlines each day that the desk must hit.",
     "id": "2.4-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -2775,7 +2931,8 @@
     "answer": "True",
     "why": "After the marks are set, the book's positions and P&L are reported to risk.",
     "id": "2.4-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -2797,7 +2954,8 @@
     "answer": "A",
     "why": "Handovers keep issues moving around the clock as Asia, Europe and the US take turns.",
     "id": "2.4-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -2819,7 +2977,8 @@
     "answer": "B",
     "why": "Houston is awake and nearer the problem. A good handover lets them act tonight.",
     "id": "2.4-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -2827,7 +2986,8 @@
     "answer": "True",
     "why": "Traders and risk rely on it every day, so it must be right and on time.",
     "id": "2.4-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -2849,7 +3009,8 @@
     "answer": "C",
     "why": "Geneva's morning is Singapore's afternoon, so Singapore hands over open issues as its day ends.",
     "id": "2.4-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -2857,7 +3018,8 @@
     "answer": "False",
     "why": "Handovers pass every open issue, so nothing is dropped between time zones.",
     "id": "2.4-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -2879,7 +3041,8 @@
     "answer": "C",
     "why": "Traders use the morning numbers to decide what to do that day.",
     "id": "2.4-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -2901,7 +3064,8 @@
     "answer": "A",
     "why": "Below zero is net sold for that month.",
     "id": "2.4-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -2909,7 +3073,8 @@
     "answer": "True",
     "why": "Using official prices makes the P&L objective and checkable by risk.",
     "id": "2.4-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    }
   ]
  },
@@ -2945,7 +3110,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.1-q2",
@@ -2953,7 +3119,8 @@
     "why": "Flat price neutral does not mean flat on spreads.",
     "prompt": "A trader who is flat price can still lose money on a spread move.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "3.1-q3",
@@ -2967,7 +3134,8 @@
      "open",
      "short",
      "flat"
-    ]
+    ],
+    "point": 0
    },
    {
     "type": "mc",
@@ -2989,7 +3157,8 @@
     "answer": "A",
     "why": "You own more than you have sold, so you gain if prices rise.",
     "id": "3.1-q4",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -2997,7 +3166,8 @@
     "answer": "True",
     "why": "If you own it, a higher price raises its value.",
     "id": "3.1-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -3005,7 +3175,8 @@
     "answer": "False",
     "why": "A short gains when prices fall, because you can buy back cheaper than you sold.",
     "id": "3.1-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "fill",
@@ -3019,7 +3190,8 @@
     ],
     "why": "A short position means net sold.",
     "id": "3.1-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3041,7 +3213,8 @@
     "answer": "B",
     "why": "A physical sale is a promise to deliver. You need to buy or produce the barrels to fill it.",
     "id": "3.1-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3063,7 +3236,8 @@
     "answer": "C",
     "why": "Flat and square both mean no net exposure.",
     "id": "3.1-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -3085,7 +3259,8 @@
     "answer": "C",
     "why": "You are flat price overall. Only a change in the March/April spread moves your P&L.",
     "id": "3.1-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -3107,7 +3282,8 @@
     "answer": "B",
     "why": "A book holds all of a desk's positions in one view.",
     "id": "3.1-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -3129,7 +3305,8 @@
     "answer": "A",
     "why": "Exposure measures sensitivity to price moves, usually shown by month.",
     "id": "3.1-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -3143,7 +3320,8 @@
     ],
     "why": "Positions are bucketed by delivery or pricing month, because each month's price can move differently.",
     "id": "3.1-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -3165,7 +3343,8 @@
     "answer": "C",
     "why": "1,000 lots of 1,000 bbl is 1 Mb sold, which offsets the 1 Mb bought.",
     "id": "3.1-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "tf",
@@ -3173,7 +3352,8 @@
     "answer": "True",
     "why": "Your position is worth less at the lower price.",
     "id": "3.1-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    }
   ]
  },
@@ -3211,7 +3391,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "3.2-q2",
@@ -3219,7 +3400,8 @@
     "why": "Only firm prices can be accepted, and a price only counts as indicative if you say so clearly.",
     "prompt": "An indicative price can be accepted and becomes a binding deal.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.2-q3",
@@ -3241,7 +3423,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "3.2-q4",
@@ -3255,7 +3438,8 @@
      "0.40",
      "0.50",
      "1.00"
-    ]
+    ],
+    "point": 0
    },
    {
     "id": "3.2-q5",
@@ -3277,7 +3461,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "3.2-q6",
@@ -3299,7 +3484,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "fill",
@@ -3313,7 +3499,8 @@
     ],
     "why": "A bid is a buyer's price; an offer is a seller's price.",
     "id": "3.2-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -3321,7 +3508,8 @@
     "answer": "True",
     "why": "A firm price is a commitment: if it is accepted in time, you have a deal.",
     "id": "3.2-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3343,7 +3531,8 @@
     "answer": "C",
     "why": "Lifting the offer means buying at the seller's price, 70.30. Hitting the bid sells at 70.10.",
     "id": "3.2-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -3365,7 +3554,8 @@
     "answer": "B",
     "why": "A counter is a new price that replaces the previous bid or offer.",
     "id": "3.2-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -3387,7 +3577,8 @@
     "answer": "A",
     "why": "Tenders are a common way for NOCs and utilities to buy or sell.",
     "id": "3.2-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -3395,7 +3586,8 @@
     "answer": "True",
     "why": "Spot means a single cargo; term means regular cargoes over months or years.",
     "id": "3.2-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "fill",
@@ -3409,7 +3601,8 @@
     ],
     "why": "A term contract covers repeated liftings over a longer period.",
     "id": "3.2-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -3431,7 +3624,8 @@
     "answer": "C",
     "why": "The firm offer expired. The seller can refresh it or not.",
     "id": "3.2-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -3453,7 +3647,8 @@
     "answer": "C",
     "why": "The recap records the agreed terms right away.",
     "id": "3.2-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -3475,7 +3670,8 @@
     "answer": "A",
     "why": "Indicative prices cannot be lifted. Ask the broker to firm it up.",
     "id": "3.2-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    }
   ]
  },
@@ -3504,7 +3700,8 @@
      "5,000",
      "10,000",
      "1,000"
-    ]
+    ],
+    "point": 1
    },
    {
     "id": "3.3-q2",
@@ -3512,7 +3709,8 @@
     "why": "Most are cash-settled or closed before expiry.",
     "prompt": "Most paper trades end with physical delivery.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "3.3-q3",
@@ -3534,7 +3732,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "3.3-q4",
@@ -3556,7 +3755,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "3.3-q5",
@@ -3564,7 +3764,8 @@
     "why": "The buyer has a right, not an obligation.",
     "prompt": "Buying a call option obliges you to buy.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -3586,7 +3787,8 @@
     "answer": "A",
     "why": "Paper is a financial contract on the price, usually settled in cash.",
     "id": "3.3-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -3600,7 +3802,8 @@
     ],
     "why": "600,000 barrels ÷ 1,000 barrels per lot = 600 lots.",
     "id": "3.3-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -3608,7 +3811,8 @@
     "answer": "True",
     "why": "Size, delivery month and terms are fixed by the exchange.",
     "id": "3.3-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3630,7 +3834,8 @@
     "answer": "A",
     "why": "A swap exchanges the floating March average for a fixed price, matching the exposure.",
     "id": "3.3-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -3644,7 +3849,8 @@
     ],
     "why": "One side pays a fixed price, the other the floating average of the period.",
     "id": "3.3-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -3666,7 +3872,8 @@
     "answer": "A",
     "why": "An EFP swaps a futures position for a physical one.",
     "id": "3.3-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -3674,7 +3881,8 @@
     "answer": "True",
     "why": "A put is the right to sell at the strike; a call is the right to buy.",
     "id": "3.3-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -3696,7 +3904,8 @@
     "answer": "A",
     "why": "The buyer has the right; the seller must perform if the buyer exercises.",
     "id": "3.3-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -3718,7 +3927,8 @@
     "answer": "B",
     "why": "50 lots × 1,000 barrels = 50,000 barrels.",
     "id": "3.3-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3740,7 +3950,8 @@
     "answer": "C",
     "why": "A call caps the cost if prices rise; if prices fall the airline just lets it expire.",
     "id": "3.3-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    }
   ]
  },
@@ -3779,7 +3990,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.4-q2",
@@ -3797,7 +4009,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "3.4-q3",
@@ -3805,7 +4018,8 @@
     "why": "Higher margins pull refinery output towards that product.",
     "prompt": "Strong diesel cracks encourage refiners to make more diesel.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "3.4-q4",
@@ -3813,7 +4027,8 @@
     "why": "It shows current tightness, not a forecast.",
     "prompt": "Backwardation means prices will definitely fall.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.4-q5",
@@ -3835,7 +4050,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "id": "3.4-q6",
@@ -3857,7 +4073,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "id": "3.4-q7",
@@ -3871,7 +4088,8 @@
      "quality",
      "time",
      "crack"
-    ]
+    ],
+    "point": 3
    },
    {
     "type": "tf",
@@ -3879,7 +4097,8 @@
     "answer": "True",
     "why": "It plots today's prices for delivery in each coming month.",
     "id": "3.4-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -3901,7 +4120,8 @@
     "answer": "B",
     "why": "Later months above prompt is contango.",
     "id": "3.4-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -3915,7 +4135,8 @@
     ],
     "why": "Backwardation signals a tight market today.",
     "id": "3.4-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3937,7 +4158,8 @@
     "answer": "A",
     "why": "Today's price is higher than later, so storing loses money.",
     "id": "3.4-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -3959,7 +4181,8 @@
     "answer": "A",
     "why": "It is a rough measure of the refining margin.",
     "id": "3.4-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -3981,7 +4204,8 @@
     "answer": "A",
     "why": "The price gap beats the costs by $15/t, so moving the cargo pays.",
     "id": "3.4-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "fill",
@@ -3995,7 +4219,8 @@
     ],
     "why": "80.90 − 80 − 0.50 = 0.40, before financing.",
     "id": "3.4-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -4017,7 +4242,8 @@
     "answer": "A",
     "why": "The front month is the next contract to expire.",
     "id": "3.4-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "fill",
@@ -4031,7 +4257,8 @@
     ],
     "why": "The clean spark spread subtracts the cost of carbon allowances too.",
     "id": "3.4-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    }
   ]
  },
@@ -4068,7 +4295,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "3.5-q2",
@@ -4076,7 +4304,8 @@
     "why": "It depends on prices until the position closes.",
     "prompt": "Unrealised P&L can still disappear.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.5-q3",
@@ -4090,7 +4319,8 @@
      "explain",
      "statement",
      "forecast"
-    ]
+    ],
+    "point": 3
    },
    {
     "id": "3.5-q4",
@@ -4098,7 +4328,8 @@
     "why": "This is basis risk.",
     "prompt": "A fully hedged cargo can still lose money if the gap between its physical price and the hedge moves.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "fill",
@@ -4112,7 +4343,8 @@
     ],
     "why": "MTM shows what positions are worth at current prices.",
     "id": "3.5-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -4134,7 +4366,8 @@
     "answer": "A",
     "why": "Realised P&L comes from closed positions; unrealised can still change.",
     "id": "3.5-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -4156,7 +4389,8 @@
     "answer": "B",
     "why": "Plus means above the benchmark: a premium.",
     "id": "3.5-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "tf",
@@ -4164,7 +4398,8 @@
     "answer": "True",
     "why": "Flat price is the full price level, such as $72/bbl.",
     "id": "3.5-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -4186,7 +4421,8 @@
     "answer": "C",
     "why": "They hedge flat price and earn on premiums and discounts to benchmarks.",
     "id": "3.5-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -4208,7 +4444,8 @@
     "answer": "B",
     "why": "A hedge removes flat price risk, not basis. A P&L explain would show the basis move.",
     "id": "3.5-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "fill",
@@ -4222,7 +4459,8 @@
     ],
     "why": "Basis risk is why a hedged book still moves.",
     "id": "3.5-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -4230,7 +4468,8 @@
     "answer": "True",
     "why": "The pieces (price moves, new deals, costs) must add up to the total change, or something is missing.",
     "id": "3.5-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -4252,7 +4491,8 @@
     "answer": "B",
     "why": "An explain splits P&L into existing positions, new trades, costs and adjustments.",
     "id": "3.5-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -4274,7 +4514,8 @@
     "answer": "A",
     "why": "200,000 × $0.50 = $100,000 gain on a long position.",
     "id": "3.5-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -4282,7 +4523,8 @@
     "answer": "False",
     "why": "It is a paper value that only turns into cash when the position is closed.",
     "id": "3.5-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    }
   ]
  },
@@ -4320,7 +4562,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "3.6-q2",
@@ -4334,7 +4577,8 @@
      "950,000 and 1,000,000",
      "900,000 and 1,100,000",
      "995,000 and 1,005,000"
-    ]
+    ],
+    "point": 2
    },
    {
     "id": "3.6-q3",
@@ -4342,7 +4586,8 @@
     "why": "Gas is priced per MMBtu (or MWh in Europe).",
     "prompt": "Gas is usually priced per barrel.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "3.6-q4",
@@ -4364,7 +4609,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -4386,7 +4632,8 @@
     "answer": "B",
     "why": "A parcel is part of a ship; a cargo is a full ship.",
     "id": "3.6-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -4400,7 +4647,8 @@
     ],
     "why": "Each scheduled loading under a term deal is a lifting.",
     "id": "3.6-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -4408,7 +4656,8 @@
     "answer": "True",
     "why": "For example ±5%, at the buyer's or seller's option.",
     "id": "3.6-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -4422,7 +4671,8 @@
     ],
     "why": "The contract says which side chooses the final quantity within the range.",
     "id": "3.6-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -4444,7 +4694,8 @@
     "answer": "C",
     "why": "kb is a thousand barrels; Mb is a million. In US paperwork the same million is written MMbbl.",
     "id": "3.6-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -4466,7 +4717,8 @@
     "answer": "C",
     "why": "Henry Hub gas is priced in dollars per million British thermal units.",
     "id": "3.6-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -4474,7 +4726,8 @@
     "answer": "True",
     "why": "European oil products are mostly priced per metric tonne.",
     "id": "3.6-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -4496,7 +4749,8 @@
     "answer": "C",
     "why": "Peakload covers busy weekday hours; baseload covers every hour.",
     "id": "3.6-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "fill",
@@ -4510,7 +4764,8 @@
     ],
     "why": "Power is priced per megawatt-hour.",
     "id": "3.6-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -4532,7 +4787,8 @@
     "answer": "A",
     "why": "On FOB the buyer sends the ship. Missing laycan gives the seller rights under the contract, often to cancel or claim costs.",
     "id": "3.6-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -4540,7 +4796,8 @@
     "answer": "True",
     "why": "The Roman M is a thousand, so MBbl = 1,000 bbl and MMbbl = 1,000,000 bbl. Always check which convention a document uses.",
     "id": "3.6-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    }
   ]
  },
@@ -4577,7 +4834,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "3.7-q2",
@@ -4595,7 +4853,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.7-q3",
@@ -4603,7 +4862,8 @@
     "why": "You must say \"off\" to cancel.",
     "prompt": "A firm offer with no time limit is cancelled automatically if you stop replying.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -4625,7 +4885,8 @@
     "answer": "C",
     "why": "'Yours' means I sell to you at your bid.",
     "id": "3.7-q4",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -4639,7 +4900,8 @@
     ],
     "why": "'Mine' takes the offer: you have bought.",
     "id": "3.7-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -4647,7 +4909,8 @@
     "answer": "True",
     "why": "'Mine' or 'yours' against a firm price is a deal.",
     "id": "3.7-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -4669,7 +4932,8 @@
     "answer": "A",
     "why": "Paid means someone lifted the offer.",
     "id": "3.7-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -4691,7 +4955,8 @@
     "answer": "B",
     "why": "'Off' pulls your bid or offer.",
     "id": "3.7-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -4705,7 +4970,8 @@
     ],
     "why": "A refresh tells the market the price is still good.",
     "id": "3.7-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -4727,7 +4993,8 @@
     "answer": "A",
     "why": "Size, or clip, is the quantity.",
     "id": "3.7-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -4735,7 +5002,8 @@
     "answer": "True",
     "why": "A spread buys one thing and sells another, such as May against June.",
     "id": "3.7-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -4757,7 +5025,8 @@
     "answer": "B",
     "why": "The broker works the order until it fills or you cancel it.",
     "id": "3.7-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -4765,7 +5034,8 @@
     "answer": "False",
     "why": "Bearish expects prices to fall; bullish expects them to rise.",
     "id": "3.7-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -4787,7 +5057,8 @@
     "answer": "B",
     "why": "Buying now means lifting the offer, 0.40.",
     "id": "3.7-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -4809,7 +5080,8 @@
     "answer": "B",
     "why": "Outright is one price; a spread is two legs.",
     "id": "3.7-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -4817,7 +5089,8 @@
     "answer": "True",
     "why": "Trades at the offer mean buyers are willing to pay up.",
     "id": "3.7-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    }
   ]
  },
@@ -4839,7 +5112,8 @@
     "why": "It means the market has too much supply.",
     "prompt": "A \"long market\" means traders are long.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "3.8-q2",
@@ -4861,7 +5135,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "3.8-q3",
@@ -4883,7 +5158,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "3.8-q4",
@@ -4905,7 +5181,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -4927,7 +5204,8 @@
     "answer": "A",
     "why": "Tight means supply is short relative to demand.",
     "id": "3.8-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -4941,7 +5219,8 @@
     ],
     "why": "Analysts build balances to see if a market is getting tighter or looser.",
     "id": "3.8-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -4963,7 +5242,8 @@
     "answer": "A",
     "why": "Shorts must buy at any price to cover, which drives prices up.",
     "id": "3.8-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -4971,7 +5251,8 @@
     "answer": "True",
     "why": "Afloat means loaded and on the water.",
     "id": "3.8-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -4993,7 +5274,8 @@
     "answer": "C",
     "why": "Distressed means the seller is under pressure to sell quickly, so buyers get a discount.",
     "id": "3.8-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -5007,7 +5289,8 @@
     ],
     "why": "In a chain each party buys and sells the same cargo, and documents and nominations must pass down the line.",
     "id": "3.8-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -5029,7 +5312,8 @@
     "answer": "B",
     "why": "Co-loading shares one ship among several parcels, often for different owners or grades.",
     "id": "3.8-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -5037,7 +5321,8 @@
     "answer": "True",
     "why": "Co-loading splits a ship between parcels, often for different owners or grades.",
     "id": "3.8-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -5059,7 +5344,8 @@
     "answer": "C",
     "why": "A seller with no options has to accept a discount.",
     "id": "3.8-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -5081,7 +5367,8 @@
     "answer": "A",
     "why": "The LME halted nickel trading on 8 March 2022 and cancelled that morning's trades.",
     "id": "3.8-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -5089,7 +5376,8 @@
     "answer": "True",
     "why": "Too much supply pushes prompt prices and premiums down.",
     "id": "3.8-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -5111,7 +5399,8 @@
     "answer": "C",
     "why": "Each party depends on the one before it, so one delay travels down the whole chain.",
     "id": "3.8-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    }
   ]
  },
@@ -5152,7 +5441,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "4.1-q2",
@@ -5160,7 +5450,8 @@
     "why": "Dated is a physical assessment; ICE Brent is a futures contract.",
     "prompt": "Dated Brent and ICE Brent futures are the same price.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "4.1-q3",
@@ -5182,7 +5473,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "4.1-q4",
@@ -5204,7 +5496,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "4.1-q5",
@@ -5212,7 +5505,8 @@
     "why": "Smelters accept lower charges when concentrate is hard to get.",
     "prompt": "A very low TC/RC means copper concentrate is scarce.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "id": "4.1-q6",
@@ -5234,7 +5528,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "id": "4.1-q7",
@@ -5256,7 +5551,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 8
    },
    {
     "type": "mc",
@@ -5278,7 +5574,8 @@
     "answer": "A",
     "why": "Imported sour crude into the US Gulf usually prices off the Argus Sour Crude Index (ASCI).",
     "id": "4.1-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 7
    },
    {
     "type": "fill",
@@ -5292,7 +5589,8 @@
     ],
     "why": "Dated Brent is Platts' assessment of physical North Sea cargoes.",
     "id": "4.1-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -5300,7 +5598,8 @@
     "answer": "True",
     "why": "WTI Midland was added to the basket in 2023.",
     "id": "4.1-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -5322,7 +5621,8 @@
     "answer": "C",
     "why": "WTI Midland in the Permian and WTI Houston on the coast are the main physical US crude hubs.",
     "id": "4.1-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -5336,7 +5636,8 @@
     ],
     "why": "Official selling prices are set monthly as differentials to a benchmark.",
     "id": "4.1-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -5358,7 +5659,8 @@
     "answer": "A",
     "why": "TTF, the Dutch hub, is Europe's main gas benchmark. NBP is the UK one.",
     "id": "4.1-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -5366,7 +5668,8 @@
     "answer": "True",
     "why": "The National Balancing Point is the UK's gas trading hub.",
     "id": "4.1-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -5388,7 +5691,8 @@
     "answer": "C",
     "why": "Metals price off the LME plus a premium for that location and brand.",
     "id": "4.1-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -5410,7 +5714,8 @@
     "answer": "A",
     "why": "Murban futures launched on IFAD in 2021.",
     "id": "4.1-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 7
    },
    {
     "type": "fill",
@@ -5424,7 +5729,8 @@
     ],
     "why": "ASCI, the Argus Sour Crude Index, is the US reference for sour crude.",
     "id": "4.1-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 7
    },
    {
     "type": "mc",
@@ -5446,7 +5752,8 @@
     "answer": "A",
     "why": "German baseload is Europe's most watched power price. PJM and ERCOT are US.",
     "id": "4.1-q18",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 8
    },
    {
     "type": "scenario",
@@ -5468,7 +5775,8 @@
     "answer": "A",
     "why": "West African crude into Europe prices off Dated Brent.",
     "id": "4.1-q19",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    }
   ]
  },
@@ -5507,7 +5815,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "4.2-q2",
@@ -5515,7 +5824,8 @@
     "why": "The period is anchored to the B/L date.",
     "prompt": "If the B/L date moves, the pricing period can move too.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "4.2-q3",
@@ -5529,7 +5839,8 @@
      "tenor",
      "prompt",
      "laycan"
-    ]
+    ],
+    "point": 3
    },
    {
     "id": "4.2-q4",
@@ -5551,7 +5862,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "4.2-q5",
@@ -5559,7 +5871,8 @@
     "why": "Only the payable share is paid, minus TC/RC and penalties.",
     "prompt": "A copper mine is paid for 100% of the copper in its concentrate.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "tf",
@@ -5567,7 +5880,8 @@
     "answer": "True",
     "why": "A benchmark average plus or minus a differential is the norm.",
     "id": "4.2-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -5589,7 +5903,8 @@
     "answer": "C",
     "why": "The pricing days follow the B/L date, so the hedge must follow them too.",
     "id": "4.2-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "fill",
@@ -5603,7 +5918,8 @@
     ],
     "why": "The contract ties the pricing days to an event, usually the bill of lading date.",
     "id": "4.2-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -5625,7 +5941,8 @@
     "answer": "B",
     "why": "M+1 is the month after the shipment month.",
     "id": "4.2-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -5633,7 +5950,8 @@
     "answer": "True",
     "why": "The provisional invoice uses an early price; the final one uses the full QP average and final weights and assays.",
     "id": "4.2-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -5655,7 +5973,8 @@
     "answer": "A",
     "why": "With trigger pricing the buyer can 'pull the trigger' and fix the price on chosen days.",
     "id": "4.2-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -5663,7 +5982,8 @@
     "answer": "True",
     "why": "At expiry, physical delivery or cash settlement against a physical index pulls futures and physical prices together.",
     "id": "4.2-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -5685,7 +6005,8 @@
     "answer": "A",
     "why": "The smelter pays for the payable metal and deducts its processing charges and any penalties.",
     "id": "4.2-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "fill",
@@ -5699,7 +6020,8 @@
     ],
     "why": "Penalties reduce the value when impurities exceed set limits.",
     "id": "4.2-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "scenario",
@@ -5721,7 +6043,8 @@
     "answer": "A",
     "why": "Two quotes before and two after the B/L, plus the B/L day, ignoring weekends and holidays.",
     "id": "4.2-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -5729,7 +6052,8 @@
     "answer": "True",
     "why": "Physical and hedge would price on different days, so they would not offset.",
     "id": "4.2-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    }
   ]
  },
@@ -5765,7 +6089,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "4.3-q2",
@@ -5773,7 +6098,8 @@
     "why": "It is monitored because it affects benchmarks.",
     "prompt": "Trading in the window is unregulated.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "4.3-q3",
@@ -5781,7 +6107,8 @@
     "why": "Argus uses volume-weighted averages for US crude, for example; methods differ by PRA and market.",
     "prompt": "Every PRA sets its prices from a closing window, like Platts.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -5803,7 +6130,8 @@
     "answer": "B",
     "why": "For Brent it runs from 16:00 to 16:30 London time.",
     "id": "4.3-q4",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -5817,7 +6145,8 @@
     ],
     "why": "The Market on Close window is near the end of the trading day.",
     "id": "4.3-q5",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -5825,7 +6154,8 @@
     "answer": "True",
     "why": "Platts uses window activity to set the price.",
     "id": "4.3-q6",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -5847,7 +6177,8 @@
     "answer": "C",
     "why": "Pushing the price in the window would change the value of contracts priced off it.",
     "id": "4.3-q7",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -5869,7 +6200,8 @@
     "answer": "B",
     "why": "For US crude, Argus uses volume-weighted averages across the trading day.",
     "id": "4.3-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -5877,7 +6209,8 @@
     "answer": "True",
     "why": "Different methods and timing can give different numbers, so check which PRA the contract names.",
     "id": "4.3-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -5899,7 +6232,8 @@
     "answer": "A",
     "why": "Your price follows the assessment, which the window helped set.",
     "id": "4.3-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "mc",
@@ -5921,7 +6255,8 @@
     "answer": "A",
     "why": "The PRA and assessment decide exactly which number the deal prices on.",
     "id": "4.3-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "tf",
@@ -5929,7 +6264,8 @@
     "answer": "False",
     "why": "Platts runs MOC windows for many markets, including oil products.",
     "id": "4.3-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "fill",
@@ -5943,7 +6279,8 @@
     ],
     "why": "Platts assesses Dated Brent as of 16:30 London, the end of the window.",
     "id": "4.3-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -5965,7 +6302,8 @@
     "answer": "B",
     "why": "The window is transparent: bids, offers and trades are published live.",
     "id": "4.3-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "type": "tf",
@@ -5973,7 +6311,8 @@
     "answer": "True",
     "why": "In 2013 the European Commission raided oil companies and Platts over suspected manipulation. The case was closed in 2015.",
     "id": "4.3-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    }
   ]
  },
@@ -6013,7 +6352,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "4.4-q2",
@@ -6039,7 +6379,8 @@
      }
     ],
     "answer": "C",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "4.4-q3",
@@ -6047,7 +6388,8 @@
     "why": "Flows narrow the price gap and push up freight.",
     "prompt": "When many traders exploit an arb, it tends to close.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "4.4-q4",
@@ -6069,7 +6411,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "4.4-q5",
@@ -6091,7 +6434,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "id": "4.4-q6",
@@ -6099,7 +6443,8 @@
     "why": "Money is tied up longer.",
     "prompt": "Longer voyages raise financing costs in a netback.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "4.4-q7",
@@ -6121,7 +6466,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 7
    },
    {
     "type": "fill",
@@ -6135,7 +6481,8 @@
     ],
     "why": "Netback = delivered price minus all costs of getting there.",
     "id": "4.4-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "scenario",
@@ -6157,7 +6504,8 @@
     "answer": "C",
     "why": "82 − 3 − 0.40 − 0.60 = $78.",
     "id": "4.4-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "tf",
@@ -6165,7 +6513,8 @@
     "answer": "True",
     "why": "More days at sea means more days of financing the cargo, which lowers the real margin.",
     "id": "4.4-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "type": "mc",
@@ -6187,7 +6536,8 @@
     "answer": "A",
     "why": "A quality arb earns from differences in specification.",
     "id": "4.4-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "mc",
@@ -6209,7 +6559,8 @@
     "answer": "B",
     "why": "Higher freight eats the price gap, especially on long voyages.",
     "id": "4.4-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -6223,7 +6574,8 @@
     ],
     "why": "When the Brent-Dubai EFS is narrow, Brent-linked crude is cheap enough to ship to Asia.",
     "id": "4.4-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -6245,7 +6597,8 @@
     "answer": "A",
     "why": "A strong SHFE premium opens the import arb into China.",
     "id": "4.4-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "tf",
@@ -6253,7 +6606,8 @@
     "answer": "True",
     "why": "Europe has spare gasoline and New York Harbor often pays more.",
     "id": "4.4-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -6275,7 +6629,8 @@
     "answer": "C",
     "why": "Gross product worth tells a refiner what a crude is worth to it.",
     "id": "4.4-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 7
    },
    {
     "type": "tf",
@@ -6283,7 +6638,8 @@
     "answer": "True",
     "why": "If later months pay more than storage and financing, buying now and selling forward locks in a margin.",
     "id": "4.4-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    }
   ]
  },
@@ -6323,7 +6679,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "4.5-q2",
@@ -6331,7 +6688,8 @@
     "why": "Waha has seen negative prices during pipeline bottlenecks.",
     "prompt": "US gas prices at local hubs can go below zero.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "id": "4.5-q3",
@@ -6345,7 +6703,8 @@
      "margin",
      "insurance",
      "duty"
-    ]
+    ],
+    "point": 4
    },
    {
     "id": "4.5-q4",
@@ -6367,7 +6726,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "4.5-q5",
@@ -6389,7 +6749,8 @@
      }
     ],
     "answer": "A",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "id": "4.5-q6",
@@ -6397,7 +6758,8 @@
     "why": "Real-time balances the grid live and spikes far more.",
     "prompt": "Real-time power prices are usually calmer than day-ahead prices.",
     "answer": "False",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "id": "4.5-q7",
@@ -6411,7 +6773,8 @@
      "freight",
      "crack",
      "premium"
-    ]
+    ],
+    "point": 1
    },
    {
     "type": "mc",
@@ -6433,7 +6796,8 @@
     "answer": "C",
     "why": "Platts JKM is the main spot LNG benchmark for Japan, Korea, China and Taiwan.",
     "id": "4.5-q8",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "fill",
@@ -6447,7 +6811,8 @@
     ],
     "why": "Local gas trades at a basis to Henry Hub.",
     "id": "4.5-q9",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 2
    },
    {
     "type": "tf",
@@ -6455,7 +6820,8 @@
     "answer": "True",
     "why": "LME cash is the T+2 prompt date; 3-month is the most liquid date.",
     "id": "4.5-q10",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "mc",
@@ -6477,7 +6843,8 @@
     "answer": "C",
     "why": "Oil-indexed LNG uses a percentage of an oil price, the slope, plus a fixed constant.",
     "id": "4.5-q11",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -6499,7 +6866,8 @@
     "answer": "C",
     "why": "1.15 × 3.00 = 3.45, plus 2.50 = $5.95.",
     "id": "4.5-q12",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "type": "mc",
@@ -6521,7 +6889,8 @@
     "answer": "B",
     "why": "Cash over 3-month is backwardation: metal is wanted now.",
     "id": "4.5-q13",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    },
    {
     "type": "fill",
@@ -6535,7 +6904,8 @@
     ],
     "why": "The Platts MOC window for Asia runs in Singapore and sets MOPS.",
     "id": "4.5-q14",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 5
    },
    {
     "type": "mc",
@@ -6557,7 +6927,8 @@
     "answer": "A",
     "why": "Bidweek sets monthly index prices for the coming month.",
     "id": "4.5-q15",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 7
    },
    {
     "type": "tf",
@@ -6565,7 +6936,8 @@
     "answer": "True",
     "why": "Day-ahead auctions fix prices for each period of the next day.",
     "id": "4.5-q16",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 6
    },
    {
     "type": "mc",
@@ -6587,7 +6959,8 @@
     "answer": "A",
     "why": "CIF = FOB + freight + insurance = 78 + 2.50 + 0.10.",
     "id": "4.5-q17",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 4
    }
   ]
  },
@@ -6628,7 +7001,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "id": "5.1-q2",
@@ -6650,7 +7024,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "id": "5.1-q3",
@@ -6658,7 +7033,8 @@
     "why": "A missed expiry can leave an unwanted position or delivery.",
     "prompt": "A futures expiry date belongs on the TA's market calendar.",
     "answer": "True",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "id": "5.1-q4",
@@ -6666,7 +7042,8 @@
     "why": "It shows positions as of the Tuesday before.",
     "prompt": "CFTC Commitments of Traders data released on Friday shows positions as of that Friday.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "id": "5.1-q5",
@@ -6674,7 +7051,8 @@
     "why": "Window activity is monitored by the PRA and compliance.",
     "prompt": "Bids and offers shown in the Platts window are not monitored, so any level can be shown.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "id": "5.1-q6",
@@ -6696,7 +7074,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    },
    {
     "id": "5.1-q7",
@@ -6704,7 +7083,8 @@
     "why": "Unlike monthly futures, LME hedges are matched to exact dates.",
     "prompt": "LME contracts settle on specific prompt dates, with daily dates out to 3 months.",
     "answer": "True",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    },
    {
     "type": "mc",
@@ -6726,7 +7106,8 @@
     "answer": "A",
     "why": "It sets up the meeting, so it must land before it.",
     "id": "5.1-q8",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "fill",
@@ -6740,7 +7121,8 @@
     ],
     "why": "EIA publishes on Wednesday at 10:30 New York time, later in US holiday weeks.",
     "id": "5.1-q9",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "fill",
@@ -6754,7 +7136,8 @@
     ],
     "why": "Insights Global publishes ARA stocks on Thursdays.",
     "id": "5.1-q10",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "mc",
@@ -6776,7 +7159,8 @@
     "answer": "B",
     "why": "OPEC+ meetings, OSPs, expiries and holidays are dated events that can move the book.",
     "id": "5.1-q11",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -6798,7 +7182,8 @@
     "answer": "C",
     "why": "A snapshot at the close is the baseline for every 'what changed' line.",
     "id": "5.1-q12",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -6820,7 +7205,8 @@
     "answer": "A",
     "why": "Window prep means levels, exposure and the plan, ready before the window opens.",
     "id": "5.1-q13",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "fill",
@@ -6834,7 +7220,8 @@
     ],
     "why": "Baker Hughes releases its rig count on Fridays.",
     "id": "5.1-q14",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "type": "tf",
@@ -6842,7 +7229,8 @@
     "answer": "True",
     "why": "The Ring sessions around midday set the Official prices used in physical contracts.",
     "id": "5.1-q15",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    },
    {
     "type": "mc",
@@ -6864,7 +7252,8 @@
     "answer": "B",
     "why": "Spoofing is banned under MAR, REMIT and US law, and desks are monitored for it.",
     "id": "5.1-q16",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 8
    }
   ]
  },
@@ -6904,7 +7293,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "id": "5.2-q2",
@@ -6926,7 +7316,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "id": "5.2-q3",
@@ -6934,7 +7325,8 @@
     "why": "Risk or product control holds the official number.",
     "prompt": "If the desk's P&L differs from risk's, the desk's number is the official one.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "id": "5.2-q4",
@@ -6948,7 +7340,8 @@
      "offers",
      "quotes",
      "bids"
-    ]
+    ],
+    "point": 4
    },
    {
     "id": "5.2-q5",
@@ -6970,7 +7363,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "id": "5.2-q6",
@@ -6992,7 +7386,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "id": "5.2-q7",
@@ -7014,7 +7409,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    },
    {
     "type": "tf",
@@ -7022,7 +7418,8 @@
     "answer": "False",
     "why": "Exposure follows the pricing days, which can fall in another month.",
     "id": "5.2-q8",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -7044,7 +7441,8 @@
     "answer": "B",
     "why": "Month and size must match, or the book carries price risk nobody chose.",
     "id": "5.2-q9",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "type": "fill",
@@ -7058,7 +7456,8 @@
     ],
     "why": "The P&L explain shows where every dollar came from.",
     "id": "5.2-q10",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -7080,7 +7479,8 @@
     "answer": "A",
     "why": "Currency moves on non-dollar deals show up under FX.",
     "id": "5.2-q11",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "type": "mc",
@@ -7102,7 +7502,8 @@
     "answer": "A",
     "why": "Month-end deadlines feed the firm's official accounts.",
     "id": "5.2-q12",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "fill",
@@ -7116,7 +7517,8 @@
     ],
     "why": "The quotational period (QP) tracker shows how much of each deal is still floating.",
     "id": "5.2-q13",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -7138,7 +7540,8 @@
     "answer": "A",
     "why": "Pricing days follow the B/L, so exposure shifts month.",
     "id": "5.2-q14",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "tf",
@@ -7146,7 +7549,8 @@
     "answer": "True",
     "why": "The roll realises the spread; what matters is keeping the hedge in the month the cargo prices.",
     "id": "5.2-q15",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "type": "mc",
@@ -7168,7 +7572,8 @@
     "answer": "C",
     "why": "Unfunded margin lets the clearer liquidate the hedge.",
     "id": "5.2-q16",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    }
   ]
  },
@@ -7207,7 +7612,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "id": "5.3-q2",
@@ -7215,7 +7621,8 @@
     "why": "The position report would be wrong overnight.",
     "prompt": "Booking a deal the next morning is fine if the trader is busy.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "id": "5.3-q3",
@@ -7237,7 +7644,8 @@
      }
     ],
     "answer": "C",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "id": "5.3-q4",
@@ -7259,7 +7667,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "id": "5.3-q5",
@@ -7267,7 +7676,8 @@
     "why": "That is why it must be quick and unambiguous.",
     "prompt": "The recap sent right after the trade is the first written record of the deal terms.",
     "answer": "True",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "id": "5.3-q6",
@@ -7289,7 +7699,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "type": "tf",
@@ -7297,7 +7708,8 @@
     "answer": "True",
     "why": "GT&Cs fill every gap the recap leaves, so they must be named.",
     "id": "5.3-q7",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -7319,7 +7731,8 @@
     "answer": "C",
     "why": "Credit checks limits against what is booked, so late booking hides exposure.",
     "id": "5.3-q8",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -7341,7 +7754,8 @@
     "answer": "C",
     "why": "Loose words become disputes; the recap fixes them.",
     "id": "5.3-q9",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "fill",
@@ -7355,7 +7769,8 @@
     ],
     "why": "Each field is matched; mismatches are raised at once.",
     "id": "5.3-q10",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "tf",
@@ -7363,7 +7778,8 @@
     "answer": "True",
     "why": "Silence can bind the desk to the wrong terms.",
     "id": "5.3-q11",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "mc",
@@ -7385,7 +7801,8 @@
     "answer": "A",
     "why": "Amendments are versioned so the audit trail is complete.",
     "id": "5.3-q12",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "mc",
@@ -7407,7 +7824,8 @@
     "answer": "B",
     "why": "Linked hedges show the true net position per deal.",
     "id": "5.3-q13",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -7429,7 +7847,8 @@
     "answer": "A",
     "why": "No trade without KYC and a credit limit or security.",
     "id": "5.3-q14",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "fill",
@@ -7443,7 +7862,8 @@
     ],
     "why": "An LC replaces counterparty credit risk with bank risk.",
     "id": "5.3-q15",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "fill",
@@ -7457,7 +7877,8 @@
     ],
     "why": "Each fixation is booked and hedged at once.",
     "id": "5.3-q16",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    }
   ]
  },
@@ -7494,7 +7915,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "id": "5.4-q2",
@@ -7502,7 +7924,8 @@
     "why": "That breaches confidentiality and can break conduct rules.",
     "prompt": "It is fine to tell one counterparty what another told you in confidence, if it helps a deal.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "id": "5.4-q3",
@@ -7524,7 +7947,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "tf",
@@ -7532,7 +7956,8 @@
     "answer": "False",
     "why": "Kpler, Vortexa and AIS data get revised as cargoes are confirmed.",
     "id": "5.4-q4",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -7554,7 +7979,8 @@
     "answer": "A",
     "why": "Ships broadcast their position via AIS, which trackers collect.",
     "id": "5.4-q5",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "scenario",
@@ -7576,7 +8002,8 @@
     "answer": "B",
     "why": "Outages shift both feedstock demand and product supply.",
     "id": "5.4-q6",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "fill",
@@ -7590,7 +8017,8 @@
     ],
     "why": "The IEA OMR comes out mid-month.",
     "id": "5.4-q7",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "mc",
@@ -7612,7 +8040,8 @@
     "answer": "A",
     "why": "Chinese refinery throughput shows how much crude the biggest importer is using.",
     "id": "5.4-q8",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "tf",
@@ -7620,7 +8049,8 @@
     "answer": "True",
     "why": "China is the largest buyer, so its import data is watched closely.",
     "id": "5.4-q9",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "fill",
@@ -7634,7 +8064,8 @@
     ],
     "why": "The Shanghai Futures Exchange reports warehouse stocks weekly.",
     "id": "5.4-q10",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -7656,7 +8087,8 @@
     "answer": "A",
     "why": "General colour is useful; names and confidential details are not passed on.",
     "id": "5.4-q11",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "tf",
@@ -7664,7 +8096,8 @@
     "answer": "True",
     "why": "General market colour is fine to share inside the desk.",
     "id": "5.4-q12",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "mc",
@@ -7686,7 +8119,8 @@
     "answer": "A",
     "why": "Chile is the biggest copper mine producer, and its smelter outages tighten supply.",
     "id": "5.4-q13",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -7708,7 +8142,8 @@
     "answer": "B",
     "why": "Ship data shows flow shifts before official statistics.",
     "id": "5.4-q14",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -7730,7 +8165,8 @@
     "answer": "C",
     "why": "Different forecasts shape different market views.",
     "id": "5.4-q15",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    }
   ]
  },
@@ -7753,7 +8189,8 @@
     "why": "WS points are a percentage of the route's flat rate (WS100, in $/t), so WS80 means 80% of the flat rate.",
     "prompt": "Worldscale is a dollar price per tonne.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "id": "5.5-q2",
@@ -7775,7 +8212,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "id": "5.5-q3",
@@ -7797,7 +8235,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "id": "5.5-q4",
@@ -7819,7 +8258,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "fill",
@@ -7833,7 +8273,8 @@
     ],
     "why": "The netback is destination price minus all costs to get there.",
     "id": "5.5-q5",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -7855,7 +8296,8 @@
     "answer": "C",
     "why": "Freight is quoted by chartering and brokers, often in Worldscale.",
     "id": "5.5-q6",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -7877,7 +8319,8 @@
     "answer": "A",
     "why": "WS 60 is 60% of the flat rate: 0.6 × $20 = $12.",
     "id": "5.5-q7",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "type": "tf",
@@ -7885,7 +8328,8 @@
     "answer": "True",
     "why": "The Worldscale Association publishes new flat rates each 1 January.",
     "id": "5.5-q8",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -7907,7 +8351,8 @@
     "answer": "B",
     "why": "720 − 690 − 22 − 5 = +$3/t.",
     "id": "5.5-q9",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -7929,7 +8374,8 @@
     "answer": "C",
     "why": "Freight moves fast, so its timestamp matters most.",
     "id": "5.5-q10",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -7951,7 +8397,8 @@
     "answer": "B",
     "why": "4.00 − 2.40 − 0.80 − 0.20 = +$0.60.",
     "id": "5.5-q11",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "fill",
@@ -7965,7 +8412,8 @@
     ],
     "why": "4 × $0.50 = $2.00.",
     "id": "5.5-q12",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "type": "fill",
@@ -7979,7 +8427,8 @@
     ],
     "why": "Data hygiene means anyone can see where a number came from and how fresh it is.",
     "id": "5.5-q13",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "mc",
@@ -8001,7 +8450,8 @@
     "answer": "B",
     "why": "Versions keep an audit trail of the numbers behind each decision.",
     "id": "5.5-q14",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "scenario",
@@ -8023,7 +8473,8 @@
     "answer": "A",
     "why": "Errors are fixed and flagged; a wrong sheet can drive a wrong trade.",
     "id": "5.5-q15",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "tf",
@@ -8031,7 +8482,8 @@
     "answer": "True",
     "why": "If the contango covers tanker hire and costs, storing at sea pays.",
     "id": "5.5-q16",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    }
   ]
  },
@@ -8071,7 +8523,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "id": "5.6-q2",
@@ -8093,7 +8546,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "id": "5.6-q3",
@@ -8101,7 +8555,8 @@
     "why": "Desk communications are recorded and monitored.",
     "prompt": "Chats with brokers on the desk system are private.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "id": "5.6-q4",
@@ -8123,7 +8578,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    },
    {
     "type": "mc",
@@ -8145,7 +8601,8 @@
     "answer": "B",
     "why": "Risk owns the official P&L and marks.",
     "id": "5.6-q5",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "tf",
@@ -8153,7 +8610,8 @@
     "answer": "False",
     "why": "A two-second read-back catches most mistakes.",
     "id": "5.6-q6",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "mc",
@@ -8175,7 +8633,8 @@
     "answer": "A",
     "why": "The best TAs prepare what the trader will need next.",
     "id": "5.6-q7",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "type": "fill",
@@ -8189,7 +8648,8 @@
     ],
     "why": "An audit trail lets anyone trace each number back.",
     "id": "5.6-q8",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 0
    },
    {
     "type": "scenario",
@@ -8211,7 +8671,8 @@
     "answer": "C",
     "why": "Deal terms stay inside the firm and with the counterparty.",
     "id": "5.6-q9",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "fill",
@@ -8225,7 +8686,8 @@
     ],
     "why": "MiFID II requires at least five years, up to seven if the regulator asks.",
     "id": "5.6-q10",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "mc",
@@ -8247,7 +8709,8 @@
     "answer": "A",
     "why": "Personal trading needs approval to avoid conflicts and insider dealing.",
     "id": "5.6-q11",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -8269,7 +8732,8 @@
     "answer": "A",
     "why": "Credit owns limits and security such as LCs.",
     "id": "5.6-q12",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "mc",
@@ -8291,7 +8755,8 @@
     "answer": "C",
     "why": "Sheets for arbs, P&L and positions live in Excel; Python helps too.",
     "id": "5.6-q13",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 5
    },
    {
     "type": "tf",
@@ -8299,7 +8764,8 @@
     "answer": "True",
     "why": "A small book, a market view and earned trust are the usual path.",
     "id": "5.6-q14",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 6
    },
    {
     "type": "fill",
@@ -8313,7 +8779,8 @@
     ],
     "why": "Handovers move work between Geneva, Houston and Singapore.",
     "id": "5.6-q15",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    },
    {
     "type": "mc",
@@ -8335,7 +8802,8 @@
     "answer": "B",
     "why": "Handovers are actions, owners and times.",
     "id": "5.6-q16",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 7
    }
   ]
  },
@@ -8373,7 +8841,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.1-q2",
@@ -8381,7 +8850,8 @@
     "why": "Ops executes the written terms.",
     "prompt": "An operator should rely on the trader's memory of the terms rather than the recap.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "id": "6.1-q3",
@@ -8395,7 +8865,8 @@
      "recap",
      "timeline",
      "ledger"
-    ]
+    ],
+    "point": 3
    },
    {
     "id": "6.1-q4",
@@ -8409,7 +8880,8 @@
      "declared",
      "invoiced",
      "nominated"
-    ]
+    ],
+    "point": 4
    },
    {
     "id": "6.1-q5",
@@ -8417,7 +8889,8 @@
     "why": "Declaration rights have deadlines and defaults.",
     "prompt": "If the buyer misses its QP declaration deadline, the contract's default QP usually applies.",
     "answer": "True",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -8439,7 +8912,8 @@
     "answer": "C",
     "why": "Ops works from the written terms; any change goes into the recap.",
     "id": "6.1-q6",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "tf",
@@ -8447,7 +8921,8 @@
     "answer": "True",
     "why": "A short time bar means claims must be prepared much faster.",
     "id": "6.1-q7",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -8469,7 +8944,8 @@
     "answer": "C",
     "why": "In a back-to-back deal the two sets of deadlines must fit together.",
     "id": "6.1-q8",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "fill",
@@ -8483,7 +8959,8 @@
     ],
     "why": "Back-to-back means the sale mirrors the purchase.",
     "id": "6.1-q9",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -8505,7 +8982,8 @@
     "answer": "C",
     "why": "Documents presented after LC expiry can be refused.",
     "id": "6.1-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "tf",
@@ -8513,7 +8991,8 @@
     "answer": "False",
     "why": "Each shipment is declared under the open cover.",
     "id": "6.1-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -8535,7 +9014,8 @@
     "answer": "C",
     "why": "Missed declarations trigger the contract default, which changes pricing and hedging.",
     "id": "6.1-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "mc",
@@ -8557,7 +9037,8 @@
     "answer": "B",
     "why": "Office-hours NOR delays laytime and is worth a flag.",
     "id": "6.1-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -8579,7 +9060,8 @@
     "answer": "A",
     "why": "You pay 36 h to your seller and recover 24 h from your buyer: 12 h = half a day = $25,000.",
     "id": "6.1-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "mc",
@@ -8601,7 +9083,8 @@
     "answer": "A",
     "why": "The QP decides which month prices, so the hedge must follow.",
     "id": "6.1-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    }
   ]
  },
@@ -8639,7 +9122,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "id": "6.2-q2",
@@ -8647,7 +9131,8 @@
     "why": "Substitution normally needs acceptance and a similar ship.",
     "prompt": "A seller can always substitute any ship without the buyer's agreement.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.2-q3",
@@ -8669,7 +9154,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "id": "6.2-q4",
@@ -8683,7 +9169,8 @@
      "fixing",
      "nomination",
      "extension"
-    ]
+    ],
+    "point": 1
    },
    {
     "id": "6.2-q5",
@@ -8705,7 +9192,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "fill",
@@ -8719,7 +9207,8 @@
     ],
     "why": "The ETA tells the other side when to expect the ship.",
     "id": "6.2-q6",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "mc",
@@ -8741,7 +9230,8 @@
     "answer": "B",
     "why": "TBN must be replaced by a named ship within the contract's deadline.",
     "id": "6.2-q7",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "mc",
@@ -8763,7 +9253,8 @@
     "answer": "B",
     "why": "Narrowing rights are contractual and vary by grade and GT&C.",
     "id": "6.2-q8",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -8785,7 +9276,8 @@
     "answer": "B",
     "why": "Substitution needs a similar ship and normally the other side's acceptance.",
     "id": "6.2-q9",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "mc",
@@ -8807,7 +9299,8 @@
     "answer": "C",
     "why": "The ship will be named later.",
     "id": "6.2-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "fill",
@@ -8821,7 +9314,8 @@
     ],
     "why": "Documentary instructions fix the shipper, consignee and notify party.",
     "id": "6.2-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "mc",
@@ -8843,7 +9337,8 @@
     "answer": "B",
     "why": "An order B/L lets title pass down the chain.",
     "id": "6.2-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "tf",
@@ -8851,7 +9346,8 @@
     "answer": "True",
     "why": "Without a berth the ship waits, and someone pays for it.",
     "id": "6.2-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "mc",
@@ -8873,7 +9369,8 @@
     "answer": "B",
     "why": "Many regas terminals use 'use it or lose it' rules.",
     "id": "6.2-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "tf",
@@ -8881,7 +9378,8 @@
     "answer": "True",
     "why": "Regas terminals use 'use it or lose it' rules with notice deadlines.",
     "id": "6.2-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    }
   ]
  },
@@ -8919,7 +9417,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "id": "6.3-q2",
@@ -8941,7 +9440,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "id": "6.3-q3",
@@ -8949,7 +9449,8 @@
     "why": "Terminals have their own physical and safety limits.",
     "prompt": "A ship that fits the contract can still be refused by the terminal.",
     "answer": "True",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "id": "6.3-q4",
@@ -8971,7 +9472,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "tf",
@@ -8979,7 +9481,8 @@
     "answer": "False",
     "why": "Vetting is done by the charterer's team or a third party.",
     "id": "6.3-q5",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "mc",
@@ -9001,7 +9504,8 @@
     "answer": "C",
     "why": "RightShip is the main dry bulk vetting tool; SIRE is the tanker inspection database.",
     "id": "6.3-q6",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "tf",
@@ -9009,7 +9513,8 @@
     "answer": "True",
     "why": "SIRE 2.0 looks at how the crew on board actually works.",
     "id": "6.3-q7",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -9031,7 +9536,8 @@
     "answer": "A",
     "why": "Terminal limits are physical; a ship that does not fit cannot berth.",
     "id": "6.3-q8",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "mc",
@@ -9053,7 +9559,8 @@
     "answer": "B",
     "why": "Screening looks at who controls the ship and where it has been.",
     "id": "6.3-q9",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -9075,7 +9582,8 @@
     "answer": "C",
     "why": "Unexplained AIS gaps are a sanctions red flag.",
     "id": "6.3-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "tf",
@@ -9083,7 +9591,8 @@
     "answer": "False",
     "why": "Older reports say less about the ship and crew today.",
     "id": "6.3-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "mc",
@@ -9105,7 +9614,8 @@
     "answer": "A",
     "why": "Ships are renamed often, especially in the shadow fleet.",
     "id": "6.3-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -9127,7 +9637,8 @@
     "answer": "B",
     "why": "Age limits are part of terminal acceptance.",
     "id": "6.3-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "tf",
@@ -9135,7 +9646,8 @@
     "answer": "True",
     "why": "Many terminals refuse ships older than a set age.",
     "id": "6.3-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "tf",
@@ -9143,7 +9655,8 @@
     "answer": "True",
     "why": "RightShip is the main dry bulk vetting tool and also scores tankers; SIRE is the tanker inspection database.",
     "id": "6.3-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    }
   ]
  },
@@ -9184,7 +9697,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.4a-q2",
@@ -9198,7 +9712,8 @@
      "account",
      "facts",
      "loading"
-    ]
+    ],
+    "point": 3
    },
    {
     "id": "6.4a-q3",
@@ -9206,7 +9721,8 @@
     "why": "That NOR may be invalid, so laytime may not start until a valid NOR is given or loading begins.",
     "prompt": "The ship tenders NOR at anchorage before free pratique, and the contract requires free pratique first. Laytime is sure to start.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.4a-q4",
@@ -9228,7 +9744,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "id": "6.4a-q5",
@@ -9250,7 +9767,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 6
    },
    {
     "id": "6.4a-q6",
@@ -9258,7 +9776,8 @@
     "why": "They go to the vessel or owner; nominations go to the terminal and counterparty.",
     "prompt": "Voyage orders are sent to the terminal.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "id": "6.4a-q7",
@@ -9280,7 +9799,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "id": "6.4a-q8",
@@ -9294,7 +9814,8 @@
      "index",
      "gap",
      "factor"
-    ]
+    ],
+    "point": 6
    },
    {
     "id": "6.4a-q9",
@@ -9316,7 +9837,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 8
    },
    {
     "type": "fill",
@@ -9330,7 +9852,8 @@
     ],
     "why": "NOR means the ship is truly ready to load or discharge.",
     "id": "6.4a-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "mc",
@@ -9352,7 +9875,8 @@
     "answer": "C",
     "why": "Some contracts require it before NOR is valid.",
     "id": "6.4a-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "tf",
@@ -9360,7 +9884,8 @@
     "answer": "True",
     "why": "These notices let the terminal and agent prepare.",
     "id": "6.4a-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -9382,7 +9907,8 @@
     "answer": "C",
     "why": "STS has normal uses, such as lightering, but it is always screened.",
     "id": "6.4a-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "mc",
@@ -9404,7 +9930,8 @@
     "answer": "A",
     "why": "The line-up shows where every cargo is and what comes next.",
     "id": "6.4a-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 7
    },
    {
     "type": "fill",
@@ -9418,7 +9945,8 @@
     ],
     "why": "The heel keeps tanks cold for the next loading.",
     "id": "6.4a-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 8
    }
   ]
  },
@@ -9454,7 +9982,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "id": "6.4b-q2",
@@ -9462,7 +9991,8 @@
     "why": "They are daily charges for the box, not the ship.",
     "prompt": "Container demurrage and detention are the same as vessel demurrage.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "id": "6.4b-q3",
@@ -9476,7 +10006,8 @@
      "ledger",
      "list",
      "queue"
-    ]
+    ],
+    "point": 1
    },
    {
     "id": "6.4b-q4",
@@ -9498,7 +10029,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.4b-q5",
@@ -9520,7 +10052,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "fill",
@@ -9534,7 +10067,8 @@
     ],
     "why": "Above the TML, a concentrate can liquefy at sea.",
     "id": "6.4b-q6",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "scenario",
@@ -9556,7 +10090,8 @@
     "answer": "C",
     "why": "100 × $0.50 × 1,000 t = $50,000.",
     "id": "6.4b-q7",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "mc",
@@ -9578,7 +10113,8 @@
     "answer": "C",
     "why": "Wet cargo can act like liquid and make the ship unstable.",
     "id": "6.4b-q8",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "tf",
@@ -9586,7 +10122,8 @@
     "answer": "True",
     "why": "Rent runs in the queue, though LME rules cap it in very long queues.",
     "id": "6.4b-q9",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "mc",
@@ -9608,7 +10145,8 @@
     "answer": "A",
     "why": "Release orders move metal in private warehouses.",
     "id": "6.4b-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -9630,7 +10168,8 @@
     "answer": "A",
     "why": "No VGM, no loading under SOLAS.",
     "id": "6.4b-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "fill",
@@ -9644,7 +10183,8 @@
     ],
     "why": "After free time, charges run.",
     "id": "6.4b-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "mc",
@@ -9666,7 +10206,8 @@
     "answer": "B",
     "why": "VGM is the container's verified weight, required before loading.",
     "id": "6.4b-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "tf",
@@ -9674,7 +10215,8 @@
     "answer": "True",
     "why": "Demurrage is inside the terminal; detention is outside.",
     "id": "6.4b-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "scenario",
@@ -9696,7 +10238,8 @@
     "answer": "A",
     "why": "After free time, container charges apply.",
     "id": "6.4b-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    }
   ]
  },
@@ -9740,7 +10283,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "id": "6.5-q2",
@@ -9748,7 +10292,8 @@
     "why": "NAESB has Timely, Evening and intraday cycles.",
     "prompt": "US gas can only be nominated once a day.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.5-q3",
@@ -9770,7 +10315,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "id": "6.5-q4",
@@ -9792,7 +10338,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 6
    },
    {
     "id": "6.5-q5",
@@ -9800,7 +10347,8 @@
     "why": "Unconfirmed nominations are cut.",
     "prompt": "A gas nomination flows as soon as it is sent, even before the other side confirms.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 9
    },
    {
     "id": "6.5-q6",
@@ -9814,7 +10362,8 @@
      "e-Tag",
      "ticket",
      "ID"
-    ]
+    ],
+    "point": 7
    },
    {
     "id": "6.5-q7",
@@ -9836,7 +10385,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 8
    },
    {
     "id": "6.5-q8",
@@ -9850,7 +10400,8 @@
      "Mountain",
      "Central",
      "Pacific"
-    ]
+    ],
+    "point": 9
    },
    {
     "id": "6.5-q9",
@@ -9872,7 +10423,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 9
    },
    {
     "id": "6.5-q10",
@@ -9894,7 +10446,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 11
    },
    {
     "type": "tf",
@@ -9902,7 +10455,8 @@
     "answer": "True",
     "why": "Products pipelines move batches in cycles.",
     "id": "6.5-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "scenario",
@@ -9924,7 +10478,8 @@
     "answer": "B",
     "why": "Prorationing cuts everyone by the same share: 1,000/1,200 ≈ 83%.",
     "id": "6.5-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "mc",
@@ -9946,7 +10501,8 @@
     "answer": "A",
     "why": "Timely is due at 13:00 Central the day before.",
     "id": "6.5-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "fill",
@@ -9960,7 +10516,8 @@
     ],
     "why": "It runs 06:00 to 06:00 CET.",
     "id": "6.5-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 9
    },
    {
     "type": "tf",
@@ -9968,7 +10525,8 @@
     "answer": "True",
     "why": "ERCOT runs the Texas grid and its power markets.",
     "id": "6.5-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 7
    }
   ]
  },
@@ -10009,7 +10567,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "id": "6.6-q2",
@@ -10017,7 +10576,8 @@
     "why": "The contract decides between B/L and outturn quantity.",
     "prompt": "The invoice always uses the quantity discharged.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "id": "6.6-q3",
@@ -10031,7 +10591,8 @@
      "B/L",
      "invoice",
      "laycan"
-    ]
+    ],
+    "point": 2
    },
    {
     "id": "6.6-q4",
@@ -10053,7 +10614,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 8
    },
    {
     "id": "6.6-q5",
@@ -10075,7 +10637,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 8
    },
    {
     "id": "6.6-q6",
@@ -10089,7 +10652,8 @@
      "scheduled",
      "nominated",
      "actual"
-    ]
+    ],
+    "point": 7
    },
    {
     "id": "6.6-q7",
@@ -10097,7 +10661,8 @@
     "why": "One lets the buyer pay; the other lets the ship discharge.",
     "prompt": "A payment LOI and a delivery LOI are the same document.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 6
    },
    {
     "id": "6.6-q8",
@@ -10119,7 +10684,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "id": "6.6-q9",
@@ -10141,7 +10707,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -10163,7 +10730,8 @@
     "answer": "C",
     "why": "0.30 × 700,000 = $210,000.",
     "id": "6.6-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "mc",
@@ -10185,7 +10753,8 @@
     "answer": "A",
     "why": "Ops passes figures and documents so Settlements can invoice.",
     "id": "6.6-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -10207,7 +10776,8 @@
     "answer": "C",
     "why": "The contract decides; here it is outturn.",
     "id": "6.6-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "fill",
@@ -10221,7 +10791,8 @@
     ],
     "why": "Debit notes add; credit notes subtract.",
     "id": "6.6-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "mc",
@@ -10243,7 +10814,8 @@
     "answer": "A",
     "why": "Counting 30 days from 10 March as day 0 gives 9 April.",
     "id": "6.6-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "scenario",
@@ -10265,7 +10837,8 @@
     "answer": "B",
     "why": "10,000 × (1 − 0.08) = 9,200.",
     "id": "6.6-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 8
    }
   ]
  },
@@ -10303,7 +10876,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "id": "6.7-q2",
@@ -10311,7 +10885,8 @@
     "why": "The contract, charter or insurance may set a tolerance for normal loss.",
     "prompt": "Some cargo loss in transit is normal and may fall within an agreed tolerance.",
     "answer": "True",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.7-q3",
@@ -10333,7 +10908,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "id": "6.7-q4",
@@ -10355,7 +10931,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "id": "6.7-q5",
@@ -10363,7 +10940,8 @@
     "why": "It is usually half the demurrage rate, if it applies at all.",
     "prompt": "Despatch is usually paid at the full demurrage rate.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "fill",
@@ -10377,7 +10955,8 @@
     ],
     "why": "Demurrage compensates for delay.",
     "id": "6.7-q6",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -10399,7 +10978,8 @@
     "answer": "C",
     "why": "48 excess hours = 2 days × $40,000.",
     "id": "6.7-q7",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "tf",
@@ -10407,7 +10987,8 @@
     "answer": "True",
     "why": "Many contracts need full documents within the time bar.",
     "id": "6.7-q8",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -10429,7 +11010,8 @@
     "answer": "A",
     "why": "Only losses above the allowance can be claimed.",
     "id": "6.7-q9",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "scenario",
@@ -10451,7 +11033,8 @@
     "answer": "C",
     "why": "Pass claims on quickly so the time bar does not run out.",
     "id": "6.7-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "fill",
@@ -10465,7 +11048,8 @@
     ],
     "why": "Miss the time bar and the claim is lost.",
     "id": "6.7-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -10487,7 +11071,8 @@
     "answer": "C",
     "why": "12 h = 0.5 day × $20,000 = $10,000.",
     "id": "6.7-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "tf",
@@ -10495,7 +11080,8 @@
     "answer": "False",
     "why": "Many oil charters have no despatch at all.",
     "id": "6.7-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -10517,7 +11103,8 @@
     "answer": "A",
     "why": "Final and binding load results normally win.",
     "id": "6.7-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "tf",
@@ -10525,7 +11112,8 @@
     "answer": "True",
     "why": "Load results normally decide quality.",
     "id": "6.7-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    }
   ]
  },
@@ -10550,7 +11138,8 @@
     "why": "Force majeure covers events beyond control that prevent performance.",
     "prompt": "A price collapse that makes a deal unprofitable is force majeure.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "id": "6.8-q2",
@@ -10572,7 +11161,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "id": "6.8-q3",
@@ -10594,7 +11184,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.8-q4",
@@ -10616,7 +11207,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 6
    },
    {
     "id": "6.8-q5",
@@ -10638,7 +11230,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "tf",
@@ -10646,7 +11239,8 @@
     "answer": "True",
     "why": "Missing the laycan can give the other side cancellation rights.",
     "id": "6.8-q6",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    },
    {
     "type": "mc",
@@ -10668,7 +11262,8 @@
     "answer": "C",
     "why": "Falsifying documents is fraud; discount, blend or reject are the options.",
     "id": "6.8-q7",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "fill",
@@ -10682,7 +11277,8 @@
     ],
     "why": "Organic chlorides damage refinery units.",
     "id": "6.8-q8",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    },
    {
     "type": "scenario",
@@ -10704,7 +11300,8 @@
     "answer": "C",
     "why": "The delivery LOI protects the owner who releases without B/Ls.",
     "id": "6.8-q9",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "type": "mc",
@@ -10726,7 +11323,8 @@
     "answer": "C",
     "why": "The owner agrees, often against an LOI.",
     "id": "6.8-q10",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 3
    },
    {
     "type": "tf",
@@ -10734,7 +11332,8 @@
     "answer": "False",
     "why": "It must follow the contract's form and timing exactly.",
     "id": "6.8-q11",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "scenario",
@@ -10756,7 +11355,8 @@
     "answer": "C",
     "why": "Escalate early and follow the contract's notice steps.",
     "id": "6.8-q12",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "mc",
@@ -10778,7 +11378,8 @@
     "answer": "B",
     "why": "Lower demand alone usually does not qualify.",
     "id": "6.8-q13",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 4
    },
    {
     "type": "mc",
@@ -10800,7 +11401,8 @@
     "answer": "C",
     "why": "Sanctions questions go to compliance.",
     "id": "6.8-q14",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "type": "tf",
@@ -10808,7 +11410,8 @@
     "answer": "True",
     "why": "Extensions are common if agreed and recorded.",
     "id": "6.8-q15",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 0
    }
   ]
  }

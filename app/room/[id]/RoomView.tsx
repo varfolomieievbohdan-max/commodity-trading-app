@@ -6,7 +6,7 @@ import { Bar } from '@/components/Bar';
 import { Hanko } from '@/components/Hanko';
 import { Lock } from '@/components/Lock';
 import { lessonOpen, roomOpen } from '@/lib/access';
-import { CATEGORY_TITLES } from '@/lib/content';
+import { CATEGORY_TITLES, lessonParts } from '@/lib/content';
 import { RANKS, roomShare } from '@/lib/ranks';
 import { useHydrated, useProgress } from '@/lib/progress';
 import { getRoom, roomLessons, type RoomId } from '@/lib/rooms';
@@ -68,7 +68,7 @@ export function RoomView({ id }: { id: RoomId }) {
                     />
                     {!last && <div className={`w-px grow ${done ? 'bg-brass/70' : 'bg-[#2E2C27]'}`} />}
                   </div>
-                  <LessonRow id={l.id} title={l.title} count={l.questions.length} done={done} unlocked={unlocked} isNext={isNext} best={p.completed[l.id]?.best} />
+                  <LessonRow id={l.id} title={l.title} count={l.questions.length} parts={lessonParts(l).length} partsDone={p.parts?.[l.id]?.done ?? 0} done={done} unlocked={unlocked} isNext={isNext} best={p.completed[l.id]?.best} />
                 </motion.div>
               </li>
             );
@@ -79,7 +79,7 @@ export function RoomView({ id }: { id: RoomId }) {
   );
 }
 
-function LessonRow({ id, title, count, done, unlocked, isNext, best }: { id: string; title: string; count: number; done: boolean; unlocked: boolean; isNext: boolean; best?: number }) {
+function LessonRow({ id, title, count, parts, partsDone, done, unlocked, isNext, best }: { id: string; title: string; count: number; parts: number; partsDone: number; done: boolean; unlocked: boolean; isNext: boolean; best?: number }) {
   const body = (
     <div
       className={`mb-4 flex grow items-center justify-between gap-3 rounded-[2px] p-3.5 ${isNext ? 'border border-brass bg-panel2' : 'border border-transparent'} ${unlocked ? '' : 'opacity-50'}`}
@@ -91,7 +91,7 @@ function LessonRow({ id, title, count, done, unlocked, isNext, best }: { id: str
         </span>
         <span className="font-serif text-[21px] leading-[1.15] text-cream">{title}</span>
         <span className="text-xs text-muted">
-          {count} questions{done && best !== undefined ? ` · best ${Math.round(best * 100)}%` : ''}
+          {partsDone > 0 && !done ? `Part ${partsDone + 1} of ${parts} next` : `${parts} ${parts === 1 ? 'part' : 'parts'} · ~${parts * 5} min · ${count} questions`}{done && best !== undefined ? ` · best ${Math.round(best * 100)}%` : ''}
         </span>
       </span>
       {done ? <Hanko size={28} text="済" /> : unlocked ? <span className="text-[11px] tracking-[0.16em] text-brass">{isNext ? 'START' : 'OPEN'}</span> : <Lock />}

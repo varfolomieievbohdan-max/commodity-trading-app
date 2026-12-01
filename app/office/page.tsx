@@ -72,7 +72,7 @@ export default function Office() {
           {upNext && (
             <Link href={`/lesson/${upNext.id}/`} className="flex items-center justify-between gap-3 border border-brass bg-panel2 px-4 py-3">
               <span className="flex min-w-0 flex-col">
-                <span className="text-[12px] tracking-[0.14em] text-brass">CONTINUE · LESSON {upNext.id}</span>
+                <span className="text-[12px] tracking-[0.14em] text-brass">CONTINUE · LESSON {upNext.id}{p.parts?.[upNext.id] ? ` · PART ${p.parts[upNext.id].done + 1}` : ''}</span>
                 <span className="truncate font-serif text-[20px] leading-tight text-cream">{upNext.title}</span>
               </span>
               <span aria-hidden className="text-xl text-brass">→</span>

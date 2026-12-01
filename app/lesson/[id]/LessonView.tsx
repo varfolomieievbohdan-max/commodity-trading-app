@@ -10,23 +10,34 @@ import { RealWorldCard } from '@/components/RealWorldCard';
 import { RichText } from '@/components/RichText';
 import { extraFor } from '@/lib/extras';
 import { lessonOpen } from '@/lib/access';
-import { getLesson } from '@/lib/content';
+import { checksFor, getLesson, lessonParts, type Part, type Question } from '@/lib/content';
 import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
-import { XP, finishLesson, liveStreak, useHydrated, useProgress } from '@/lib/progress';
+import { XP, finishPart, liveStreak, useHydrated, useProgress } from '@/lib/progress';
 import { roomLessons, roomOfLesson } from '@/lib/rooms';
 
-type Phase = 'brief' | 'quiz' | 'done';
+type Summary = { right: number; total: number; xp: number };
 
 export function LessonView({ id }: { id: string }) {
   const lesson = getLesson(id)!;
   const room = roomOfLesson(lesson);
+  const parts = useMemo(() => lessonParts(lesson), [lesson]);
   const p = useProgress();
   const ready = useHydrated();
-  const [phase, setPhase] = useState<Phase>('brief');
-  const [summary, setSummary] = useState<{ right: number; total: number; xp: number } | null>(null);
   const roomHref = `/room/${room.id}/`;
+  // Which part to play; fixed once the store is readable so a save does not jump the screen.
+  const [partIdx, setPartIdx] = useState<number | null>(null);
+  const [phase, setPhase] = useState<'part' | 'saved' | 'done'>('part');
+  const [last, setLast] = useState<Summary | null>(null);
+  const [whole, setWhole] = useState<Summary | null>(null);
 
-  if (ready && !lessonOpen(p, lesson) && phase === 'brief') {
+  if (!ready) return <main className="min-h-dvh" />;
+  if (partIdx === null) {
+    const saved = p.parts[id]?.done ?? 0;
+    setPartIdx(Math.min(saved, parts.length - 1));
+    return <main className="min-h-dvh" />;
+  }
+
+  if (!lessonOpen(p, lesson) && phase === 'part') {
     return (
       <main className="flex min-h-dvh flex-col items-center justify-center gap-4 px-8 text-center">
         <p className="font-serif text-2xl">This lesson is still locked.</p>
@@ -37,68 +48,165 @@ export function LessonView({ id }: { id: string }) {
     );
   }
 
-  const finish = (r: PlayerResult) => {
-    const ids = Object.keys(r.firstTry);
-    const right = ids.filter((k) => r.firstTry[k]).length;
+  const finish = (firstTry: Record<string, boolean>) => {
+    const right = Object.values(firstTry).filter(Boolean).length;
+    const total = Object.keys(firstTry).length;
+    const isLast = partIdx + 1 >= parts.length;
+    const replay = !!p.completed[lesson.id];
     // A replay still earns something, but far less than the first run, so XP can't be farmed.
-    const xp = p.completed[lesson.id] ? Math.round((right * XP.firstTry) / 4) : right * XP.firstTry + XP.lessonBonus;
-    const missed = ids.filter((k) => !r.firstTry[k]);
-    finishLesson(lesson.id, right / lesson.questions.length, xp, missed);
-    setSummary({ right, total: lesson.questions.length, xp });
-    setPhase('done');
+    const xp = replay ? Math.round((right * XP.firstTry) / 4) : right * XP.firstTry + (isLast ? XP.lessonBonus : 0);
+    const before = partIdx > 0 ? p.parts[lesson.id] ?? { right: 0, total: 0, xp: 0 } : { right: 0, total: 0, xp: 0 };
+    finishPart(lesson.id, partIdx, parts.length, firstTry, xp);
+    setLast({ right, total, xp });
+    if (isLast) {
+      setWhole({ right: before.right + right, total: before.total + total, xp: (before.xp ?? 0) + xp });
+      setPhase('done');
+    } else setPhase('saved');
   };
 
   return (
     <AnimatePresence mode="wait">
-      {phase === 'brief' && (
-        <motion.div key="brief" exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.25 }}>
-          <Briefing id={lesson.id} title={lesson.title} kicker={room.name} points={lesson.keyPoints} closeHref={roomHref} onStart={() => setPhase('quiz')} />
+      {phase === 'part' && (
+        <motion.div key={`part-${partIdx}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.25 }}>
+          <PartRun lessonId={lesson.id} title={lesson.title} kicker={room.name} points={lesson.keyPoints} part={parts[partIdx]} partCount={parts.length} roomHref={roomHref} onFinish={finish} />
         </motion.div>
       )}
-      {phase === 'quiz' && (
-        <motion.div key="quiz" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}>
-          <QuestionPlayer questions={lesson.questions} kicker={`Lesson ${lesson.id}`} closeHref={roomHref} onFinish={finish} xpPerCorrect={XP.firstTry} />
+      {phase === 'saved' && last && (
+        <motion.div key="saved" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}>
+          <PartSaved
+            lessonId={lesson.id}
+            title={lesson.title}
+            done={partIdx + 1}
+            count={parts.length}
+            summary={last}
+            roomHref={roomHref}
+            onNext={() => {
+              setPartIdx(partIdx + 1);
+              setPhase('part');
+            }}
+          />
         </motion.div>
       )}
-      {phase === 'done' && summary && (
+      {phase === 'done' && whole && (
         <motion.div key="done" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }}>
-          <Result lessonId={lesson.id} summary={summary} roomHref={roomHref} streak={liveStreak(p)} />
+          <Result lessonId={lesson.id} summary={whole} roomHref={roomHref} streak={liveStreak(p)} />
         </motion.div>
       )}
     </AnimatePresence>
   );
 }
 
-function Briefing({ id, title, kicker, points, closeHref, onStart }: { id: string; title: string; kicker: string; points: string[]; closeHref: string; onStart: () => void }) {
-  const [i, setI] = useState(0);
+type Step = { kind: 'read'; point: number } | { kind: 'check'; point: number; qs: Question[] };
+
+/** One part: read a point, answer 1-2 questions on it, repeat, then a short mixed recap. */
+function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, onFinish }: { lessonId: string; title: string; kicker: string; points: string[]; part: Part; partCount: number; roomHref: string; onFinish: (firstTry: Record<string, boolean>) => void }) {
+  const plan = useMemo(() => {
+    const steps: Step[] = [];
+    const used = new Set<string>();
+    for (const i of part.points) {
+      steps.push({ kind: 'read', point: i });
+      const checks = checksFor(part.questions.filter((q) => q.point === i));
+      checks.forEach((q) => used.add(q.id));
+      if (checks.length) steps.push({ kind: 'check', point: i, qs: checks });
+    }
+    return { steps, rest: part.questions.filter((q) => !used.has(q.id)) };
+  }, [part]);
+  const [step, setStep] = useState(0);
   const [dir, setDir] = useState(1);
-  const last = i === points.length - 1;
-  const go = (d: number) => {
-    const n = i + d;
-    if (n < 0) return;
-    if (n >= points.length) return onStart();
-    setDir(d);
-    setI(n);
+  const [firstTry, setFirstTry] = useState<Record<string, boolean>>({});
+  const [recap, setRecap] = useState<Question[] | null>(null);
+  const [leaving, setLeaving] = useState(false);
+
+  const advance = (ft: Record<string, boolean>) => {
+    const n = step + 1;
+    if (n < plan.steps.length) {
+      setDir(1);
+      setStep(n);
+      return;
+    }
+    // Recap: the questions not asked yet, then a second look at any missed checks.
+    const missed = Object.keys(ft).filter((k) => !ft[k]);
+    const qs = [...plan.rest, ...part.questions.filter((q) => missed.includes(q.id))];
+    if (!qs.length) return onFinish(ft);
+    setRecap(qs);
+  };
+
+  const askLeave = () => setLeaving(true);
+  const label = partCount > 1 ? `Lesson ${lessonId} · Part ${part.index + 1} of ${partCount}` : `Lesson ${lessonId}`;
+  const leaveSheet = leaving && <LeaveSheet partsSaved={part.index} roomHref={roomHref} onStay={() => setLeaving(false)} />;
+
+  if (recap) {
+    return (
+      <>
+        <QuestionPlayer
+          key="recap"
+          questions={recap}
+          kicker={`${label} · Recap`}
+          closeHref={roomHref}
+          onClose={askLeave}
+          requeue
+          xpPerCorrect={XP.firstTry}
+          onFinish={(r: PlayerResult) => onFinish({ ...r.firstTry, ...firstTry })}
+        />
+        {leaveSheet}
+      </>
+    );
+  }
+
+  const s = plan.steps[step];
+  if (s.kind === 'check') {
+    return (
+      <>
+        <QuestionPlayer
+          key={`check-${step}`}
+          questions={s.qs}
+          kicker={`${label} · Quick check`}
+          closeHref={roomHref}
+          onClose={askLeave}
+          requeue={false}
+          xpPerCorrect={XP.firstTry}
+          onFinish={(r: PlayerResult) => {
+            const ft = { ...firstTry, ...r.firstTry };
+            setFirstTry(ft);
+            advance(ft);
+          }}
+        />
+        {leaveSheet}
+      </>
+    );
+  }
+
+  const readSteps = plan.steps.filter((x) => x.kind === 'read');
+  const readIdx = readSteps.findIndex((x) => x.point === s.point);
+  const hasCheck = plan.steps[step + 1]?.kind === 'check';
+  const lastRead = readIdx === readSteps.length - 1;
+  const back = () => {
+    // Back goes to the previous point's reading, skipping its check.
+    for (let k = step - 1; k >= 0; k--)
+      if (plan.steps[k].kind === 'read') {
+        setDir(-1);
+        setStep(k);
+        return;
+      }
   };
   const onDragEnd = (_: unknown, info: PanInfo) => {
-    if (info.offset.x < -60) go(1);
-    else if (info.offset.x > 60) go(-1);
+    if (info.offset.x < -60) advance(firstTry);
+    else if (info.offset.x > 60) back();
   };
+  const i = s.point;
 
   return (
     <main className="flex min-h-dvh flex-col px-5 pb-8 pt-12">
       <div className="flex items-center justify-between">
-        <Link href={closeHref} className="py-3 text-xs tracking-[0.16em] text-muted">
+        <button type="button" onClick={() => (step === 0 && !Object.keys(firstTry).length ? (window.location.href = roomHref) : askLeave())} className="py-3 text-xs tracking-[0.16em] text-muted">
           ← {kicker.toUpperCase()}
-        </Link>
-        <button type="button" onClick={onStart} className="py-3 text-xs tracking-[0.16em] text-dim">
-          SKIP TO QUESTIONS
         </button>
+        <span className="py-3 text-xs tracking-[0.16em] text-dim">~5 MIN</span>
       </div>
-      <span className="label mt-4 text-brass">Lesson {id} · Briefing</span>
+      <span className="label mt-4 text-brass">{label}</span>
       <h1 className="mb-6 mt-2 font-serif text-[34px] font-medium leading-[1.08]">{title}</h1>
 
-      <div className="relative min-h-[300px] grow">
+      <div className="relative grow">
         <AnimatePresence mode="popLayout" custom={dir} initial={false}>
           <motion.div
             key={i}
@@ -118,37 +226,94 @@ function Briefing({ id, title, kicker, points, closeHref, onStart }: { id: strin
             onDragEnd={onDragEnd}
             className="flex cursor-grab flex-col gap-3 active:cursor-grabbing"
           >
-            <article className={`flex flex-col gap-5 rounded-[2px] border border-line3 bg-panel2 p-6 ${extraFor(id, i) ? '' : 'min-h-[280px]'}`}>
-              <span className="font-serif text-[44px] leading-none text-brass">{String(i + 1).padStart(2, '0')}</span>
+            <article className={`flex flex-col gap-4 rounded-[2px] border border-line3 bg-panel2 p-6 ${extraFor(lessonId, i) ? '' : 'min-h-[260px]'}`}>
+              <span className="font-serif text-[30px] leading-none text-brass">{String(i + 1).padStart(2, '0')}</span>
               <p className="m-0 text-[17px] leading-[1.6] text-paper">
                 <RichText text={points[i]} />
               </p>
             </article>
-            {extraFor(id, i) && <RealWorldCard extra={extraFor(id, i)!} />}
+            {extraFor(lessonId, i) && <RealWorldCard extra={extraFor(lessonId, i)!} />}
           </motion.div>
         </AnimatePresence>
       </div>
 
-      <div className="mt-6 flex items-center justify-center gap-2" aria-hidden>
-        {points.map((_, k) => (
-          <motion.span key={k} className="h-[3px] rounded-full" animate={{ width: k === i ? 22 : 8, background: k <= i ? '#C9A961' : '#2A2824' }} />
+      {/* Buttons stay pinned to the bottom of the screen, so long cards never push them out of reach. */}
+      <div className="sticky bottom-0 -mx-5 mt-6 bg-ink/95 px-5 pb-2 pt-3 backdrop-blur">
+        <div className="mb-3 flex items-center justify-center gap-2" aria-hidden>
+          {readSteps.map((_, k) => (
+            <motion.span key={k} className="h-[3px] rounded-full" animate={{ width: k === readIdx ? 22 : 8, background: k <= readIdx ? '#C9A961' : '#2A2824' }} />
+          ))}
+        </div>
+        <div className="flex gap-3">
+          {readIdx > 0 && (
+            <button type="button" onClick={back} className="h-[54px] w-[54px] shrink-0 rounded-[2px] border border-line3 text-muted" aria-label="Previous point">
+              ←
+            </button>
+          )}
+          <motion.button
+            type="button"
+            onClick={() => advance(firstTry)}
+            whileTap={{ scale: 0.98 }}
+            className={`h-[54px] grow rounded-[2px] text-sm font-semibold tracking-[0.08em] ${hasCheck || lastRead ? 'bg-cream text-ink' : 'border border-brass text-brass'}`}
+          >
+            {hasCheck ? 'CHECK YOURSELF' : lastRead ? 'TO THE RECAP' : 'NEXT POINT'}
+          </motion.button>
+        </div>
+      </div>
+      {leaveSheet}
+    </main>
+  );
+}
+
+function LeaveSheet({ partsSaved, roomHref, onStay }: { partsSaved: number; roomHref: string; onStay: () => void }) {
+  return (
+    <motion.div className="fixed inset-0 z-50 flex items-end bg-black/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} onClick={onStay}>
+      <motion.div
+        className="w-full border-t border-line3 bg-panel px-6 pb-8 pt-6"
+        initial={{ y: 40 }}
+        animate={{ y: 0 }}
+        transition={{ type: 'spring', stiffness: 300, damping: 30 }}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <p className="m-0 font-serif text-[24px] text-cream">Leave this part?</p>
+        <p className="mb-5 mt-2 text-sm text-paper">
+          {partsSaved > 0 ? `Your ${partsSaved === 1 ? 'first part is' : `first ${partsSaved} parts are`} saved. ` : ''}This part starts again next time.
+        </p>
+        <div className="flex gap-3">
+          <button type="button" onClick={onStay} className="h-12 grow rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
+            KEEP GOING
+          </button>
+          <Link href={roomHref} className="flex h-12 grow items-center justify-center rounded-[2px] border border-line3 text-sm tracking-[0.08em] text-muted">
+            LEAVE
+          </Link>
+        </div>
+      </motion.div>
+    </motion.div>
+  );
+}
+
+function PartSaved({ lessonId, title, done, count, summary, roomHref, onNext }: { lessonId: string; title: string; done: number; count: number; summary: Summary; roomHref: string; onNext: () => void }) {
+  return (
+    <main className="flex min-h-dvh flex-col items-center px-6 pb-10 pt-20 text-center">
+      <span className="label text-brass">
+        Lesson {lessonId} · Part {done} of {count} saved
+      </span>
+      <div className="mt-8 flex gap-2" aria-hidden>
+        {Array.from({ length: count }, (_, k) => (
+          <motion.span key={k} className="h-2 w-10 rounded-full" initial={{ background: '#2A2824' }} animate={{ background: k < done ? '#C9A961' : '#2A2824' }} transition={{ delay: 0.2 + k * 0.15 }} />
         ))}
       </div>
-
-      <div className="mt-6 flex gap-3">
-        {i > 0 && (
-          <button type="button" onClick={() => go(-1)} className="h-[54px] w-[54px] shrink-0 rounded-[2px] border border-line3 text-muted" aria-label="Previous point">
-            ←
-          </button>
-        )}
-        <motion.button
-          type="button"
-          onClick={() => go(1)}
-          whileTap={{ scale: 0.98 }}
-          className={`h-[54px] grow rounded-[2px] text-sm font-semibold tracking-[0.08em] ${last ? 'bg-cream text-ink' : 'border border-brass text-brass'}`}
-        >
-          {last ? 'START QUESTIONS' : 'NEXT POINT'}
+      <h1 className="mb-2 mt-8 font-serif text-[32px] font-medium leading-tight">{title}</h1>
+      <p className="m-0 max-w-[300px] text-sm text-paper">
+        {summary.right} of {summary.total} right first time · +{summary.xp} XP. You can stop here and pick up later.
+      </p>
+      <div className="mt-auto flex w-full flex-col gap-3 pt-10">
+        <motion.button type="button" whileTap={{ scale: 0.98 }} onClick={onNext} className="flex h-14 items-center justify-center rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
+          CONTINUE: PART {done + 1}
         </motion.button>
+        <Link href={roomHref} className="flex h-14 items-center justify-center rounded-[2px] text-sm tracking-[0.08em] text-muted">
+          BACK TO THE ROOM
+        </Link>
       </div>
     </main>
   );
