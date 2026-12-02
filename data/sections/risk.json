@@ -893,7 +893,7 @@
     "4": {
      "kind": "case",
      "title": "Hin Leong, 2020",
-     "body": "Singapore's Hin Leong sought court protection in April 2020 owing more than $3.5bn to more than 20 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
+     "body": "Singapore's Hin Leong sought court protection in April 2020 owing about $3.85bn to 23 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
      "source": "Reuters, 2020; Singapore Police Force, 2024; Singapore High Court, 2026"
     }
    },
@@ -1020,7 +1020,7 @@
       }
      ],
      "answer": "A",
-     "why": "Netting turns many deals into one sum, so you are not paying gross while only claiming gross.",
+     "why": "Netting turns many deals into one sum, so you do not pay in full on trades you lose while waiting for a share of an insolvent estate on trades you win.",
      "point": 4
     },
     {
@@ -1282,7 +1282,7 @@
       ],
       [
        "Hin Leong, 2020",
-       "More than $3.5bn owed to more than 20 banks; founder jailed"
+       "About $3.85bn owed to 23 banks; founder jailed"
       ],
       [
        "Trafigura nickel, 2023",
@@ -1641,6 +1641,10 @@
       [
        "OTC collateral",
        "Set by the credit agreement with the bank"
+      ],
+      [
+       "LME forwards",
+       "Losses covered as contingent variation margin, often via a broker credit line (lesson 14.4)"
       ]
      ],
      "body": "Margin protects the clearing house, not you. It must be paid even when the hedge is doing its job."
@@ -2464,7 +2468,7 @@
     "A **put** gives the right to sell at a strike price; a **call** the right to buy. The buyer pays a **premium** and can lose no more than that. A put sets a **floor** under a long cargo or a producer's output.",
     "A **collar** buys a put and sells a call, often at zero net premium: the floor is paid for by giving up gains above the cap. Miners and producers use collars in **hedging programmes** for future output.",
     "**Delta** is how much an option's value moves for a $1 move in the underlying. Risk shows options as **delta-equivalent lots**, so 100 puts with a delta of −0.4 count as about 40 lots short.",
-    "LME forwards settle on their prompt date, so unrealised gains and losses are covered by **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
+    "LME forwards settle on their prompt date, so unrealised losses before then are covered with collateral as **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
     "Houses fund themselves with a **revolving credit facility** (RCF), usually unsecured and on Loan Market Association (LMA) terms, and a **borrowing base**: loans secured on stock and receivables at an agreed **advance rate**, reported to the banks every month or more often.",
     "In a **metal repo** a bank buys stock and the trader buys it back later at a higher price. A **collateral manager agreement** (CMA) has an independent firm hold the goods to the bank's order. Qingdao showed both fail if no one checks the metal."
    ],
@@ -2479,19 +2483,19 @@
       ],
       [
        "Hedge",
-       "Buy 40 LME puts, strike $9,000, premium $200/t"
+       "Buy 40 LME puts, strike $13,000, premium $300/t"
       ],
       [
-       "Copper falls to $8,000",
+       "Copper falls to $12,000",
        "Stock −$1,000/t; put pays +$1,000/t"
       ],
       [
        "Net",
-       "Floor at $9,000 − $200 = $8,800/t"
+       "Floor at $13,000 − $300 = $12,700/t"
       ],
       [
        "Copper rises",
-       "Keep the upside, minus the $200 premium"
+       "Keep the upside, minus the $300 premium"
       ]
      ],
      "body": "Illustrative prices. 40 lots × 25 t = 1,000 t. The premium is the cost of keeping the upside."
@@ -2574,7 +2578,7 @@
     "5": {
      "kind": "case",
      "title": "Mercuria v Citi, 2015",
-     "body": "Citi had bought metal at Qingdao from Mercuria under repos, to be bought back later. After the 2014 fraud came to light, the London High Court ruled in 2015 that endorsed warehouse receipts were not good delivery of the metal. The two sides settled in 2016.",
+     "body": "Citi had bought metal at Qingdao from Mercuria under repos, to be bought back later. After the 2014 fraud came to light, the London High Court ruled in 2015 that endorsed warehouse receipts were not good delivery of the metal, so Citi lost its claim for about $270m. The two sides settled in 2016.",
      "source": "GTR, 2015 and 2018; [2015] EWHC 1481 (Comm)"
     }
    },

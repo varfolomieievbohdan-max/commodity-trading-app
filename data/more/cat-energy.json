@@ -2063,27 +2063,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude flows to Asia?",
+   "prompt": "You are the TA. Dangote switches part of its crude slate from Nigerian grades to US WTI. What happens to Nigerian grades?",
    "options": [
     {
      "key": "A",
-     "text": "They shrink, as Dubai-linked crude is cheaper"
+     "text": "More must be exported, so their diffs weaken"
     },
     {
      "key": "B",
-     "text": "They grow, as Brent-linked crude is cheaper"
+     "text": "Dangote takes all of them at a premium"
     },
     {
      "key": "C",
-     "text": "They stop, as the EFS bans arbitrage"
+     "text": "They switch to Dubai-linked pricing"
     },
     {
      "key": "D",
-     "text": "Nothing, as the EFS only affects products"
+     "text": "Nothing, as Dangote buys only products"
     }
    ],
    "answer": "A",
-   "why": "A wide EFS makes Brent-linked crude dear for Asian buyers, so the arb east closes.",
+   "why": "Barrels a local refinery no longer takes must find buyers in Europe and Asia, so sellers cut differentials to Dated.",
    "point": 2
   },
   {
@@ -2239,7 +2239,7 @@
     }
    ],
    "answer": "A",
-   "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway.",
+   "why": "Beyond the agreed tolerance it pays for the shortfall anyway, though most SPAs let it lift that volume later as make-up gas.",
    "point": 2
   },
   {
@@ -2562,7 +2562,7 @@
     },
     {
      "key": "C",
-     "text": "Platts allocates a cargo by lottery"
+     "text": "They roll into next month's window"
     },
     {
      "key": "D",

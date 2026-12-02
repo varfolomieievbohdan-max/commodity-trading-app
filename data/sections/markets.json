@@ -6,7 +6,7 @@
    "category": 15,
    "keyPoints": [
     "A **balance** sets supply (production plus imports) against demand. For crude, demand means **refinery runs**; for concentrate, **smelter runs**. The gap is the heart of every market view a TA is asked for.",
-    "The gap shows up in **inventories**. Builds mean surplus, draws mean deficit. Weekly stock data (EIA, ARA, LME) is how the desk checks whether a balance is right.",
+    "The gap shows up in **inventories**. Builds mean surplus, draws mean deficit. Desks also read stocks as **days of cover** (stocks ÷ daily demand). Weekly stock data (EIA, ARA, LME) is how the desk checks whether a balance is right.",
     "Refinery and smelter runs swing with **maintenance seasons**, mainly spring and autumn. An outage cuts demand for crude or concentrate but tightens the products or metal it would have made.",
     "Balances move **spreads** before flat price. A deficit draws stocks and pushes the curve into **backwardation**; a surplus builds stocks and opens **contango**. Physical differentials show where the tightness sits.",
     "To build a simple view, start from a published balance, adjust for what you see (outages, ship-tracking, runs), then test it against stocks and spreads. Always say what would change your mind."
@@ -22,7 +22,7 @@
      "kind": "number",
      "value": "≈ 4 mb/d",
      "title": "Stocks took the hit",
-     "body": "With Hormuz effectively shut, the IMF put the March to May 2026 oil deficit at about 4 mb/d, met almost entirely by drawing commercial and strategic stocks. Inventories are the shock absorber.",
+     "body": "With Hormuz effectively shut, the IMF put the March to May 2026 oil deficit at about 4 mb/d, after demand cuts and extra non-Gulf output, and it was met by drawing commercial and strategic stocks. Inventories are the shock absorber.",
      "source": "IMF, July 2026"
     },
     "2": {
@@ -1183,7 +1183,7 @@
     "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent physical Dated Brent to a record $144 in April and triggered a record 400 mb IEA stock release.",
     "**Sanctions** on Russia, Iran and Venezuela reroute flows rather than remove them. They create discounts, shadow fleets and screening work for Compliance and Ops on every deal.",
     "**Strikes, accidents and weather** also cut supply. US Gulf hurricanes shut offshore output and refineries; mine accidents and drone attacks on refineries hit metals and products.",
-    "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials usually move more than flat price.",
+    "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials often move further than flat price, in relative terms.",
     "Know the **price history**: each big shock moved flat price, spreads, physical diffs and freight differently. A **risk premium** fades if barrels keep flowing, and **COT managed-money** data shows how crowded a move is."
    ],
    "cards": {
@@ -2815,7 +2815,7 @@
    "category": 16,
    "keyPoints": [
     "**Gunvor** was founded in 2000 by Torbjörn Törnqvist and Gennady Timchenko and grew on Russian oil. Timchenko sold out in 2014, before US sanctions hit him. Its main trading office is Geneva.",
-    "In November 2025 Gunvor bid for Lukoil's foreign assets after US sanctions on Lukoil. The US Treasury called it **the Kremlin's puppet**, and Gunvor withdrew the bid within days.",
+    "In late October 2025 Gunvor bid for Lukoil's foreign assets after US sanctions on Lukoil. The US Treasury called it **the Kremlin's puppet**, and Gunvor withdrew the bid on 6 November.",
     "In December 2025 Törnqvist sold his stake in a **management buyout** valued at about $5bn, funded partly by his own loan. **Gary Pedersen**, a Houston-based American, became CEO.",
     "On 2 October 2026 Gunvor became **Centalion**. It plans to move its legal home from Cyprus to Singapore, keeps trading hubs in Geneva, Houston and Singapore, and is buying US gas assets.",
     "Geneva hosts other houses too. **Litasco**, Lukoil's trading arm, shrank fast after the 2025 sanctions. Producer and major arms such as TotalEnergies' trading arm also trade from Geneva.",
@@ -3450,7 +3450,7 @@
       },
       {
        "key": "C",
-       "text": "They only hire from Swiss universities"
+       "text": "They trade only financial contracts"
       },
       {
        "key": "D",

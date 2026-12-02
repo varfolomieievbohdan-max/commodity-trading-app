@@ -734,7 +734,7 @@
     }
    ],
    "answer": "A",
-   "why": "Netting turns many deals into one sum, so you are not paying gross while only claiming gross.",
+   "why": "Netting turns many deals into one sum, so you do not pay in full on trades you lose while waiting for a share of an insolvent estate on trades you win.",
    "point": 4
   },
   {

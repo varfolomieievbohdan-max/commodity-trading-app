@@ -6,7 +6,7 @@
    "category": 9,
    "keyPoints": [
     "Ships are sized by **deadweight (dwt)**, the weight they can carry. Crude tankers come in three main classes: **VLCC** (about 2 million barrels), **Suezmax** (about 1 million) and **Aframax** (about 600,000 to 750,000). The class tells you the cargo size.",
-    "Clean products move on **LR2** (cargoes of about 75,000 to 90,000 tonnes), **LR1** (about 55,000 to 65,000 tonnes) and **MR** tankers (about 35,000 to 40,000 tonnes). The MR is the workhorse of gasoline and diesel trade.",
+    "Clean products move on **LR2** (cargoes of about 75,000 to 90,000 tonnes), **LR1** (about 55,000 to 65,000 tonnes) and **MR** tankers (cargoes of about 30,000 to 40,000 tonnes). The MR is the workhorse of gasoline and diesel trade.",
     "Gas carriers are sized in **cubic metres (cbm)**. A standard **LNG carrier** holds about 170,000 to 180,000 cbm, roughly 3.7 to 4 million MMBtu of energy; a **VLGC** carries about 44,000 tonnes of LPG.",
     "Metals ride on **dry bulk** ships, from Capesize (about 180,000 dwt) down to Supramax and **Handysize**, which carry most concentrate parcels. Refined metal, such as copper cathode, mostly moves in **containers** or as break bulk.",
     "Bigger ships mean cheaper freight per barrel, but **draft** (depth below the waterline), length and beam decide where a ship can go. A full VLCC cannot load at most US Gulf docks (the deal sets who pays for reverse lightering) or transit Suez laden."
@@ -235,11 +235,11 @@
      "options": [
       {
        "key": "A",
-       "text": "Plan reverse lightering to top it up offshore"
+       "text": "Who arranges and pays for reverse lightering"
       },
       {
        "key": "B",
-       "text": "Ignore it, since the FOB buyer charters"
+       "text": "Nothing, as the dock will load it fully"
       },
       {
        "key": "C",
@@ -251,7 +251,7 @@
       }
      ],
      "answer": "A",
-     "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated.",
+     "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is accepted.",
      "point": 4
     },
     {
@@ -395,7 +395,7 @@
     "Ships are fixed through **shipbrokers**. A deal agreed **on subjects** (such as vetting or management approval) is not binding until the subjects are lifted and the ship is **fully fixed**. The broker then sends a recap.",
     "Tanker freight is quoted in **Worldscale**: a percentage of a published flat rate in $/tonne for each route, so WS 100 equals the flat rate. Freight can also be a **lump sum**. Owners compare earnings as **TCE**, in $/day.",
     "In the arb sheet, freight is turned into $/barrel, $/tonne or $/MMBtu and taken off the destination price. A move of a few Worldscale points can open or shut an arb, so traders may hedge with **forward freight agreements (FFAs)**.",
-    "A **voyage estimate** adds up bunkers (tonnes a day x days x price), port costs, canal dues and, on EU voyages, **EU ETS** allowances: 100% of 2026 emissions must be covered. The CP's **ETS clause** says who pays."
+    "A **voyage estimate** adds up bunkers (tonnes a day x days x price), port costs, canal dues and **EU ETS** allowances: from 2026 emissions, 100% within the EU and 50% on voyages into or out of it. The CP's **ETS clause** says who pays."
    ],
    "cards": {
     "0": {
@@ -502,7 +502,7 @@
       ],
       [
        "EU ETS, 50% (voyage leaves the EU)",
-       "1,635 t x $80 = about $131,000"
+       "1,635 t x €68 (about $80 at 1.17) = about $131,000"
       ],
       [
        "Total voyage costs",
@@ -890,7 +890,7 @@
     "When laytime runs out, the charterer pays **demurrage** per day, pro rata. Asbatankvoy halves the rate for some delays, such as storms or strikes. Most tanker CPs pay no **despatch**.",
     "Orders must stay within the CP: named ports, ranges and routes. Leaving the agreed route without right is **deviation**; it can put the owner in breach and threaten insurance. Ops agrees any change with the owner in writing.",
     "The CP and the sale contract must fit together. If your buyer's contract has shorter laytime, a lower rate or a shorter **time bar** (CPs often allow 90 days for a documented claim), you lose the difference. Aim for **back-to-back** terms.",
-    "**NOR** wording decides who pays for waiting. Under a **berth charter** the ship only arrives at the berth, unless the CP says **WIBON** (whether in berth or not) or the berth must be reachable on arrival. Asbatankvoy lets NOR count from the usual anchorage."
+    "**NOR** wording decides who pays for waiting. On a **berth charter** the ship arrives only at the berth unless the CP says **WIBON**; a **reachable on arrival** clause makes the charterer pay damages for the wait. Asbatankvoy allows NOR at the anchorage, with laytime from 6 hours later or berthing, if sooner."
    ],
    "cards": {
     "0": {
@@ -992,7 +992,7 @@
       ],
       [
        "Reachable on arrival",
-       "Charterer must have a berth the ship can reach at once"
+       "Charterer pays damages for any wait for a berth"
       ],
       [
        "Pumping warranty",
@@ -1334,7 +1334,7 @@
     },
     {
      "type": "scenario",
-     "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners claim demurrage for all of it. What do you argue?",
+     "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners count all 40 hours against laytime and claim demurrage. What do you argue?",
      "options": [
       {
        "key": "A",
@@ -1354,8 +1354,8 @@
       }
      ],
      "answer": "A",
-     "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage.",
-     "point": 2
+     "why": "Under the pumping warranty (24 hours, or 100 psi at the manifold), time lost to the ship's own poor pumping comes off laytime and demurrage.",
+     "point": 5
     },
     {
      "type": "tf",
@@ -1780,11 +1780,11 @@
    "title": "Chokepoints and routes",
    "category": 9,
    "keyPoints": [
-    "A **chokepoint** is a narrow sea passage that much trade must use. The biggest for oil are **Malacca** (about 23 mb/d) and **Hormuz** (about 20 mb/d). If one closes, ships take longer routes or cargoes stop.",
+    "A **chokepoint** is a narrow sea passage that much trade must use. The biggest for oil are **Malacca** (about 23 mb/d) and **Hormuz** (about 20 mb/d, plus about a fifth of world LNG). If one closes, ships take longer routes or cargoes stop.",
     "The Red Sea route runs through **Bab el-Mandeb** and the **Suez Canal**, with the SUMED pipeline. Houthi attacks from late 2023 halved oil flows there in 2024, sending ships round the **Cape of Good Hope**.",
     "The **Panama Canal** links the US Gulf with Asia and the Pacific coast; the **Turkish Straits** carry Black Sea and Caspian oil. Panama's locks need fresh water, and drought in 2023 cut transits.",
     "Longer routes raise **tonne-miles**: each voyage ties up a ship for more days, so fewer ships are free and **freight rates** jump. The arb must absorb the extra freight, insurance and days of financing.",
-    "In 2026 **Hormuz** became a war zone. After strikes on Iran began on 28 February, flows fell to about 2.7 mb/d in March to May, and the **IEA** released a record 400 million barrels. By November, Gulf flows were back to about 75-85% of normal."
+    "In 2026 **Hormuz** became a war zone. From 28 February flows fell to about 2.7 mb/d in March to May; only Saudi Arabia's **East-West pipeline to Yanbu** and the UAE's **Habshan-Fujairah** line bypassed it. The IEA released a record 400 million barrels, and by November flows were back to 75-85% of normal."
    ],
    "cards": {
     "0": {
@@ -2590,7 +2590,7 @@
      "options": [
       {
        "key": "A",
-       "text": "Accept it and find another loading option"
+       "text": "Accept it and give orders for a safe port"
       },
       {
        "key": "B",

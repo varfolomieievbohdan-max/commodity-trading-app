@@ -13854,7 +13854,7 @@
    "US physical gas trades under the **NAESB Base Contract** (2006 version). Houston desks deal daily with many counterparties, so each pair signs one NAESB, tailored by **Special Provisions**, and each deal is a short **Transaction Confirmation**.",
    "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** and confirm each spot cargo. Physical metals have no industry master: deals use the recap and **house GTCs**.",
    "**ISDA** Master Agreements, usually the 2002 version, cover OTC derivatives such as swaps and options. A **Schedule** tailors it, and a **Credit Support Annex (CSA)** sets how collateral moves between the parties.",
-   "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade and net them into **one amount**. Without a master, the firm depends on local insolvency law, and an administrator may **cherry-pick** the trades it wins.",
+   "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade and net them into **one amount**. Without a master, the firm depends on local insolvency law, and a liquidator or trustee may **cherry-pick** the trades it wins.",
    "The **hierarchy**: the confirmation usually overrides the master for that trade. Ops and the back office check each confirmation against the booking, because the master's terms govern everything the confirmation leaves out."
   ],
   "rank": "senior",
@@ -15637,7 +15637,7 @@
   "category": 9,
   "keyPoints": [
    "Ships are sized by **deadweight (dwt)**, the weight they can carry. Crude tankers come in three main classes: **VLCC** (about 2 million barrels), **Suezmax** (about 1 million) and **Aframax** (about 600,000 to 750,000). The class tells you the cargo size.",
-   "Clean products move on **LR2** (cargoes of about 75,000 to 90,000 tonnes), **LR1** (about 55,000 to 65,000 tonnes) and **MR** tankers (about 35,000 to 40,000 tonnes). The MR is the workhorse of gasoline and diesel trade.",
+   "Clean products move on **LR2** (cargoes of about 75,000 to 90,000 tonnes), **LR1** (about 55,000 to 65,000 tonnes) and **MR** tankers (cargoes of about 30,000 to 40,000 tonnes). The MR is the workhorse of gasoline and diesel trade.",
    "Gas carriers are sized in **cubic metres (cbm)**. A standard **LNG carrier** holds about 170,000 to 180,000 cbm, roughly 3.7 to 4 million MMBtu of energy; a **VLGC** carries about 44,000 tonnes of LPG.",
    "Metals ride on **dry bulk** ships, from Capesize (about 180,000 dwt) down to Supramax and **Handysize**, which carry most concentrate parcels. Refined metal, such as copper cathode, mostly moves in **containers** or as break bulk.",
    "Bigger ships mean cheaper freight per barrel, but **draft** (depth below the waterline), length and beam decide where a ship can go. A full VLCC cannot load at most US Gulf docks (the deal sets who pays for reverse lightering) or transit Suez laden."
@@ -15816,7 +15816,7 @@
      },
      {
       "key": "B",
-      "text": "Ignore it, since the FOB buyer charters"
+      "text": "Nothing, as the dock will load it fully"
      },
      {
       "key": "C",
@@ -15824,11 +15824,11 @@
      },
      {
       "key": "D",
-      "text": "Plan reverse lightering to top it up offshore"
+      "text": "Who arranges and pays for reverse lightering"
      }
     ],
     "answer": "D",
-    "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated.",
+    "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is accepted.",
     "point": 4,
     "id": "9.1-q7",
     "rank": "senior"
@@ -15992,7 +15992,7 @@
    "Ships are fixed through **shipbrokers**. A deal agreed **on subjects** (such as vetting or management approval) is not binding until the subjects are lifted and the ship is **fully fixed**. The broker then sends a recap.",
    "Tanker freight is quoted in **Worldscale**: a percentage of a published flat rate in $/tonne for each route, so WS 100 equals the flat rate. Freight can also be a **lump sum**. Owners compare earnings as **TCE**, in $/day.",
    "In the arb sheet, freight is turned into $/barrel, $/tonne or $/MMBtu and taken off the destination price. A move of a few Worldscale points can open or shut an arb, so traders may hedge with **forward freight agreements (FFAs)**.",
-   "A **voyage estimate** adds up bunkers (tonnes a day x days x price), port costs, canal dues and, on EU voyages, **EU ETS** allowances: 100% of 2026 emissions must be covered. The CP's **ETS clause** says who pays."
+   "A **voyage estimate** adds up bunkers (tonnes a day x days x price), port costs, canal dues and **EU ETS** allowances: from 2026 emissions, 100% within the EU and 50% on voyages into or out of it. The CP's **ETS clause** says who pays."
   ],
   "rank": "senior",
   "questions": [
@@ -16407,7 +16407,7 @@
    "When laytime runs out, the charterer pays **demurrage** per day, pro rata. Asbatankvoy halves the rate for some delays, such as storms or strikes. Most tanker CPs pay no **despatch**.",
    "Orders must stay within the CP: named ports, ranges and routes. Leaving the agreed route without right is **deviation**; it can put the owner in breach and threaten insurance. Ops agrees any change with the owner in writing.",
    "The CP and the sale contract must fit together. If your buyer's contract has shorter laytime, a lower rate or a shorter **time bar** (CPs often allow 90 days for a documented claim), you lose the difference. Aim for **back-to-back** terms.",
-   "**NOR** wording decides who pays for waiting. Under a **berth charter** the ship only arrives at the berth, unless the CP says **WIBON** (whether in berth or not) or the berth must be reachable on arrival. Asbatankvoy lets NOR count from the usual anchorage."
+   "**NOR** wording decides who pays for waiting. On a **berth charter** the ship arrives only at the berth unless the CP says **WIBON**; a **reachable on arrival** clause makes the charterer pay damages for the wait. Asbatankvoy allows NOR at the anchorage, with laytime from 6 hours later or berthing, if sooner."
   ],
   "rank": "senior",
   "questions": [
@@ -16776,29 +16776,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners claim demurrage for all of it. What do you argue?",
+    "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners count all 40 hours against laytime and claim demurrage. What do you argue?",
     "options": [
      {
       "key": "A",
-      "text": "Time lost to slow pumping is the owner's"
+      "text": "The receivers must pay the extra time"
      },
      {
       "key": "B",
-      "text": "Demurrage is due in full, as agreed"
-     },
-     {
-      "key": "C",
       "text": "Laytime never started, so nothing is due"
      },
      {
+      "key": "C",
+      "text": "Time lost to slow pumping is the owner's"
+     },
+     {
       "key": "D",
-      "text": "The receivers must pay the extra time"
+      "text": "Demurrage is due in full, as agreed"
      }
     ],
-    "answer": "A",
-    "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage.",
-    "point": 2,
-    "id": "9.3-q18",
+    "answer": "C",
+    "why": "Under the pumping warranty (24 hours, or 100 psi at the manifold), time lost to the ship's own poor pumping comes off laytime and demurrage.",
+    "point": 5,
+    "id": "9.3-q20",
     "rank": "senior"
    },
    {
@@ -17168,11 +17168,11 @@
   "title": "Chokepoints and routes",
   "category": 9,
   "keyPoints": [
-   "A **chokepoint** is a narrow sea passage that much trade must use. The biggest for oil are **Malacca** (about 23 mb/d) and **Hormuz** (about 20 mb/d). If one closes, ships take longer routes or cargoes stop.",
+   "A **chokepoint** is a narrow sea passage that much trade must use. The biggest for oil are **Malacca** (about 23 mb/d) and **Hormuz** (about 20 mb/d, plus about a fifth of world LNG). If one closes, ships take longer routes or cargoes stop.",
    "The Red Sea route runs through **Bab el-Mandeb** and the **Suez Canal**, with the SUMED pipeline. Houthi attacks from late 2023 halved oil flows there in 2024, sending ships round the **Cape of Good Hope**.",
    "The **Panama Canal** links the US Gulf with Asia and the Pacific coast; the **Turkish Straits** carry Black Sea and Caspian oil. Panama's locks need fresh water, and drought in 2023 cut transits.",
    "Longer routes raise **tonne-miles**: each voyage ties up a ship for more days, so fewer ships are free and **freight rates** jump. The arb must absorb the extra freight, insurance and days of financing.",
-   "In 2026 **Hormuz** became a war zone. After strikes on Iran began on 28 February, flows fell to about 2.7 mb/d in March to May, and the **IEA** released a record 400 million barrels. By November, Gulf flows were back to about 75-85% of normal."
+   "In 2026 **Hormuz** became a war zone. From 28 February flows fell to about 2.7 mb/d in March to May; only Saudi Arabia's **East-West pipeline to Yanbu** and the UAE's **Habshan-Fujairah** line bypassed it. The IEA released a record 400 million barrels, and by November flows were back to 75-85% of normal."
   ],
   "rank": "senior",
   "questions": [
@@ -17914,7 +17914,7 @@
      },
      {
       "key": "C",
-      "text": "Accept it and find another loading option"
+      "text": "Accept it and give orders for a safe port"
      },
      {
       "key": "D",
@@ -19352,7 +19352,7 @@
    "How a sample is taken decides what it proves. An **automatic line sample** at the manifold collects small amounts in step with the flow; tank samples are drawn at set levels; a **first-foot** sample checks the first cargo in a ship's tanks for contamination. Sealed **retained samples** are kept for disputes.",
    "For concentrates, each side assays its own sample; if results differ by more than the **splitting limit**, a sealed sample goes to an **umpire** lab. The contract then says how the final figure is set: often the umpire's figure if it falls between the two, otherwise the party figure closest to it.",
    "At loading, the ship's figure, less its **OBQ** (on-board quantity before loading), is adjusted by its **VEF** and compared with shore. At discharge the **ROB** (remaining on board) is measured. If the gap is outside normal tolerance, a **letter of protest** is issued.",
-   "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge. Both are compared on a net basis: **free water** under the oil and **BS&W** (sediment and water in suspension) are deducted. Only losses beyond the contract allowance can be claimed."
+   "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge. Both are compared on a net basis, corrected to a standard temperature (60°F or 15°C): **free water** under the oil and **BS&W** (sediment and water in suspension) are deducted. Only losses beyond the contract allowance can be claimed."
   ],
   "rank": "senior",
   "questions": [
@@ -19767,23 +19767,23 @@
     "options": [
      {
       "key": "A",
-      "text": "Fuel rules restrict what can be added"
+      "text": "Importing countries' fuel specs"
      },
      {
       "key": "B",
-      "text": "Blended cargo cannot be insured"
+      "text": "The ship's charter party form"
      },
      {
       "key": "C",
-      "text": "Only refineries may blend products"
+      "text": "The LC's presentation period"
      },
      {
       "key": "D",
-      "text": "Blending is only allowed at sea"
+      "text": "The PRA's assessment methodology"
      }
     ],
     "answer": "A",
-    "why": "Rules in the EU, US and many importing countries limit components and final quality.",
+    "why": "Rules in the EU, US and importing countries such as ECOWAS limit components and final quality, whatever the sale contract says.",
     "point": 1,
     "id": "10.6-q2",
     "rank": "senior"
@@ -19906,7 +19906,7 @@
      },
      {
       "key": "B",
-      "text": "Use it but hide it from the inspector"
+      "text": "Use it, but only as a small share of the blend"
      },
      {
       "key": "C",
@@ -22190,7 +22190,7 @@
   "category": 11,
   "keyPoints": [
    "Metals have their own Russia rules. In April 2024 the US and UK banned imports of new Russian **aluminium, copper and nickel**, and the LME stopped accepting metal from Russian producers made on or after **13 April 2024**.",
-   "The EU's **16th package** (February 2025) phased out imports of Russian **primary aluminium** over a year. The US already charged a **200% tariff** on Russian aluminium from March 2023. Each regime covers metal differently, so check them all.",
+   "The EU's **16th package** (February 2025) phased out imports of Russian **primary aluminium** over a year; the ban has been complete since late February 2026. The US has charged a **200% tariff** on Russian aluminium since March 2023, still in force in 2026. Each regime covers metal differently, so check them all.",
    "So **origin and production date** are checked on every lot. The **certificate of origin**, the producer's **mill certificate** and LMEpassport records show where and when metal was made. Missing papers can block delivery or payment.",
    "Origin also drives cost: US **Section 232** tariffs on aluminium and copper products and the EU's **CBAM** depend on where and how metal was made. A wrong origin document means a wrong duty bill, or goods held at customs.",
    "**Forced labour** laws now reach metals. The US **UFLPA** (2022) presumes goods linked to **Xinjiang** are made with forced labour and bars them, and the EU Forced Labour Regulation applies from **December 2027**. Trace the smelter, not just the trader."
@@ -22381,7 +22381,7 @@
      }
     ],
     "answer": "C",
-    "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out.",
+    "why": "Metal made after 13 April 2024 cannot go on warrant, and the EU has banned imports of Russian primary aluminium since February 2026.",
     "point": 1,
     "id": "11.7-q7",
     "rank": "senior"
@@ -22427,7 +22427,7 @@
      },
      {
       "key": "C",
-      "text": "Ship it via Canada to save time"
+      "text": "Ship it if the smelter has an LME brand listing"
      },
      {
       "key": "D",
@@ -22555,7 +22555,7 @@
      }
     ],
     "answer": "B",
-    "why": "US Section 232 tariffs and the EU's CBAM depend on where and how metal was made, so a wrong origin paper means a wrong duty bill or a customs hold.",
+    "why": "US Section 232 duty now depends on where the metal was smelted and cast, so a wrong origin paper means a wrong duty bill or goods held by US customs.",
     "point": 3,
     "id": "11.7-q17",
     "rank": "senior"
@@ -23407,7 +23407,7 @@
      }
     ],
     "answer": "A",
-    "why": "Netting turns many deals into one sum, so you are not paying gross while only claiming gross.",
+    "why": "Netting turns many deals into one sum, so you do not pay in full on trades you lose while waiting for a share of an insolvent estate on trades you win.",
     "point": 4,
     "id": "12.3-q5",
     "rank": "senior"
@@ -24678,7 +24678,7 @@
    "A **put** gives the right to sell at a strike price; a **call** the right to buy. The buyer pays a **premium** and can lose no more than that. A put sets a **floor** under a long cargo or a producer's output.",
    "A **collar** buys a put and sells a call, often at zero net premium: the floor is paid for by giving up gains above the cap. Miners and producers use collars in **hedging programmes** for future output.",
    "**Delta** is how much an option's value moves for a $1 move in the underlying. Risk shows options as **delta-equivalent lots**, so 100 puts with a delta of −0.4 count as about 40 lots short.",
-   "LME forwards settle on their prompt date, so unrealised gains and losses are covered by **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
+   "LME forwards settle on their prompt date, so unrealised losses before then are covered with collateral as **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
    "Houses fund themselves with a **revolving credit facility** (RCF), usually unsecured and on Loan Market Association (LMA) terms, and a **borrowing base**: loans secured on stock and receivables at an agreed **advance rate**, reported to the banks every month or more often.",
    "In a **metal repo** a bank buys stock and the trader buys it back later at a higher price. A **collateral manager agreement** (CMA) has an independent firm hold the goods to the bank's order. Qingdao showed both fail if no one checks the metal."
   ],
@@ -25383,7 +25383,7 @@
    "**Gasoline** demand peaks in the US **driving season** (Memorial Day to Labor Day), when a low-evaporation summer grade (lower **RVP**) is required. **Heating oil** peaks in winter. Stocks are built ahead of each peak.",
    "The EU banned Russian products on **5 February 2023**. Europe now buys diesel from the **US Gulf, India and the Middle East**, while Russian diesel goes to **Turkey, Brazil and Africa**: longer voyages and new arbs.",
    "The **US Gulf Coast** is a giant product export hub, shipping gasoline and diesel to **Mexico and Latin America** and diesel to Europe. In 2026 the US also became a net jet exporter.",
-   "**Bunkers** are ship fuel. Since **IMO 2020**, ships must burn fuel with at most 0.5% sulphur (**VLSFO**) unless they have scrubbers. **Singapore** is the biggest bunkering port."
+   "**Bunkers** are ship fuel. Since **IMO 2020**, ships must burn fuel with at most 0.5% sulphur (**VLSFO**), or 0.10% inside **emission control areas**, unless they have scrubbers. **Singapore** is the biggest bunkering port."
   ],
   "rank": "senior",
   "questions": [
@@ -27392,29 +27392,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude flows to Asia?",
+    "prompt": "You are the TA. Dangote switches part of its crude slate from Nigerian grades to US WTI. What happens to Nigerian grades?",
     "options": [
      {
       "key": "A",
-      "text": "They stop, as the EFS bans arbitrage"
+      "text": "They switch to Dubai-linked pricing"
      },
      {
       "key": "B",
-      "text": "They shrink, as Dubai-linked crude is cheaper"
+      "text": "Dangote takes all of them at a premium"
      },
      {
       "key": "C",
-      "text": "Nothing, as the EFS only affects products"
+      "text": "More must be exported, so their diffs weaken"
      },
      {
       "key": "D",
-      "text": "They grow, as Brent-linked crude is cheaper"
+      "text": "Nothing, as Dangote buys only products"
      }
     ],
-    "answer": "B",
-    "why": "A wide EFS makes Brent-linked crude dear for Asian buyers, so the arb east closes.",
+    "answer": "C",
+    "why": "Barrels a local refinery no longer takes must find buyers in Europe and Asia, so sellers cut differentials to Dated.",
     "point": 2,
-    "id": "13.7-q10",
+    "id": "13.7-q17",
     "rank": "senior"
    },
    {
@@ -27493,7 +27493,7 @@
    "A long-term **SPA** (sale and purchase agreement) runs 15 to 20 years or more and fixes an **annual contract quantity (ACQ)**, a price formula and delivery terms. Spot cargoes trade under a **master agreement (MSPA)** plus a short confirmation per deal.",
    "Before each contract year, seller and buyer agree an **annual delivery programme (ADP)**: which cargoes, which dates, which ships. Ops lives by the ADP, because one moved slot ripples through ships, berths and storage tanks.",
    "**Take-or-pay** means the buyer pays for contracted volume it fails to take, within agreed tolerances; it is what lets projects borrow. US offtakers can **cancel** a cargo with notice but still pay the fixed fee: in 2020 they cancelled more than 100.",
-   "**Destination clauses** used to tie cargoes to one market. EU and Japanese competition authorities pushed back, so newer deals allow **diversion**, often with **profit-sharing** on DES cargoes. US FOB cargoes can go anywhere.",
+   "**Destination clauses** used to tie cargoes to one market. EU and Japanese competition authorities pushed back, so newer deals allow **diversion**; **profit-sharing** is now mostly limited to DES cargoes. US FOB cargoes can go anywhere.",
    "Pricing builds on lesson 4.5: **oil-indexed** deals pay a **slope** times a lagged Brent average plus a constant; US deals pay about 115% of Henry Hub plus a fixed **liquefaction fee**. Which is cheaper depends on oil and gas prices."
   ],
   "rank": "senior",
@@ -27601,7 +27601,7 @@
      }
     ],
     "answer": "B",
-    "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway.",
+    "why": "Beyond the agreed tolerance it pays for the shortfall anyway, though most SPAs let it lift that volume later as make-up gas.",
     "point": 2,
     "id": "13.8-q4",
     "rank": "senior"
@@ -27971,7 +27971,7 @@
      },
      {
       "key": "C",
-      "text": "Platts allocates a cargo by lottery"
+      "text": "They roll into next month's window"
      },
      {
       "key": "D",
@@ -29549,7 +29549,7 @@
    "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** usually means less free metal, but check who cancelled and why: one large holder moving metal off-warrant is not consumer demand. Read it with the LME's warrant and cash position reports.",
    "From 2010 to 2014, warehouses in **Detroit** (Goldman Sachs's Metro) and **Vlissingen** (Glencore's Pacorini) built queues of well over a year while earning rent. Users paid record premiums, and the LME later capped rent and linked load-in to load-out.",
    "Physical metal sells at **LME plus a premium** for location, form and duty status. Key benchmarks: **Rotterdam duty-paid** aluminium, the **US Midwest** premium, Japan's quarterly **MJP**, and China's copper **import (Yangshan) premium**.",
-   "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered. In copper, US **Section 232** tariffs (50% on semis from 1 August 2025, refined cathode exempt for now, a phased refined tariff flagged for 2027-28) drive the COMEX-LME spread and pull metal into the US.",
+   "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered. In copper, US **Section 232** tariffs (50% on semis from 1 August 2025, refined cathode exempt for now, a phased refined tariff flagged for 2027-28) drive the COMEX-LME spread and pull metal into the US. Since April 2026 Section 232 duty is charged on the full value of aluminium and copper products, with a lower rate for US-smelted metal.",
    "Hedging removes LME price risk, so the **physical trader's margin sits in the premium**: buy at one premium, sell at a higher one, net of freight, finance and storage. A TA tracks premiums as closely as the LME price."
   ],
   "rank": "senior",
@@ -29899,7 +29899,7 @@
   "keyPoints": [
    "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled all trades done that morning (about $12bn by value according to the court proceedings); English courts upheld the decision (High Court 2023, Court of Appeal October 2024).",
    "**Qingdao, 2014**: Dezheng Resources used fake receipts to pledge the same aluminium and copper to several lenders. Banks faced over $3bn of exposure, and founder **Chen Jihong** was jailed for 23 years in 2018.",
-   "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
+   "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. The fraud surfaced when the seller stopped buying cargoes back as promised. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
    "**LME stones, 2023**: inspectors found bags of stones instead of nickel behind nine warrants (about 54 t) owned by JPMorgan at an Access World warehouse in Rotterdam. Even exchange-approved metal needs checking.",
    "Lessons for operators: size positions to what you can **deliver and fund**, **inspect and assay** the metal not just the paper, know the warehouse and its controls, and **escalate** anything cheap or unusual."
   ],
@@ -30251,8 +30251,8 @@
    "Most physical metal prices on a **monthly average** of the LME cash settlement price. The hedge must average too: sell LME forwards for the QP month and buy back **1/n each pricing day**, or use **monthly average futures** or an **Asian swap**.",
    "A **QP option** lets one side declare the pricing month, say M+1 or M+3 after arrival. The declaring side will pick the cheaper or dearer month for itself, so the other side is **short an option** and the desk must value and hedge it; **TAPOs** are the LME's average-price options.",
    "In concentrates, hedge the **payable metal**, not the contained metal, and adjust when final assays and weights arrive. The **provisional invoice** pays 90 to 95% of provisional value; the final settles the rest after sampling, splitting limits and any **umpire**.",
-   "The LME polices squeezes. Holders of a **dominant position** in nearby warrants and cash must **lend** at capped spreads, daily **warrant and cash banding reports** show concentrations, and **15% daily price limits** apply on all metals since 2022.",
-   "Tariffs split prices. US **Section 232** put 50% on copper semis from 1 August 2025 but exempted cathode, so the **COMEX-LME arb** swung wildly; by November 2026 COMEX was about $85/t under LME. A TA watches the arb as closely as LME spreads."
+   "The LME polices squeezes. Holders of a **dominant position** in nearby warrants and cash must **lend** at capped spreads, daily **warrant and cash banding reports** show concentrations, and **daily price limits** cap each day's move: 12% for copper, aluminium, lead and zinc, 15% for nickel and tin.",
+   "Tariffs split prices. US **Section 232** put 50% on copper semis from 1 August 2025 but exempted cathode, so the **COMEX-LME arb** swung wildly. With no decision yet on a refined tariff for 2027, COMEX was about $85/t under LME in early November 2026. A TA watches the arb as closely as LME spreads."
   ],
   "rank": "senior",
   "questions": [
@@ -30366,38 +30366,38 @@
    },
    {
     "type": "mc",
-    "prompt": "What share of provisional value does a provisional invoice usually pay?",
+    "prompt": "In a copper concentrate deal, what share of provisional value does the provisional invoice usually pay?",
     "options": [
      {
       "key": "A",
-      "text": "90 to 95%"
-     },
-     {
-      "key": "B",
       "text": "100%"
      },
      {
+      "key": "B",
+      "text": "50%"
+     },
+     {
       "key": "C",
-      "text": "10 to 20%"
+      "text": "90 to 95%"
      },
      {
       "key": "D",
-      "text": "50%"
+      "text": "10 to 20%"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "The balance waits for final weights, assays and the QP price.",
     "point": 2,
-    "id": "14.7-q5",
+    "id": "14.7-q18",
     "rank": "senior"
    },
    {
     "type": "mc",
-    "prompt": "Since 2022, what daily price limit applies to LME metals?",
+    "prompt": "What daily price limit applies to LME copper and aluminium in 2026?",
     "options": [
      {
       "key": "A",
-      "text": "50%"
+      "text": "5%"
      },
      {
       "key": "B",
@@ -30405,17 +30405,17 @@
      },
      {
       "key": "C",
-      "text": "15%"
+      "text": "12%"
      },
      {
       "key": "D",
-      "text": "5%"
+      "text": "25%"
      }
     ],
     "answer": "C",
-    "why": "The LME introduced 15% daily limits on all metals after the nickel crisis.",
+    "why": "Limits came in after the 2022 nickel crisis. Copper and aluminium moved from 15% to 12% in July 2023, and lead and zinc followed in June 2026; nickel and tin stay at 15%.",
     "point": 3,
-    "id": "14.7-q6",
+    "id": "14.7-q19",
     "rank": "senior"
    },
    {
@@ -30447,15 +30447,15 @@
    },
    {
     "type": "scenario",
-    "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You hedged 2,275 t. What do you do?",
+    "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You are short 2,275 t on the LME as the hedge. What do you do?",
     "options": [
      {
       "key": "A",
-      "text": "Cancel the provisional invoice"
+      "text": "Sell another 25 t on the LME"
      },
      {
       "key": "B",
-      "text": "Buy back 25 t of the LME hedge"
+      "text": "Cancel the provisional invoice"
      },
      {
       "key": "C",
@@ -30463,13 +30463,13 @@
      },
      {
       "key": "D",
-      "text": "Sell another 25 t on the LME"
+      "text": "Buy back 25 t of the LME hedge"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "why": "You are now over-hedged by 25 t, so reduce the short.",
     "point": 2,
-    "id": "14.7-q8",
+    "id": "14.7-q20",
     "rank": "senior"
    },
    {
@@ -30609,7 +30609,7 @@
   "category": 15,
   "keyPoints": [
    "A **balance** sets supply (production plus imports) against demand. For crude, demand means **refinery runs**; for concentrate, **smelter runs**. The gap is the heart of every market view a TA is asked for.",
-   "The gap shows up in **inventories**. Builds mean surplus, draws mean deficit. Weekly stock data (EIA, ARA, LME) is how the desk checks whether a balance is right.",
+   "The gap shows up in **inventories**. Builds mean surplus, draws mean deficit. Desks also read stocks as **days of cover** (stocks ÷ daily demand). Weekly stock data (EIA, ARA, LME) is how the desk checks whether a balance is right.",
    "Refinery and smelter runs swing with **maintenance seasons**, mainly spring and autumn. An outage cuts demand for crude or concentrate but tightens the products or metal it would have made.",
    "Balances move **spreads** before flat price. A deficit draws stocks and pushes the curve into **backwardation**; a surplus builds stocks and opens **contango**. Physical differentials show where the tightness sits.",
    "To build a simple view, start from a published balance, adjust for what you see (outages, ship-tracking, runs), then test it against stocks and spreads. Always say what would change your mind."
@@ -31666,7 +31666,7 @@
    "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent physical Dated Brent to a record $144 in April and triggered a record 400 mb IEA stock release.",
    "**Sanctions** on Russia, Iran and Venezuela reroute flows rather than remove them. They create discounts, shadow fleets and screening work for Compliance and Ops on every deal.",
    "**Strikes, accidents and weather** also cut supply. US Gulf hurricanes shut offshore output and refineries; mine accidents and drone attacks on refineries hit metals and products.",
-   "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials usually move more than flat price.",
+   "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials often move further than flat price, in relative terms.",
    "Know the **price history**: each big shock moved flat price, spreads, physical diffs and freight differently. A **risk premium** fades if barrels keep flowing, and **COT managed-money** data shows how crowded a move is."
   ],
   "rank": "senior",
@@ -33124,7 +33124,7 @@
   "category": 16,
   "keyPoints": [
    "**Gunvor** was founded in 2000 by Torbjörn Törnqvist and Gennady Timchenko and grew on Russian oil. Timchenko sold out in 2014, before US sanctions hit him. Its main trading office is Geneva.",
-   "In November 2025 Gunvor bid for Lukoil's foreign assets after US sanctions on Lukoil. The US Treasury called it **the Kremlin's puppet**, and Gunvor withdrew the bid within days.",
+   "In late October 2025 Gunvor bid for Lukoil's foreign assets after US sanctions on Lukoil. The US Treasury called it **the Kremlin's puppet**, and Gunvor withdrew the bid on 6 November.",
    "In December 2025 Törnqvist sold his stake in a **management buyout** valued at about $5bn, funded partly by his own loan. **Gary Pedersen**, a Houston-based American, became CEO.",
    "On 2 October 2026 Gunvor became **Centalion**. It plans to move its legal home from Cyprus to Singapore, keeps trading hubs in Geneva, Houston and Singapore, and is buying US gas assets.",
    "Geneva hosts other houses too. **Litasco**, Lukoil's trading arm, shrank fast after the 2025 sanctions. Producer and major arms such as TotalEnergies' trading arm also trade from Geneva.",
@@ -33633,7 +33633,7 @@
      },
      {
       "key": "C",
-      "text": "They only hire from Swiss universities"
+      "text": "They trade only financial contracts"
      },
      {
       "key": "D",

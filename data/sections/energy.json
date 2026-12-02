@@ -30,7 +30,7 @@
       ],
       [
        "Western Canadian Select",
-       "Heavy sour, about 21° API, about 3.5% sulphur"
+       "Heavy sour, about 21° API, about 3.5 to 3.7% sulphur"
       ]
      ],
      "body": "Higher API means lighter. More sulphur means sour, which costs more to refine."
@@ -395,7 +395,7 @@
     "**Gasoline** demand peaks in the US **driving season** (Memorial Day to Labor Day), when a low-evaporation summer grade (lower **RVP**) is required. **Heating oil** peaks in winter. Stocks are built ahead of each peak.",
     "The EU banned Russian products on **5 February 2023**. Europe now buys diesel from the **US Gulf, India and the Middle East**, while Russian diesel goes to **Turkey, Brazil and Africa**: longer voyages and new arbs.",
     "The **US Gulf Coast** is a giant product export hub, shipping gasoline and diesel to **Mexico and Latin America** and diesel to Europe. In 2026 the US also became a net jet exporter.",
-    "**Bunkers** are ship fuel. Since **IMO 2020**, ships must burn fuel with at most 0.5% sulphur (**VLSFO**) unless they have scrubbers. **Singapore** is the biggest bunkering port."
+    "**Bunkers** are ship fuel. Since **IMO 2020**, ships must burn fuel with at most 0.5% sulphur (**VLSFO**), or 0.10% inside **emission control areas**, unless they have scrubbers. **Singapore** is the biggest bunkering port."
    ],
    "cards": {
     "0": {
@@ -2660,27 +2660,27 @@
     },
     {
      "type": "scenario",
-     "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude flows to Asia?",
+     "prompt": "You are the TA. Dangote switches part of its crude slate from Nigerian grades to US WTI. What happens to Nigerian grades?",
      "options": [
       {
        "key": "A",
-       "text": "They shrink, as Dubai-linked crude is cheaper"
+       "text": "More must be exported, so their diffs weaken"
       },
       {
        "key": "B",
-       "text": "They grow, as Brent-linked crude is cheaper"
+       "text": "Dangote takes all of them at a premium"
       },
       {
        "key": "C",
-       "text": "They stop, as the EFS bans arbitrage"
+       "text": "They switch to Dubai-linked pricing"
       },
       {
        "key": "D",
-       "text": "Nothing, as the EFS only affects products"
+       "text": "Nothing, as Dangote buys only products"
       }
      ],
      "answer": "A",
-     "why": "A wide EFS makes Brent-linked crude dear for Asian buyers, so the arb east closes.",
+     "why": "Barrels a local refinery no longer takes must find buyers in Europe and Asia, so sellers cut differentials to Dated.",
      "point": 2
     },
     {
@@ -2747,7 +2747,7 @@
     "A long-term **SPA** (sale and purchase agreement) runs 15 to 20 years or more and fixes an **annual contract quantity (ACQ)**, a price formula and delivery terms. Spot cargoes trade under a **master agreement (MSPA)** plus a short confirmation per deal.",
     "Before each contract year, seller and buyer agree an **annual delivery programme (ADP)**: which cargoes, which dates, which ships. Ops lives by the ADP, because one moved slot ripples through ships, berths and storage tanks.",
     "**Take-or-pay** means the buyer pays for contracted volume it fails to take, within agreed tolerances; it is what lets projects borrow. US offtakers can **cancel** a cargo with notice but still pay the fixed fee: in 2020 they cancelled more than 100.",
-    "**Destination clauses** used to tie cargoes to one market. EU and Japanese competition authorities pushed back, so newer deals allow **diversion**, often with **profit-sharing** on DES cargoes. US FOB cargoes can go anywhere.",
+    "**Destination clauses** used to tie cargoes to one market. EU and Japanese competition authorities pushed back, so newer deals allow **diversion**; **profit-sharing** is now mostly limited to DES cargoes. US FOB cargoes can go anywhere.",
     "Pricing builds on lesson 4.5: **oil-indexed** deals pay a **slope** times a lagged Brent average plus a constant; US deals pay about 115% of Henry Hub plus a fixed **liquefaction fee**. Which is cheaper depends on oil and gas prices."
    ],
    "cards": {
@@ -2789,7 +2789,7 @@
     "3": {
      "kind": "case",
      "title": "Japan's 2017 ruling",
-     "body": "In June 2017 the Japan Fair Trade Commission said destination restrictions in FOB LNG contracts were likely to breach competition law, and that DES deals should allow diversion. Sellers have since moved to more flexible terms.",
+     "body": "In June 2017 the Japan Fair Trade Commission said destination restrictions and profit-sharing in FOB LNG contracts were likely to breach competition law, and that DES sellers should not refuse a reasonable request to divert. Sellers have since moved to more flexible terms.",
      "source": "JFTC, 2017"
     },
     "4": {
@@ -2914,7 +2914,7 @@
       }
      ],
      "answer": "A",
-     "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway.",
+     "why": "Beyond the agreed tolerance it pays for the shortfall anyway, though most SPAs let it lift that volume later as make-up gas.",
      "point": 2
     },
     {
@@ -3186,10 +3186,10 @@
       ],
       [
        "If the EFS narrows to $1.00",
-       "WAF crude is $2.00 cheaper vs Dubai grades"
+       "WAF crude gains $2.00/bbl against Dubai grades, before freight and quality"
       ]
      ],
-     "body": "Illustrative. Add freight and quality, then compare delivered costs. A narrow EFS sends more Atlantic crude to Asia."
+     "body": "Illustrative. Brent-linked crude is still $1.00 dearer on flat price, but it has gained $2.00 of competitiveness. Add freight and quality, then compare delivered costs."
     }
    },
    "questions": [
@@ -3332,7 +3332,7 @@
       },
       {
        "key": "C",
-       "text": "Platts allocates a cargo by lottery"
+       "text": "They roll into next month's window"
       },
       {
        "key": "D",

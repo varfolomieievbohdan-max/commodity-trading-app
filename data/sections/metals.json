@@ -34,7 +34,7 @@
        "$16,140/t"
       ],
       [
-       "Lead",
+       "Lead (3M)",
        "$1,880/t"
       ],
       [
@@ -957,7 +957,7 @@
        "Usually 90-95% of this value against documents; balance on final"
       ]
      ],
-     "body": "Illustrative terms, no precious metal credits. In 2026 real TC/RCs were zero or negative, which raises the miner's net."
+     "body": "Illustrative terms, no precious metal credits. In 2026 real TC/RCs were zero or negative, which raises the miner's net. Round illustrative price, not the market level."
     }
    },
    "questions": [
@@ -1337,7 +1337,7 @@
        "≈ $38.5/t, ≈ $192,000 on 5,000 t"
       ]
      ],
-     "body": "Illustrative. The trader borrows (buys near, sells far) and stores the metal. It only pays if contango beats finance and rent."
+     "body": "Illustrative. The trader borrows (buys near, sells far) and stores the metal. It only pays if contango beats finance and rent. Round illustrative price, not the market level."
     },
     "3": {
      "kind": "example",
@@ -1685,7 +1685,7 @@
     "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** usually means less free metal, but check who cancelled and why: one large holder moving metal off-warrant is not consumer demand. Read it with the LME's warrant and cash position reports.",
     "From 2010 to 2014, warehouses in **Detroit** (Goldman Sachs's Metro) and **Vlissingen** (Glencore's Pacorini) built queues of well over a year while earning rent. Users paid record premiums, and the LME later capped rent and linked load-in to load-out.",
     "Physical metal sells at **LME plus a premium** for location, form and duty status. Key benchmarks: **Rotterdam duty-paid** aluminium, the **US Midwest** premium, Japan's quarterly **MJP**, and China's copper **import (Yangshan) premium**.",
-    "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered. In copper, US **Section 232** tariffs (50% on semis from 1 August 2025, refined cathode exempt for now, a phased refined tariff flagged for 2027-28) drive the COMEX-LME spread and pull metal into the US.",
+    "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered. In copper, US **Section 232** tariffs (50% on semis from 1 August 2025, refined cathode exempt for now, a phased refined tariff flagged for 2027-28) drive the COMEX-LME spread and pull metal into the US. Since April 2026 Section 232 duty is charged on the full value of aluminium and copper products, with a lower rate for US-smelted metal.",
     "Hedging removes LME price risk, so the **physical trader's margin sits in the premium**: buy at one premium, sell at a higher one, net of freight, finance and storage. A TA tracks premiums as closely as the LME price."
    ],
    "cards": {
@@ -2088,7 +2088,7 @@
    "keyPoints": [
     "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled all trades done that morning (about $12bn by value according to the court proceedings); English courts upheld the decision (High Court 2023, Court of Appeal October 2024).",
     "**Qingdao, 2014**: Dezheng Resources used fake receipts to pledge the same aluminium and copper to several lenders. Banks faced over $3bn of exposure, and founder **Chen Jihong** was jailed for 23 years in 2018.",
-    "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
+    "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. The fraud surfaced when the seller stopped buying cargoes back as promised. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
     "**LME stones, 2023**: inspectors found bags of stones instead of nickel behind nine warrants (about 54 t) owned by JPMorgan at an Access World warehouse in Rotterdam. Even exchange-approved metal needs checking.",
     "Lessons for operators: size positions to what you can **deliver and fund**, **inspect and assay** the metal not just the paper, know the warehouse and its controls, and **escalate** anything cheap or unusual."
    ],
@@ -2461,8 +2461,8 @@
     "Most physical metal prices on a **monthly average** of the LME cash settlement price. The hedge must average too: sell LME forwards for the QP month and buy back **1/n each pricing day**, or use **monthly average futures** or an **Asian swap**.",
     "A **QP option** lets one side declare the pricing month, say M+1 or M+3 after arrival. The declaring side will pick the cheaper or dearer month for itself, so the other side is **short an option** and the desk must value and hedge it; **TAPOs** are the LME's average-price options.",
     "In concentrates, hedge the **payable metal**, not the contained metal, and adjust when final assays and weights arrive. The **provisional invoice** pays 90 to 95% of provisional value; the final settles the rest after sampling, splitting limits and any **umpire**.",
-    "The LME polices squeezes. Holders of a **dominant position** in nearby warrants and cash must **lend** at capped spreads, daily **warrant and cash banding reports** show concentrations, and **15% daily price limits** apply on all metals since 2022.",
-    "Tariffs split prices. US **Section 232** put 50% on copper semis from 1 August 2025 but exempted cathode, so the **COMEX-LME arb** swung wildly; by November 2026 COMEX was about $85/t under LME. A TA watches the arb as closely as LME spreads."
+    "The LME polices squeezes. Holders of a **dominant position** in nearby warrants and cash must **lend** at capped spreads, daily **warrant and cash banding reports** show concentrations, and **daily price limits** cap each day's move: 12% for copper, aluminium, lead and zinc, 15% for nickel and tin.",
+    "Tariffs split prices. US **Section 232** put 50% on copper semis from 1 August 2025 but exempted cathode, so the **COMEX-LME arb** swung wildly. With no decision yet on a refined tariff for 2027, COMEX was about $85/t under LME in early November 2026. A TA watches the arb as closely as LME spreads."
    ],
    "cards": {
     "0": {
@@ -2492,14 +2492,14 @@
        "Short an option on the spread"
       ]
      ],
-     "body": "Illustrative. The trader hedges on the expected declaration and re-hedges when the buyer declares."
+     "body": "Illustrative. The trader hedges on the expected declaration and re-hedges when the buyer declares. The buyer declares before the QP starts, so it chooses on the forward curve, not on the final averages."
     },
     "2": {
      "kind": "math",
      "title": "Provisional and final payment",
      "rows": [
       [
-       "Provisional value (lesson 14.3)",
+       "Provisional value at a $10,000 provisional price (terms from lesson 14.3)",
        "$22,444,940"
       ],
       [
@@ -2535,7 +2535,7 @@
       ],
       [
        "Daily price limits",
-       "15% on all metals, since 2022"
+       "Brought in after 2022: now 12% for copper, aluminium, lead and zinc; 15% for nickel and tin"
       ],
       [
        "Position limits",
@@ -2547,7 +2547,7 @@
     "4": {
      "kind": "case",
      "title": "The copper tariff whipsaw",
-     "body": "Traders shipped record copper to the US in 2025 ahead of tariffs. When the 30 July 2025 proclamation exempted refined cathode, COMEX copper fell about 20% in a day and the arb collapsed. By November 2026 COMEX traded about $85/t below LME.",
+     "body": "Traders shipped record copper to the US in 2025 ahead of tariffs. When the 30 July 2025 proclamation exempted refined cathode, COMEX copper fell about 20% in a day and the arb collapsed. On 4 November 2026 COMEX traded about $85/t below LME, as the market priced a delay to any refined copper tariff.",
      "source": "S&P Global, November 2026; US proclamation, July 2025"
     }
    },
@@ -2654,7 +2654,7 @@
     },
     {
      "type": "mc",
-     "prompt": "What share of provisional value does a provisional invoice usually pay?",
+     "prompt": "In a copper concentrate deal, what share of provisional value does the provisional invoice usually pay?",
      "options": [
       {
        "key": "A",
@@ -2679,11 +2679,11 @@
     },
     {
      "type": "mc",
-     "prompt": "Since 2022, what daily price limit applies to LME metals?",
+     "prompt": "What daily price limit applies to LME copper and aluminium in 2026?",
      "options": [
       {
        "key": "A",
-       "text": "15%"
+       "text": "12%"
       },
       {
        "key": "B",
@@ -2691,7 +2691,7 @@
       },
       {
        "key": "C",
-       "text": "50%"
+       "text": "25%"
       },
       {
        "key": "D",
@@ -2699,7 +2699,7 @@
       }
      ],
      "answer": "A",
-     "why": "The LME introduced 15% daily limits on all metals after the nickel crisis.",
+     "why": "Limits came in after the 2022 nickel crisis. Copper and aluminium moved from 15% to 12% in July 2023, and lead and zinc followed in June 2026; nickel and tin stay at 15%.",
      "point": 3
     },
     {
@@ -2729,7 +2729,7 @@
     },
     {
      "type": "scenario",
-     "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You hedged 2,275 t. What do you do?",
+     "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You are short 2,275 t on the LME as the hedge. What do you do?",
      "options": [
       {
        "key": "A",

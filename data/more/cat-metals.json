@@ -1938,7 +1938,7 @@
   },
   {
    "type": "mc",
-   "prompt": "What share of provisional value does a provisional invoice usually pay?",
+   "prompt": "In a copper concentrate deal, what share of provisional value does the provisional invoice usually pay?",
    "options": [
     {
      "key": "A",
@@ -1963,11 +1963,11 @@
   },
   {
    "type": "mc",
-   "prompt": "Since 2022, what daily price limit applies to LME metals?",
+   "prompt": "What daily price limit applies to LME copper and aluminium in 2026?",
    "options": [
     {
      "key": "A",
-     "text": "15%"
+     "text": "12%"
     },
     {
      "key": "B",
@@ -1975,7 +1975,7 @@
     },
     {
      "key": "C",
-     "text": "50%"
+     "text": "25%"
     },
     {
      "key": "D",
@@ -1983,7 +1983,7 @@
     }
    ],
    "answer": "A",
-   "why": "The LME introduced 15% daily limits on all metals after the nickel crisis.",
+   "why": "Limits came in after the 2022 nickel crisis. Copper and aluminium moved from 15% to 12% in July 2023, and lead and zinc followed in June 2026; nickel and tin stay at 15%.",
    "point": 3
   },
   {
@@ -2013,7 +2013,7 @@
   },
   {
    "type": "scenario",
-   "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You hedged 2,275 t. What do you do?",
+   "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You are short 2,275 t on the LME as the hedge. What do you do?",
    "options": [
     {
      "key": "A",
