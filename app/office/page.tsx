@@ -55,7 +55,7 @@ export default function Office() {
         </Link>
         <span className="flex items-center gap-1.5 text-[13px] font-semibold">
           <StreakFlame lit={ready && didShiftToday(p)} />
-          {ready ? `${streak}-day streak` : ''}
+          {ready ? (streak ? `${streak}-day streak` : 'Start your streak today') : ''}
         </span>
       </div>
 
@@ -111,7 +111,9 @@ export default function Office() {
                     <span className="flex flex-col gap-0.5">
                       <span className={`font-serif leading-[1.1] text-cream ${isFloor ? 'text-2xl' : 'text-xl'}`}>{room.name}</span>
                       <span className="text-[11px] text-muted">
-                        {roomHasContent(room) ? `${room.short} · ${Math.round(share.share * 100)}% done` : 'Coming soon'}
+                        {roomHasContent(room)
+                          ? `${(p.track === 'ta' && room.id === 'traders-desk') || (p.track === 'ops' && room.id === 'operations-room') ? 'Your track' : room.short} · ${Math.round(share.share * 100)}% done`
+                          : 'Coming soon'}
                       </span>
                     </span>
                     {isFloor && <span className="text-[11px] tracking-[0.16em] text-brass">ENTER</span>}
@@ -119,7 +121,7 @@ export default function Office() {
                 </>
               ) : (
                 <span className="absolute bottom-3 left-3 flex flex-col gap-1 text-dim">
-                  <span className="text-[9px] tracking-[0.16em]">RANK {room.unlockRank}</span>
+                  <span className="text-[11px] tracking-[0.14em]">{roomHasContent(room) ? `RANK ${room.unlockRank}` : 'COMING LATER'}</span>
                   <span className="flex items-center gap-1.5 font-serif text-base leading-[1.1]">
                     {w > 150 && <Lock />}
                     {room.name}

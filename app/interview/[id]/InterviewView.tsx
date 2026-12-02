@@ -225,6 +225,11 @@ export function InterviewView({ id }: { id: RoomId }) {
                 </span>
               </div>
             </div>
+            <p className="m-0 text-[13px] leading-relaxed text-paper">
+              {score >= PASS
+                ? 'An offer counts toward your next promotion. Check the Career Ladder.'
+                : `Score ${Math.round(PASS * 100)}% or more for an offer: offers count toward promotion. You can sit it again any time.`}
+            </p>
             {missed.length > 0 && (
               <div>
                 <span className="label text-dim">Brush up on</span>

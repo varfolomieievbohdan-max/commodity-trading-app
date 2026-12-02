@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { Bar } from '@/components/Bar';
 import { BottomNav } from '@/components/BottomNav';
 import { Hanko } from '@/components/Hanko';
-import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
+import { RANKS, TOP_RANK, earnedRank, nextRankNeeds } from '@/lib/ranks';
 import { useHydrated, useProgress } from '@/lib/progress';
 
 export default function Career() {
@@ -52,11 +52,19 @@ export default function Career() {
                     <div key={n.label} className="mt-1 flex flex-col gap-1.5">
                       <Bar value={n.done / n.need} />
                       <span className="text-[11px] text-muted">
-                        {n.label}: {n.done} of {n.need} to promotion
+                        {n.href ? (
+                          <Link href={n.href} className="text-paper underline decoration-line3 underline-offset-4">
+                            {n.label}
+                          </Link>
+                        ) : (
+                          n.label
+                        )}
+                        : {n.done} of {n.need} to promotion
                       </span>
+                      {n.hint && n.done < n.need && <span className="text-[11px] text-dim">{n.hint}</span>}
                     </div>
                   ))}
-                  {rank >= 3 && <span className="text-[11px] text-muted">Legal Suite and Document Vault are open. Chartering, the Research Library and the map are being built.</span>}
+                  {rank >= TOP_RANK && <span className="text-[11px] text-muted">The top rank for now. The map, where Junior Traders run their own cargoes, and the Boardroom are being built.</span>}
                 </div>
               ) : (
                 <div className={`flex flex-col gap-1 pb-[22px] ${next ? '' : 'text-dim'}`}>
@@ -67,7 +75,7 @@ export default function Career() {
                   <span className="font-serif text-[22px]">{r.title}</span>
                   <span className={`text-xs ${next ? 'text-muted' : ''}`}>
                     {r.scope}
-                    {r.n === 2 && next ? '. Finish half of each to unlock Rank 3 rooms.' : ''}
+                    {r.n === 2 && next ? '. Finish half of each and earn one interview offer to reach Rank 3.' : ''}
                   </span>
                 </div>
               )}
