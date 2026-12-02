@@ -156,11 +156,11 @@
    "options": [
     {
      "key": "A",
-     "text": "Plan reverse lightering to top it up offshore"
+     "text": "Who arranges and pays for reverse lightering"
     },
     {
      "key": "B",
-     "text": "Ignore it, since the FOB buyer charters"
+     "text": "Nothing, as the dock will load it fully"
     },
     {
      "key": "C",
@@ -172,7 +172,7 @@
     }
    ],
    "answer": "A",
-   "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated.",
+   "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is accepted.",
    "point": 4
   },
   {
@@ -1000,7 +1000,7 @@
   },
   {
    "type": "scenario",
-   "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners claim demurrage for all of it. What do you argue?",
+   "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners count all 40 hours against laytime and claim demurrage. What do you argue?",
    "options": [
     {
      "key": "A",
@@ -1020,8 +1020,8 @@
     }
    ],
    "answer": "A",
-   "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage.",
-   "point": 2
+   "why": "Under the pumping warranty (24 hours, or 100 psi at the manifold), time lost to the ship's own poor pumping comes off laytime and demurrage.",
+   "point": 5
   },
   {
    "type": "tf",
@@ -1986,7 +1986,7 @@
    "options": [
     {
      "key": "A",
-     "text": "Accept it and find another loading option"
+     "text": "Accept it and give orders for a safe port"
     },
     {
      "key": "B",

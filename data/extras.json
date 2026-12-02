@@ -1857,9 +1857,9 @@
   },
   "5": {
    "kind": "number",
-   "value": "~$3.5bn",
+   "value": "~$3.85bn",
    "title": "owed by Hin Leong when it collapsed in 2020",
-   "body": "The Singapore oil trader owed more than 20 banks around $3.5bn. Its founder admitted it had hidden about $800m of futures losses. Credit checks and security such as LCs are how a desk avoids being on the wrong end.",
+   "body": "The Singapore oil trader owed 23 banks about $3.85bn. Its founder admitted it had hidden about $800m of futures losses. Credit checks and security such as LCs are how a desk avoids being on the wrong end.",
    "source": "Reuters, April 2020"
   },
   "6": {
@@ -3468,7 +3468,7 @@
   "4": {
    "kind": "case",
    "title": "Hin Leong",
-   "body": "Singapore's Hin Leong collapsed in April 2020 owing banks about $3.5bn. Some cargoes behind its financing did not exist or were pledged twice. In November 2024 founder OK Lim was sentenced to 17.5 years for cheating HSBC and abetting forgery; on appeal in 2026 the term was cut to 13.5 years.",
+   "body": "Singapore's Hin Leong collapsed in April 2020 owing 23 banks about $3.85bn. Some cargoes behind its financing did not exist or were pledged twice. In November 2024 founder OK Lim was sentenced to 17.5 years for cheating HSBC and abetting forgery; on appeal in 2026 the term was cut to 13.5 years.",
    "source": "Singapore Police Force, 2024; Singapore High Court, 2026"
   }
  },
@@ -3589,7 +3589,7 @@
     ],
     [
      "Western Canadian Select",
-     "Heavy sour, about 21° API, about 3.5% sulphur"
+     "Heavy sour, about 21° API, about 3.5 to 3.7% sulphur"
     ]
    ],
    "body": "Higher API means lighter. More sulphur means sour, which costs more to refine."
@@ -4139,7 +4139,7 @@
     ],
     [
      "Trader margin",
-     "= $2.00 per barrel"
+     "$2.00 per barrel"
     ]
    ],
    "body": "Illustrative. The refinery earns a fixed fee; the trader carries the crack spread risk and usually hedges it."
@@ -4284,10 +4284,10 @@
     ],
     [
      "Without a master",
-     "Administrator may cherry-pick: keep the trades it wins, abandon the rest"
+     "A liquidator or trustee may cherry-pick: perform the trades it wins and walk away from the rest"
     ]
    ],
-   "body": "Illustrative. English insolvency set-off of mutual debts is mandatory, but it depends on local law; the master gives contractual close-out and certainty across jurisdictions."
+   "body": "Illustrative. English insolvency set-off of mutual debts is automatic, but rules differ by country; the master gives contractual close-out and the same result everywhere."
   },
   "5": {
    "kind": "example",
@@ -4395,7 +4395,7 @@
      "$1.0m debit note to the buyer"
     ]
    ],
-   "body": "Illustrative. Cathode is often paid 100% provisionally; concentrates usually 90 to 95%. A lower final price would mean a credit note back to the buyer."
+   "body": "Illustrative, round price, not the market level. Cathode is often paid 100% provisionally; concentrates usually 90 to 95%. A lower final price would mean a credit note back to the buyer."
   },
   "4": {
    "kind": "number",
@@ -4977,7 +4977,7 @@
    "kind": "number",
    "value": "≈ 4 mb/d",
    "title": "Stocks took the hit",
-   "body": "With Hormuz effectively shut, the IMF put the March to May 2026 oil deficit at about 4 mb/d, met almost entirely by drawing commercial and strategic stocks. Inventories are the shock absorber.",
+   "body": "With Hormuz effectively shut, the IMF put the March to May 2026 oil deficit at about 4 mb/d, after demand cuts and extra non-Gulf output, and it was met by drawing commercial and strategic stocks. Inventories are the shock absorber.",
    "source": "IMF, July 2026"
   },
   "2": {
@@ -5687,7 +5687,7 @@
      "$16,140/t"
     ],
     [
-     "Lead",
+     "Lead (3M)",
      "$1,880/t"
     ],
     [
@@ -5972,7 +5972,7 @@
      "Usually 90-95% of this value against documents; balance on final"
     ]
    ],
-   "body": "Illustrative terms, no precious metal credits. In 2026 real TC/RCs were zero or negative, which raises the miner's net."
+   "body": "Illustrative terms, no precious metal credits. In 2026 real TC/RCs were zero or negative, which raises the miner's net. Round illustrative price, not the market level."
   }
  },
  "14.4": {
@@ -6034,7 +6034,7 @@
      "≈ $38.5/t, ≈ $192,000 on 5,000 t"
     ]
    ],
-   "body": "Illustrative. The trader borrows (buys near, sells far) and stores the metal. It only pays if contango beats finance and rent."
+   "body": "Illustrative. The trader borrows (buys near, sells far) and stores the metal. It only pays if contango beats finance and rent. Round illustrative price, not the market level."
   },
   "3": {
    "kind": "example",
@@ -6552,7 +6552,7 @@
      "1,000,000 bbl"
     ],
     [
-     "Outturn, before water",
+     "Outturn, after free water",
      "997,500 bbl"
     ],
     [
@@ -6817,7 +6817,7 @@
   "4": {
    "kind": "case",
    "title": "Hin Leong, 2020",
-   "body": "Singapore's Hin Leong sought court protection in April 2020 owing more than $3.5bn to more than 20 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
+   "body": "Singapore's Hin Leong sought court protection in April 2020 owing about $3.85bn to 23 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
    "source": "Reuters, 2020; Singapore Police Force, 2024; Singapore High Court, 2026"
   }
  },
@@ -6888,7 +6888,7 @@
     ],
     [
      "Hin Leong, 2020",
-     "More than $3.5bn owed to more than 20 banks; founder jailed"
+     "About $3.85bn owed to 23 banks; founder jailed"
     ],
     [
      "Trafigura nickel, 2023",
@@ -6928,6 +6928,10 @@
     [
      "OTC collateral",
      "Set by the credit agreement with the bank"
+    ],
+    [
+     "LME forwards",
+     "Losses covered as contingent variation margin, often via a broker credit line (lesson 14.4)"
     ]
    ],
    "body": "Margin protects the clearing house, not you. It must be paid even when the hedge is doing its job."
@@ -7289,7 +7293,7 @@
     ],
     [
      "EU ETS, 50% (voyage leaves the EU)",
-     "1,635 t x $80 = about $131,000"
+     "1,635 t x €68 (about $80 at 1.17) = about $131,000"
     ],
     [
      "Total voyage costs",
@@ -7403,7 +7407,7 @@
     ],
     [
      "Reachable on arrival",
-     "Charterer must have a berth the ship can reach at once"
+     "Charterer pays damages for any wait for a berth"
     ],
     [
      "Pumping warranty",
@@ -7685,7 +7689,7 @@
   "3": {
    "kind": "case",
    "title": "Japan's 2017 ruling",
-   "body": "In June 2017 the Japan Fair Trade Commission said destination restrictions in FOB LNG contracts were likely to breach competition law, and that DES deals should allow diversion. Sellers have since moved to more flexible terms.",
+   "body": "In June 2017 the Japan Fair Trade Commission said destination restrictions and profit-sharing in FOB LNG contracts were likely to breach competition law, and that DES sellers should not refuse a reasonable request to divert. Sellers have since moved to more flexible terms.",
    "source": "JFTC, 2017"
   },
   "4": {
@@ -7789,10 +7793,10 @@
     ],
     [
      "If the EFS narrows to $1.00",
-     "WAF crude is $2.00 cheaper vs Dubai grades"
+     "WAF crude gains $2.00/bbl against Dubai grades, before freight and quality"
     ]
    ],
-   "body": "Illustrative. Add freight and quality, then compare delivered costs. A narrow EFS sends more Atlantic crude to Asia."
+   "body": "Illustrative. Brent-linked crude is still $1.00 dearer on flat price, but it has gained $2.00 of competitiveness. Add freight and quality, then compare delivered costs."
   }
  },
  "11.7": {
@@ -7820,7 +7824,7 @@
     ],
     [
      "EU, February 2025",
-     "Primary aluminium imports phased out over a year"
+     "Primary aluminium imports phased out; fully banned from late February 2026"
     ]
    ],
    "body": "Older Russian metal already on warrant can still be delivered on the LME under conditions, but many buyers refuse it."
@@ -7856,8 +7860,8 @@
    "kind": "number",
    "value": "50%",
    "title": "US Section 232 tariff on aluminium",
-   "body": "In June 2025 the US doubled its Section 232 tariff on aluminium imports to 50%, and from August 2025 applied 50% to semi-finished copper products. Origin and content documents decide what is owed.",
-   "source": "The White House, 2025"
+   "body": "In June 2025 the US doubled its Section 232 tariff on aluminium to 50% and from August 2025 applied 50% to semi-finished copper. Since April 2026 the duty is charged on full value, at 50% or 25% depending on metal content, 10% if the metal was smelted and cast in the US, and 200% for Russian aluminium. Origin documents decide what is owed.",
+   "source": "The White House, 2025 and 2026"
   },
   "4": {
    "kind": "table",
@@ -7880,7 +7884,7 @@
      "US customs, EU buyers, banks"
     ]
    ],
-   "body": "The burden is on the importer to prove the supply chain is clean, so traders need the documents."
+   "body": "Under the UFLPA the importer must prove the supply chain is clean; under the EU rule authorities investigate, but buyers will still ask traders for the documents."
   }
  },
  "14.7": {
@@ -7911,14 +7915,14 @@
      "Short an option on the spread"
     ]
    ],
-   "body": "Illustrative. The trader hedges on the expected declaration and re-hedges when the buyer declares."
+   "body": "Illustrative. The trader hedges on the expected declaration and re-hedges when the buyer declares. The buyer declares before the QP starts, so it chooses on the forward curve, not on the final averages."
   },
   "2": {
    "kind": "math",
    "title": "Provisional and final payment",
    "rows": [
     [
-     "Provisional value (lesson 14.3)",
+     "Provisional value at a $10,000 provisional price (terms from lesson 14.3)",
      "$22,444,940"
     ],
     [
@@ -7954,7 +7958,7 @@
     ],
     [
      "Daily price limits",
-     "15% on all metals, since 2022"
+     "Brought in after 2022: now 12% for copper, aluminium, lead and zinc; 15% for nickel and tin"
     ],
     [
      "Position limits",
@@ -7966,7 +7970,7 @@
   "4": {
    "kind": "case",
    "title": "The copper tariff whipsaw",
-   "body": "Traders shipped record copper to the US in 2025 ahead of tariffs. When the 30 July 2025 proclamation exempted refined cathode, COMEX copper fell about 20% in a day and the arb collapsed. By November 2026 COMEX traded about $85/t below LME.",
+   "body": "Traders shipped record copper to the US in 2025 ahead of tariffs. When the 30 July 2025 proclamation exempted refined cathode, COMEX copper fell about 20% in a day and the arb collapsed. On 4 November 2026 COMEX traded about $85/t below LME, as the market priced a delay to any refined copper tariff.",
    "source": "S&P Global, November 2026; US proclamation, July 2025"
   }
  },
@@ -8036,7 +8040,7 @@
    "rows": [
     [
      "24%",
-     "FAME or used cooking oil biodiesel"
+     "FAME biodiesel, often made from used cooking oil (UCOME)"
     ],
     [
      "76%",
@@ -8065,19 +8069,19 @@
     ],
     [
      "Hedge",
-     "Buy 40 LME puts, strike $9,000, premium $200/t"
+     "Buy 40 LME puts, strike $13,000, premium $300/t"
     ],
     [
-     "Copper falls to $8,000",
+     "Copper falls to $12,000",
      "Stock −$1,000/t; put pays +$1,000/t"
     ],
     [
      "Net",
-     "Floor at $9,000 − $200 = $8,800/t"
+     "Floor at $13,000 − $300 = $12,700/t"
     ],
     [
      "Copper rises",
-     "Keep the upside, minus the $200 premium"
+     "Keep the upside, minus the $300 premium"
     ]
    ],
    "body": "Illustrative prices. 40 lots × 25 t = 1,000 t. The premium is the cost of keeping the upside."
@@ -8160,7 +8164,7 @@
   "5": {
    "kind": "case",
    "title": "Mercuria v Citi, 2015",
-   "body": "Citi had bought metal at Qingdao from Mercuria under repos, to be bought back later. After the 2014 fraud came to light, the London High Court ruled in 2015 that endorsed warehouse receipts were not good delivery of the metal. The two sides settled in 2016.",
+   "body": "Citi had bought metal at Qingdao from Mercuria under repos, to be bought back later. After the 2014 fraud came to light, the London High Court ruled in 2015 that endorsed warehouse receipts were not good delivery of the metal, so Citi lost its claim for about $270m. The two sides settled in 2016.",
    "source": "GTR, 2015 and 2018; [2015] EWHC 1481 (Comm)"
   }
  }

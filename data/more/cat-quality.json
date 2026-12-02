@@ -1586,23 +1586,23 @@
    "options": [
     {
      "key": "A",
-     "text": "Fuel rules restrict what can be added"
+     "text": "Importing countries' fuel specs"
     },
     {
      "key": "B",
-     "text": "Blended cargo cannot be insured"
+     "text": "The ship's charter party form"
     },
     {
      "key": "C",
-     "text": "Blending is only allowed at sea"
+     "text": "The PRA's assessment methodology"
     },
     {
      "key": "D",
-     "text": "Only refineries may blend products"
+     "text": "The LC's presentation period"
     }
    ],
    "answer": "A",
-   "why": "Rules in the EU, US and many importing countries limit components and final quality.",
+   "why": "Rules in the EU, US and importing countries such as ECOWAS limit components and final quality, whatever the sale contract says.",
    "point": 1
   },
   {
@@ -1719,7 +1719,7 @@
     },
     {
      "key": "C",
-     "text": "Use it but hide it from the inspector"
+     "text": "Use it, but only as a small share of the blend"
     },
     {
      "key": "D",

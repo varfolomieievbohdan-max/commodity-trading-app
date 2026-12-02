@@ -74,7 +74,7 @@
       ],
       [
        "Trader margin",
-       "= $2.00 per barrel"
+       "$2.00 per barrel"
       ]
      ],
      "body": "Illustrative. The refinery earns a fixed fee; the trader carries the crack spread risk and usually hedges it."
@@ -450,7 +450,7 @@
     "US physical gas trades under the **NAESB Base Contract** (2006 version). Houston desks deal daily with many counterparties, so each pair signs one NAESB, tailored by **Special Provisions**, and each deal is a short **Transaction Confirmation**.",
     "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** and confirm each spot cargo. Physical metals have no industry master: deals use the recap and **house GTCs**.",
     "**ISDA** Master Agreements, usually the 2002 version, cover OTC derivatives such as swaps and options. A **Schedule** tailors it, and a **Credit Support Annex (CSA)** sets how collateral moves between the parties.",
-    "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade and net them into **one amount**. Without a master, the firm depends on local insolvency law, and an administrator may **cherry-pick** the trades it wins.",
+    "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade and net them into **one amount**. Without a master, the firm depends on local insolvency law, and a liquidator or trustee may **cherry-pick** the trades it wins.",
     "The **hierarchy**: the confirmation usually overrides the master for that trade. Ops and the back office check each confirmation against the booking, because the master's terms govern everything the confirmation leaves out."
    ],
    "cards": {
@@ -538,10 +538,10 @@
       ],
       [
        "Without a master",
-       "Administrator may cherry-pick: keep the trades it wins, abandon the rest"
+       "A liquidator or trustee may cherry-pick: perform the trades it wins and walk away from the rest"
       ]
      ],
-     "body": "Illustrative. English insolvency set-off of mutual debts is mandatory, but it depends on local law; the master gives contractual close-out and certainty across jurisdictions."
+     "body": "Illustrative. English insolvency set-off of mutual debts is automatic, but rules differ by country; the master gives contractual close-out and the same result everywhere."
     },
     "5": {
      "kind": "example",
@@ -968,7 +968,7 @@
        "$1.0m debit note to the buyer"
       ]
      ],
-     "body": "Illustrative. Cathode is often paid 100% provisionally; concentrates usually 90 to 95%. A lower final price would mean a credit note back to the buyer."
+     "body": "Illustrative, round price, not the market level. Cathode is often paid 100% provisionally; concentrates usually 90 to 95%. A lower final price would mean a credit note back to the buyer."
     },
     "4": {
      "kind": "number",
@@ -3766,7 +3766,7 @@
    "category": 11,
    "keyPoints": [
     "Metals have their own Russia rules. In April 2024 the US and UK banned imports of new Russian **aluminium, copper and nickel**, and the LME stopped accepting metal from Russian producers made on or after **13 April 2024**.",
-    "The EU's **16th package** (February 2025) phased out imports of Russian **primary aluminium** over a year. The US already charged a **200% tariff** on Russian aluminium from March 2023. Each regime covers metal differently, so check them all.",
+    "The EU's **16th package** (February 2025) phased out imports of Russian **primary aluminium** over a year; the ban has been complete since late February 2026. The US has charged a **200% tariff** on Russian aluminium since March 2023, still in force in 2026. Each regime covers metal differently, so check them all.",
     "So **origin and production date** are checked on every lot. The **certificate of origin**, the producer's **mill certificate** and LMEpassport records show where and when metal was made. Missing papers can block delivery or payment.",
     "Origin also drives cost: US **Section 232** tariffs on aluminium and copper products and the EU's **CBAM** depend on where and how metal was made. A wrong origin document means a wrong duty bill, or goods held at customs.",
     "**Forced labour** laws now reach metals. The US **UFLPA** (2022) presumes goods linked to **Xinjiang** are made with forced labour and bars them, and the EU Forced Labour Regulation applies from **December 2027**. Trace the smelter, not just the trader."
@@ -3796,7 +3796,7 @@
       ],
       [
        "EU, February 2025",
-       "Primary aluminium imports phased out over a year"
+       "Primary aluminium imports phased out; fully banned from late February 2026"
       ]
      ],
      "body": "Older Russian metal already on warrant can still be delivered on the LME under conditions, but many buyers refuse it."
@@ -3832,8 +3832,8 @@
      "kind": "number",
      "value": "50%",
      "title": "US Section 232 tariff on aluminium",
-     "body": "In June 2025 the US doubled its Section 232 tariff on aluminium imports to 50%, and from August 2025 applied 50% to semi-finished copper products. Origin and content documents decide what is owed.",
-     "source": "The White House, 2025"
+     "body": "In June 2025 the US doubled its Section 232 tariff on aluminium to 50% and from August 2025 applied 50% to semi-finished copper. Since April 2026 the duty is charged on full value, at 50% or 25% depending on metal content, 10% if the metal was smelted and cast in the US, and 200% for Russian aluminium. Origin documents decide what is owed.",
+     "source": "The White House, 2025 and 2026"
     },
     "4": {
      "kind": "table",
@@ -3856,7 +3856,7 @@
        "US customs, EU buyers, banks"
       ]
      ],
-     "body": "The burden is on the importer to prove the supply chain is clean, so traders need the documents."
+     "body": "Under the UFLPA the importer must prove the supply chain is clean; under the EU rule authorities investigate, but buyers will still ask traders for the documents."
     }
    },
    "questions": [
@@ -4032,7 +4032,7 @@
       }
      ],
      "answer": "A",
-     "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out.",
+     "why": "Metal made after 13 April 2024 cannot go on warrant, and the EU has banned imports of Russian primary aluminium since February 2026.",
      "point": 1
     },
     {
@@ -4078,7 +4078,7 @@
       },
       {
        "key": "D",
-       "text": "Ship it via Canada to save time"
+       "text": "Ship it if the smelter has an LME brand listing"
       }
      ],
      "answer": "A",
@@ -4186,7 +4186,7 @@
       }
      ],
      "answer": "A",
-     "why": "US Section 232 tariffs and the EU's CBAM depend on where and how metal was made, so a wrong origin paper means a wrong duty bill or a customs hold.",
+     "why": "US Section 232 duty now depends on where the metal was smelted and cast, so a wrong origin paper means a wrong duty bill or goods held by US customs.",
      "point": 3
     }
    ]

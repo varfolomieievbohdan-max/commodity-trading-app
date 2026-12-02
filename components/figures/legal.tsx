@@ -182,7 +182,7 @@ function MetalTimeline() {
   const ev: [number, string, string, boolean][] = [
     [40, 'Mar 2023', 'US 200% tariff', true],
     [95, 'Apr 2024', 'US, UK ban; LME', false],
-    [150, 'Feb 2025', 'EU aluminium', true],
+    [150, 'Feb 2025', 'EU Al ban by 2026', true],
     [205, 'Jun 2025', 'US 232 at 50%', false],
     [255, 'Dec 2027', 'EU forced labour', true],
   ];

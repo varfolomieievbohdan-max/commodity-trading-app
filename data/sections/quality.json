@@ -1573,7 +1573,7 @@
     "How a sample is taken decides what it proves. An **automatic line sample** at the manifold collects small amounts in step with the flow; tank samples are drawn at set levels; a **first-foot** sample checks the first cargo in a ship's tanks for contamination. Sealed **retained samples** are kept for disputes.",
     "For concentrates, each side assays its own sample; if results differ by more than the **splitting limit**, a sealed sample goes to an **umpire** lab. The contract then says how the final figure is set: often the umpire's figure if it falls between the two, otherwise the party figure closest to it.",
     "At loading, the ship's figure, less its **OBQ** (on-board quantity before loading), is adjusted by its **VEF** and compared with shore. At discharge the **ROB** (remaining on board) is measured. If the gap is outside normal tolerance, a **letter of protest** is issued.",
-    "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge. Both are compared on a net basis: **free water** under the oil and **BS&W** (sediment and water in suspension) are deducted. Only losses beyond the contract allowance can be claimed."
+    "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge. Both are compared on a net basis, corrected to a standard temperature (60°F or 15°C): **free water** under the oil and **BS&W** (sediment and water in suspension) are deducted. Only losses beyond the contract allowance can be claimed."
    ],
    "cards": {
     "0": {
@@ -1630,7 +1630,7 @@
        "1,000,000 bbl"
       ],
       [
-       "Outturn, before water",
+       "Outturn, after free water",
        "997,500 bbl"
       ],
       [
@@ -2058,7 +2058,7 @@
      "rows": [
       [
        "24%",
-       "FAME or used cooking oil biodiesel"
+       "FAME biodiesel, often made from used cooking oil (UCOME)"
       ],
       [
        "76%",
@@ -2108,23 +2108,23 @@
      "options": [
       {
        "key": "A",
-       "text": "Fuel rules restrict what can be added"
+       "text": "Importing countries' fuel specs"
       },
       {
        "key": "B",
-       "text": "Blended cargo cannot be insured"
+       "text": "The ship's charter party form"
       },
       {
        "key": "C",
-       "text": "Blending is only allowed at sea"
+       "text": "The PRA's assessment methodology"
       },
       {
        "key": "D",
-       "text": "Only refineries may blend products"
+       "text": "The LC's presentation period"
       }
      ],
      "answer": "A",
-     "why": "Rules in the EU, US and many importing countries limit components and final quality.",
+     "why": "Rules in the EU, US and importing countries such as ECOWAS limit components and final quality, whatever the sale contract says.",
      "point": 1
     },
     {
@@ -2241,7 +2241,7 @@
       },
       {
        "key": "C",
-       "text": "Use it but hide it from the inspector"
+       "text": "Use it, but only as a small share of the blend"
       },
       {
        "key": "D",
