@@ -1,0 +1,1863 @@
+{
+ "17.1": [
+  {
+   "type": "mc",
+   "prompt": "Daily P&L on a trading desk is best described as:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Today's book value minus yesterday's"
+    },
+    {
+     "key": "B",
+     "text": "Cash received today minus cash paid"
+    },
+    {
+     "key": "C",
+     "text": "The margin on deals closed today only"
+    },
+    {
+     "key": "D",
+     "text": "Yesterday's P&L plus new deals booked"
+    }
+   ],
+   "answer": "A",
+   "why": "P&L comes from revaluing the whole book each night, not from cash moving.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "A cargo that has not been paid for yet cannot show any P&L.",
+   "answer": "False",
+   "why": "Mark-to-market shows gains and losses from the deal date, long before payment.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the junior trader. Your book is long 300,000 bbl of unhedged crude. Brent settles $2 higher and nothing else changes. What does tonight's P&L show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$600,000"
+    },
+    {
+     "key": "B",
+     "text": "−$600,000"
+    },
+    {
+     "key": "C",
+     "text": "Zero until the oil is sold"
+    },
+    {
+     "key": "D",
+     "text": "+$300,000"
+    }
+   ],
+   "answer": "A",
+   "why": "300,000 bbl × $2 = $600,000, shown as unrealised P&L tonight.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which P&L can still reverse tomorrow?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Unrealised P&L on open positions"
+    },
+    {
+     "key": "B",
+     "text": "Realised P&L on closed deals"
+    },
+    {
+     "key": "C",
+     "text": "Costs already invoiced and paid"
+    },
+    {
+     "key": "D",
+     "text": "P&L on a priced and settled cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "Unrealised P&L is a mark on open positions; it moves with the market until they close.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You bought 600,000 bbl at $70 and sold 400,000 bbl at $73. The market is now $72. What are your realised and unrealised P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1.2m realised, $0.4m unrealised"
+    },
+    {
+     "key": "B",
+     "text": "$1.6m realised, nothing unrealised"
+    },
+    {
+     "key": "C",
+     "text": "$0.8m realised, $0.4m unrealised"
+    },
+    {
+     "key": "D",
+     "text": "$1.2m realised, $1.2m unrealised"
+    }
+   ],
+   "answer": "A",
+   "why": "Sold barrels: 400,000 × $3 = $1.2m realised. Held barrels: 200,000 × $2 = $0.4m unrealised.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "P&L on a deal that has fully priced and closed is called ____ P&L.",
+   "answer": "realised",
+   "bank": [
+    "realised",
+    "unrealised",
+    "notional",
+    "forward"
+   ],
+   "why": "Realised P&L is locked in. Unrealised is still a mark on open positions.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "You hold a sale that prices in March. Where is it marked today?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At the March price on the curve"
+    },
+    {
+     "key": "B",
+     "text": "At today's prompt price"
+    },
+    {
+     "key": "C",
+     "text": "At the price agreed in the deal"
+    },
+    {
+     "key": "D",
+     "text": "At last month's average price"
+    }
+   ],
+   "answer": "A",
+   "why": "Each deal is marked at the forward price for its own month, so the curve shape counts.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "The trader sets the end-of-day marks for the book, because the trader knows the market best.",
+   "answer": "False",
+   "why": "Marks come from settlements or PRA assessments and are checked by risk. A trader marking their own book is a conflict of interest.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You bought 100,000 bbl for April delivery at a fixed $69. The curve shows Feb $72, Mar $71, Apr $70. What is the deal's MTM?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$100,000"
+    },
+    {
+     "key": "B",
+     "text": "+$300,000"
+    },
+    {
+     "key": "C",
+     "text": "+$200,000"
+    },
+    {
+     "key": "D",
+     "text": "−$100,000"
+    }
+   ],
+   "answer": "A",
+   "why": "Mark it at the April price: ($70 − $69) × 100,000 = $100,000. Using the prompt $72 would overstate it.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Trading houses usually carry commodity stock in the book at:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fair value, less costs to sell"
+    },
+    {
+     "key": "B",
+     "text": "The price they paid, until sold"
+    },
+    {
+     "key": "C",
+     "text": "The lower of cost or budget price"
+    },
+    {
+     "key": "D",
+     "text": "The prompt futures price only"
+    }
+   ],
+   "answer": "A",
+   "why": "Broker-traders may carry stock at fair value less costs to sell, so stock P&L moves every night.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You hold 50,000 t of diesel in ARA, bought at $680/t. ICE gasoil is $700 and your diesel is worth $5 under it. What is the unrealised P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$750,000"
+    },
+    {
+     "key": "B",
+     "text": "+$1,000,000"
+    },
+    {
+     "key": "C",
+     "text": "+$1,250,000"
+    },
+    {
+     "key": "D",
+     "text": "−$250,000"
+    }
+   ],
+   "answer": "A",
+   "why": "Mark = $700 − $5 = $695. Gain = $15 × 50,000 = $750,000. Forgetting the diff gives $1m.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "A wrong location or quality differential on stock can hide a loss until the stock is sold.",
+   "answer": "True",
+   "why": "The futures part of the mark is public; the diff is a judgement. If it is too generous, the loss appears only at sale.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Physical MTM is −$1.2m and futures MTM +$1.15m. Stock gains $0.15m and $0.05m of costs are booked. What is the day's P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$50,000"
+    },
+    {
+     "key": "B",
+     "text": "−$50,000"
+    },
+    {
+     "key": "C",
+     "text": "+$100,000"
+    },
+    {
+     "key": "D",
+     "text": "−$1,150,000"
+    }
+   ],
+   "answer": "A",
+   "why": "−1.2 + 1.15 + 0.15 − 0.05 = +0.05, so +$50,000.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "On a well hedged book, big physical MTM moves should be mostly offset by the hedge MTM.",
+   "answer": "True",
+   "why": "That is the point of the hedge. A big net move means part of the book is open or the hedge is in the wrong place.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Prices drop sharply. The physical MTM falls $2m, but the futures MTM shows no change at all. What do you check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether the hedge is booked and linked"
+    },
+    {
+     "key": "B",
+     "text": "Whether the cargo has loaded on time"
+    },
+    {
+     "key": "C",
+     "text": "Whether credit has raised the limit"
+    },
+    {
+     "key": "D",
+     "text": "Whether the freight rate has moved"
+    }
+   ],
+   "answer": "A",
+   "why": "A hedge that should gain $2m but shows nothing is likely missing, mislinked or in the wrong book.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "On a hedged book the physical MTM and the ____ MTM should largely cancel.",
+   "answer": "hedge",
+   "bank": [
+    "hedge",
+    "inventory",
+    "freight",
+    "credit"
+   ],
+   "why": "Physical and paper move in opposite directions; what is left is basis, stock and costs.",
+   "point": 4
+  }
+ ],
+ "17.2": [
+  {
+   "type": "mc",
+   "prompt": "What does a P&L explain add to the total P&L number?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Which risks made or lost the money"
+    },
+    {
+     "key": "B",
+     "text": "A forecast of tomorrow's P&L"
+    },
+    {
+     "key": "C",
+     "text": "The cash balance at the bank"
+    },
+    {
+     "key": "D",
+     "text": "The credit exposure per counterparty"
+    }
+   ],
+   "answer": "A",
+   "why": "The explain splits the total by driver, so the trader sees which position is working.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "If the total P&L for the day is flat, there is no need to run the explain.",
+   "answer": "False",
+   "why": "+$1m flat price and −$1m basis also nets to zero. That hides a hedge that is not working.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Splitting the day's P&L into flat price, spreads, freight, FX and costs is called P&L ____.",
+   "answer": "attribution",
+   "bank": [
+    "attribution",
+    "valuation",
+    "settlement",
+    "netting"
+   ],
+   "why": "Attribution and explain mean the same thing: assigning P&L to its causes.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are net long 200,000 bbl and Brent rises $1.50. You are also long 100 lots of the Feb/Mar spread (Feb minus Mar), which falls $0.20. What is the explained P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$280,000"
+    },
+    {
+     "key": "B",
+     "text": "+$300,000"
+    },
+    {
+     "key": "C",
+     "text": "+$320,000"
+    },
+    {
+     "key": "D",
+     "text": "+$100,000"
+    }
+   ],
+   "answer": "A",
+   "why": "Flat price +$300,000. Spread 100,000 bbl × −$0.20 = −$20,000. Total +$280,000.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "You are short 50,000 t of gasoil and the price falls $10/t. Flat price P&L is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$500,000"
+    },
+    {
+     "key": "B",
+     "text": "−$500,000"
+    },
+    {
+     "key": "C",
+     "text": "+$50,000"
+    },
+    {
+     "key": "D",
+     "text": "−$50,000"
+    }
+   ],
+   "answer": "A",
+   "why": "A short gains when price falls: 50,000 × $10 = $500,000.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "A spread position can lose money on a day when the flat price P&L is positive.",
+   "answer": "True",
+   "why": "Flat price and spreads are separate buckets. Prices can rise while the spread moves against you.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You sell 500,000 bbl at Dated +$1.20. The desk's mark for that differential is +$0.80. What does the explain show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$200,000 in new deals"
+    },
+    {
+     "key": "B",
+     "text": "+$600,000 in new deals"
+    },
+    {
+     "key": "C",
+     "text": "+$400,000 in the old book"
+    },
+    {
+     "key": "D",
+     "text": "Nothing until the cargo loads"
+    }
+   ],
+   "answer": "A",
+   "why": "Day-one P&L is ($1.20 − $0.80) × 500,000 = $200,000, shown under new deals.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Old book P&L means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Market moves on yesterday's positions"
+    },
+    {
+     "key": "B",
+     "text": "Losses on deals older than a year"
+    },
+    {
+     "key": "C",
+     "text": "P&L on deals with closed time bars"
+    },
+    {
+     "key": "D",
+     "text": "Day-one value of today's trades"
+    }
+   ],
+   "answer": "A",
+   "why": "Old book P&L is what the market did to positions you already held.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "A colleague books a new deal showing $3m of day-one P&L on a normal-sized cargo. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check the deal price and the mark used"
+    },
+    {
+     "key": "B",
+     "text": "Report it as profit to the trader"
+    },
+    {
+     "key": "C",
+     "text": "Move it into the old book tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Ask credit to raise the limit"
+    }
+   ],
+   "answer": "A",
+   "why": "Large day-one P&L is often a wrong price, wrong unit or wrong mark. Check before anyone celebrates.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "You sold a cargo CFR but have not fixed the ship. Freight rises $2/t. Where does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As a loss in the freight bucket"
+    },
+    {
+     "key": "B",
+     "text": "As a gain in the freight bucket"
+    },
+    {
+     "key": "C",
+     "text": "In the flat price bucket"
+    },
+    {
+     "key": "D",
+     "text": "Nowhere until the ship is fixed"
+    }
+   ],
+   "answer": "A",
+   "why": "On CFR the seller pays freight. The unfixed freight is marked, and a rise is a loss.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "A euro-priced sale cannot affect a dollar book's P&L once the price is fixed.",
+   "answer": "False",
+   "why": "The euro amount is fixed, but its dollar value moves with the exchange rate until it is hedged or paid.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "The explain shows a −$120,000 cost line today, but nothing moved in the market. What is the most likely cause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A demurrage or survey invoice was booked"
+    },
+    {
+     "key": "B",
+     "text": "The Brent price fell overnight"
+    },
+    {
+     "key": "C",
+     "text": "The hedge was rolled at a gain"
+    },
+    {
+     "key": "D",
+     "text": "A new deal was sold above the mark"
+    }
+   ],
+   "answer": "A",
+   "why": "Costs hit P&L when they are booked, whatever the market does.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Unexplained P&L of $5,000 on a large book is most likely:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rounding and timing of marks"
+    },
+    {
+     "key": "B",
+     "text": "A sign of hidden trades"
+    },
+    {
+     "key": "C",
+     "text": "Day-one P&L on new deals"
+    },
+    {
+     "key": "D",
+     "text": "A breach of the VaR limit"
+    }
+   ],
+   "answer": "A",
+   "why": "Small residuals come from rounding and marks taken at slightly different times.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "A large unexplained P&L should be chased the same day, even if it is a gain.",
+   "answer": "True",
+   "why": "An unexplained gain can be a booking error that reverses, or a sign of trades nobody approved.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "For three days in a row the explain leaves −$200,000 unexplained. What is the right step?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Escalate to risk and check bookings and marks"
+    },
+    {
+     "key": "B",
+     "text": "Book it as a cost and move on"
+    },
+    {
+     "key": "C",
+     "text": "Wait for month end to see if it reverses"
+    },
+    {
+     "key": "D",
+     "text": "Add hedges to cover the loss"
+    }
+   ],
+   "answer": "A",
+   "why": "A repeated residual is a red flag. Find the missing deal, wrong mark or hidden position now.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "A residual that cannot be assigned to any bucket is called ____ P&L.",
+   "answer": "unexplained",
+   "bank": [
+    "unexplained",
+    "realised",
+    "day-one",
+    "notional"
+   ],
+   "why": "Unexplained P&L is the gap between the total and the sum of the buckets.",
+   "point": 4
+  }
+ ],
+ "17.3": [
+  {
+   "type": "mc",
+   "prompt": "Why does the position report show exposure by month, not just in total?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A flat total can hide long and short months"
+    },
+    {
+     "key": "B",
+     "text": "Exchanges require a breakdown for every month traded"
+    },
+    {
+     "key": "C",
+     "text": "Credit limits are set per calendar month"
+    },
+    {
+     "key": "D",
+     "text": "Totals cannot be shown in an ETRM"
+    }
+   ],
+   "answer": "A",
+   "why": "Long March and short June nets to zero but loses if the curve changes shape.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "If the total net position is zero, the book has no price risk.",
+   "answer": "False",
+   "why": "Offsetting months still carry spread risk between them.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Net exposure shown per pricing month is the position by ____.",
+   "answer": "tenor",
+   "bank": [
+    "tenor",
+    "counterparty",
+    "region",
+    "grade"
+   ],
+   "why": "Tenor means the delivery or pricing period, such as March or Q2.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You bought 600,000 bbl at a fixed price and sold it at the average of 20 March pricing days. Eight days have priced. What is your physical position?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long 360,000 bbl"
+    },
+    {
+     "key": "B",
+     "text": "Long 240,000 bbl"
+    },
+    {
+     "key": "C",
+     "text": "Short 360,000 bbl"
+    },
+    {
+     "key": "D",
+     "text": "Long 600,000 bbl"
+    }
+   ],
+   "answer": "A",
+   "why": "Each pricing day fixes 30,000 bbl of the sale. 600,000 − 240,000 = 360,000 bbl still long.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "A floating-price sale adds flat price exposure:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Day by day, as each pricing day fixes"
+    },
+    {
+     "key": "B",
+     "text": "In full on the day the deal is signed"
+    },
+    {
+     "key": "C",
+     "text": "Only when the invoice is paid"
+    },
+    {
+     "key": "D",
+     "text": "Only once the cargo is discharged"
+    }
+   ],
+   "answer": "A",
+   "why": "Each quote in the pricing period fixes part of the price, so exposure builds day by day.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "If the B/L date moves, the pricing days can move too, which changes the position by month.",
+   "answer": "True",
+   "why": "Many formulas price around the B/L date. A new date can push days into another month.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Long 100,000 bbl in March and short 100,000 bbl in April is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flat outright, long the Mar/Apr spread"
+    },
+    {
+     "key": "B",
+     "text": "Long 200,000 bbl outright"
+    },
+    {
+     "key": "C",
+     "text": "Flat outright, short the Mar/Apr spread"
+    },
+    {
+     "key": "D",
+     "text": "Short the March outright price"
+    }
+   ],
+   "answer": "A",
+   "why": "Long the near month and short the far month is long the spread.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are long the Mar/Apr spread on 100,000 bbl. March rises $1.00 and April rises $0.70. What is your P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$30,000"
+    },
+    {
+     "key": "B",
+     "text": "+$100,000"
+    },
+    {
+     "key": "C",
+     "text": "−$30,000"
+    },
+    {
+     "key": "D",
+     "text": "+$170,000"
+    }
+   ],
+   "answer": "A",
+   "why": "The spread widened by $0.30. $0.30 × 100,000 = $30,000. The equal outright moves cancel.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "A book that is flat outright cannot lose money when the curve changes shape.",
+   "answer": "False",
+   "why": "If months are long and short against each other, a change in curve shape moves P&L.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You hold 200 Brent call lots (1,000 bbl each) with a delta of 0.5. How do they show in the position?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long 100,000 bbl"
+    },
+    {
+     "key": "B",
+     "text": "Long 200,000 bbl"
+    },
+    {
+     "key": "C",
+     "text": "Short 100,000 bbl"
+    },
+    {
+     "key": "D",
+     "text": "Long 50,000 bbl"
+    }
+   ],
+   "answer": "A",
+   "why": "200 × 1,000 × 0.5 = 100,000 bbl. Bought calls are long delta.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Why must the option position be refreshed every day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delta changes as the price moves"
+    },
+    {
+     "key": "B",
+     "text": "Options expire at the end of each day"
+    },
+    {
+     "key": "C",
+     "text": "Premiums are paid again every day"
+    },
+    {
+     "key": "D",
+     "text": "Exchanges reset strikes overnight"
+    }
+   ],
+   "answer": "A",
+   "why": "A call's delta rises as price rises, so its barrel equivalent changes.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are short 100 Brent lots against 200 call lots with a delta of 0.5. Prices rise and delta goes to 0.6. How do you stay flat?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sell 20 more Brent lots"
+    },
+    {
+     "key": "B",
+     "text": "Buy 20 more Brent lots"
+    },
+    {
+     "key": "C",
+     "text": "Sell 100 more Brent lots"
+    },
+    {
+     "key": "D",
+     "text": "Do nothing until expiry"
+    }
+   ],
+   "answer": "A",
+   "why": "The calls are now 120,000 bbl long. You are short 100 lots, so sell 20 more.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Your net position is long 300,000 bbl. What is your sensitivity?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$300,000 per $1/bbl"
+    },
+    {
+     "key": "B",
+     "text": "+$30,000 per $1/bbl"
+    },
+    {
+     "key": "C",
+     "text": "+$3,000,000 per $1/bbl"
+    },
+    {
+     "key": "D",
+     "text": "−$300,000 per $1/bbl"
+    }
+   ],
+   "answer": "A",
+   "why": "Sensitivity is volume × $1: 300,000 bbl gives $300,000 per dollar.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your book is long 2,000 t of copper and LME copper falls $150/t. What is the P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "−$300,000"
+    },
+    {
+     "key": "B",
+     "text": "−$30,000"
+    },
+    {
+     "key": "C",
+     "text": "+$300,000"
+    },
+    {
+     "key": "D",
+     "text": "−$150,000"
+    }
+   ],
+   "answer": "A",
+   "why": "2,000 t × $150 = $300,000, a loss on a long.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "A 600-lot short Brent hedge gains $600,000 when Brent falls $1.",
+   "answer": "True",
+   "why": "600 lots × 1,000 bbl × $1 = $600,000, a gain on a short.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "The P&L for a $1 move in price is the book's ____.",
+   "answer": "sensitivity",
+   "bank": [
+    "sensitivity",
+    "margin",
+    "basis",
+    "tenor"
+   ],
+   "why": "Sensitivity puts a dollar figure on the position, so books in different units compare.",
+   "point": 4
+  }
+ ],
+ "17.4": [
+  {
+   "type": "mc",
+   "prompt": "Which list makes up full carry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Storage, financing, insurance and losses"
+    },
+    {
+     "key": "B",
+     "text": "Storage, freight, demurrage and tax"
+    },
+    {
+     "key": "C",
+     "text": "Financing, margin calls and brokerage"
+    },
+    {
+     "key": "D",
+     "text": "Insurance, inspection and port dues"
+    }
+   ],
+   "answer": "A",
+   "why": "Full carry is every cost of holding the barrels from one month to the next.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "When the contango is narrower than full carry, storing the oil loses money.",
+   "answer": "True",
+   "why": "The spread you earn is less than the cost of holding, so the trade is negative.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "The 3-month contango is $1.80/bbl and your full carry for 3 months is $2.10/bbl. Your tank is empty. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do not store; the spread does not pay"
+    },
+    {
+     "key": "B",
+     "text": "Fill the tank; any contango pays"
+    },
+    {
+     "key": "C",
+     "text": "Store and sell the prompt month"
+    },
+    {
+     "key": "D",
+     "text": "Store and leave the oil unhedged"
+    }
+   ],
+   "answer": "A",
+   "why": "$1.80 − $2.10 = −$0.30/bbl. Rent the tank out or wait for a wider spread.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Crude is $80/bbl and your cost of funds is 6% a year. Roughly what does one month's financing cost?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.40/bbl"
+    },
+    {
+     "key": "B",
+     "text": "$0.35/bbl"
+    },
+    {
+     "key": "C",
+     "text": "$4.80/bbl"
+    },
+    {
+     "key": "D",
+     "text": "$0.04/bbl"
+    }
+   ],
+   "answer": "A",
+   "why": "6% a year is 0.5% a month. $80 × 0.5% = $0.40.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You store 1 mb of crude worth $70/bbl for 3 months, funded at 6% a year. What is the financing bill?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1.05m"
+    },
+    {
+     "key": "B",
+     "text": "$0.35m"
+    },
+    {
+     "key": "C",
+     "text": "$4.20m"
+    },
+    {
+     "key": "D",
+     "text": "$2.10m"
+    }
+   ],
+   "answer": "A",
+   "why": "$0.35/bbl a month × 3 months × 1,000,000 bbl = $1.05m.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Financing cost per barrel is the same whether oil is $40 or $80.",
+   "answer": "False",
+   "why": "Financing is a percentage of the cargo's value, so it doubles when the price doubles.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "Cargo value × interest rate × time gives the ____ cost.",
+   "answer": "financing",
+   "bank": [
+    "financing",
+    "storage",
+    "freight",
+    "demurrage"
+   ],
+   "why": "Financing is the cost of the money tied up in the stock.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You can buy prompt at $70 and sell June at $72.50. Storage, insurance and losses are $1.05/bbl and financing $1.05/bbl. What is the margin on 500,000 bbl?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$200,000"
+    },
+    {
+     "key": "B",
+     "text": "$1,250,000"
+    },
+    {
+     "key": "C",
+     "text": "$725,000"
+    },
+    {
+     "key": "D",
+     "text": "$400,000"
+    }
+   ],
+   "answer": "A",
+   "why": "$2.50 − $2.10 = $0.40/bbl. $0.40 × 500,000 = $200,000.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Once both legs of a cash and carry are fixed, what risk is left?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Costs, tank losses and the buyer paying"
+    },
+    {
+     "key": "B",
+     "text": "The flat price of the stored oil"
+    },
+    {
+     "key": "C",
+     "text": "The time spread between the two months"
+    },
+    {
+     "key": "D",
+     "text": "None at all; the margin is certain"
+    }
+   ],
+   "answer": "A",
+   "why": "Price and spread are locked. Higher costs, losses in tank and the buyer's credit are not.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "In a cash and carry trade, the trader makes money only if the flat price rises.",
+   "answer": "False",
+   "why": "Both legs are fixed, so flat price moves cancel. The margin is the spread minus carry.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "In backwardation, holding stock:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Costs carry and is worth less later"
+    },
+    {
+     "key": "B",
+     "text": "Earns the spread and covers the carry"
+    },
+    {
+     "key": "C",
+     "text": "Is free because later prices are lower"
+    },
+    {
+     "key": "D",
+     "text": "Is paid for by the forward curve"
+    }
+   ],
+   "answer": "A",
+   "why": "You pay to hold the oil and the curve values it lower later: a double cost.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "The curve is in steep backwardation and you hold 300,000 bbl above operating needs. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sell the surplus prompt and keep the minimum"
+    },
+    {
+     "key": "B",
+     "text": "Buy more prompt and store it for later"
+    },
+    {
+     "key": "C",
+     "text": "Sell the back months and keep the stock"
+    },
+    {
+     "key": "D",
+     "text": "Hold the stock and wait for contango"
+    }
+   ],
+   "answer": "A",
+   "why": "The market pays most for prompt oil. Sell it now and keep only what operations need.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "In backwardation, a trader who needs oil later can sell stock now and buy back cheaper forward.",
+   "answer": "True",
+   "why": "Later months are cheaper, so selling prompt and buying forward earns the backwardation.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does a wide contango tend to narrow as traders store?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prompt buying and dearer storage close the gap"
+    },
+    {
+     "key": "B",
+     "text": "Exchanges cap calendar spreads once tanks are full"
+    },
+    {
+     "key": "C",
+     "text": "Producers cut forward prices to match carry"
+    },
+    {
+     "key": "D",
+     "text": "Banks stop lending against oil in storage"
+    }
+   ],
+   "answer": "A",
+   "why": "Storage buying lifts the prompt, and storage and freight costs rise, until carry meets the spread.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "In March 2020 the Brent six-month spread was about $11.28/bbl and a six-month VLCC cost about $10.80/bbl, with financing on top. Is floating storage a clear win?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No: freight takes nearly all the spread"
+    },
+    {
+     "key": "B",
+     "text": "Yes: the spread is a record $11.28"
+    },
+    {
+     "key": "C",
+     "text": "Yes: oil is cheap, so financing is free"
+    },
+    {
+     "key": "D",
+     "text": "No: contango means prices will fall"
+    }
+   ],
+   "answer": "A",
+   "why": "$11.28 − $10.80 leaves under $0.50 before finance and insurance. That is a thin, risky margin.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Storing crude on a tanker at sea is called ____ storage.",
+   "answer": "floating",
+   "bank": [
+    "floating",
+    "onshore",
+    "strategic",
+    "bonded"
+   ],
+   "why": "Floating storage costs more than tanks, so it needs a steeper contango.",
+   "point": 4
+  }
+ ],
+ "17.5": [
+  {
+   "type": "mc",
+   "prompt": "A one-day 95% VaR of $2m means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 1 day in 20 should lose more than $2m"
+    },
+    {
+     "key": "B",
+     "text": "The book can never lose more than $2m a day"
+    },
+    {
+     "key": "C",
+     "text": "The book loses $2m on 95% of days"
+    },
+    {
+     "key": "D",
+     "text": "The worst possible day loses exactly $2m"
+    }
+   ],
+   "answer": "A",
+   "why": "VaR is a threshold. It says how often losses exceed it, not how big the worst day is.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your VaR is $825,000 on a long of 500,000 bbl. Volatility doubles and the position does not change. Roughly what is the VaR now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1.65m"
+    },
+    {
+     "key": "B",
+     "text": "$825,000"
+    },
+    {
+     "key": "C",
+     "text": "$412,500"
+    },
+    {
+     "key": "D",
+     "text": "$3.3m"
+    }
+   ],
+   "answer": "A",
+   "why": "VaR scales with volatility. Twice the daily move gives twice the VaR.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "VaR stays the same as long as the trader does not change the position.",
+   "answer": "False",
+   "why": "VaR also moves with volatility, so a calm book can breach its VaR limit in a crisis.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You run two books in the same month: A long 500,000 bbl, B short 500,000 bbl of the same grade. What is the combined VaR?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Close to zero"
+    },
+    {
+     "key": "B",
+     "text": "Twice book A's VaR"
+    },
+    {
+     "key": "C",
+     "text": "The same as book A's VaR"
+    },
+    {
+     "key": "D",
+     "text": "Half of book A's VaR"
+    }
+   ],
+   "answer": "A",
+   "why": "Equal and opposite positions offset, so the combined loss on a bad day is near zero.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "A limit on how many months forward you may trade is a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tenor limit"
+    },
+    {
+     "key": "B",
+     "text": "Stop-loss limit"
+    },
+    {
+     "key": "C",
+     "text": "Position limit"
+    },
+    {
+     "key": "D",
+     "text": "Credit limit"
+    }
+   ],
+   "answer": "A",
+   "why": "Tenor limits cap how far out the book can go, where prices are less liquid.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your mandate covers crude up to 12 months forward. A customer wants a fixed-price sale for delivery in 18 months. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask for approval before quoting"
+    },
+    {
+     "key": "B",
+     "text": "Quote it; physical deals are exempt"
+    },
+    {
+     "key": "C",
+     "text": "Quote it and hedge in month 12"
+    },
+    {
+     "key": "D",
+     "text": "Split it into two 9-month deals"
+    }
+   ],
+   "answer": "A",
+   "why": "The deal is outside your tenor limit. Approval comes first, not after.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "A limit that caps the loss allowed in a month before positions are cut is a ____ limit.",
+   "answer": "stop-loss",
+   "bank": [
+    "stop-loss",
+    "tenor",
+    "position",
+    "credit"
+   ],
+   "why": "A stop-loss turns a loss figure into a required action.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What usually happens when a limit is breached?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is reported at once, then cut or approved"
+    },
+    {
+     "key": "B",
+     "text": "It is noted and reviewed at year end"
+    },
+    {
+     "key": "C",
+     "text": "The trader may wait for prices to recover"
+    },
+    {
+     "key": "D",
+     "text": "Only the counterparty is told about it"
+    }
+   ],
+   "answer": "A",
+   "why": "Breaches are reported the same day. The position is reduced or a temporary increase is approved.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "A trader can be dismissed for hiding a limit breach, even if the position later makes money.",
+   "answer": "True",
+   "why": "Hiding a breach is a control failure. The profit does not change that.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your position limit use is 95% at 4pm. A broker offers a good deal that would take you to 110%. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get a temporary increase approved first"
+    },
+    {
+     "key": "B",
+     "text": "Do the deal and tell risk next week"
+    },
+    {
+     "key": "C",
+     "text": "Do the deal; it will price out soon"
+    },
+    {
+     "key": "D",
+     "text": "Book it in a colleague's book"
+    }
+   ],
+   "answer": "A",
+   "why": "Going over without approval is a breach. Ask risk and your head of desk before trading.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You have just hit your monthly stop-loss of $2m. You still believe the market will turn. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cut the position as agreed with risk"
+    },
+    {
+     "key": "B",
+     "text": "Double the position to win it back"
+    },
+    {
+     "key": "C",
+     "text": "Move the loss into next month's book"
+    },
+    {
+     "key": "D",
+     "text": "Stop the marks until prices recover"
+    }
+   ],
+   "answer": "A",
+   "why": "The stop exists for exactly this moment. Your view can be argued later, with less risk on.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Adding to a losing position is a good way to lower the average price and recover a stop-loss.",
+   "answer": "False",
+   "why": "Doubling up raises the risk just as you are proven wrong. Most big trading losses grew this way.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does risk act on the stop-loss number rather than on the trader's view?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A view can stay wrong longer than you can pay"
+    },
+    {
+     "key": "B",
+     "text": "Exchanges set the stop-loss level for each desk"
+    },
+    {
+     "key": "C",
+     "text": "Traders' views may not be recorded"
+    },
+    {
+     "key": "D",
+     "text": "Risk always has a better market view"
+    }
+   ],
+   "answer": "A",
+   "why": "Markets can move against a good thesis for months. The stop caps the damage while you wait.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "In January 2019 Sinopec disclosed a trading loss at Unipec of about:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$687 million"
+    },
+    {
+     "key": "B",
+     "text": "$68.7 million"
+    },
+    {
+     "key": "C",
+     "text": "$6.9 billion"
+    },
+    {
+     "key": "D",
+     "text": "$320 million"
+    }
+   ],
+   "answer": "A",
+   "why": "4.65bn yuan, about $687m, from losses as oil fell in late 2018.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Unipec's 2018 losses came as oil prices fell late in the year.",
+   "answer": "True",
+   "why": "Sinopec said futures positions lost money as prices dropped in the fourth quarter.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Risk monitors positions ____ of the trader, so a wrong view is caught early.",
+   "answer": "independently",
+   "bank": [
+    "independently",
+    "occasionally",
+    "voluntarily",
+    "privately"
+   ],
+   "why": "Independent risk control does not rely on the trader's own account of the book.",
+   "point": 4
+  }
+ ],
+ "17.6": [
+  {
+   "type": "scenario",
+   "prompt": "A 1 mb cargo waits 4 days over laytime at $50,000 a day demurrage. How much margin per barrel is lost?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.20/bbl"
+    },
+    {
+     "key": "B",
+     "text": "$0.05/bbl"
+    },
+    {
+     "key": "C",
+     "text": "$2.00/bbl"
+    },
+    {
+     "key": "D",
+     "text": "$0.50/bbl"
+    }
+   ],
+   "answer": "A",
+   "why": "4 × $50,000 = $200,000. Divided by 1,000,000 bbl is $0.20/bbl.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "How does a trader best stop demurrage from leaking margin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Match laytime and demurrage terms on both sides"
+    },
+    {
+     "key": "B",
+     "text": "Choose only ships with the lowest demurrage rate"
+    },
+    {
+     "key": "C",
+     "text": "Refuse to pay demurrage invoices on principle"
+    },
+    {
+     "key": "D",
+     "text": "Leave it to Ops once the cargo has discharged"
+    }
+   ],
+   "answer": "A",
+   "why": "Back-to-back terms let the trader claim from the buyer what it pays the owner.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Demurrage is a shipping cost, so it does not affect the trader's P&L.",
+   "answer": "False",
+   "why": "Demurrage is booked against the deal. It comes straight off the trader's margin.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You bought 1 mb on B/L figures at $70 and sold on outturn. Outturn is 997,000 bbl. What did the loss cost?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$210,000"
+    },
+    {
+     "key": "B",
+     "text": "$21,000"
+    },
+    {
+     "key": "C",
+     "text": "$70,000"
+    },
+    {
+     "key": "D",
+     "text": "$2.1m"
+    }
+   ],
+   "answer": "A",
+   "why": "3,000 bbl × $70 = $210,000.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Which terms leave a trader exposed to transit losses?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buying on B/L and selling on outturn"
+    },
+    {
+     "key": "B",
+     "text": "Buying and selling both on B/L figures"
+    },
+    {
+     "key": "C",
+     "text": "Buying on outturn and selling on B/L"
+    },
+    {
+     "key": "D",
+     "text": "Buying and selling both on outturn"
+    }
+   ],
+   "answer": "A",
+   "why": "You pay for the loaded quantity but are paid only for what arrives.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "An off-spec cargo can cost margin even when it is fully hedged.",
+   "answer": "True",
+   "why": "The hedge covers price, not quality. A discount or claim comes straight off the margin.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your cargo prices on the March average, but the hedge was put in February futures. What have you got?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A timing mismatch the trader never chose"
+    },
+    {
+     "key": "B",
+     "text": "A perfect hedge with a small roll cost"
+    },
+    {
+     "key": "C",
+     "text": "An over-hedge in barrels on the cargo"
+    },
+    {
+     "key": "D",
+     "text": "Credit exposure to the clearing house"
+    }
+   ],
+   "answer": "A",
+   "why": "The cargo and hedge now price on different months, so the Feb/Mar spread hits P&L.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "prompt": "A cargo and its hedge pricing on different quotes leaves ____ risk.",
+   "answer": "basis",
+   "bank": [
+    "basis",
+    "credit",
+    "freight",
+    "country"
+   ],
+   "why": "Basis is the gap between what the cargo prices on and what the hedge prices on.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You must hedge 25,350 t of gasoil in 100 t lots. What is the best you can do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "253 or 254 lots, leaving 50 t open"
+    },
+    {
+     "key": "B",
+     "text": "254 lots, which hedges the cargo exactly"
+    },
+    {
+     "key": "C",
+     "text": "2,535 lots, one for each 10 t"
+    },
+    {
+     "key": "D",
+     "text": "25 lots, rounded to the nearest 1,000 t"
+    }
+   ],
+   "answer": "A",
+   "why": "25,350 ÷ 100 = 253.5. Whole lots only, so 50 t stays open either way.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "You sell 600 Brent lots $0.03 below the price in your deal sheet. What did slippage cost?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$18,000"
+    },
+    {
+     "key": "B",
+     "text": "$1,800"
+    },
+    {
+     "key": "C",
+     "text": "$180,000"
+    },
+    {
+     "key": "D",
+     "text": "$600"
+    }
+   ],
+   "answer": "A",
+   "why": "600 × 1,000 bbl × $0.03 = $18,000.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Slippage only matters on large trades, so small hedges can be done at any price.",
+   "answer": "False",
+   "why": "Slippage is per barrel. Many small hedges done carelessly add up to a real cost.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "The buyer pays a $70m cargo 10 days late. Your cost of funds is 6% a year. Roughly what did the delay cost?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$115,000"
+    },
+    {
+     "key": "B",
+     "text": "$11,500"
+    },
+    {
+     "key": "C",
+     "text": "$420,000"
+    },
+    {
+     "key": "D",
+     "text": "$1.15m"
+    }
+   ],
+   "answer": "A",
+   "why": "$70m × 6% × 10/365 ≈ $115,000.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "You sell a cargo in dollars but pay port costs in euros. The euro strengthens. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Your costs in dollars rise"
+    },
+    {
+     "key": "B",
+     "text": "Your sale is worth more in dollars"
+    },
+    {
+     "key": "C",
+     "text": "Nothing; only the price is in dollars"
+    },
+    {
+     "key": "D",
+     "text": "Your costs in dollars fall"
+    }
+   ],
+   "answer": "A",
+   "why": "Each euro of cost now takes more dollars to pay.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Higher interest rates make it more expensive to carry the same cargo for the same time.",
+   "answer": "True",
+   "why": "Finance cost is value × rate × time. A higher rate means a bigger bill.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "When should freight and FX be fixed to protect the deal's margin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "When the deal is done"
+    },
+    {
+     "key": "B",
+     "text": "When the ship arrives"
+    },
+    {
+     "key": "C",
+     "text": "When the invoice is paid"
+    },
+    {
+     "key": "D",
+     "text": "At month-end close"
+    }
+   ],
+   "answer": "A",
+   "why": "Fixing at the deal date locks the costs the margin was built on.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your deal sheet showed a $1.00/bbl margin but the cargo closed at $0.42. What do you do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Run a post-deal review of each leak"
+    },
+    {
+     "key": "B",
+     "text": "Raise the margin target next time"
+    },
+    {
+     "key": "C",
+     "text": "Ask risk to reverse the costs"
+    },
+    {
+     "key": "D",
+     "text": "Book the gap as unexplained P&L"
+    }
+   ],
+   "answer": "A",
+   "why": "Name each leak and its cause, so the next deal sheet and contract fix it.",
+   "point": 5
+  },
+  {
+   "type": "fill",
+   "prompt": "Comparing a deal's planned costs with its actual costs after it closes is a ____ review.",
+   "answer": "post-deal",
+   "bank": [
+    "post-deal",
+    "pre-deal",
+    "credit",
+    "vetting"
+   ],
+   "why": "A post-deal review turns one cargo's leaks into better terms on the next.",
+   "point": 5
+  }
+ ]
+}

@@ -6,7 +6,7 @@ export const RANKS = [
   { n: 1, title: 'Analyst Intern', short: 'Intern', scope: 'Trading Floor: markets, players, lingo, pricing' },
   { n: 2, title: 'Trader Assistant or Operator', short: 'TA / Operator', scope: "Both tracks open: Trader's Desk and Operations Room" },
   { n: 3, title: 'Senior TA or Operator', short: 'Senior', scope: 'Chartering, Legal Suite, Document Vault, Research Library' },
-  { n: 4, title: 'Junior Trader', short: 'Junior Trader', scope: 'Your own book. The map, where you run cargoes yourself, is being built' },
+  { n: 4, title: 'Junior Trader', short: 'Junior Trader', scope: 'Junior Desk: P&L, running a book, strategies and structuring. The map, where you run cargoes yourself, is being built' },
   { n: 5, title: 'Head of Desk', short: 'Head of Desk', scope: 'Boardroom: strategy and risk. Coming later' },
 ];
 
@@ -16,7 +16,7 @@ export const PROMOTION_RULES = {
   toRank4: { rooms: ['chartering', 'legal-suite', 'document-vault', 'research-library'] as RoomId[], share: 0.75, offers: 2 },
 };
 
-/** Highest rank that can be earned today. Rank 5 (Boardroom) waits for its content. */
+/** Highest rank that can be earned today. Rank 5 (Head of Desk) waits for its content. */
 export const TOP_RANK = 4;
 
 export function roomShare(p: Progress, id: RoomId) {
