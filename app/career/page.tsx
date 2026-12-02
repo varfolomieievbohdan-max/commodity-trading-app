@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { useEffect, useRef } from 'react';
 import { Bar } from '@/components/Bar';
 import { BottomNav } from '@/components/BottomNav';
 import { Hanko } from '@/components/Hanko';
@@ -14,6 +15,11 @@ export default function Career() {
   const rank = ready ? earnedRank(p) : 1;
   const needs = ready ? nextRankNeeds(p) : [];
   const ladder = [...RANKS].reverse();
+  const hereRef = useRef<HTMLDivElement>(null);
+  // The ladder runs top rank first; bring your own card (and what it needs) into view.
+  useEffect(() => {
+    if (ready) hereRef.current?.scrollIntoView({ block: 'center' });
+  }, [ready]);
 
   return (
     <main className="flex min-h-dvh flex-col px-6 pb-28 pt-12">
@@ -26,7 +32,8 @@ export default function Career() {
       <ol className="flex flex-col">
         {ladder.map((r, i) => {
           const here = r.n === rank;
-          const next = r.n === rank + 1;
+          const later = r.n > TOP_RANK;
+          const next = r.n === rank + 1 && !later;
           const past = r.n < rank;
           return (
             <motion.li
@@ -41,7 +48,7 @@ export default function Career() {
                 {r.n !== 1 && <div className={`w-px grow ${past || here || next ? 'bg-brass' : 'bg-[#2E2C27]'}`} />}
               </div>
               {here ? (
-                <div className="mb-5 flex grow flex-col gap-2 rounded-[2px] border border-brass bg-panel2 p-3.5">
+                <div ref={hereRef} className="mb-5 flex grow flex-col gap-2 rounded-[2px] border border-brass bg-panel2 p-3.5">
                   <span className="text-[11px] tracking-[0.18em] text-brass">RANK {r.n} · YOU ARE HERE</span>
                   <div className="flex items-center justify-between">
                     <span className="font-serif text-2xl">{r.title}</span>
@@ -64,13 +71,13 @@ export default function Career() {
                       {n.hint && n.done < n.need && <span className="text-[11px] text-dim">{n.hint}</span>}
                     </div>
                   ))}
-                  {rank >= TOP_RANK && <span className="text-[11px] text-muted">The top rank for now. The map, where Junior Traders run their own cargoes, and the Boardroom are being built.</span>}
+                  {rank >= TOP_RANK && <span className="text-[11px] text-muted">The top rank for now.</span>}
                 </div>
               ) : (
                 <div className={`flex flex-col gap-1 pb-[22px] ${next ? '' : 'text-dim'}`}>
                   <span className={`text-[11px] tracking-[0.18em] ${next ? 'text-brass' : ''}`}>
                     RANK {r.n}
-                    {next ? ' · NEXT' : past ? ' · DONE' : ''}
+                    {later ? ' · COMING LATER' : next ? ' · NEXT' : past ? ' · DONE' : ''}
                   </span>
                   <span className="font-serif text-[22px]">{r.title}</span>
                   <span className={`text-xs ${next ? 'text-muted' : ''}`}>

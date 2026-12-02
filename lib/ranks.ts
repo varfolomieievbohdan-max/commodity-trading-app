@@ -51,7 +51,7 @@ function computedRank(p: Progress): number {
  * (earned under older, easier rules) is kept.
  */
 export function earnedRank(p: Progress): number {
-  return Math.min(TOP_RANK, Math.max(computedRank(p), p.demo ? 1 : Math.min(p.rank, 3)));
+  return Math.min(TOP_RANK, Math.max(computedRank(p), p.demo ? 1 : p.rank));
 }
 
 /** Rank used for opening doors. Demo mode opens everything that has content. */
@@ -83,14 +83,14 @@ export function nextRankNeeds(p: Progress): Need[] {
         const need = Math.ceil(s.total * R.toRank3.share);
         return { label: `${ROOMS.find((r) => r.id === id)!.name} lessons`, done: Math.min(s.done, need), need, href: `/room/${id}/` };
       }),
-      { label: 'Interview offers', done: Math.min(offers(p), R.toRank3.offers), need: R.toRank3.offers, hint: "Finish a room, then score 80% or more in the Head of Desk's interview." },
+      { label: 'Interview offers', done: Math.min(offers(p), R.toRank3.offers), need: R.toRank3.offers, hint: "Finish a room, then score 80% or more in the Head of Desk's interview. Quickest: the Trader's Desk (6 lessons)." },
     ];
   }
   if (rank === 3) {
     const l = lessonsIn(p, R.toRank4.rooms);
     const need = Math.ceil(l.total * R.toRank4.share);
     return [
-      { label: 'Rank 3 lessons', done: Math.min(l.done, need), need, hint: 'Chartering, Legal Suite, Document Vault and Research Library together.' },
+      { label: 'Rank 3 lessons', done: Math.min(l.done, need), need, hint: `Across the four rooms: ${R.toRank4.rooms.map((id) => { const s = roomShare(p, id); return `${ROOMS.find((r) => r.id === id)!.name} ${s.done}/${s.total}`; }).join(', ')}.` },
       { label: 'Rank 3 interview offers', done: Math.min(offers(p, R.toRank4.rooms), R.toRank4.offers), need: R.toRank4.offers, hint: 'Score 80% or more in the interviews of two rank 3 rooms.' },
     ];
   }

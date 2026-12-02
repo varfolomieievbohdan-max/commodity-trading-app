@@ -7,8 +7,11 @@ import { Bar } from '@/components/Bar';
 import { Hanko } from '@/components/Hanko';
 import { InterviewScene, type Mood } from '@/components/InterviewScene';
 import { Lock } from '@/components/Lock';
+import { PromotionGate } from '@/components/Promotion';
 import { getLesson, lessonOfQuestion, type Question } from '@/lib/content';
-import { INTERVIEW_LENGTH, PASS, coveredLessons, interviewOpen, pickInterview, reaction, verdict } from '@/lib/interview';
+import { INTERVIEW_LENGTH, PASS, canSitToday, coveredLessons, interviewOpen, pickInterview, reaction, verdict } from '@/lib/interview';
+import { nextLesson } from '@/lib/access';
+import { todayKey } from '@/lib/dates';
 import { XP, finishInterview, markMissed, useHydrated, useProgress } from '@/lib/progress';
 import { getRoom, roomLessons, type RoomId } from '@/lib/rooms';
 
@@ -91,6 +94,8 @@ export function InterviewView({ id }: { id: RoomId }) {
   const v = verdict(score);
   const missed = [...new Set(qs.filter((x) => results[x.id] === false).map((x) => lessonOfQuestion(x.id)))];
   const best = p.interviews?.[room.id]?.best;
+  const canSit = ready && canSitToday(p, room, todayKey());
+  const toLesson = ready && !open ? nextLesson(p, room) : undefined;
 
   const bubble =
     phase === 'intro'
@@ -168,14 +173,30 @@ export function InterviewView({ id }: { id: RoomId }) {
                   Questions come from {lessonsCovered} lessons you have covered. Misses go into your review pile; XP is paid when you beat your best.
                   {best !== undefined ? ` Your best so far: ${Math.round(best * 100)}%.` : ''}
                 </span>
-                <motion.button type="button" whileTap={{ scale: 0.98 }} onClick={start} className="mt-2 w-full bg-cream py-4 text-sm font-semibold tracking-[0.16em] text-ink">
-                  {best !== undefined ? 'SIT IT AGAIN' : 'BEGIN THE INTERVIEW'}
-                </motion.button>
+                {canSit ? (
+                  <motion.button type="button" whileTap={{ scale: 0.98 }} onClick={start} className="mt-2 w-full bg-cream py-4 text-sm font-semibold tracking-[0.16em] text-ink">
+                    {best !== undefined ? 'SIT IT AGAIN' : 'BEGIN THE INTERVIEW'}
+                  </motion.button>
+                ) : (
+                  <>
+                    <span className="text-xs text-paper">Your next sit opens tomorrow. Clear today&apos;s misses in review first.</span>
+                    <Link href="/review/" className="mt-2 w-full bg-cream py-4 text-center text-sm font-semibold tracking-[0.16em] text-ink">
+                      GO TO REVIEW
+                    </Link>
+                  </>
+                )}
               </>
             ) : (
               ready && (
-                <div className="flex items-center gap-3 text-sm text-dim">
-                  <Lock size={16} /> {roomLessons(room).filter((l) => p.completed[l.id]).length} of {roomLessons(room).length} lessons done
+                <div className="flex flex-col gap-4">
+                  <div className="flex items-center gap-3 text-sm text-dim">
+                    <Lock size={16} /> {roomLessons(room).filter((l) => p.completed[l.id]).length} of {roomLessons(room).length} lessons done
+                  </div>
+                  {toLesson && (
+                    <Link href={`/lesson/${toLesson.id}/`} className="w-full bg-cream py-4 text-center text-sm font-semibold tracking-[0.16em] text-ink">
+                      NEXT: LESSON {toLesson.id}
+                    </Link>
+                  )}
                 </div>
               )
             )}
@@ -225,10 +246,18 @@ export function InterviewView({ id }: { id: RoomId }) {
                 </span>
               </div>
             </div>
+            <PromotionGate />
             <p className="m-0 text-[13px] leading-relaxed text-paper">
-              {score >= PASS
-                ? 'An offer counts toward your next promotion. Check the Career Ladder.'
-                : `Score ${Math.round(PASS * 100)}% or more for an offer: offers count toward promotion. You can sit it again any time.`}
+              {p.demo
+                ? 'Demo mode: this sit does not count toward promotion.'
+                : score >= PASS
+                  ? 'Offers count toward promotion. '
+                  : `Score ${Math.round(PASS * 100)}% or more for an offer. ${missed.length ? 'Clear your misses in review, then come back tomorrow for another sit. ' : ''}`}
+              {!p.demo && (
+                <Link href="/career/" className="text-brass underline decoration-line3 underline-offset-4">
+                  See the Career Ladder
+                </Link>
+              )}
             </p>
             {missed.length > 0 && (
               <div>
@@ -245,9 +274,15 @@ export function InterviewView({ id }: { id: RoomId }) {
               </div>
             )}
             <div className="flex gap-3">
-              <button type="button" onClick={start} className="grow border border-line3 py-3.5 text-xs tracking-[0.16em] text-cream">
-                SIT IT AGAIN
-              </button>
+              {canSit ? (
+                <button type="button" onClick={start} className="grow border border-line3 py-3.5 text-xs tracking-[0.16em] text-cream">
+                  SIT IT AGAIN
+                </button>
+              ) : (
+                <Link href="/review/" className="grow border border-line3 py-3.5 text-center text-xs tracking-[0.16em] text-cream">
+                  CLEAR MISSES
+                </Link>
+              )}
               <Link href={`/room/${room.id}/`} className="grow bg-cream py-3.5 text-center text-xs font-semibold tracking-[0.16em] text-ink">
                 BACK TO THE ROOM
               </Link>

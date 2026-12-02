@@ -6,6 +6,12 @@ export const INTERVIEW_LENGTH = 10;
 export const PASS = 0.8;
 export const SECOND_ROUND = 0.6;
 
+/** After a sit below the pass mark, the next sit opens the following day (time to clear the misses in review). */
+export const canSitToday = (p: Progress, room: Room, today: string) => {
+  const r = p.interviews[room.id];
+  return p.demo || !r || r.at < today || (r.last ?? r.best) >= PASS;
+};
+
 /** The interview opens once every lesson in the room is done (or in demo mode). */
 export const interviewOpen = (p: Progress, room: Room) =>
   roomLessons(room).length > 0 && (p.demo || roomLessons(room).every((l) => p.completed[l.id]));

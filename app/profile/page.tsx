@@ -3,9 +3,9 @@
 import { useState } from 'react';
 import { BottomNav } from '@/components/BottomNav';
 import { Hanko } from '@/components/Hanko';
-import { LESSONS } from '@/lib/content';
+import { LESSONS, hasQuestion } from '@/lib/content';
 import { RANKS, earnedRank } from '@/lib/ranks';
-import { liveStreak, resetProgress, setDemo, setTrack, useHydrated, useProgress } from '@/lib/progress';
+import { dueReview, liveStreak, resetProgress, setDemo, setTrack, useHydrated, useProgress } from '@/lib/progress';
 
 export default function Profile() {
   const p = useProgress();
@@ -17,7 +17,7 @@ export default function Profile() {
         ['XP', p.xp],
         ['Streak', `${liveStreak(p)} ${liveStreak(p) === 1 ? 'day' : 'days'}`],
         ['Lessons', `${done}/${LESSONS.length}`],
-        ['To review', Object.keys(p.review).length],
+        ['Due for review', dueReview(p, hasQuestion).length],
       ]
     : [];
 
@@ -64,7 +64,7 @@ export default function Profile() {
           <label className="mt-3 flex cursor-pointer items-center justify-between gap-4">
             <span className="flex flex-col gap-1">
               <span className="text-sm">Demo mode</span>
-              <span className="text-xs text-muted">Opens every room and lesson, for showing the app to someone. It skips the career ladder, so promotions pause while it is on. Your progress is kept.</span>
+              <span className="text-xs text-muted">Opens every room and lesson, for showing the app to someone. It skips the career ladder: promotions pause and interviews sat in demo do not count. Your progress is kept.</span>
             </span>
             <input type="checkbox" className="h-5 w-5 accent-[#C9A961]" checked={p.demo} onChange={(e) => setDemo(e.target.checked)} />
           </label>
