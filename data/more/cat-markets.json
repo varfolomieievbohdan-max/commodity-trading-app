@@ -1,0 +1,2806 @@
+{
+ "15.1": [
+  {
+   "type": "mc",
+   "prompt": "For a crude oil balance, the main measure of demand is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refinery crude runs"
+    },
+    {
+     "key": "B",
+     "text": "Retail fuel sales"
+    },
+    {
+     "key": "C",
+     "text": "Tanker fixtures"
+    },
+    {
+     "key": "D",
+     "text": "Futures open interest"
+    }
+   ],
+   "answer": "A",
+   "why": "Refiners are the buyers of crude, so their runs are crude demand.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "In a copper concentrate balance, demand is mainly:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Smelter runs"
+    },
+    {
+     "key": "B",
+     "text": "LME cash volumes"
+    },
+    {
+     "key": "C",
+     "text": "Cathode exports"
+    },
+    {
+     "key": "D",
+     "text": "Mine output"
+    }
+   ],
+   "answer": "A",
+   "why": "Smelters consume concentrate; mine output is the supply side.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "A market in sustained deficit will usually show:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stock draws and backwardation"
+    },
+    {
+     "key": "B",
+     "text": "Stock builds and contango"
+    },
+    {
+     "key": "C",
+     "text": "Stock draws and contango"
+    },
+    {
+     "key": "D",
+     "text": "Flat stocks and a flat curve"
+    }
+   ],
+   "answer": "A",
+   "why": "Draws tighten the prompt, so it trades above later months.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which weekly release best tests a US crude balance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The EIA petroleum status report"
+    },
+    {
+     "key": "B",
+     "text": "The OPEC monthly oil report"
+    },
+    {
+     "key": "C",
+     "text": "The CFTC positions report"
+    },
+    {
+     "key": "D",
+     "text": "The LME stock report"
+    }
+   ],
+   "answer": "A",
+   "why": "EIA's Wednesday report gives US crude and product stocks, runs and trade.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why do traders watch days of cover, not just stock levels?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It scales stocks to demand"
+    },
+    {
+     "key": "B",
+     "text": "It removes seasonality"
+    },
+    {
+     "key": "C",
+     "text": "It is published daily"
+    },
+    {
+     "key": "D",
+     "text": "It includes paper positions"
+    }
+   ],
+   "answer": "A",
+   "why": "The same tonnes or barrels mean more when demand is lower.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What usually reacts first to a change in the balance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prompt time spreads"
+    },
+    {
+     "key": "B",
+     "text": "Long-dated prices"
+    },
+    {
+     "key": "C",
+     "text": "Freight rates"
+    },
+    {
+     "key": "D",
+     "text": "Retail prices"
+    }
+   ],
+   "answer": "A",
+   "why": "The prompt is where stocks are drawn or built, so near spreads move first.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "A big Gulf Coast refinery has an unplanned outage. You are the TA on a crude desk. What do you flag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weaker local crude demand"
+    },
+    {
+     "key": "B",
+     "text": "Higher local crude demand"
+    },
+    {
+     "key": "C",
+     "text": "Lower gasoline cracks"
+    },
+    {
+     "key": "D",
+     "text": "No effect on the book"
+    }
+   ],
+   "answer": "A",
+   "why": "Lost runs mean the refinery buys less crude; product cracks usually firm.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader asks why Dated Brent is now below front-month futures. What is the best answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prompt physical supply is loose"
+    },
+    {
+     "key": "B",
+     "text": "Freight rates have fallen"
+    },
+    {
+     "key": "C",
+     "text": "The futures contract expired"
+    },
+    {
+     "key": "D",
+     "text": "Refiners are short crude"
+    }
+   ],
+   "answer": "A",
+   "why": "Physical trading below paper signals more prompt barrels than buyers want.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your balance says a 1 mb/d deficit, but stocks rose three weeks running. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recheck the inputs to the balance"
+    },
+    {
+     "key": "B",
+     "text": "Ignore the stock data for now"
+    },
+    {
+     "key": "C",
+     "text": "Tell the trader to buy more crude"
+    },
+    {
+     "key": "D",
+     "text": "Wait for next quarter"
+    }
+   ],
+   "answer": "A",
+   "why": "Stocks are the scorecard. If they disagree, supply or demand estimates are wrong.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "Spring maintenance is starting at several Asian refiners. What do you expect for crude demand?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lower runs, softer crude demand"
+    },
+    {
+     "key": "B",
+     "text": "Higher runs, firmer crude demand"
+    },
+    {
+     "key": "C",
+     "text": "No change until summer"
+    },
+    {
+     "key": "D",
+     "text": "Higher demand for fuel oil"
+    }
+   ],
+   "answer": "A",
+   "why": "Turnarounds take refineries offline, so they buy less crude for a few weeks.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "A refinery outage is bullish for both crude and products in that region.",
+   "answer": "False",
+   "why": "It cuts crude demand (bearish crude) and product supply (bullish products).",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Inventories are where a surplus or deficit becomes visible.",
+   "answer": "True",
+   "why": "A surplus builds stocks and a deficit draws them.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Contango usually appears when stocks are building.",
+   "answer": "True",
+   "why": "Ample prompt supply pushes prompt prices below later months, which pays for storage.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "A good market view never needs to say what would change it.",
+   "answer": "False",
+   "why": "Interviewers and traders want the risk to your view and the signal you would watch.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "A 0.5 mb/d surplus for 100 days builds about ____ million barrels.",
+   "answer": "50",
+   "bank": [
+    "50",
+    "5",
+    "500",
+    "150"
+   ],
+   "why": "0.5 x 100 = 50 million barrels.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "For crude, demand is mainly refinery ____.",
+   "answer": "runs",
+   "bank": [
+    "runs",
+    "margins",
+    "stocks",
+    "exports"
+   ],
+   "why": "Runs are how much crude refiners process.",
+   "point": 0
+  }
+ ],
+ "15.2": [
+  {
+   "type": "mc",
+   "prompt": "What is the Declaration of Cooperation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The 2016 OPEC and allies deal"
+    },
+    {
+     "key": "B",
+     "text": "OPEC's 1960 founding treaty"
+    },
+    {
+     "key": "C",
+     "text": "The IEA rule on stock releases"
+    },
+    {
+     "key": "D",
+     "text": "A US sanctions framework"
+    }
+   ],
+   "answer": "A",
+   "why": "It created OPEC+, bringing Russia and other non-OPEC producers into coordinated cuts.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which country left OPEC and OPEC+ with effect from 1 May 2026?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The UAE"
+    },
+    {
+     "key": "B",
+     "text": "Kazakhstan"
+    },
+    {
+     "key": "C",
+     "text": "Iraq"
+    },
+    {
+     "key": "D",
+     "text": "Angola"
+    }
+   ],
+   "answer": "A",
+   "why": "The UAE announced the exit on 28 April 2026. Angola had left OPEC earlier, in 2024.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What did OPEC+ decide on 29 November 2026?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To defer 2027 levels to June"
+    },
+    {
+     "key": "B",
+     "text": "To cut 2 mb/d at once"
+    },
+    {
+     "key": "C",
+     "text": "To dissolve the core group"
+    },
+    {
+     "key": "D",
+     "text": "To raise output by 1 mb/d"
+    }
+   ],
+   "answer": "A",
+   "why": "It endorsed the capacity assessment but pushed 2027 output levels to the 6 June 2027 meeting.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "By September 2026, which voluntary layer had been fully unwound?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The 1.65 mb/d layer"
+    },
+    {
+     "key": "B",
+     "text": "The group-wide 2 mb/d cut"
+    },
+    {
+     "key": "C",
+     "text": "The 3.6 mb/d total"
+    },
+    {
+     "key": "D",
+     "text": "None of the layers"
+    }
+   ],
+   "answer": "A",
+   "why": "The 2.2 mb/d layer went in 2025 and the 1.65 mb/d layer by September 2026.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Spare capacity is best described as:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Output that can be added quickly and held"
+    },
+    {
+     "key": "B",
+     "text": "Oil held in strategic reserves"
+    },
+    {
+     "key": "C",
+     "text": "Unused refinery distillation capacity"
+    },
+    {
+     "key": "D",
+     "text": "Crude stored on tankers"
+    }
+   ],
+   "answer": "A",
+   "why": "It is production capacity, not stocks, usually measured as what can come on within weeks.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does US shale respond to price with a lag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "New wells take months to drill"
+    },
+    {
+     "key": "B",
+     "text": "US exports need a federal licence"
+    },
+    {
+     "key": "C",
+     "text": "OPEC sets US quotas"
+    },
+    {
+     "key": "D",
+     "text": "Pipelines run only in summer"
+    }
+   ],
+   "answer": "A",
+   "why": "Rigs must be hired, wells drilled and completed, so output follows price by months.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A headline says a member pledged compensation cuts. You are the TA. What do you check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Its actual exports in tanker data"
+    },
+    {
+     "key": "B",
+     "text": "Its quota on the OPEC website"
+    },
+    {
+     "key": "C",
+     "text": "Its latest official selling price"
+    },
+    {
+     "key": "D",
+     "text": "Its oil minister's speech"
+    }
+   ],
+   "answer": "A",
+   "why": "Pledges are not barrels. Ship-tracking and surveys show what actually left port.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader asks why Gulf spare capacity did not cap prices in March 2026. What is your answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It was stuck behind Hormuz"
+    },
+    {
+     "key": "B",
+     "text": "It had all been sold forward"
+    },
+    {
+     "key": "C",
+     "text": "OPEC+ banned using it"
+    },
+    {
+     "key": "D",
+     "text": "US shale had replaced it"
+    }
+   ],
+   "answer": "A",
+   "why": "Spare barrels need a route to market; the strait was effectively closed.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "Brent has fallen and the Baker Hughes rig count drops for six weeks. What does it suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Slower US output growth ahead"
+    },
+    {
+     "key": "B",
+     "text": "Much higher US output next week"
+    },
+    {
+     "key": "C",
+     "text": "An OPEC+ cut is certain"
+    },
+    {
+     "key": "D",
+     "text": "Refinery runs will fall"
+    }
+   ],
+   "answer": "A",
+   "why": "Fewer rigs today mean fewer new wells and weaker output some months later.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "OPEC+ meets this weekend. What do you prepare for Monday's meeting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The decision versus expectations"
+    },
+    {
+     "key": "B",
+     "text": "Last year's quota table only"
+    },
+    {
+     "key": "C",
+     "text": "Retail fuel prices across Europe"
+    },
+    {
+     "key": "D",
+     "text": "Shipping company results"
+    }
+   ],
+   "answer": "A",
+   "why": "Prices move on surprise: the gap between the decision and what the market expected.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "OPEC quotas and actual production are always the same.",
+   "answer": "False",
+   "why": "Members can under- or overproduce; desks track actual output.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Most of the world's spare oil capacity sits in Saudi Arabia and other Gulf producers.",
+   "answer": "True",
+   "why": "That is why a Hormuz closure traps much of it.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "The UAE stayed in OPEC+ after leaving OPEC.",
+   "answer": "False",
+   "why": "It left both OPEC and OPEC+ from 1 May 2026.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "US shale output can respond to higher prices, but with a lag of months.",
+   "answer": "True",
+   "why": "Drilling and completing wells takes time.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Members that overproduce may promise ____ cuts.",
+   "answer": "compensation",
+   "bank": [
+    "compensation",
+    "voluntary",
+    "strategic",
+    "seasonal"
+   ],
+   "why": "Compensation cuts make up for past overproduction.",
+   "point": 5
+  },
+  {
+   "type": "fill",
+   "prompt": "OPEC was founded in ____.",
+   "answer": "1960",
+   "bank": [
+    "1960",
+    "1973",
+    "2016",
+    "1945"
+   ],
+   "why": "It was founded in Baghdad in 1960; OPEC+ followed in 2016.",
+   "point": 0
+  }
+ ],
+ "15.3": [
+  {
+   "type": "mc",
+   "prompt": "Roughly what share of world refined copper does China use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More than half"
+    },
+    {
+     "key": "B",
+     "text": "About a tenth"
+    },
+    {
+     "key": "C",
+     "text": "About a quarter"
+    },
+    {
+     "key": "D",
+     "text": "Almost all of it"
+    }
+   ],
+   "answer": "A",
+   "why": "China is by far the largest copper consumer, at more than half of world demand.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What is a 'teapot' in Chinese oil?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An independent refiner"
+    },
+    {
+     "key": "B",
+     "text": "A state oil company"
+    },
+    {
+     "key": "C",
+     "text": "A floating storage tanker"
+    },
+    {
+     "key": "D",
+     "text": "A crude import terminal"
+    }
+   ],
+   "answer": "A",
+   "why": "Teapots are independent, mostly in Shandong province.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What limits how much crude a teapot can import?",
+   "options": [
+    {
+     "key": "A",
+     "text": "State import quotas"
+    },
+    {
+     "key": "B",
+     "text": "LME warehouse rules"
+    },
+    {
+     "key": "C",
+     "text": "OPEC+ quotas"
+    },
+    {
+     "key": "D",
+     "text": "Port draught limits"
+    }
+   ],
+   "answer": "A",
+   "why": "The Ministry of Commerce issues crude import quotas to non-state importers.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Which crudes have teapots often bought at a discount?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Iranian, Russian and Venezuelan"
+    },
+    {
+     "key": "B",
+     "text": "Brent, Forties and Ekofisk"
+    },
+    {
+     "key": "C",
+     "text": "WTI Midland and Mars"
+    },
+    {
+     "key": "D",
+     "text": "Murban, Upper Zakum and Das"
+    }
+   ],
+   "answer": "A",
+   "why": "Sanctioned grades trade at discounts that suit price-sensitive teapots.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "For the IEA, which country is the largest source of oil demand growth to 2030?",
+   "options": [
+    {
+     "key": "A",
+     "text": "India"
+    },
+    {
+     "key": "B",
+     "text": "China"
+    },
+    {
+     "key": "C",
+     "text": "Japan"
+    },
+    {
+     "key": "D",
+     "text": "Germany"
+    }
+   ],
+   "answer": "A",
+   "why": "India's growing economy and vehicle fleet drive demand while China's growth slows.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which trend has cut Chinese copper demand in recent years?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The property slump"
+    },
+    {
+     "key": "B",
+     "text": "EV sales growth"
+    },
+    {
+     "key": "C",
+     "text": "Grid investment"
+    },
+    {
+     "key": "D",
+     "text": "Solar installations"
+    }
+   ],
+   "answer": "A",
+   "why": "Fewer new buildings mean less wiring and plumbing; EVs and grids add demand.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "It is November and teapots have used most of their import quotas. What do you expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Slower buying of discounted crude"
+    },
+    {
+     "key": "B",
+     "text": "A rush of new teapot buying"
+    },
+    {
+     "key": "C",
+     "text": "Higher Chinese product exports"
+    },
+    {
+     "key": "D",
+     "text": "Lower Brent-Dubai spreads"
+    }
+   ],
+   "answer": "A",
+   "why": "With little quota left, teapots buy less until the next year's batch is issued.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader asks how China coped with lost Gulf crude in spring 2026. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It drew on its stockpiles"
+    },
+    {
+     "key": "B",
+     "text": "It halted all refining"
+    },
+    {
+     "key": "C",
+     "text": "It imported more LNG instead"
+    },
+    {
+     "key": "D",
+     "text": "It raised its OPEC quota"
+    }
+   ],
+   "answer": "A",
+   "why": "The IMF noted that Chinese commercial and strategic stocks helped absorb the shock.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Chinese copper import premiums jump and SHFE stocks fall. What does that tell you?",
+   "options": [
+    {
+     "key": "A",
+     "text": "China is pulling in metal"
+    },
+    {
+     "key": "B",
+     "text": "China is exporting cathode"
+    },
+    {
+     "key": "C",
+     "text": "Global demand is falling"
+    },
+    {
+     "key": "D",
+     "text": "LME stocks must be rising"
+    }
+   ],
+   "answer": "A",
+   "why": "High premiums and falling local stocks show strong Chinese import demand.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "An Indian refiner issues a large crude tender. Why does a Geneva crude desk care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a big outlet for cargoes"
+    },
+    {
+     "key": "B",
+     "text": "Indian tenders set the Brent price"
+    },
+    {
+     "key": "C",
+     "text": "It changes OPEC+ quotas"
+    },
+    {
+     "key": "D",
+     "text": "It fixes freight rates"
+    }
+   ],
+   "answer": "A",
+   "why": "Indian refiners buy from many origins, so tenders are chances to place cargoes.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "China is the world's largest crude oil importer.",
+   "answer": "True",
+   "why": "Its imports run at around 11 mb/d.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Teapot refiners can import as much crude as they like.",
+   "answer": "False",
+   "why": "They need import quotas from the state.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "EVs, grids and solar have added to Chinese copper demand.",
+   "answer": "True",
+   "why": "They offset part of the fall in property demand.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "India is the world's largest oil consumer.",
+   "answer": "False",
+   "why": "It is third, after the US and China.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Most teapot refiners are in ____ province.",
+   "answer": "Shandong",
+   "bank": [
+    "Shandong",
+    "Guangdong",
+    "Sichuan",
+    "Yunnan"
+   ],
+   "why": "Shandong hosts the cluster of independent refiners.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "China builds commercial and strategic crude ____ when prices are low.",
+   "answer": "stocks",
+   "bank": [
+    "stocks",
+    "quotas",
+    "spreads",
+    "tariffs"
+   ],
+   "why": "Stockpiling when cheap gives a buffer for shocks.",
+   "point": 2
+  }
+ ],
+ "15.4": [
+  {
+   "type": "mc",
+   "prompt": "In April 2026 physical Dated Brent traded far above Brent futures. What did that show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prompt physical barrels were scarcest"
+    },
+    {
+     "key": "B",
+     "text": "Futures traders expected a fast recovery in prices"
+    },
+    {
+     "key": "C",
+     "text": "The PRA had made an error"
+    },
+    {
+     "key": "D",
+     "text": "Freight had fallen"
+    }
+   ],
+   "answer": "A",
+   "why": "The shortage was in cargoes available now, so the physical price rose far above paper: $144 against about $110-118.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Which data shows how crowded a speculative position in Brent is?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Commitments of Traders reports"
+    },
+    {
+     "key": "B",
+     "text": "The EIA weekly stocks report"
+    },
+    {
+     "key": "C",
+     "text": "The OPEC monthly oil report"
+    },
+    {
+     "key": "D",
+     "text": "The Baker Hughes rig count"
+    }
+   ],
+   "answer": "A",
+   "why": "CFTC and ICE COT data split open interest by trader type, including managed money.",
+   "point": 5
+  },
+  {
+   "type": "mc",
+   "prompt": "When did the US-Israeli strikes on Iran begin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "28 February 2026"
+    },
+    {
+     "key": "B",
+     "text": "13 June 2025"
+    },
+    {
+     "key": "C",
+     "text": "22 October 2025"
+    },
+    {
+     "key": "D",
+     "text": "1 May 2026"
+    }
+   ],
+   "answer": "A",
+   "why": "June 2025 was the earlier 12-day war; 1 May 2026 is when the UAE left OPEC.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "How large was the IEA stock release agreed on 11 March 2026?",
+   "options": [
+    {
+     "key": "A",
+     "text": "400 million barrels"
+    },
+    {
+     "key": "B",
+     "text": "60 million barrels"
+    },
+    {
+     "key": "C",
+     "text": "1 billion barrels"
+    },
+    {
+     "key": "D",
+     "text": "172 million barrels"
+    }
+   ],
+   "answer": "A",
+   "why": "It was the largest ever. 172 mb was the US share.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Which pipeline lets Saudi crude bypass Hormuz?",
+   "options": [
+    {
+     "key": "A",
+     "text": "East-West line to Yanbu"
+    },
+    {
+     "key": "B",
+     "text": "Habshan to Fujairah"
+    },
+    {
+     "key": "C",
+     "text": "Kirkuk to Ceyhan in Türkiye"
+    },
+    {
+     "key": "D",
+     "text": "Druzhba"
+    }
+   ],
+   "answer": "A",
+   "why": "Habshan-Fujairah is the UAE's bypass; Kirkuk-Ceyhan carries Iraqi crude to Türkiye.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What do sanctions usually do to flows?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reroute them at a discount"
+    },
+    {
+     "key": "B",
+     "text": "Stop them completely and for good"
+    },
+    {
+     "key": "C",
+     "text": "Raise OPEC quotas"
+    },
+    {
+     "key": "D",
+     "text": "Lower freight rates"
+    }
+   ],
+   "answer": "A",
+   "why": "Sanctioned barrels find new buyers, often via shadow fleets, at wider discounts.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is a weather risk for US energy flows?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gulf of Mexico hurricanes"
+    },
+    {
+     "key": "B",
+     "text": "Monsoon rains in Rotterdam"
+    },
+    {
+     "key": "C",
+     "text": "Red Sea typhoons"
+    },
+    {
+     "key": "D",
+     "text": "Alpine snowfall"
+    }
+   ],
+   "answer": "A",
+   "why": "Atlantic hurricanes shut offshore platforms, refineries and export docks.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "A headline says a tanker was hit near Hormuz. You are the operator. What do you do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check our ships in the area"
+    },
+    {
+     "key": "B",
+     "text": "Cancel all open contracts"
+    },
+    {
+     "key": "C",
+     "text": "Buy Brent futures for the book"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the evening news"
+    }
+   ],
+   "answer": "A",
+   "why": "Safety and exposure come first: where are our vessels and cargoes?",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A hurricane is forecast to hit Louisiana. You are the TA on a products desk. What matters most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refinery and dock closures"
+    },
+    {
+     "key": "B",
+     "text": "LME aluminium warehouse stocks"
+    },
+    {
+     "key": "C",
+     "text": "Chinese import quotas"
+    },
+    {
+     "key": "D",
+     "text": "Saudi official prices"
+    }
+   ],
+   "answer": "A",
+   "why": "Closures cut products supply and delay loadings; cracks and Gulf Coast differentials move.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "A supplier invokes force majeure after a strike at its terminal. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check the contract's FM clause"
+    },
+    {
+     "key": "B",
+     "text": "Refuse to accept the notice"
+    },
+    {
+     "key": "C",
+     "text": "Sell the cargo anyway"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it until loading"
+    }
+   ],
+   "answer": "A",
+   "why": "Whether FM applies depends on the clause wording and notice rules.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Brent spiked on a threat, but tanker data shows normal flows a week later. What do you expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The risk premium to fade"
+    },
+    {
+     "key": "B",
+     "text": "Prices to rise further"
+    },
+    {
+     "key": "C",
+     "text": "OPEC+ to cut output"
+    },
+    {
+     "key": "D",
+     "text": "Contango to steepen sharply"
+    }
+   ],
+   "answer": "A",
+   "why": "If barrels keep moving, the premium built on fear tends to come out.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "A chokepoint threat often moves freight and insurance before it moves supply.",
+   "answer": "True",
+   "why": "Owners demand more, insurers raise war-risk premiums, and some ships wait.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Sanctions on a producer always remove its barrels from the world market.",
+   "answer": "False",
+   "why": "They usually reroute barrels to buyers willing to take them at a discount.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "On a disruption day, prompt spreads often move more than flat price.",
+   "answer": "True",
+   "why": "The shortage is immediate, so the prompt tightens most.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Gulf spare capacity can always replace a Hormuz outage.",
+   "answer": "False",
+   "why": "Most of it sits behind the strait and needs the same route.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "A clause that may excuse a party when events are outside its control is ____ majeure.",
+   "answer": "force",
+   "bank": [
+    "force",
+    "major",
+    "fair",
+    "free"
+   ],
+   "why": "Force majeure clauses set what counts and how to give notice.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "The Red Sea's southern chokepoint is Bab el-____.",
+   "answer": "Mandeb",
+   "bank": [
+    "Mandeb",
+    "Hormuz",
+    "Suez",
+    "Malacca"
+   ],
+   "why": "Houthi attacks there since late 2023 pushed many ships round the Cape.",
+   "point": 0
+  }
+ ],
+ "15.5": [
+  {
+   "type": "mc",
+   "prompt": "Which two benchmarks show where spare LNG cargoes go?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TTF and JKM"
+    },
+    {
+     "key": "B",
+     "text": "Brent and WTI"
+    },
+    {
+     "key": "C",
+     "text": "LME and COMEX"
+    },
+    {
+     "key": "D",
+     "text": "RBOB and ULSD"
+    }
+   ],
+   "answer": "A",
+   "why": "TTF is Europe's gas hub price; JKM is the Asian LNG marker.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "About how much of Qatar's LNG export capacity did the March 2026 attack cut?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 17%"
+    },
+    {
+     "key": "B",
+     "text": "About 2%"
+    },
+    {
+     "key": "C",
+     "text": "About 50%"
+    },
+    {
+     "key": "D",
+     "text": "All of it"
+    }
+   ],
+   "answer": "A",
+   "why": "Two of 14 trains were damaged, about 12.8 Mt a year.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which demand sources are driving copper growth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Grids, EVs and data centres"
+    },
+    {
+     "key": "B",
+     "text": "Coal plants and diesel cars"
+    },
+    {
+     "key": "C",
+     "text": "Cast iron pipes and roofing"
+    },
+    {
+     "key": "D",
+     "text": "Jewellery and coins"
+    }
+   ],
+   "answer": "A",
+   "why": "Electrification needs copper for cables, motors and transformers.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "A refinery closure in a region usually means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "More product imports there"
+    },
+    {
+     "key": "B",
+     "text": "More crude imports there"
+    },
+    {
+     "key": "C",
+     "text": "Lower local diesel cracks"
+    },
+    {
+     "key": "D",
+     "text": "Less freight demand"
+    }
+   ],
+   "answer": "A",
+   "why": "The region must buy products it used to make.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Which monthly report is OPEC's own view of the balance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The MOMR"
+    },
+    {
+     "key": "B",
+     "text": "The STEO"
+    },
+    {
+     "key": "C",
+     "text": "The OMR"
+    },
+    {
+     "key": "D",
+     "text": "The COT"
+    }
+   ],
+   "answer": "A",
+   "why": "STEO is EIA's and OMR is the IEA's; COT is the CFTC's positions report.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a rise in LME cancelled warrants usually signal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Metal is about to leave"
+    },
+    {
+     "key": "B",
+     "text": "New metal has arrived"
+    },
+    {
+     "key": "C",
+     "text": "The LME is closing"
+    },
+    {
+     "key": "D",
+     "text": "Prices are capped"
+    }
+   ],
+   "answer": "A",
+   "why": "Cancelled warrants are earmarked for delivery out of warehouses.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "It is 6:30 in Geneva and you are the TA. What goes at the top of the morning note?",
+   "options": [
+    {
+     "key": "A",
+     "text": "What changed and why it matters"
+    },
+    {
+     "key": "B",
+     "text": "Every headline since yesterday"
+    },
+    {
+     "key": "C",
+     "text": "A summary of last month's reports"
+    },
+    {
+     "key": "D",
+     "text": "The full forward curve table"
+    }
+   ],
+   "answer": "A",
+   "why": "Lead with the few moves that affect the book.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Kpler shows record Russian diesel exports this week. How do you report it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As provisional, likely revised"
+    },
+    {
+     "key": "B",
+     "text": "As a confirmed official number"
+    },
+    {
+     "key": "C",
+     "text": "As irrelevant to Europe"
+    },
+    {
+     "key": "D",
+     "text": "As an OPEC+ decision"
+    }
+   ],
+   "answer": "A",
+   "why": "Ship-tracking is fast but revised as voyages complete.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "An interviewer asks: \"Give me a view on copper.\" What is the best structure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "View, drivers, trade, risk"
+    },
+    {
+     "key": "B",
+     "text": "Price history since 2000"
+    },
+    {
+     "key": "C",
+     "text": "A list of every mine"
+    },
+    {
+     "key": "D",
+     "text": "Today's price, nothing more"
+    }
+   ],
+   "answer": "A",
+   "why": "Interviewers test structured thinking: direction, why, how to trade, what could go wrong.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "A California refinery closure is announced. What trade idea might you raise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long West Coast gasoline cracks"
+    },
+    {
+     "key": "B",
+     "text": "Short West Coast gasoline cracks"
+    },
+    {
+     "key": "C",
+     "text": "Short Asian gasoline cracks"
+    },
+    {
+     "key": "D",
+     "text": "Long US Gulf natural gas"
+    }
+   ],
+   "answer": "A",
+   "why": "Less local refining tightens California gasoline. Imports from Asia and the Gulf Coast must be pulled in, so local cracks firm.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "EIA's weekly petroleum status report normally comes out on Wednesday.",
+   "answer": "True",
+   "why": "It shows US crude and product stocks, runs and trade.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Ship-tracking data from Kpler or Vortexa is never revised.",
+   "answer": "False",
+   "why": "Estimates change as cargoes discharge and data improves.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "A good interview market view gives a direction and the risk to it.",
+   "answer": "True",
+   "why": "It shows judgement, not just facts.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "The LNG wave means Gulf events no longer matter for gas prices.",
+   "answer": "False",
+   "why": "Qatar is a top exporter; damage there moved TTF and JKM in 2026.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "The IEA's monthly oil report is the Oil Market ____.",
+   "answer": "Report",
+   "bank": [
+    "Report",
+    "Review",
+    "Outlook",
+    "Survey"
+   ],
+   "why": "The OMR comes out mid-month with the IEA's balance.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Grangemouth in Scotland stopped refining crude in ____.",
+   "answer": "2025",
+   "bank": [
+    "2025",
+    "2019",
+    "2022",
+    "2027"
+   ],
+   "why": "Petroineos turned it into an import terminal in 2025.",
+   "point": 2
+  }
+ ],
+ "16.1": [
+  {
+   "type": "mc",
+   "prompt": "Where and when was Vitol founded?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rotterdam, 1966"
+    },
+    {
+     "key": "B",
+     "text": "Geneva, 2004"
+    },
+    {
+     "key": "C",
+     "text": "Zug, 1974"
+    },
+    {
+     "key": "D",
+     "text": "Amsterdam, 1993"
+    }
+   ],
+   "answer": "A",
+   "why": "Geneva 2004 is Mercuria; 1974 is Marc Rich + Co; 1993 is Trafigura.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Who owns Vitol?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 600 of its employees"
+    },
+    {
+     "key": "B",
+     "text": "Public shareholders on Euronext"
+    },
+    {
+     "key": "C",
+     "text": "A Dutch oil major"
+    },
+    {
+     "key": "D",
+     "text": "A private equity fund"
+    }
+   ],
+   "answer": "A",
+   "why": "Vitol is privately held by its senior staff.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "About how much crude and products did Vitol trade in 2025?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 8 mb/d"
+    },
+    {
+     "key": "B",
+     "text": "About 2 mb/d"
+    },
+    {
+     "key": "C",
+     "text": "About 20 mb/d"
+    },
+    {
+     "key": "D",
+     "text": "About 0.8 mb/d"
+    }
+   ],
+   "answer": "A",
+   "why": "That is roughly 8% of world oil demand.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Who founded Mercuria?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Marco Dunand and Daniel Jaeggi"
+    },
+    {
+     "key": "B",
+     "text": "Ian Taylor and Henk Viëtor"
+    },
+    {
+     "key": "C",
+     "text": "Claude Dauphin and Eric de Turckheim"
+    },
+    {
+     "key": "D",
+     "text": "Torbjörn Törnqvist and Gennady Timchenko"
+    }
+   ],
+   "answer": "A",
+   "why": "The others are linked to Vitol, Trafigura and Gunvor.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Which areas is Mercuria pushing into?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Metals, LNG and shipping"
+    },
+    {
+     "key": "B",
+     "text": "Coal, iron ore and grains"
+    },
+    {
+     "key": "C",
+     "text": "Retail banking"
+    },
+    {
+     "key": "D",
+     "text": "Crop farming"
+    }
+   ],
+   "answer": "A",
+   "why": "Its CFO called 2025 a year of transition towards metals, physical LNG and shipping.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What did Vitol's 2025 profit do compared with 2024?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It roughly halved"
+    },
+    {
+     "key": "B",
+     "text": "It doubled"
+    },
+    {
+     "key": "C",
+     "text": "It was unchanged"
+    },
+    {
+     "key": "D",
+     "text": "It turned to a loss"
+    }
+   ],
+   "answer": "A",
+   "why": "About $4.2bn in 2025 against about $8bn in 2024.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "In a Vitol interview you are asked why it owns refineries. What is a good answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Secure outlets and supply"
+    },
+    {
+     "key": "B",
+     "text": "To avoid trading risk"
+    },
+    {
+     "key": "C",
+     "text": "To set the Brent price"
+    },
+    {
+     "key": "D",
+     "text": "Because traders must own assets"
+    }
+   ],
+   "answer": "A",
+   "why": "Assets give the trading books captive flows, optionality and market insight.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "A Mercuria interviewer asks what is different about the firm. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A fast push into metals and LNG"
+    },
+    {
+     "key": "B",
+     "text": "It is listed on the London exchange"
+    },
+    {
+     "key": "C",
+     "text": "It only trades crude oil"
+    },
+    {
+     "key": "D",
+     "text": "It has no Geneva office"
+    }
+   ],
+   "answer": "A",
+   "why": "Mercuria is diversifying hard; non-oil was about 65% of the business in 2025.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are asked why trading houses earn more in wars. What is the best answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Volatility widens spreads and arbs"
+    },
+    {
+     "key": "B",
+     "text": "Governments pay them emergency fees"
+    },
+    {
+     "key": "C",
+     "text": "Oil always rises in war"
+    },
+    {
+     "key": "D",
+     "text": "Freight becomes free"
+    }
+   ],
+   "answer": "A",
+   "why": "Dislocations create price gaps that a physical network can capture.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "An interviewer asks why houses like Vitol earn more when time spreads are steep. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Storage and logistics capture the spread"
+    },
+    {
+     "key": "B",
+     "text": "Steep spreads cut freight costs"
+    },
+    {
+     "key": "C",
+     "text": "Exchanges cut margin requirements"
+    },
+    {
+     "key": "D",
+     "text": "Flat price always rises with them"
+    }
+   ],
+   "answer": "A",
+   "why": "With tanks and ships a house can store in contango or release stock into backwardation, earning the spread.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Mercuria was founded in 2004.",
+   "answer": "True",
+   "why": "Dunand and Jaeggi set it up in Geneva.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Vitol is listed on the London Stock Exchange.",
+   "answer": "False",
+   "why": "It is privately owned by its employees.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Vitol owns refining capacity and service stations as well as trading.",
+   "answer": "True",
+   "why": "About 1.2 mb/d of refining and over 10,000 stations.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Mercuria has paid out all its 2026 profits as dividends.",
+   "answer": "False",
+   "why": "Reports say it is keeping profits to grow equity for metals and LNG.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Mercuria bought JPMorgan's physical commodities business in ____.",
+   "answer": "2014",
+   "bank": [
+    "2014",
+    "2004",
+    "2020",
+    "2008"
+   ],
+   "why": "The deal made Mercuria one of the top five independents.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Vitol traded about 23 Mt of ____ in 2025.",
+   "answer": "LNG",
+   "bank": [
+    "LNG",
+    "copper",
+    "coal",
+    "LPG"
+   ],
+   "why": "LNG volumes rose from 18 Mt in 2024.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which roles do Vitol and Mercuria usually hire graduates into?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Analyst and operator roles"
+    },
+    {
+     "key": "B",
+     "text": "Senior trader roles"
+    },
+    {
+     "key": "C",
+     "text": "Partner and board roles"
+    },
+    {
+     "key": "D",
+     "text": "Exchange floor broker roles"
+    }
+   ],
+   "answer": "A",
+   "why": "Both are lean, trader-led houses that bring graduates in as analysts and operators before any move toward trading.",
+   "point": 4
+  }
+ ],
+ "16.2": [
+  {
+   "type": "mc",
+   "prompt": "When does Trafigura's financial year end?",
+   "options": [
+    {
+     "key": "A",
+     "text": "30 September"
+    },
+    {
+     "key": "B",
+     "text": "31 December"
+    },
+    {
+     "key": "C",
+     "text": "31 March"
+    },
+    {
+     "key": "D",
+     "text": "30 June"
+    }
+   ],
+   "answer": "A",
+   "why": "So its 'first half' runs from October to March.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Who founded Trafigura in 1993?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Claude Dauphin and partners"
+    },
+    {
+     "key": "B",
+     "text": "Marc Rich and partners"
+    },
+    {
+     "key": "C",
+     "text": "Ian Taylor and partners"
+    },
+    {
+     "key": "D",
+     "text": "Marco Dunand and partners"
+    }
+   ],
+   "answer": "A",
+   "why": "Dauphin and other former Marc Rich traders set it up.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What did Trafigura earn in the six months to March 2026?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About $4.1bn"
+    },
+    {
+     "key": "B",
+     "text": "About $0.4bn"
+    },
+    {
+     "key": "C",
+     "text": "About $12bn"
+    },
+    {
+     "key": "D",
+     "text": "About $2.7bn"
+    }
+   ],
+   "answer": "A",
+   "why": "$2.7bn was its full FY2025 profit.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Glencore started in 1974 as:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Marc Rich + Co"
+    },
+    {
+     "key": "B",
+     "text": "Philipp Brothers"
+    },
+    {
+     "key": "C",
+     "text": "Xstrata"
+    },
+    {
+     "key": "D",
+     "text": "Louis Dreyfus Energy"
+    }
+   ],
+   "answer": "A",
+   "why": "A management buyout in 1994 renamed it Glencore.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Where is Glencore headquartered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Baar, Switzerland"
+    },
+    {
+     "key": "B",
+     "text": "London, United Kingdom"
+    },
+    {
+     "key": "C",
+     "text": "Singapore"
+    },
+    {
+     "key": "D",
+     "text": "Houston, US"
+    }
+   ],
+   "answer": "A",
+   "why": "Its oil desk is in London, but the head office is in Baar, canton Zug.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which smelting business does Trafigura own?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nyrstar"
+    },
+    {
+     "key": "B",
+     "text": "Xstrata"
+    },
+    {
+     "key": "C",
+     "text": "Aurubis"
+    },
+    {
+     "key": "D",
+     "text": "Codelco"
+    }
+   ],
+   "answer": "A",
+   "why": "Nyrstar runs zinc and lead smelters.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "In a Glencore interview you are asked how it differs from Vitol. What is the best answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a listed miner that trades"
+    },
+    {
+     "key": "B",
+     "text": "It only trades oil and products"
+    },
+    {
+     "key": "C",
+     "text": "It is owned by employees"
+    },
+    {
+     "key": "D",
+     "text": "It has no physical assets"
+    }
+   ],
+   "answer": "A",
+   "why": "Glencore owns mines and smelters and publishes results as a listed company.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "A Trafigura interviewer asks what the Mongolia case teaches an operator. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check documents and stock closely"
+    },
+    {
+     "key": "B",
+     "text": "Trade only on regulated exchanges"
+    },
+    {
+     "key": "C",
+     "text": "Avoid all small markets"
+    },
+    {
+     "key": "D",
+     "text": "Let traders sign off alone"
+    }
+   ],
+   "answer": "A",
+   "why": "Fraud thrives where stock checks and document controls are weak.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You read that Glencore's energy marketing EBIT rose from $40m to $2.66bn. What explains it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "War volatility in oil and gas"
+    },
+    {
+     "key": "B",
+     "text": "Higher copper output"
+    },
+    {
+     "key": "C",
+     "text": "A new listing on a US exchange"
+    },
+    {
+     "key": "D",
+     "text": "Lower freight costs"
+    }
+   ],
+   "answer": "A",
+   "why": "The Iran war disrupted flows and widened spreads in energy.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A friend asks which Trafigura programme fits a future operator. What do you suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Commercial programme"
+    },
+    {
+     "key": "B",
+     "text": "The Technical programme"
+    },
+    {
+     "key": "C",
+     "text": "The Development programme"
+    },
+    {
+     "key": "D",
+     "text": "None, apply as trader"
+    }
+   ],
+   "answer": "A",
+   "why": "The Commercial programme covers trading, deals desk and operations.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Glencore is privately owned by its traders.",
+   "answer": "False",
+   "why": "It has been listed since 2011.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Trafigura was convicted of bribery in a Swiss court in 2025 over Angola.",
+   "answer": "True",
+   "why": "The Federal Criminal Court fined the company and jailed a former executive.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Glencore and Rio Tinto completed a merger in 2026.",
+   "answer": "False",
+   "why": "Talks ended in February 2026 over valuation.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Glencore's marketing arm trades third-party material as well as its own mine output.",
+   "answer": "True",
+   "why": "It buys, ships and sells for others too.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Glencore listed in London and Hong Kong in ____.",
+   "answer": "2011",
+   "bank": [
+    "2011",
+    "1994",
+    "2013",
+    "2004"
+   ],
+   "why": "In 2013 it merged with Xstrata.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Trafigura's CEO is Richard ____.",
+   "answer": "Holtum",
+   "bank": [
+    "Holtum",
+    "Nagle",
+    "Hardy",
+    "Dunand"
+   ],
+   "why": "Nagle runs Glencore, Hardy runs Vitol and Dunand runs Mercuria.",
+   "point": 1
+  }
+ ],
+ "16.3": [
+  {
+   "type": "mc",
+   "prompt": "Who co-founded Gunvor in 2000?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Törnqvist and Timchenko"
+    },
+    {
+     "key": "B",
+     "text": "Dunand and Jaeggi"
+    },
+    {
+     "key": "C",
+     "text": "Dauphin and Wainwright"
+    },
+    {
+     "key": "D",
+     "text": "Rich and Green"
+    }
+   ],
+   "answer": "A",
+   "why": "Timchenko sold his stake in 2014.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What is Gunvor called since 2 October 2026?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Centalion"
+    },
+    {
+     "key": "B",
+     "text": "Centurion"
+    },
+    {
+     "key": "C",
+     "text": "Litasco"
+    },
+    {
+     "key": "D",
+     "text": "Castleton"
+    }
+   ],
+   "answer": "A",
+   "why": "Litasco is Lukoil's arm; Castleton is CCI.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Who became Gunvor's CEO after the 2025 buyout?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gary Pedersen"
+    },
+    {
+     "key": "B",
+     "text": "Russell Hardy"
+    },
+    {
+     "key": "C",
+     "text": "Gary Nagle"
+    },
+    {
+     "key": "D",
+     "text": "Richard Holtum"
+    }
+   ],
+   "answer": "A",
+   "why": "Hardy runs Vitol, Nagle Glencore and Holtum Trafigura.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Why did Gunvor drop its bid for Lukoil's foreign assets?",
+   "options": [
+    {
+     "key": "A",
+     "text": "US Treasury criticism"
+    },
+    {
+     "key": "B",
+     "text": "A Swiss court ruling"
+    },
+    {
+     "key": "C",
+     "text": "OPEC+ objections"
+    },
+    {
+     "key": "D",
+     "text": "A lack of bank finance"
+    }
+   ],
+   "answer": "A",
+   "why": "The Treasury called Gunvor the Kremlin's puppet, and it withdrew.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Where does Centalion plan to move its legal home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "From Cyprus to Singapore"
+    },
+    {
+     "key": "B",
+     "text": "From Geneva to London"
+    },
+    {
+     "key": "C",
+     "text": "From Houston to Dubai"
+    },
+    {
+     "key": "D",
+     "text": "From Singapore to Zug"
+    }
+   ],
+   "answer": "A",
+   "why": "Geneva stays a main trading office.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "What happened to Litasco after the 2025 US sanctions on Lukoil?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It shrank fast"
+    },
+    {
+     "key": "B",
+     "text": "It doubled its volumes"
+    },
+    {
+     "key": "C",
+     "text": "It merged with Vitol"
+    },
+    {
+     "key": "D",
+     "text": "It moved to Houston"
+    }
+   ],
+   "answer": "A",
+   "why": "Banks and counterparties pulled back from the sanctioned group.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "In an interview you are asked about 'Gunvor'. How do you answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say Centalion, formerly Gunvor"
+    },
+    {
+     "key": "B",
+     "text": "Say you only know Vitol's business"
+    },
+    {
+     "key": "C",
+     "text": "Use the old name only"
+    },
+    {
+     "key": "D",
+     "text": "Say it closed in 2025"
+    }
+   ],
+   "answer": "A",
+   "why": "Using the current name shows you follow the industry.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "A counterparty's parent is newly sanctioned. You are the operator. What do you do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop and escalate to Compliance"
+    },
+    {
+     "key": "B",
+     "text": "Load the cargo as planned"
+    },
+    {
+     "key": "C",
+     "text": "Ask the trader to rename it"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Dealing with a sanctioned party can be unlawful; Compliance must clear it.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "Why might a bank cut lines to a trading house tied to Russia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sanctions and reputation risk"
+    },
+    {
+     "key": "B",
+     "text": "Higher LME fees for members"
+    },
+    {
+     "key": "C",
+     "text": "A weak Swiss franc"
+    },
+    {
+     "key": "D",
+     "text": "Lower freight rates"
+    }
+   ],
+   "answer": "A",
+   "why": "Banks fear penalties and reputational damage from sanctioned links.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "The interviewer asks why Centalion is buying US gas assets. What is a good answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To secure supply for gas and LNG"
+    },
+    {
+     "key": "B",
+     "text": "To exit physical gas trading entirely"
+    },
+    {
+     "key": "C",
+     "text": "To meet OPEC+ quotas"
+    },
+    {
+     "key": "D",
+     "text": "To avoid US regulators"
+    }
+   ],
+   "answer": "A",
+   "why": "Upstream and midstream assets feed its US gas and LNG books.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Gunvor's 2025 profit was a record.",
+   "answer": "False",
+   "why": "It fell 85% to $104m after writedowns.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Centalion's chairman and CEO is based in Houston.",
+   "answer": "True",
+   "why": "Gary Pedersen is based in Houston.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Centalion moved its main trading office out of Geneva.",
+   "answer": "False",
+   "why": "Geneva remains a main trading office; only the legal home moves.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Timchenko sold his Gunvor stake before US sanctions hit him in 2014.",
+   "answer": "True",
+   "why": "He sold shortly before the US sanctioned him in March 2014.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Lukoil's trading arm is called ____.",
+   "answer": "Litasco",
+   "bank": [
+    "Litasco",
+    "Unipec",
+    "Totsa",
+    "Petco"
+   ],
+   "why": "Unipec is Sinopec's arm and Totsa is TotalEnergies' trading arm.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "The December 2025 deal was a management ____.",
+   "answer": "buyout",
+   "bank": [
+    "buyout",
+    "merger",
+    "listing",
+    "spin-off"
+   ],
+   "why": "Staff partners bought the founder's stake.",
+   "point": 2
+  }
+ ],
+ "16.4": [
+  {
+   "type": "mc",
+   "prompt": "Which firm grew out of Louis Dreyfus Highbridge Energy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Castleton (CCI)"
+    },
+    {
+     "key": "B",
+     "text": "Hartree Partners"
+    },
+    {
+     "key": "C",
+     "text": "Freepoint Commodities"
+    },
+    {
+     "key": "D",
+     "text": "Macquarie"
+    }
+   ],
+   "answer": "A",
+   "why": "Managers and backers bought it in 2012 and renamed it CCI.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Hartree Partners grew out of which trading business?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hess Energy Trading"
+    },
+    {
+     "key": "B",
+     "text": "Morgan Stanley Commodities"
+    },
+    {
+     "key": "C",
+     "text": "JPMorgan Commodities"
+    },
+    {
+     "key": "D",
+     "text": "Sempra Trading"
+    }
+   ],
+   "answer": "A",
+   "why": "Oaktree backed the deal that created Hartree.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Where is Freepoint Commodities headquartered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stamford, Connecticut"
+    },
+    {
+     "key": "B",
+     "text": "Geneva, Switzerland"
+    },
+    {
+     "key": "C",
+     "text": "Calgary, Alberta, Canada"
+    },
+    {
+     "key": "D",
+     "text": "Houston, Texas"
+    }
+   ],
+   "answer": "A",
+   "why": "Like CCI, it is based in Stamford, with trading in Houston and elsewhere.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "What did Hartree buy in 2025?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ED&F Man Commodities"
+    },
+    {
+     "key": "B",
+     "text": "A Texas refinery"
+    },
+    {
+     "key": "C",
+     "text": "Gunvor's US arm"
+    },
+    {
+     "key": "D",
+     "text": "An LME warehouse company"
+    }
+   ],
+   "answer": "A",
+   "why": "The deal closed in July 2025.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "In US gas and pipelines, the operator role is often called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Scheduler"
+    },
+    {
+     "key": "B",
+     "text": "Charterer"
+    },
+    {
+     "key": "C",
+     "text": "Surveyor"
+    },
+    {
+     "key": "D",
+     "text": "Broker"
+    }
+   ],
+   "answer": "A",
+   "why": "Schedulers nominate and track volumes on pipelines.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "Why can mid-size firms be less crowded for applicants?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Smaller brands and direct hires"
+    },
+    {
+     "key": "B",
+     "text": "They do not trade much energy"
+    },
+    {
+     "key": "C",
+     "text": "They trade only financial contracts"
+    },
+    {
+     "key": "D",
+     "text": "They never hire graduates"
+    }
+   ],
+   "answer": "A",
+   "why": "Fewer people know them and many roles are filled directly, not via big schemes.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "You interview at CCI. What shows you did your homework?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Knowing its gas and power assets"
+    },
+    {
+     "key": "B",
+     "text": "Quoting Vitol's turnover from memory"
+    },
+    {
+     "key": "C",
+     "text": "Naming the LME CEO"
+    },
+    {
+     "key": "D",
+     "text": "Knowing Glencore's mines"
+    }
+   ],
+   "answer": "A",
+   "why": "Firm-specific knowledge stands out more than general facts.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "A Houston job ad asks for gas nomination experience. You have none. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Learn the nomination cycle first"
+    },
+    {
+     "key": "B",
+     "text": "Skip the application this year"
+    },
+    {
+     "key": "C",
+     "text": "Claim the experience anyway"
+    },
+    {
+     "key": "D",
+     "text": "Apply only in Geneva"
+    }
+   ],
+   "answer": "A",
+   "why": "Learn the timely and intraday cycles and say so honestly.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are a non-US graduate keen on Houston. What must you check early?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Your right to work in the US"
+    },
+    {
+     "key": "B",
+     "text": "Your Swiss work permit status"
+    },
+    {
+     "key": "C",
+     "text": "Your LME membership"
+    },
+    {
+     "key": "D",
+     "text": "Your CFA level"
+    }
+   ],
+   "answer": "A",
+   "why": "Visa sponsorship varies; check before you invest time.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "A recruiter asks why you want a mid-size firm over a giant. What is a strong answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More responsibility, sooner"
+    },
+    {
+     "key": "B",
+     "text": "Lower expectations from the trader"
+    },
+    {
+     "key": "C",
+     "text": "Higher starting pay than the majors"
+    },
+    {
+     "key": "D",
+     "text": "A shorter working week"
+    }
+   ],
+   "answer": "A",
+   "why": "Smaller teams often give juniors real tasks early.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Freepoint paid more than $98m in 2023 to settle a Brazil bribery case.",
+   "answer": "True",
+   "why": "It related to Petrobras business.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "CCI is headquartered in Houston.",
+   "answer": "False",
+   "why": "Its head office is in Stamford, Connecticut; it has a Houston office.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Macquarie is a large marketer of physical natural gas in North America.",
+   "answer": "True",
+   "why": "It ranks among the top gas marketers by volume.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Hartree Partners only trades power.",
+   "answer": "False",
+   "why": "It trades oil, gas, power, metals and more.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "prompt": "Hartree's main financial backer is ____.",
+   "answer": "Oaktree",
+   "bank": [
+    "Oaktree",
+    "Carlyle",
+    "Blackstone",
+    "KKR"
+   ],
+   "why": "Oaktree backed the buyout of Hess Energy Trading.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "prompt": "Freepoint was founded in ____.",
+   "answer": "2011",
+   "bank": [
+    "2011",
+    "1997",
+    "2004",
+    "2020"
+   ],
+   "why": "It was set up in Stamford with Stone Point Capital.",
+   "point": 3
+  }
+ ]
+}

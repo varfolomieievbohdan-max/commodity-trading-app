@@ -1,0 +1,2016 @@
+{
+ "9.1": [
+  {
+   "type": "mc",
+   "prompt": "Roughly how much crude does a VLCC carry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 2 million barrels"
+    },
+    {
+     "key": "B",
+     "text": "About 1 million barrels"
+    },
+    {
+     "key": "C",
+     "text": "About 600,000 barrels"
+    },
+    {
+     "key": "D",
+     "text": "About 5 million barrels"
+    }
+   ],
+   "answer": "A",
+   "why": "A VLCC is about 200,000 to 320,000 dwt, or about 2 million barrels. A Suezmax carries about half that.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which tanker class is the usual workhorse for 37,000-tonne gasoline and diesel cargoes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "MR"
+    },
+    {
+     "key": "B",
+     "text": "VLCC"
+    },
+    {
+     "key": "C",
+     "text": "Suezmax"
+    },
+    {
+     "key": "D",
+     "text": "VLGC"
+    }
+   ],
+   "answer": "A",
+   "why": "Medium Range tankers carry most mid-sized clean product cargoes, such as the TC2 route from Europe to the US East Coast.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "LNG carriers are usually sized by:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cubic metres of cargo space"
+    },
+    {
+     "key": "B",
+     "text": "Barrels of crude oil carried"
+    },
+    {
+     "key": "C",
+     "text": "Twenty-foot containers"
+    },
+    {
+     "key": "D",
+     "text": "Tonnes of deadweight alone"
+    }
+   ],
+   "answer": "A",
+   "why": "LNG is a liquid sold by energy content, but ships are built and chartered by tank volume in cbm.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What does deadweight (dwt) measure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Total weight a ship can carry"
+    },
+    {
+     "key": "B",
+     "text": "Weight of the empty ship"
+    },
+    {
+     "key": "C",
+     "text": "Volume of the cargo tanks"
+    },
+    {
+     "key": "D",
+     "text": "Depth of water the ship needs"
+    }
+   ],
+   "answer": "A",
+   "why": "Deadweight includes cargo, fuel, water and stores, so the cargo is a bit less than the dwt.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Refined copper cathode usually travels to customers:",
+   "options": [
+    {
+     "key": "A",
+     "text": "In containers"
+    },
+    {
+     "key": "B",
+     "text": "In LR2 tankers"
+    },
+    {
+     "key": "C",
+     "text": "On VLGCs"
+    },
+    {
+     "key": "D",
+     "text": "In LNG carriers"
+    }
+   ],
+   "answer": "A",
+   "why": "Cathode bundles move in containers or as break bulk; concentrates move in bulk on dry cargo ships.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "A VLGC typically carries about:",
+   "options": [
+    {
+     "key": "A",
+     "text": "44,000 tonnes of LPG"
+    },
+    {
+     "key": "B",
+     "text": "44,000 tonnes of LNG"
+    },
+    {
+     "key": "C",
+     "text": "2 million barrels of crude"
+    },
+    {
+     "key": "D",
+     "text": "174,000 tonnes of LPG"
+    }
+   ],
+   "answer": "A",
+   "why": "Very Large Gas Carriers hold about 80,000 to 90,000 cbm, or about 44,000 tonnes of propane and butane.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You sell a 2 million barrel WTI cargo FOB Corpus Christi. The buyer nominates a VLCC, but the dock can only part-load it. What do you raise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Who arranges and pays for reverse lightering"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, as the dock will load it fully"
+    },
+    {
+     "key": "C",
+     "text": "Ask the buyer to send a Q-Max instead"
+    },
+    {
+     "key": "D",
+     "text": "Load it fully and accept the draft risk"
+    }
+   ],
+   "answer": "A",
+   "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is accepted.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A buyer in Japan wants 75,000 tonnes of naphtha from the Gulf. Which ship class do you price freight on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "LR2"
+    },
+    {
+     "key": "B",
+     "text": "MR"
+    },
+    {
+     "key": "C",
+     "text": "VLCC"
+    },
+    {
+     "key": "D",
+     "text": "Handysize"
+    }
+   ],
+   "answer": "A",
+   "why": "75,000 tonnes is the standard LR2 cargo on the TC1 route.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader asks why freight on a West Africa to Europe crude deal is quoted for a Suezmax, not a VLCC. Best answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "European ports and refiners suit 1 mb lots"
+    },
+    {
+     "key": "B",
+     "text": "VLCCs are not allowed to cross the Atlantic"
+    },
+    {
+     "key": "C",
+     "text": "Suezmaxes always have the lowest $/bbl freight"
+    },
+    {
+     "key": "D",
+     "text": "Only Suezmaxes have heating coils"
+    }
+   ],
+   "answer": "A",
+   "why": "Many European ports and refiners take 1 million barrel cargoes. A VLCC is cheaper per barrel only if the buyer can take 2 million barrels.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A copper concentrate sale is 10,000 tonnes from Chile to China. Which ship is the most likely carrier?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A Handysize bulker"
+    },
+    {
+     "key": "B",
+     "text": "A Capesize bulker"
+    },
+    {
+     "key": "C",
+     "text": "An Aframax tanker"
+    },
+    {
+     "key": "D",
+     "text": "An MR tanker"
+    }
+   ],
+   "answer": "A",
+   "why": "Small concentrate parcels go on Handysize or Supramax bulkers, often geared, or are co-loaded with other parcels.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "A Suezmax is named because it is about the largest tanker that can transit the Suez Canal fully laden.",
+   "answer": "True",
+   "why": "Its laden draft fits the canal. Bigger ships must lighten first or sail round the Cape.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "A fully laden VLCC can transit the Suez Canal.",
+   "answer": "False",
+   "why": "A full VLCC is too deep. It can unload part of its cargo into the SUMED pipeline, transit in ballast, or go round the Cape.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "The biggest available ship always gives the trader the best economics.",
+   "answer": "False",
+   "why": "Freight per barrel falls with size, but the cargo must suit the buyer, the ports and the trader's position.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Capesize bulkers were named because they were too big for the canals and sailed round the capes.",
+   "answer": "True",
+   "why": "Historically they could not use Panama or Suez laden and went round the Cape of Good Hope or Cape Horn.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Clean product tankers of about 55,000 to 80,000 dwt are called ____ tankers.",
+   "answer": "LR1",
+   "bank": [
+    "LR1",
+    "LR2",
+    "VLCC",
+    "MR"
+   ],
+   "why": "Long Range 1. LR2s are about 80,000 to 160,000 dwt and MRs about 25,000 to 55,000 dwt.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "How deep a ship sits below the waterline is its ____, and it limits which ports it can use.",
+   "answer": "draft",
+   "bank": [
+    "draft",
+    "beam",
+    "dwt",
+    "laycan"
+   ],
+   "why": "Port depth sets maximum draft, so a big ship may only part-load at a shallow port.",
+   "point": 4
+  }
+ ],
+ "9.2": [
+  {
+   "type": "mc",
+   "prompt": "Under a voyage charter, who normally pays for bunkers (fuel)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The shipowner"
+    },
+    {
+     "key": "B",
+     "text": "The charterer"
+    },
+    {
+     "key": "C",
+     "text": "The cargo receiver"
+    },
+    {
+     "key": "D",
+     "text": "The shipbroker"
+    }
+   ],
+   "answer": "A",
+   "why": "The owner prices fuel and port costs into the freight. Under a time charter, the charterer pays them.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Under a time charter, the charterer pays:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hire, fuel and port costs"
+    },
+    {
+     "key": "B",
+     "text": "Freight per tonne of cargo"
+    },
+    {
+     "key": "C",
+     "text": "Only the crew wages"
+    },
+    {
+     "key": "D",
+     "text": "A lump sum per voyage"
+    }
+   ],
+   "answer": "A",
+   "why": "The charterer controls where the ship goes, so it pays the voyage costs on top of daily hire.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What is a contract of affreightment (COA)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Carrying set volumes over a period"
+    },
+    {
+     "key": "B",
+     "text": "One named ship for one voyage"
+    },
+    {
+     "key": "C",
+     "text": "Insurance on prepaid freight"
+    },
+    {
+     "key": "D",
+     "text": "A single bill of lading for several cargoes"
+    }
+   ],
+   "answer": "A",
+   "why": "Under a COA the owner promises capacity, not a named ship, for regular cargoes.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "WS 100 on a route means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Freight equal to the published flat rate"
+    },
+    {
+     "key": "B",
+     "text": "Freight of $100 per tonne on the route"
+    },
+    {
+     "key": "C",
+     "text": "Freight of $100,000 per day of hire"
+    },
+    {
+     "key": "D",
+     "text": "Freight at last year's average rate"
+    }
+   ],
+   "answer": "A",
+   "why": "Worldscale points are a percentage of the flat rate for that route.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "The flat rate is $12.00/t and the ship is fixed at WS 75. What is freight per tonne?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$9.00"
+    },
+    {
+     "key": "B",
+     "text": "$12.75"
+    },
+    {
+     "key": "C",
+     "text": "$16.00"
+    },
+    {
+     "key": "D",
+     "text": "$7.50"
+    }
+   ],
+   "answer": "A",
+   "why": "$12.00 x 0.75 = $9.00 per tonne.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "TCE (time charter equivalent) turns a voyage's freight into:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Net earnings per day"
+    },
+    {
+     "key": "B",
+     "text": "Freight per barrel"
+    },
+    {
+     "key": "C",
+     "text": "Cost per tonne-mile"
+    },
+    {
+     "key": "D",
+     "text": "A Worldscale number"
+    }
+   ],
+   "answer": "A",
+   "why": "TCE = (freight minus voyage costs) / voyage days, so owners can compare voyage and time charter work.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "The broker says a ship is 'fixed on subs, subject vetting'. The trader wants to tell the buyer the ship is confirmed. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Not yet: subs must be lifted first"
+    },
+    {
+     "key": "B",
+     "text": "Yes: on subs means the deal is done"
+    },
+    {
+     "key": "C",
+     "text": "Yes, once the broker sends a recap"
+    },
+    {
+     "key": "D",
+     "text": "No: only time charters are binding"
+    }
+   ],
+   "answer": "A",
+   "why": "A fixture on subjects can still fall away. Nominate the ship only once it is fully fixed.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your firm ships four naphtha cargoes a month from the Gulf to Japan all year. Which freight setup fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A COA or time-chartered ships"
+    },
+    {
+     "key": "B",
+     "text": "A new spot voyage charter each time"
+    },
+    {
+     "key": "C",
+     "text": "A bareboat charter through a broker"
+    },
+    {
+     "key": "D",
+     "text": "Freight swaps, with no ships booked"
+    }
+   ],
+   "answer": "A",
+   "why": "Regular flows suit COAs or time charters, which secure ships and lock in cost. Swaps hedge price but do not provide a ship.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "A VLCC voyage earns $3.0m freight. Bunkers and port costs are $1.0m and the voyage takes 40 days. What TCE do you report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$50,000/day"
+    },
+    {
+     "key": "B",
+     "text": "$75,000/day"
+    },
+    {
+     "key": "C",
+     "text": "$25,000/day"
+    },
+    {
+     "key": "D",
+     "text": "$100,000/day"
+    }
+   ],
+   "answer": "A",
+   "why": "($3.0m - $1.0m) / 40 days = $50,000 a day.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "Freight on your arb jumps from $1.50 to $2.40/bbl. The price spread stays at $2.00/bbl and other costs are $0.30/bbl. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It shuts: margin falls to -$0.70/bbl"
+    },
+    {
+     "key": "B",
+     "text": "It stays open at +$0.20/bbl"
+    },
+    {
+     "key": "C",
+     "text": "It widens, as the buyer pays freight"
+    },
+    {
+     "key": "D",
+     "text": "It is unchanged, as freight is fixed"
+    }
+   ],
+   "answer": "A",
+   "why": "Before: 2.00 - 1.50 - 0.30 = +$0.20. After: 2.00 - 2.40 - 0.30 = -$0.70.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "A shipbroker usually owns the ship being fixed.",
+   "answer": "False",
+   "why": "Brokers act as intermediaries between owners and charterers and earn a commission.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Worldscale flat rates are published again each year.",
+   "answer": "True",
+   "why": "New flat rates take effect every 1 January, reflecting bunker prices and port costs.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "On a voyage charter, the charterer pays the owner freight for the trip, not daily hire.",
+   "answer": "True",
+   "why": "Freight is the price of the voyage. Daily hire is how a time charter is paid.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Traders can hedge freight with forward freight agreements (FFAs).",
+   "answer": "True",
+   "why": "FFAs settle against Baltic route indices, such as TD3C, and are cleared on exchanges.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Freight for one voyage agreed as a single fixed amount, whatever the tonnes, is a ____.",
+   "answer": "lump sum",
+   "bank": [
+    "lump sum",
+    "flat rate",
+    "hire",
+    "TCE"
+   ],
+   "why": "Lump sums are common on products and part-cargoes where tonnes vary.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Under a time charter the charterer pays daily ____ to the owner.",
+   "answer": "hire",
+   "bank": [
+    "hire",
+    "freight",
+    "demurrage",
+    "despatch"
+   ],
+   "why": "Hire runs per day whether the ship is working or waiting.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Under the EU ETS, which year's shipping emissions are the first to need 100% coverage by allowances?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2026 emissions"
+    },
+    {
+     "key": "B",
+     "text": "2024 emissions"
+    },
+    {
+     "key": "C",
+     "text": "2030 emissions"
+    },
+    {
+     "key": "D",
+     "text": "2028 emissions"
+    }
+   ],
+   "answer": "A",
+   "why": "The phase-in was 40% of 2024 emissions, 70% of 2025 and 100% from 2026.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your MR burns 40 t of fuel a day on a 25-day voyage, and bunkers cost $550/t. What bunker cost goes in the estimate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$550,000"
+    },
+    {
+     "key": "B",
+     "text": "$22,000"
+    },
+    {
+     "key": "C",
+     "text": "$1,000,000"
+    },
+    {
+     "key": "D",
+     "text": "$137,500"
+    }
+   ],
+   "answer": "A",
+   "why": "40 x 25 = 1,000 t; 1,000 x $550 = $550,000.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "All emissions on a voyage from Rotterdam to New York fall under the EU ETS.",
+   "answer": "False",
+   "why": "Voyages between an EU and a non-EU port count 50%; voyages within the EU and time in EU ports count 100%.",
+   "point": 5
+  }
+ ],
+ "9.3": [
+  {
+   "type": "mc",
+   "prompt": "Which is a standard form for tanker voyage charters?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Asbatankvoy"
+    },
+    {
+     "key": "B",
+     "text": "GENCON"
+    },
+    {
+     "key": "C",
+     "text": "UCP 600"
+    },
+    {
+     "key": "D",
+     "text": "NYPE"
+    }
+   ],
+   "answer": "A",
+   "why": "GENCON is a dry cargo voyage form, NYPE a time charter form and UCP 600 the rules for letters of credit.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "The ship arrives after the cancelling date of the laycan. What can happen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The charterer may cancel"
+    },
+    {
+     "key": "B",
+     "text": "Laytime starts at once"
+    },
+    {
+     "key": "C",
+     "text": "Owners earn double demurrage"
+    },
+    {
+     "key": "D",
+     "text": "The sale contract ends"
+    }
+   ],
+   "answer": "A",
+   "why": "The cancelling date protects the charterer. It may cancel or agree a new laycan.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Laytime is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free time for cargo work"
+    },
+    {
+     "key": "B",
+     "text": "The window to arrive at port"
+    },
+    {
+     "key": "C",
+     "text": "Sailing time between ports"
+    },
+    {
+     "key": "D",
+     "text": "Time allowed to clear customs"
+    }
+   ],
+   "answer": "A",
+   "why": "Laytime is the time the charterer may use to load and discharge before demurrage starts.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Demurrage is $48,000/day and laytime is exceeded by 18 hours. What is the claim?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$36,000"
+    },
+    {
+     "key": "B",
+     "text": "$48,000"
+    },
+    {
+     "key": "C",
+     "text": "$18,000"
+    },
+    {
+     "key": "D",
+     "text": "$24,000"
+    }
+   ],
+   "answer": "A",
+   "why": "18 / 24 x $48,000 = $36,000.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Under Asbatankvoy, delay from a storm or a strike, once on demurrage, is usually paid at:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Half the demurrage rate"
+    },
+    {
+     "key": "B",
+     "text": "Double the demurrage rate"
+    },
+    {
+     "key": "C",
+     "text": "The full demurrage rate"
+    },
+    {
+     "key": "D",
+     "text": "Nothing at all"
+    }
+   ],
+   "answer": "A",
+   "why": "Asbatankvoy shares these delays: demurrage runs at half rate.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "A back-to-back demurrage clause in a sale contract aims to:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mirror the charter party terms"
+    },
+    {
+     "key": "B",
+     "text": "Set demurrage at twice the CP rate"
+    },
+    {
+     "key": "C",
+     "text": "Remove laytime from the deal"
+    },
+    {
+     "key": "D",
+     "text": "Make the broker liable for delays"
+    }
+   ],
+   "answer": "A",
+   "why": "Wording like 'demurrage as per charter party' passes the CP terms to the buyer.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "The terminal says the NOR the ship tendered at 02:00 was invalid, as the ship was not ready. Loading has not started. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Re-tender NOR, without prejudice"
+    },
+    {
+     "key": "B",
+     "text": "Accept laytime can never start"
+    },
+    {
+     "key": "C",
+     "text": "Count laytime from arrival"
+    },
+    {
+     "key": "D",
+     "text": "Claim demurrage from the buyer"
+    }
+   ],
+   "answer": "A",
+   "why": "A fresh NOR when the ship is ready protects the claim, while keeping the first NOR's position open.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your sale contract passes demurrage 'as per CP' but has a 30-day time bar. Owners have 90 days to claim from you. Risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You pay owners but are time-barred"
+    },
+    {
+     "key": "B",
+     "text": "None, as the rates are the same"
+    },
+    {
+     "key": "C",
+     "text": "Owners must now claim in 30 days"
+    },
+    {
+     "key": "D",
+     "text": "The buyer must pay the owner direct"
+    }
+   ],
+   "answer": "A",
+   "why": "Owners may claim on day 60, too late for you to pass it on. Align time bars or claim early.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader wants to send the laden ship to a port outside the CP's range. What do you do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree terms with the owner in writing"
+    },
+    {
+     "key": "B",
+     "text": "Send new voyage orders straight away"
+    },
+    {
+     "key": "C",
+     "text": "Tell the master to go and settle later"
+    },
+    {
+     "key": "D",
+     "text": "Ask the buyer to issue an LOI"
+    }
+   ],
+   "answer": "A",
+   "why": "Going outside the CP is a deviation unless the owner agrees, and it can affect insurance.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "Laytime is 72 hours, reversible between load and discharge. Loading used 40 hours and discharge 50. How many hours are on demurrage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "18"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "50"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    }
+   ],
+   "answer": "A",
+   "why": "Reversible laytime pools both ports: 40 + 50 = 90, less 72 = 18 hours.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Once a ship is on demurrage, laytime exceptions such as shifting usually stop applying.",
+   "answer": "True",
+   "why": "'Once on demurrage, always on demurrage': exceptions only interrupt laytime unless the CP says otherwise.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Shellvoy and BPVOY are forms for dry bulk cargoes such as copper concentrate.",
+   "answer": "False",
+   "why": "They are tanker voyage forms from oil majors. Dry cargo uses forms such as GENCON.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Most tanker charter parties pay the charterer despatch for finishing early.",
+   "answer": "False",
+   "why": "Despatch is common in dry cargo but rare in tanker CPs.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "An unauthorised deviation can put the owner in breach and threaten insurance cover.",
+   "answer": "True",
+   "why": "That is why CPs list allowed deviations and Ops gets changes agreed in writing.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "The master's notice that the ship has arrived and is ready to work is the ____.",
+   "answer": "NOR",
+   "bank": [
+    "NOR",
+    "SOF",
+    "B/L",
+    "Q88"
+   ],
+   "why": "The Notice of Readiness starts the laytime clock under the CP's terms.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "Money paid to the owner for time beyond laytime is ____.",
+   "answer": "demurrage",
+   "bank": [
+    "demurrage",
+    "despatch",
+    "hire",
+    "freight"
+   ],
+   "why": "Demurrage is liquidated damages for delay, at a daily rate set in the CP.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What does WIBON mean in a charter party?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether in berth or not"
+    },
+    {
+     "key": "B",
+     "text": "Wait in bay or offshore"
+    },
+    {
+     "key": "C",
+     "text": "When in berth, on notice"
+    },
+    {
+     "key": "D",
+     "text": "Weather in berth or not"
+    }
+   ],
+   "answer": "A",
+   "why": "WIBON lets the ship tender a valid NOR while waiting for a berth, so congestion counts as laytime.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners count all 40 hours against laytime and claim demurrage. What do you argue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Time lost to slow pumping is the owner's"
+    },
+    {
+     "key": "B",
+     "text": "Demurrage is due in full, as agreed"
+    },
+    {
+     "key": "C",
+     "text": "The receivers must pay the extra time"
+    },
+    {
+     "key": "D",
+     "text": "Laytime never started, so nothing is due"
+    }
+   ],
+   "answer": "A",
+   "why": "Under the pumping warranty (24 hours, or 100 psi at the manifold), time lost to the ship's own poor pumping comes off laytime and demurrage.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Under a berth charter without WIBON, time waiting at anchorage for a berth normally counts as laytime.",
+   "answer": "False",
+   "why": "Without WIBON or similar wording, a berth charter ship has not arrived until it reaches the berth, so the owner bears the wait.",
+   "point": 5
+  }
+ ],
+ "9.4": [
+  {
+   "type": "mc",
+   "prompt": "ARA stands for:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Amsterdam-Rotterdam-Antwerp"
+    },
+    {
+     "key": "B",
+     "text": "Algeciras-Rotterdam-Antwerp"
+    },
+    {
+     "key": "C",
+     "text": "Amsterdam-Rouen-Augusta"
+    },
+    {
+     "key": "D",
+     "text": "Antwerp-Rostock-Amsterdam"
+    }
+   ],
+   "answer": "A",
+   "why": "ARA is Europe's main oil storage and trading hub, with its weekly stock report on Thursdays.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Fujairah matters to oil traders because it:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lies outside Hormuz with big tanks"
+    },
+    {
+     "key": "B",
+     "text": "Hosts Asia's main LME warehouses"
+    },
+    {
+     "key": "C",
+     "text": "Is the delivery point for WTI"
+    },
+    {
+     "key": "D",
+     "text": "Sits at the north end of the Red Sea"
+    }
+   ],
+   "answer": "A",
+   "why": "Fujairah, in the UAE, is a major storage and bunker hub on the Gulf of Oman.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Storage pays when:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Contango beats the cost of carry"
+    },
+    {
+     "key": "B",
+     "text": "Spot prices are above forward"
+    },
+    {
+     "key": "C",
+     "text": "Freight rates are low"
+    },
+    {
+     "key": "D",
+     "text": "Tanks are nearly full"
+    }
+   ],
+   "answer": "A",
+   "why": "If spot is above forward, the market is in backwardation and pays you to sell now, not store.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is part of the cost of carry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Financing the cargo's value"
+    },
+    {
+     "key": "B",
+     "text": "The refinery's crack spread"
+    },
+    {
+     "key": "C",
+     "text": "The exchange's margin rebate"
+    },
+    {
+     "key": "D",
+     "text": "The producer's royalty"
+    }
+   ],
+   "answer": "A",
+   "why": "Money tied up in the cargo costs interest every month it sits in a tank.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Metal in a bonded warehouse:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Has not yet paid import duty"
+    },
+    {
+     "key": "B",
+     "text": "Has been sold to the LME"
+    },
+    {
+     "key": "C",
+     "text": "Has had all duties paid"
+    },
+    {
+     "key": "D",
+     "text": "Cannot be traded at all"
+    }
+   ],
+   "answer": "A",
+   "why": "Bonded means held under customs control, duty and VAT unpaid, which suits re-export.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "Why is floating storage usually a last resort?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ship hire costs more than tanks"
+    },
+    {
+     "key": "B",
+     "text": "Oil spoils quickly at sea"
+    },
+    {
+     "key": "C",
+     "text": "It is banned in most ports"
+    },
+    {
+     "key": "D",
+     "text": "Tankers cannot hold crude for long"
+    }
+   ],
+   "answer": "A",
+   "why": "A VLCC on hire costs far more per barrel than a tank lease, so it needs a steep contango.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "The contango is $0.90/bbl a month. The tank costs $0.45, financing $0.30 and insurance and losses $0.05. Do you store?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes: $0.10/bbl a month margin"
+    },
+    {
+     "key": "B",
+     "text": "No: storage loses $0.10/bbl"
+    },
+    {
+     "key": "C",
+     "text": "Yes: margin is $0.90/bbl"
+    },
+    {
+     "key": "D",
+     "text": "No: contango must exceed $2.00"
+    }
+   ],
+   "answer": "A",
+   "why": "0.90 - (0.45 + 0.30 + 0.05) = +$0.10 per barrel per month.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "A VLCC for floating storage costs $60,000/day and holds 2 million barrels. What is the cost per barrel per 30-day month?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.90"
+    },
+    {
+     "key": "B",
+     "text": "$0.03"
+    },
+    {
+     "key": "C",
+     "text": "$1.80"
+    },
+    {
+     "key": "D",
+     "text": "$0.60"
+    }
+   ],
+   "answer": "A",
+   "why": "$60,000 x 30 = $1.8m; $1.8m / 2 mb = $0.90 per barrel.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Terminal rules forbid blending in your leased tank. The trader wants to blend there to meet spec. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the terminal for consent first"
+    },
+    {
+     "key": "B",
+     "text": "Blend anyway, the tank is leased"
+    },
+    {
+     "key": "C",
+     "text": "Move the cargo to floating storage"
+    },
+    {
+     "key": "D",
+     "text": "Ask the inspector to sign it off"
+    }
+   ],
+   "answer": "A",
+   "why": "The lease includes the terminal rules. Breaching them risks the lease and the product.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "Weekly ARA data show a large draw in gasoline stocks. What does the desk expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Firmer ARA gasoline cracks"
+    },
+    {
+     "key": "B",
+     "text": "A wider contango in gasoline"
+    },
+    {
+     "key": "C",
+     "text": "Lower transatlantic freight"
+    },
+    {
+     "key": "D",
+     "text": "No effect on prices"
+    }
+   ],
+   "answer": "A",
+   "why": "Falling stocks signal tightness, which supports cracks and prompt spreads.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Cushing, the WTI delivery hub, is a coastal tank farm on the US Gulf.",
+   "answer": "False",
+   "why": "Cushing is inland, in Oklahoma, linked by pipelines to the Gulf Coast.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "In April 2020 a WTI futures contract settled below zero.",
+   "answer": "True",
+   "why": "May WTI settled at minus $37.63 on 20 April 2020, as storage at Cushing ran short.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Floating storage is usually cheaper than onshore tanks.",
+   "answer": "False",
+   "why": "Ship hire is costly, so traders float oil only when onshore space runs out or the contango is very steep.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Metal on LME warrant must sit in an LME-approved warehouse.",
+   "answer": "True",
+   "why": "A warrant is a title document issued by an LME-listed warehouse.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Keeping oil on a tanker at sea while waiting for a better price is ____ storage.",
+   "answer": "floating",
+   "bank": [
+    "floating",
+    "bonded",
+    "strategic",
+    "tank"
+   ],
+   "why": "Floating storage appears when contango pays for the ship hire.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "prompt": "Goods held without import duty paid sit in a ____ warehouse.",
+   "answer": "bonded",
+   "bank": [
+    "bonded",
+    "listed",
+    "private",
+    "floating"
+   ],
+   "why": "Duty is paid only when goods clear customs into the country.",
+   "point": 4
+  }
+ ],
+ "9.5": [
+  {
+   "type": "mc",
+   "prompt": "According to EIA, which chokepoint carried the most oil in the first half of 2025?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Strait of Malacca"
+    },
+    {
+     "key": "B",
+     "text": "Strait of Hormuz"
+    },
+    {
+     "key": "C",
+     "text": "Suez Canal"
+    },
+    {
+     "key": "D",
+     "text": "Panama Canal"
+    }
+   ],
+   "answer": "A",
+   "why": "Malacca carried about 23.2 mb/d against about 20.9 mb/d through Hormuz.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which two pipelines let Gulf crude bypass Hormuz?",
+   "options": [
+    {
+     "key": "A",
+     "text": "East-West to Yanbu, and Habshan-Fujairah"
+    },
+    {
+     "key": "B",
+     "text": "SUMED and the CPC pipeline"
+    },
+    {
+     "key": "C",
+     "text": "Kirkuk-Ceyhan and Druzhba lines"
+    },
+    {
+     "key": "D",
+     "text": "Trans Mountain and Keystone lines"
+    }
+   ],
+   "answer": "A",
+   "why": "Saudi Arabia's East-West line reaches Yanbu on the Red Sea and the UAE's line reaches Fujairah. Together they carried well under half the lost flow in 2026.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "Which pipeline lets crude bypass the Suez Canal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "SUMED"
+    },
+    {
+     "key": "B",
+     "text": "CPC"
+    },
+    {
+     "key": "C",
+     "text": "Druzhba"
+    },
+    {
+     "key": "D",
+     "text": "ADCOP"
+    }
+   ],
+   "answer": "A",
+   "why": "SUMED runs from the Red Sea to the Mediterranean in Egypt. ADCOP bypasses Hormuz to Fujairah.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why did many ships avoid the Red Sea from late 2023?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Houthi attacks on merchant ships"
+    },
+    {
+     "key": "B",
+     "text": "Low water in the canal locks"
+    },
+    {
+     "key": "C",
+     "text": "Suez closed for widening works"
+    },
+    {
+     "key": "D",
+     "text": "A ban by the Egyptian government"
+    }
+   ],
+   "answer": "A",
+   "why": "Attacks from Yemen made owners and insurers route ships round the Cape.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What limited Panama Canal transits in 2023-24?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drought cut lake water for the locks"
+    },
+    {
+     "key": "B",
+     "text": "Houthi missile attacks near the locks"
+    },
+    {
+     "key": "C",
+     "text": "A container ship stuck in the canal"
+    },
+    {
+     "key": "D",
+     "text": "US sanctions on Panama's registry"
+    }
+   ],
+   "answer": "A",
+   "why": "Each lock transit uses fresh water from Gatun Lake, which fell in the El Nino drought.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Which route is not a chokepoint but takes diverted traffic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cape of Good Hope"
+    },
+    {
+     "key": "B",
+     "text": "Bab el-Mandeb"
+    },
+    {
+     "key": "C",
+     "text": "Turkish Straits"
+    },
+    {
+     "key": "D",
+     "text": "Strait of Malacca"
+    }
+   ],
+   "answer": "A",
+   "why": "The Cape is open ocean, so it cannot be blocked, but it adds thousands of miles.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "Gulf crude for Rotterdam is rerouted via the Cape instead of Suez. What must your arb sheet update?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Freight, financing days and insurance"
+    },
+    {
+     "key": "B",
+     "text": "Only the flat price"
+    },
+    {
+     "key": "C",
+     "text": "Only the loading port fees"
+    },
+    {
+     "key": "D",
+     "text": "Nothing, since freight is fixed per tonne"
+    }
+   ],
+   "answer": "A",
+   "why": "A longer voyage costs more freight, more days of money tied up and different insurance.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "In April 2026 you need Saudi crude for Asia while Hormuz is shut. Which loading port do you ask for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yanbu, on the Red Sea"
+    },
+    {
+     "key": "B",
+     "text": "Ras Tanura, in the Gulf"
+    },
+    {
+     "key": "C",
+     "text": "Kharg Island, in the Gulf"
+    },
+    {
+     "key": "D",
+     "text": "Juaymah, in the Gulf"
+    }
+   ],
+   "answer": "A",
+   "why": "Yanbu is fed by the East-West pipeline, so it avoids Hormuz. Its exports rose above 5 mb/d in 2026.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A US LPG cargo for Japan finds Panama slots scarce and costly. Which route is the main alternative?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sail via the Cape of Good Hope"
+    },
+    {
+     "key": "B",
+     "text": "Sail through the Turkish Straits"
+    },
+    {
+     "key": "C",
+     "text": "Transit the Strait of Hormuz"
+    },
+    {
+     "key": "D",
+     "text": "Use the SUMED pipeline"
+    }
+   ],
+   "answer": "A",
+   "why": "In 2023-24 many VLGCs went round the Cape, and later avoided Suez too because of the Red Sea.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Tanker rates spike after a chokepoint closes, even for routes nowhere near it. Why?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Longer trips tie up more ships"
+    },
+    {
+     "key": "B",
+     "text": "Bunker fuel is rationed worldwide"
+    },
+    {
+     "key": "C",
+     "text": "Brokers raise their commissions"
+    },
+    {
+     "key": "D",
+     "text": "Canal dues rise worldwide"
+    }
+   ],
+   "answer": "A",
+   "why": "Freight is a global market. Ships tied up on longer voyages leave fewer ships for everyone.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "The Turkish Straits link the Black Sea to the Mediterranean.",
+   "answer": "True",
+   "why": "The Bosphorus and Dardanelles carry Russian and Kazakh oil out of the Black Sea.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Most Qatari LNG can leave the Gulf without passing Hormuz.",
+   "answer": "False",
+   "why": "Qatar has no route around Hormuz, so its LNG exports depend on the strait.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "EIA data show oil flows through Bab el-Mandeb roughly halved between 2023 and 2024.",
+   "answer": "True",
+   "why": "From 9.3 mb/d to 4.1 mb/d, as ships went round the Cape instead.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Going round the Cape of Good Hope shortens the trip from the Gulf to Europe.",
+   "answer": "False",
+   "why": "It adds roughly two weeks compared with Suez.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "In March 2026 IEA members agreed a 400 million barrel emergency stock release.",
+   "answer": "True",
+   "why": "It was the largest in the IEA's history, agreed on 11 March 2026.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "About a fifth of world LNG trade normally passes through the Strait of ____.",
+   "answer": "Hormuz",
+   "bank": [
+    "Hormuz",
+    "Malacca",
+    "Gibraltar",
+    "Dover"
+   ],
+   "why": "Mainly Qatari and UAE LNG, which has no other way out.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Longer routes raise ____, the cargo carried times the distance sailed.",
+   "answer": "tonne-miles",
+   "bank": [
+    "tonne-miles",
+    "demurrage",
+    "deadweight",
+    "Worldscale"
+   ],
+   "why": "More tonne-miles from the same trade means more ship demand and higher rates.",
+   "point": 3
+  }
+ ],
+ "9.6": [
+  {
+   "type": "mc",
+   "prompt": "Which Institute Cargo Clauses give the widest cover?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clauses (A)"
+    },
+    {
+     "key": "B",
+     "text": "Clauses (B)"
+    },
+    {
+     "key": "C",
+     "text": "Clauses (C)"
+    },
+    {
+     "key": "D",
+     "text": "War Clauses"
+    }
+   ],
+   "answer": "A",
+   "why": "(A) is all risks subject to exclusions; (B) and (C) cover listed perils only.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "A P&I club mainly covers:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Third-party liabilities"
+    },
+    {
+     "key": "B",
+     "text": "Damage to the ship's hull"
+    },
+    {
+     "key": "C",
+     "text": "Loss of the cargo's value"
+    },
+    {
+     "key": "D",
+     "text": "The charterer's freight"
+    }
+   ],
+   "answer": "A",
+   "why": "P&I means protection and indemnity: pollution, crew injury, wreck removal and cargo claims.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "How many clubs make up the International Group of P&I Clubs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "25"
+    },
+    {
+     "key": "D",
+     "text": "50"
+    }
+   ],
+   "answer": "A",
+   "why": "The 12 clubs share large claims and buy reinsurance together.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "War risk cover for a ship entering a listed area is usually:",
+   "options": [
+    {
+     "key": "A",
+     "text": "An extra premium per voyage"
+    },
+    {
+     "key": "B",
+     "text": "Included in standard H&M"
+    },
+    {
+     "key": "C",
+     "text": "Part of basic P&I cover"
+    },
+    {
+     "key": "D",
+     "text": "Paid by the port authority"
+    }
+   ],
+   "answer": "A",
+   "why": "Underwriters quote an additional premium as a percentage of hull value for each entry.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "In general average, the cost of a sacrifice is shared:",
+   "options": [
+    {
+     "key": "A",
+     "text": "By ship and cargo, by value"
+    },
+    {
+     "key": "B",
+     "text": "Equally among all parties"
+    },
+    {
+     "key": "C",
+     "text": "By the owner's P&I club alone"
+    },
+    {
+     "key": "D",
+     "text": "By the charterer, as per the CP"
+    }
+   ],
+   "answer": "A",
+   "why": "Each interest pays its share in proportion to its saved value, under the York-Antwerp Rules.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Under CIF in Incoterms 2020, the seller must insure at least:",
+   "options": [
+    {
+     "key": "A",
+     "text": "ICC (C), for 110% of value"
+    },
+    {
+     "key": "B",
+     "text": "ICC (A), for 100% of value"
+    },
+    {
+     "key": "C",
+     "text": "Nothing; the buyer insures"
+    },
+    {
+     "key": "D",
+     "text": "ICC (B), for 120% of value"
+    }
+   ],
+   "answer": "A",
+   "why": "CIF requires minimum cover; CIP, used for containers and multimodal, requires ICC (A).",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your FOB purchase has just loaded. Who should insure the cargo?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You, the buyer, under your open cover"
+    },
+    {
+     "key": "B",
+     "text": "The seller, until it reaches you"
+    },
+    {
+     "key": "C",
+     "text": "The shipowner's P&I club"
+    },
+    {
+     "key": "D",
+     "text": "The load terminal"
+    }
+   ],
+   "answer": "A",
+   "why": "Under FOB, risk passes on board, so the buyer insures from loading.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "The owner of the ship carrying your cargo declares general average. The agent says the cargo will not be released. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask your cargo insurer for GA security"
+    },
+    {
+     "key": "B",
+     "text": "Refuse; the grounding was not your fault"
+    },
+    {
+     "key": "C",
+     "text": "Claim the full loss from the buyer"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the GA to be settled first"
+    }
+   ],
+   "answer": "A",
+   "why": "Cargo insurers usually give a GA guarantee so the cargo can be released while the adjuster works.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "The trader fixes a CFR cargo from the Gulf during the 2026 crisis. Which cost will the owner pass on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The war risk additional premium"
+    },
+    {
+     "key": "B",
+     "text": "A higher annual P&I call"
+    },
+    {
+     "key": "C",
+     "text": "An increased ICC (C) excess"
+    },
+    {
+     "key": "D",
+     "text": "An extra H&M deductible"
+    }
+   ],
+   "answer": "A",
+   "why": "CPs usually make the charterer pay war risk premiums for listed areas.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "A CIF sale's LC asks for an insurance certificate for 110% under ICC (A). Your open cover gives ICC (C). What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get an ICC (A) certificate first"
+    },
+    {
+     "key": "B",
+     "text": "Present the (C) certificate anyway"
+    },
+    {
+     "key": "C",
+     "text": "Ask the buyer to insure instead"
+    },
+    {
+     "key": "D",
+     "text": "Present the documents without it"
+    }
+   ],
+   "answer": "A",
+   "why": "A non-matching certificate is a discrepancy, so the bank can refuse payment.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Hull and machinery insurance covers the owner's liability for oil pollution.",
+   "answer": "False",
+   "why": "Pollution liability is a P&I risk; H&M covers physical damage to the ship.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "The York-Antwerp Rules govern how general average is adjusted.",
+   "answer": "True",
+   "why": "Bills of lading and CPs name a version, such as the 1994, 2016 or 2024 Rules.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Normal cargo and hull policies cover war risks unless excluded.",
+   "answer": "False",
+   "why": "War and strikes are excluded and must be bought separately.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Under CFR, the seller pays freight but the buyer usually insures the cargo.",
+   "answer": "True",
+   "why": "Risk passes at loading, so the buyer insures the voyage.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Liabilities to third parties are covered by a ____ club.",
+   "answer": "P&I",
+   "bank": [
+    "P&I",
+    "H&M",
+    "JWC",
+    "war"
+   ],
+   "why": "P&I clubs are mutuals owned by the shipowners they insure.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "When the master sacrifices cargo to save the ship, the loss is shared as general ____.",
+   "answer": "average",
+   "bank": [
+    "average",
+    "damage",
+    "risk",
+    "loss"
+   ],
+   "why": "'Average' is an old word for loss; general means all parties share it.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Under BIMCO's war risks clauses, who usually reimburses the additional war premium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The charterer"
+    },
+    {
+     "key": "B",
+     "text": "The shipowner"
+    },
+    {
+     "key": "C",
+     "text": "The cargo insurer"
+    },
+    {
+     "key": "D",
+     "text": "The P&I club"
+    }
+   ],
+   "answer": "A",
+   "why": "The charterer chooses where the ship goes, so it pays the extra cost of a risky area.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "In March 2026 the owner of your time-chartered VLCC refuses your order to load in the Gulf, citing the war clause. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Accept it and give orders for a safe port"
+    },
+    {
+     "key": "B",
+     "text": "Put the ship off hire at once"
+    },
+    {
+     "key": "C",
+     "text": "Order the master to sail anyway"
+    },
+    {
+     "key": "D",
+     "text": "Claim the lost cargo from the P&I club"
+    }
+   ],
+   "answer": "A",
+   "why": "War clauses let the owner refuse a dangerous area, and following the clause is not a breach. The desk must re-plan supply.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Under a BIMCO sanctions clause, the owner must follow any order even if it exposes the ship to sanctions.",
+   "answer": "False",
+   "why": "The clause lets the owner refuse orders that would expose it to sanctions.",
+   "point": 5
+  }
+ ]
+}

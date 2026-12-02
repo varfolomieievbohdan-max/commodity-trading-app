@@ -546,7 +546,8 @@
    "type": "tf",
    "prompt": "Two outlets give the same netback, but one voyage is 20 days longer. Financing makes the longer one worse.",
    "answer": "True",
-   "why": "More days at sea means more days of financing the cargo, which lowers the real margin."
+   "why": "More days at sea means more days of financing the cargo, which lowers the real margin.",
+   "point": 1
   },
   {
    "type": "mc",

@@ -1,0 +1,2151 @@
+{
+ "14.1": [
+  {
+   "type": "mc",
+   "prompt": "Which of these is not one of the six LME base metals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Silver"
+    },
+    {
+     "key": "B",
+     "text": "Tin"
+    },
+    {
+     "key": "C",
+     "text": "Lead"
+    },
+    {
+     "key": "D",
+     "text": "Zinc"
+    }
+   ],
+   "answer": "A",
+   "why": "Silver is a precious metal. The six base metals are copper, aluminium, zinc, nickel, lead and tin.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which metal's main use is galvanising steel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Zinc"
+    },
+    {
+     "key": "B",
+     "text": "Lead"
+    },
+    {
+     "key": "C",
+     "text": "Tin"
+    },
+    {
+     "key": "D",
+     "text": "Nickel"
+    }
+   ],
+   "answer": "A",
+   "why": "A zinc coating protects steel from rust, so zinc demand follows steel and construction.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "About what share of the world's primary aluminium did China make in 2025?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 60%"
+    },
+    {
+     "key": "B",
+     "text": "About 25%"
+    },
+    {
+     "key": "C",
+     "text": "About 40%"
+    },
+    {
+     "key": "D",
+     "text": "About 85%"
+    }
+   ],
+   "answer": "A",
+   "why": "USGS puts China at about 45 Mt out of 74 Mt.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Which country mines about two-thirds of the world's nickel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Indonesia"
+    },
+    {
+     "key": "B",
+     "text": "Philippines"
+    },
+    {
+     "key": "C",
+     "text": "Russia"
+    },
+    {
+     "key": "D",
+     "text": "Canada"
+    }
+   ],
+   "answer": "A",
+   "why": "Indonesia mined about 2.6 Mt of 3.9 Mt in 2025, far ahead of the Philippines.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which base metal is the biggest market by value?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Copper"
+    },
+    {
+     "key": "B",
+     "text": "Aluminium"
+    },
+    {
+     "key": "C",
+     "text": "Nickel"
+    },
+    {
+     "key": "D",
+     "text": "Zinc"
+    }
+   ],
+   "answer": "A",
+   "why": "Aluminium has more tonnes, but copper's much higher price makes it the largest market by value.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "What is still the largest use of nickel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stainless steel"
+    },
+    {
+     "key": "B",
+     "text": "EV batteries"
+    },
+    {
+     "key": "C",
+     "text": "Solder"
+    },
+    {
+     "key": "D",
+     "text": "Galvanising"
+    }
+   ],
+   "answer": "A",
+   "why": "Stainless steel is the biggest outlet. Batteries are the fastest-growing slice, not the largest.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA writing the morning note. Chinese copper imports fall sharply for a second month. What do you flag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weaker demand from the largest user"
+    },
+    {
+     "key": "B",
+     "text": "A likely strike risk in Chile"
+    },
+    {
+     "key": "C",
+     "text": "Higher LME warehouse rents in Asia"
+    },
+    {
+     "key": "D",
+     "text": "Nothing, China is a minor buyer"
+    }
+   ],
+   "answer": "A",
+   "why": "China uses about 58% of refined copper, so falling imports usually point to softer demand.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Indonesia announces cuts to nickel ore mining quotas. Your trader asks what it means. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nickel supply tightens, so prices may rise"
+    },
+    {
+     "key": "B",
+     "text": "Copper TC/RCs will rise sharply next year"
+    },
+    {
+     "key": "C",
+     "text": "Lead prices will fall on lower demand"
+    },
+    {
+     "key": "D",
+     "text": "Little effect, Indonesia is a small miner"
+    }
+   ],
+   "answer": "A",
+   "why": "Indonesia supplies about two-thirds of mined nickel, so its quotas move the market.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "A new analyst asks why the metals desk watches Chinese property data. What is the best answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Building uses copper, aluminium and zinc"
+    },
+    {
+     "key": "B",
+     "text": "It sets the rent in LME warehouses"
+    },
+    {
+     "key": "C",
+     "text": "It decides the annual TC/RC benchmark"
+    },
+    {
+     "key": "D",
+     "text": "It only matters for oil and gas demand"
+    }
+   ],
+   "answer": "A",
+   "why": "Construction uses wiring, window frames and galvanised steel, so property is a key demand signal.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your desk is bidding in a copper concentrate tender. Which rivals do you expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Glencore, Trafigura, Mercuria and IXM"
+    },
+    {
+     "key": "B",
+     "text": "Aurubis, Boliden, Jiangxi Copper and Tongling"
+    },
+    {
+     "key": "C",
+     "text": "Codelco, Freeport, BHP and Antofagasta"
+    },
+    {
+     "key": "D",
+     "text": "LME Clear, SHFE, COMEX and SGX"
+    }
+   ],
+   "answer": "A",
+   "why": "The others are smelters (your customers), miners (the sellers) or exchanges, not rival traders.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Copper is the largest base metals market by tonnage.",
+   "answer": "False",
+   "why": "Aluminium is larger by tonnage (about 74 Mt). Copper is larger by value.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "China produces close to half of the world's refined copper.",
+   "answer": "True",
+   "why": "About 14 Mt of about 29 Mt in 2025, using a lot of imported concentrate.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Lead's main use is solder for electronics.",
+   "answer": "False",
+   "why": "Most lead goes into lead-acid batteries. Tin is the solder metal.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "IXM, a metals trader, is owned by the Chinese miner CMOC.",
+   "answer": "True",
+   "why": "CMOC bought IXM in 2019, giving it a trading arm for its mine output.",
+   "point": 5
+  },
+  {
+   "type": "fill",
+   "prompt": "Aluminium is prized for being ____, so it goes into cars, cans and planes.",
+   "answer": "light",
+   "bank": [
+    "light",
+    "magnetic",
+    "toxic",
+    "brittle"
+   ],
+   "why": "Aluminium weighs about a third as much as steel, which saves fuel in transport.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "Mine supply of copper is led by Chile, the ____ and Peru.",
+   "answer": "DRC",
+   "bank": [
+    "DRC",
+    "UK",
+    "Japan",
+    "UAE"
+   ],
+   "why": "Chile mined about 5.3 Mt and the DRC about 3.2 Mt in 2025 (USGS).",
+   "point": 3
+  }
+ ],
+ "14.2": [
+  {
+   "type": "mc",
+   "prompt": "Which step turns copper concentrate into blister or anode copper?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The smelter"
+    },
+    {
+     "key": "B",
+     "text": "The mine"
+    },
+    {
+     "key": "C",
+     "text": "The fabricator"
+    },
+    {
+     "key": "D",
+     "text": "The semis mill"
+    }
+   ],
+   "answer": "A",
+   "why": "The smelter melts concentrate to make blister and anode; the refinery then makes cathode.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What is alumina?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refined oxide that smelters make into metal"
+    },
+    {
+     "key": "B",
+     "text": "Scrap aluminium bought from recyclers"
+    },
+    {
+     "key": "C",
+     "text": "An aluminium alloy used for car bodies"
+    },
+    {
+     "key": "D",
+     "text": "The red ore dug from open-pit mines"
+    }
+   ],
+   "answer": "A",
+   "why": "Bauxite is the ore. It is refined into alumina, which is then smelted into aluminium.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Where does the concentrate desk mainly make or lose money?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TC/RCs, assays, penalties and freight"
+    },
+    {
+     "key": "B",
+     "text": "The premium over LME for refined brands"
+    },
+    {
+     "key": "C",
+     "text": "Rent on LME warrants it owns"
+    },
+    {
+     "key": "D",
+     "text": "Power prices at fabricators"
+    }
+   ],
+   "answer": "A",
+   "why": "Concentrate value depends on the assay and deductions, not just the metal price.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What does a refined desk sell to fabricators?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cathode, ingot and slab"
+    },
+    {
+     "key": "B",
+     "text": "Ore straight from the mine"
+    },
+    {
+     "key": "C",
+     "text": "Concentrate with high arsenic"
+    },
+    {
+     "key": "D",
+     "text": "Alumina for smelting"
+    }
+   ],
+   "answer": "A",
+   "why": "Refined desks trade finished metal that fabricators turn into semis.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which form of nickel can be delivered on the LME?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Class 1 nickel"
+    },
+    {
+     "key": "B",
+     "text": "Nickel pig iron"
+    },
+    {
+     "key": "C",
+     "text": "Nickel ore"
+    },
+    {
+     "key": "D",
+     "text": "Ferronickel scrap"
+    }
+   ],
+   "answer": "A",
+   "why": "LME nickel must be high-purity Class 1. Indonesian nickel pig iron goes into stainless steel.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why would a trader prepay a mine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To lock in its concentrate supply"
+    },
+    {
+     "key": "B",
+     "text": "To avoid paying any TC/RC on it"
+    },
+    {
+     "key": "C",
+     "text": "To take ownership of the mine's land"
+    },
+    {
+     "key": "D",
+     "text": "To skip assaying the cargo on arrival"
+    }
+   ],
+   "answer": "A",
+   "why": "The prepayment secures supply that the trader can blend and place with smelters.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "A smelter tells you it needs low-arsenic feed. You have three small mines with slightly different grades. What can your desk do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blend lots to meet the smelter's limits"
+    },
+    {
+     "key": "B",
+     "text": "Sell each lot as cathode instead"
+    },
+    {
+     "key": "C",
+     "text": "Ask the LME to accept the cargoes"
+    },
+    {
+     "key": "D",
+     "text": "Drop the smelter as a customer"
+    }
+   ],
+   "answer": "A",
+   "why": "Blending is a core concentrate desk skill: it turns hard-to-place lots into saleable feed.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "An extruder in Germany asks for aluminium billet next month. Which desk handles it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The refined and semis desk"
+    },
+    {
+     "key": "B",
+     "text": "The concentrate desk"
+    },
+    {
+     "key": "C",
+     "text": "The alumina freight desk"
+    },
+    {
+     "key": "D",
+     "text": "The bauxite offtake desk"
+    }
+   ],
+   "answer": "A",
+   "why": "Billet is a refined, shaped product sold to fabricators.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "Concentrate is very scarce and spot TCs are negative. A Chinese smelter asks you for more feed. What else might you offer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Copper scrap as an alternative feed"
+    },
+    {
+     "key": "B",
+     "text": "More alumina from Australia"
+    },
+    {
+     "key": "C",
+     "text": "Nickel pig iron from Indonesia"
+    },
+    {
+     "key": "D",
+     "text": "Zinc concentrate with high iron"
+    }
+   ],
+   "answer": "A",
+   "why": "Smelters can switch part of their feed to scrap when concentrate is short.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your firm is offered a stake in a struggling smelter. What risk does your senior trader raise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Operating and funding risk if it loses"
+    },
+    {
+     "key": "B",
+     "text": "That it will lower LME warrant rent"
+    },
+    {
+     "key": "C",
+     "text": "That it removes all of the price risk"
+    },
+    {
+     "key": "D",
+     "text": "That smelter TCs no longer matter to the desk"
+    }
+   ],
+   "answer": "A",
+   "why": "Assets secure flows but can lose money for years, as Nyrstar's need for support showed.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Semis such as wire rod and sheet are made by fabricators from refined metal.",
+   "answer": "True",
+   "why": "Fabricators turn cathode, ingot and slab into semi-finished shapes.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Aluminium smelting uses little electricity, so power prices hardly matter.",
+   "answer": "False",
+   "why": "Smelting is very power-hungry; power cost is the biggest swing factor.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Scrap is irrelevant to copper smelters and refiners.",
+   "answer": "False",
+   "why": "Scrap is a major feed, and its use rises when concentrate is short.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Trafigura owns the zinc and lead smelter group Nyrstar.",
+   "answer": "True",
+   "why": "Trafigura took control of Nyrstar in 2019.",
+   "point": 5
+  },
+  {
+   "type": "fill",
+   "prompt": "Rod, sheet and tube are called ____, the shapes fabricators buy.",
+   "answer": "semis",
+   "bank": [
+    "semis",
+    "warrants",
+    "concentrates",
+    "anodes"
+   ],
+   "why": "Semi-finished products sit between refined metal and the final goods.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "A long-term deal to buy a mine's output is an ____ agreement.",
+   "answer": "offtake",
+   "bank": [
+    "offtake",
+    "tolling",
+    "netting",
+    "allocation"
+   ],
+   "why": "Offtakes, often paired with prepayments, are how traders secure concentrate supply.",
+   "point": 2
+  }
+ ],
+ "14.3": [
+  {
+   "type": "mc",
+   "prompt": "Terms pay 96.5% of copper, minimum deduction 1 unit. The assay is 30.0%. What is payable?",
+   "options": [
+    {
+     "key": "A",
+     "text": "28.95%"
+    },
+    {
+     "key": "B",
+     "text": "29.00%"
+    },
+    {
+     "key": "C",
+     "text": "30.00%"
+    },
+    {
+     "key": "D",
+     "text": "28.50%"
+    }
+   ],
+   "answer": "A",
+   "why": "96.5% of 30.0 is 28.95, a deduction of 1.05 units, which is more than the 1-unit minimum.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "How are TC and RC usually charged?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TC per dry tonne; RC per payable pound"
+    },
+    {
+     "key": "B",
+     "text": "TC per payable pound; RC per wet tonne"
+    },
+    {
+     "key": "C",
+     "text": "Both as a share of the LME price"
+    },
+    {
+     "key": "D",
+     "text": "Both per wet tonne loaded"
+    }
+   ],
+   "answer": "A",
+   "why": "TC pays for smelting the whole concentrate; RC pays for refining the payable copper.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What were the 2026 copper concentrate benchmark TC/RCs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0/t and 0¢/lb"
+    },
+    {
+     "key": "B",
+     "text": "$21.25/t and 2.125¢/lb"
+    },
+    {
+     "key": "C",
+     "text": "$80/t and 8¢/lb"
+    },
+    {
+     "key": "D",
+     "text": "-$300/t and 0¢/lb"
+    }
+   ],
+   "answer": "A",
+   "why": "Antofagasta and Chinese smelters agreed zero in December 2025.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why did spot TCs turn negative?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too little concentrate for the smelters"
+    },
+    {
+     "key": "B",
+     "text": "LME warehouses ran out of space"
+    },
+    {
+     "key": "C",
+     "text": "Freight rates for bulk ships fell to zero"
+    },
+    {
+     "key": "D",
+     "text": "Smelters stopped selling sulphuric acid"
+    }
+   ],
+   "answer": "A",
+   "why": "Too many smelters chased too little concentrate, so they paid to secure feed.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Above what arsenic level does China bar copper concentrate imports?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.5%"
+    },
+    {
+     "key": "B",
+     "text": "0.05%"
+    },
+    {
+     "key": "C",
+     "text": "2.0%"
+    },
+    {
+     "key": "D",
+     "text": "5.0%"
+    }
+   ],
+   "answer": "A",
+   "why": "Cargoes above 0.5% arsenic must go elsewhere or be blended down.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Which element in copper concentrate usually earns a penalty?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arsenic"
+    },
+    {
+     "key": "B",
+     "text": "Gold"
+    },
+    {
+     "key": "C",
+     "text": "Silver"
+    },
+    {
+     "key": "D",
+     "text": "Copper"
+    }
+   ],
+   "answer": "A",
+   "why": "Gold and silver earn credits. Arsenic is harmful and costly to handle.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You booked 10,000 wmt at 8.0% moisture. The final moisture certificate says 9.0%. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cut dry weight to 9,100 dmt and rework value"
+    },
+    {
+     "key": "B",
+     "text": "Keep 9,200 dmt, moisture is not invoiced"
+    },
+    {
+     "key": "C",
+     "text": "Use the load-port moisture, as it was lower"
+    },
+    {
+     "key": "D",
+     "text": "Add 100 dmt to the TC charge"
+    }
+   ],
+   "answer": "A",
+   "why": "Payment and TC follow dry weight, so 100 fewer dmt lowers both value and TC.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "An assay shows 0.6% arsenic on a lot planned for China. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blend it down or find a non-Chinese smelter"
+    },
+    {
+     "key": "B",
+     "text": "Ship it to China and accept a penalty"
+    },
+    {
+     "key": "C",
+     "text": "Ask the lab to report 0.5% instead"
+    },
+    {
+     "key": "D",
+     "text": "Re-label it as a different metal"
+    }
+   ],
+   "answer": "A",
+   "why": "China bars imports above 0.5% arsenic, so the cargo must be blended or rerouted.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You sell concentrate for a mine. Buyer A offers a TC of +$10/dmt; buyer B offers -$50/dmt. Other terms match. Which is better for you?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buyer B, the smelter pays you $50/dmt"
+    },
+    {
+     "key": "B",
+     "text": "Buyer A, a positive TC means more cash"
+    },
+    {
+     "key": "C",
+     "text": "Neither, TC does not affect the seller"
+    },
+    {
+     "key": "D",
+     "text": "Buyer A, negative TCs are not allowed"
+    }
+   ],
+   "answer": "A",
+   "why": "TC is deducted from the seller's value. A negative TC adds to it.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "The provisional invoice used 26.0% copper. The agreed final assay is 25.5%. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recalculate payable copper on the final"
+    },
+    {
+     "key": "B",
+     "text": "Keep the provisional figure, it is binding"
+    },
+    {
+     "key": "C",
+     "text": "Charge the buyer an extra penalty"
+    },
+    {
+     "key": "D",
+     "text": "Cancel the deal and reload the cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "The final invoice uses final assays, weights and the QP price; the difference is settled by note.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "RC is charged per pound of payable metal.",
+   "answer": "True",
+   "why": "That is why RC is quoted in cents per pound, applied to the payable copper.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "A negative TC means the miner pays the smelter more.",
+   "answer": "False",
+   "why": "A negative TC means the smelter pays the miner, adding to the miner's net value.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Gold and silver in copper concentrate can be paid as credits.",
+   "answer": "True",
+   "why": "Precious metals above a minimum content are paid at a payable rate, less a refining charge.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Payment and TC are based on wet tonnes.",
+   "answer": "False",
+   "why": "Both use dry metric tonnes; moisture is not paid for.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Treatment charges are quoted in dollars per ____ metric tonne.",
+   "answer": "dry",
+   "bank": [
+    "dry",
+    "wet",
+    "long",
+    "gross"
+   ],
+   "why": "Water is excluded, so TC follows dry weight.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Index-linked TC/RCs follow a published ____ instead of a fixed annual number.",
+   "answer": "index",
+   "bank": [
+    "index",
+    "premium",
+    "tariff",
+    "quota"
+   ],
+   "why": "Price reporters such as Fastmarkets publish spot TC/RC indices that newer contracts reference.",
+   "point": 2
+  }
+ ],
+ "14.4": [
+  {
+   "type": "mc",
+   "prompt": "On the LME, the cash prompt is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two business days ahead"
+    },
+    {
+     "key": "B",
+     "text": "The same day as the trade"
+    },
+    {
+     "key": "C",
+     "text": "One week ahead"
+    },
+    {
+     "key": "D",
+     "text": "The third Wednesday"
+    }
+   ],
+   "answer": "A",
+   "why": "Cash is T+2, the nearest standard prompt.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Between three and six months out, LME prompts fall:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Every Wednesday"
+    },
+    {
+     "key": "B",
+     "text": "Every business day"
+    },
+    {
+     "key": "C",
+     "text": "Only on third Wednesdays"
+    },
+    {
+     "key": "D",
+     "text": "On the last day of the month"
+    }
+   ],
+   "answer": "A",
+   "why": "Daily prompts run to 3M, weekly Wednesdays to 6M, then monthly.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "In LME language, borrowing means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buying near and selling far"
+    },
+    {
+     "key": "B",
+     "text": "Selling near and buying far"
+    },
+    {
+     "key": "C",
+     "text": "Taking a bank loan on warrants"
+    },
+    {
+     "key": "D",
+     "text": "Selling cash and buying cash"
+    }
+   ],
+   "answer": "A",
+   "why": "A borrower takes metal in now and gives it back later.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Where are LME official prices set?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In the second Ring session"
+    },
+    {
+     "key": "B",
+     "text": "At the LMEselect close at 19:00"
+    },
+    {
+     "key": "C",
+     "text": "By a price reporting agency survey"
+    },
+    {
+     "key": "D",
+     "text": "By LME Clear at midnight"
+    }
+   ],
+   "answer": "A",
+   "why": "The Ring's second session around midday produces the official prices.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Cash is $9,900 and 3M is $10,000. The market is in:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Contango"
+    },
+    {
+     "key": "B",
+     "text": "Backwardation"
+    },
+    {
+     "key": "C",
+     "text": "Arbitrage"
+    },
+    {
+     "key": "D",
+     "text": "Settlement"
+    }
+   ],
+   "answer": "A",
+   "why": "Near cheaper than far is contango.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What does LME Clear do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stands between both sides, calls margin"
+    },
+    {
+     "key": "B",
+     "text": "Sets the official prices in the Ring"
+    },
+    {
+     "key": "C",
+     "text": "Runs the warehouses that hold the metal"
+    },
+    {
+     "key": "D",
+     "text": "Publishes the annual TC/RC benchmark"
+    }
+   ],
+   "answer": "A",
+   "why": "It is the LME's clearing house and central counterparty.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your hedge is short LME for 10 June, but the physical sale now prices on 17 June. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy 10 June and sell 17 June"
+    },
+    {
+     "key": "B",
+     "text": "Sell 10 June and buy 17 June"
+    },
+    {
+     "key": "C",
+     "text": "Leave it, a week does not matter"
+    },
+    {
+     "key": "D",
+     "text": "Close the hedge and stay unhedged"
+    }
+   ],
+   "answer": "A",
+   "why": "Moving a short later is a carry: buy back the near prompt, sell the new date.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Contango is $200/t. Finance and rent for the period cost $160/t. The trader has warehouse space. What trade fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy cash, sell 3M and store the metal"
+    },
+    {
+     "key": "B",
+     "text": "Sell cash, buy 3M and lend metal"
+    },
+    {
+     "key": "C",
+     "text": "Buy 3M only and wait for a rally"
+    },
+    {
+     "key": "D",
+     "text": "Do nothing, contango means losses"
+    }
+   ],
+   "answer": "A",
+   "why": "The contango pays more than the cost of carry, about $40/t.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are short a near prompt and the market swings into steep backwardation. You must roll forward. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The roll costs you the backwardation"
+    },
+    {
+     "key": "B",
+     "text": "The roll earns you the backwardation"
+    },
+    {
+     "key": "C",
+     "text": "Rolling has no cost on the LME"
+    },
+    {
+     "key": "D",
+     "text": "LME Clear pays the spread for you"
+    }
+   ],
+   "answer": "A",
+   "why": "To roll a short you buy the dear near date and sell the cheaper far date.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Nickel jumps 20% at 03:00 London against your short hedge. What must Ops and treasury get ready?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cash or collateral for the margin call"
+    },
+    {
+     "key": "B",
+     "text": "A new letter of credit for the buyer"
+    },
+    {
+     "key": "C",
+     "text": "A revised bill of lading"
+    },
+    {
+     "key": "D",
+     "text": "A claim against the warehouse"
+    }
+   ],
+   "answer": "A",
+   "why": "The broker's credit line may cover part of it, but a 20% move can blow through the line, and LME Clear wants collateral at once, long before the physical gain turns into cash.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "The 3M prompt date moves forward every business day.",
+   "answer": "True",
+   "why": "3M is a rolling date, always about three months from today's cash date.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Lending means buying the near date and selling a later one.",
+   "answer": "False",
+   "why": "That is borrowing. Lending sells near and buys far.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Official prices are used for margin, while closing prices price physical contracts.",
+   "answer": "False",
+   "why": "It is the other way round: official prices price contracts, closing prices value positions.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "LMEselect runs from 01:00 to 19:00 London time.",
+   "answer": "True",
+   "why": "Asian hours start at 01:00 London, which is why the 2022 nickel spike hit overnight.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Rolling a position from tomorrow's prompt to the next day is called ____.",
+   "answer": "tom-next",
+   "bank": [
+    "tom-next",
+    "backwardation",
+    "settlement",
+    "warrant"
+   ],
+   "why": "Tom-next is the shortest carry, used to manage positions near expiry.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "When the near date is dearer than the far date, the market is in ____.",
+   "answer": "backwardation",
+   "bank": [
+    "backwardation",
+    "contango",
+    "carry",
+    "premium"
+   ],
+   "why": "Backwardation signals tight nearby supply.",
+   "point": 2
+  }
+ ],
+ "14.5": [
+  {
+   "type": "mc",
+   "prompt": "Who chooses which warrant is delivered against an LME short?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The seller with the short"
+    },
+    {
+     "key": "B",
+     "text": "The buyer with the long"
+    },
+    {
+     "key": "C",
+     "text": "LME Clear, at random"
+    },
+    {
+     "key": "D",
+     "text": "The warehouse company"
+    }
+   ],
+   "answer": "A",
+   "why": "The short picks brand and location, which is why delivered metal can be in an awkward place.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What is the size of one LME nickel lot?",
+   "options": [
+    {
+     "key": "A",
+     "text": "6 tonnes"
+    },
+    {
+     "key": "B",
+     "text": "25 tonnes"
+    },
+    {
+     "key": "C",
+     "text": "5 tonnes"
+    },
+    {
+     "key": "D",
+     "text": "10 tonnes"
+    }
+   ],
+   "answer": "A",
+   "why": "Copper, aluminium, zinc and lead are 25 t; tin is 5 t.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Cancelled warrants jump from 10% to 50% of stock. What does it signal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Possible tightness; check who cancelled"
+    },
+    {
+     "key": "B",
+     "text": "A surplus of metal in the warehouses"
+    },
+    {
+     "key": "C",
+     "text": "Lower rent across the LME network"
+    },
+    {
+     "key": "D",
+     "text": "A drop in regional premiums overall"
+    }
+   ],
+   "answer": "A",
+   "why": "Cancelled metal is leaving the deliverable pool, but one holder moving metal can drive it.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "How is the US Midwest aluminium premium quoted?",
+   "options": [
+    {
+     "key": "A",
+     "text": "US cents per pound"
+    },
+    {
+     "key": "B",
+     "text": "Dollars per tonne CIF Japan"
+    },
+    {
+     "key": "C",
+     "text": "Yuan per tonne in Shanghai"
+    },
+    {
+     "key": "D",
+     "text": "Euros per tonne in Rotterdam"
+    }
+   ],
+   "answer": "A",
+   "why": "Midwest is in cents per pound on top of LME, delivered Midwest.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Why did long Detroit queues push premiums up?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Queued metal could not reach users"
+    },
+    {
+     "key": "B",
+     "text": "The LME raised its official price"
+    },
+    {
+     "key": "C",
+     "text": "US smelters all closed overnight"
+    },
+    {
+     "key": "D",
+     "text": "Rent was refunded to the consumers"
+    }
+   ],
+   "answer": "A",
+   "why": "Users paid more for metal they could actually get, outside the queue.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What is the MJP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A quarterly aluminium premium for Japan"
+    },
+    {
+     "key": "B",
+     "text": "A monthly LME settlement price"
+    },
+    {
+     "key": "C",
+     "text": "A Chinese copper import tariff"
+    },
+    {
+     "key": "D",
+     "text": "A US tariff on Japanese metal"
+    }
+   ],
+   "answer": "A",
+   "why": "Suppliers and Japanese buyers agree it each quarter, on top of LME cash.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You buy aluminium at LME + $520/t and sell delivered at LME + $585/t. Truck and finance cost $35/t. Both legs are hedged. What is your margin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$30/t"
+    },
+    {
+     "key": "B",
+     "text": "$65/t"
+    },
+    {
+     "key": "C",
+     "text": "$585/t"
+    },
+    {
+     "key": "D",
+     "text": "Zero, the hedge removes it"
+    }
+   ],
+   "answer": "A",
+   "why": "Premium spread of $65 minus $35 costs. The hedge removes LME price risk, not the premium margin.",
+   "point": 5
+  },
+  {
+   "type": "scenario",
+   "prompt": "A German buyer wants duty-paid metal in Rotterdam. You hold duty-unpaid stock there. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Price in EU import duty or clear it"
+    },
+    {
+     "key": "B",
+     "text": "Sell at the duty-unpaid premium"
+    },
+    {
+     "key": "C",
+     "text": "Deliver it as LME warrants"
+    },
+    {
+     "key": "D",
+     "text": "Ship it to Asia instead"
+    }
+   ],
+   "answer": "A",
+   "why": "Duty-paid metal has cleared EU customs; your offer must cover that duty.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You take delivery of LME warrants for aluminium in Port Klang, but your customer is in Rotterdam. What now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Swap the warrants or pay to move it"
+    },
+    {
+     "key": "B",
+     "text": "Ask the LME to move the metal free"
+    },
+    {
+     "key": "C",
+     "text": "Return the warrants to the seller"
+    },
+    {
+     "key": "D",
+     "text": "Reject them as non-deliverable metal"
+    }
+   ],
+   "answer": "A",
+   "why": "The seller chose the location, so the buyer pays to swap or move the metal.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "Midwest premiums jump after a tariff rise, but your US sales are already fixed at the old premium. What is your exposure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Your premium margin shrinks or vanishes"
+    },
+    {
+     "key": "B",
+     "text": "Your LME hedge covers the premium move"
+    },
+    {
+     "key": "C",
+     "text": "The buyer must pay the new premium"
+    },
+    {
+     "key": "D",
+     "text": "No exposure, tariffs only hit the buyer"
+    }
+   ],
+   "answer": "A",
+   "why": "LME hedges do not cover premiums; premium risk needs its own management.",
+   "point": 5
+  },
+  {
+   "type": "tf",
+   "prompt": "Cancelled metal leaves the warehouse the same day.",
+   "answer": "False",
+   "why": "It joins a load-out queue, which can take weeks or, at worst, years.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Physical metal usually sells at the LME price plus a premium.",
+   "answer": "True",
+   "why": "The premium pays for location, brand, form and duty status.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "The LME price includes delivery to the consumer's plant.",
+   "answer": "False",
+   "why": "LME is metal in an LME warehouse; getting it to the plant costs the premium.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "US tariffs are a key reason the Midwest premium rose above $1/lb in 2026.",
+   "answer": "True",
+   "why": "The 50% tariff on imported aluminium feeds directly into the US premium.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "A bearer document of title to metal in an LME warehouse is a ____.",
+   "answer": "warrant",
+   "bank": [
+    "warrant",
+    "invoice",
+    "nomination",
+    "recap"
+   ],
+   "why": "Warrants are held electronically and change hands when LME positions deliver.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Rotterdam aluminium premiums are quoted duty-____ or duty-unpaid.",
+   "answer": "paid",
+   "bank": [
+    "paid",
+    "free",
+    "exempt",
+    "owed"
+   ],
+   "why": "Duty-paid metal has cleared EU customs, so it carries a higher premium.",
+   "point": 3
+  }
+ ],
+ "14.6": [
+  {
+   "type": "mc",
+   "prompt": "In March 2022, LME 3M nickel briefly traded above:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$100,000/t"
+    },
+    {
+     "key": "B",
+     "text": "$50,000/t"
+    },
+    {
+     "key": "C",
+     "text": "$30,000/t"
+    },
+    {
+     "key": "D",
+     "text": "$250,000/t"
+    }
+   ],
+   "answer": "A",
+   "why": "It more than doubled in hours, mostly in Asian trading on 8 March.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Why could Tsingshan not simply deliver its own output against its LME short?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Most of it was not LME-deliverable nickel"
+    },
+    {
+     "key": "B",
+     "text": "The LME had banned Chinese companies"
+    },
+    {
+     "key": "C",
+     "text": "Its mines were closed for a strike"
+    },
+    {
+     "key": "D",
+     "text": "Warehouses refused all deliveries"
+    }
+   ],
+   "answer": "A",
+   "why": "Tsingshan mainly made nickel pig iron and matte, not Class 1 brands on the LME list.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "How did the Qingdao fraud work?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One stock was pledged to several lenders"
+    },
+    {
+     "key": "B",
+     "text": "Copper was swapped for stones in containers"
+    },
+    {
+     "key": "C",
+     "text": "LME prices were rigged in the Ring"
+    },
+    {
+     "key": "D",
+     "text": "Ships were sent to the wrong port"
+    }
+   ],
+   "answer": "A",
+   "why": "Fake or duplicate receipts let one stock back many loans.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What did Trafigura find in containers sold to it as nickel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cheaper material of little value"
+    },
+    {
+     "key": "B",
+     "text": "Nickel of a higher grade than paid for"
+    },
+    {
+     "key": "C",
+     "text": "Copper cathode from Chile"
+    },
+    {
+     "key": "D",
+     "text": "Empty containers with intact seals"
+    }
+   ],
+   "answer": "A",
+   "why": "Inspections found low-value material instead of nickel.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Who owned the LME warrants behind the 2023 Rotterdam stones?",
+   "options": [
+    {
+     "key": "A",
+     "text": "JPMorgan"
+    },
+    {
+     "key": "B",
+     "text": "Trafigura"
+    },
+    {
+     "key": "C",
+     "text": "Glencore"
+    },
+    {
+     "key": "D",
+     "text": "Tsingshan"
+    }
+   ],
+   "answer": "A",
+   "why": "JPMorgan held the warrants for the metal in Access World's Rotterdam warehouse.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "What did English courts decide on the LME's 2022 nickel cancellation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They upheld the LME's decision"
+    },
+    {
+     "key": "B",
+     "text": "They ordered the trades restored"
+    },
+    {
+     "key": "C",
+     "text": "They fined the LME $456m"
+    },
+    {
+     "key": "D",
+     "text": "They closed the Ring for good"
+    }
+   ],
+   "answer": "A",
+   "why": "Elliott and Jane Street lost in the High Court in November 2023 and in the Court of Appeal in October 2024.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "A supplier offers nickel at a discount but refuses independent inspection, saying the insurer is happy. You are the operator. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold payment until inspection and assay"
+    },
+    {
+     "key": "B",
+     "text": "Pay now to secure the discount"
+    },
+    {
+     "key": "C",
+     "text": "Accept the insurer's word and book it"
+    },
+    {
+     "key": "D",
+     "text": "Ask for a second warehouse receipt"
+    }
+   ],
+   "answer": "A",
+   "why": "Refusing inspection is a classic red flag in both the Trafigura and Qingdao cases.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your desk is short a large LME position, bigger than visible stocks, and spreads move into steep backwardation. What do you raise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether you can deliver and fund margin"
+    },
+    {
+     "key": "B",
+     "text": "Whether to sell more to average in"
+    },
+    {
+     "key": "C",
+     "text": "Whether to ask for a new warrant brand"
+    },
+    {
+     "key": "D",
+     "text": "Whether to change the QP to M+3"
+    }
+   ],
+   "answer": "A",
+   "why": "A short is only safe if you can deliver or fund the margin through a squeeze.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "In a metals financing deal, the bank asks for a warehouse receipt. The numbering differs from the warehouse's own records. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop and confirm with the warehouse"
+    },
+    {
+     "key": "B",
+     "text": "Send the receipt; small gaps are normal"
+    },
+    {
+     "key": "C",
+     "text": "Issue a corrected receipt in-house"
+    },
+    {
+     "key": "D",
+     "text": "Ask the counterparty to explain it later"
+    }
+   ],
+   "answer": "A",
+   "why": "Duplicate or mismatched receipts were at the heart of Qingdao.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "A trader wants a deal where you buy metal and the seller 'will usually' buy it back later. What do you check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That the buy-back is a binding obligation"
+    },
+    {
+     "key": "B",
+     "text": "That the LME price is in backwardation"
+    },
+    {
+     "key": "C",
+     "text": "That freight is quoted in Worldscale"
+    },
+    {
+     "key": "D",
+     "text": "That the seller has an LC from you"
+    }
+   ],
+   "answer": "A",
+   "why": "In the Gupta case the judge found no binding duty to repurchase, so the buyer was left with the metal.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "The LME cancelled nickel trades executed on 8 March 2022.",
+   "answer": "True",
+   "why": "It cancelled the trades done that morning, about $12bn by value per the court record, and suspended the market until 16 March.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "An LME warrant guarantees the metal is there, so inspection is never needed.",
+   "answer": "False",
+   "why": "The 2023 stones case showed that even warrants can hide bad metal.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Trafigura's problems surfaced when the counterparty stopped buying back cargoes.",
+   "answer": "True",
+   "why": "From 2022 Gupta's companies stopped repurchasing, so Trafigura inspected and found the fraud.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Elliott won its claim against the LME over the cancelled trades.",
+   "answer": "False",
+   "why": "The High Court dismissed it in 2023 and the Court of Appeal upheld that in 2024.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Pledging the same metal to several lenders is called double ____.",
+   "answer": "financing",
+   "bank": [
+    "financing",
+    "hedging",
+    "booking",
+    "netting"
+   ],
+   "why": "Double financing uses one stock as collateral for several loans. Also called double pledging (lesson 12.4).",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "The Chinese company at the centre of the 2022 nickel squeeze was ____.",
+   "answer": "Tsingshan",
+   "bank": [
+    "Tsingshan",
+    "Dezheng",
+    "Nyrstar",
+    "Codelco"
+   ],
+   "why": "Tsingshan, a big stainless and nickel producer, held a large short.",
+   "point": 0
+  }
+ ],
+ "14.7": [
+  {
+   "type": "mc",
+   "prompt": "A cathode sale prices on the June average of LME cash settlement. How is the hedge usually lifted?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy back 1/n of the tonnage each June pricing day"
+    },
+    {
+     "key": "B",
+     "text": "Buy back all of it on the first of June"
+    },
+    {
+     "key": "C",
+     "text": "Buy back all of it on the third Wednesday"
+    },
+    {
+     "key": "D",
+     "text": "Leave it open until the final invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Lifting an equal slice each day makes the hedge average the same way as the physical price.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which LME contract lets you hedge a monthly average in one trade?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monthly average futures"
+    },
+    {
+     "key": "B",
+     "text": "The 3M outright future"
+    },
+    {
+     "key": "C",
+     "text": "A tom-next carry"
+    },
+    {
+     "key": "D",
+     "text": "A cash-to-3M carry"
+    }
+   ],
+   "answer": "A",
+   "why": "Monthly average futures settle against the month's average, matching average-priced deals.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "What is a TAPO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An LME option on a monthly average price"
+    },
+    {
+     "key": "B",
+     "text": "A penalty for arsenic in concentrate"
+    },
+    {
+     "key": "C",
+     "text": "A Japanese quarterly premium"
+    },
+    {
+     "key": "D",
+     "text": "A warrant held in a queue"
+    }
+   ],
+   "answer": "A",
+   "why": "Traded Average Price Options suit hedgers whose physical deals price on averages.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "In a concentrate deal, what should the price hedge cover?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The payable metal"
+    },
+    {
+     "key": "B",
+     "text": "The contained metal"
+    },
+    {
+     "key": "C",
+     "text": "The wet weight"
+    },
+    {
+     "key": "D",
+     "text": "The TC amount"
+    }
+   ],
+   "answer": "A",
+   "why": "Only the payable metal earns the LME price, so that is the price exposure.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "In a copper concentrate deal, what share of provisional value does the provisional invoice usually pay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "90 to 95%"
+    },
+    {
+     "key": "B",
+     "text": "50%"
+    },
+    {
+     "key": "C",
+     "text": "100%"
+    },
+    {
+     "key": "D",
+     "text": "10 to 20%"
+    }
+   ],
+   "answer": "A",
+   "why": "The balance waits for final weights, assays and the QP price.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What daily price limit applies to LME copper and aluminium in 2026?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12%"
+    },
+    {
+     "key": "B",
+     "text": "5%"
+    },
+    {
+     "key": "C",
+     "text": "25%"
+    },
+    {
+     "key": "D",
+     "text": "None"
+    }
+   ],
+   "answer": "A",
+   "why": "Limits came in after the 2022 nickel crisis. Copper and aluminium moved from 15% to 12% in July 2023, and lead and zinc followed in June 2026; nickel and tin stay at 15%.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your buyer can declare M+1 or M+3 after arrival. The curve is in steep backwardation. Which month do you expect them to pick?",
+   "options": [
+    {
+     "key": "A",
+     "text": "M+3, the cheaper later month"
+    },
+    {
+     "key": "B",
+     "text": "M+1, the dearer nearby month"
+    },
+    {
+     "key": "C",
+     "text": "Neither, they must take M+2"
+    },
+    {
+     "key": "D",
+     "text": "It makes no difference to price"
+    }
+   ],
+   "answer": "A",
+   "why": "In backwardation later months are cheaper, so a buyer declares the later QP.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You are short 2,275 t on the LME as the hedge. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy back 25 t of the LME hedge"
+    },
+    {
+     "key": "B",
+     "text": "Sell another 25 t on the LME"
+    },
+    {
+     "key": "C",
+     "text": "Keep the hedge, assays do not matter"
+    },
+    {
+     "key": "D",
+     "text": "Cancel the provisional invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "You are now over-hedged by 25 t, so reduce the short.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Banding reports show one holder with over 50% of nearby warrants and cash, and spreads are tightening. You must roll a short. What do you raise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Squeeze risk and whether lending rules apply"
+    },
+    {
+     "key": "B",
+     "text": "Whether to add more shorts now"
+    },
+    {
+     "key": "C",
+     "text": "Whether TC/RCs will rise"
+    },
+    {
+     "key": "D",
+     "text": "Whether to change the warrant brand"
+    }
+   ],
+   "answer": "A",
+   "why": "A dominant holder can squeeze shorts; the LME's lending rules cap how far, but the roll can still be costly.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "COMEX copper trades well above LME before a tariff decision. Your trader wants to ship cathode to the US. What risk do you flag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The arb can collapse if tariffs change"
+    },
+    {
+     "key": "B",
+     "text": "US freight rates may double overnight"
+    },
+    {
+     "key": "C",
+     "text": "LME warrants cannot be exported"
+    },
+    {
+     "key": "D",
+     "text": "COMEX copper is only cash-settled"
+    }
+   ],
+   "answer": "A",
+   "why": "In July 2025 exempting cathode wiped out the premium within a day.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "A seller who lets the buyer declare the QP is short an option.",
+   "answer": "True",
+   "why": "The buyer chooses the month that suits them best, at the seller's expense.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Physical metal priced on a monthly average is best hedged with one 3rd-Wednesday prompt and no daily lifting.",
+   "answer": "False",
+   "why": "A single prompt leaves average-price risk; use daily lifting, monthly average futures or swaps.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Splitting limits and umpire rules can apply to penalty elements as well as payable metal.",
+   "answer": "True",
+   "why": "Contracts set exchange and umpire rules for each element that affects value.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "The 2025 US Section 232 copper tariff put 50% on refined cathode from August 2025.",
+   "answer": "False",
+   "why": "The 50% applied to semis; refined cathode was exempted, with a phased tariff only flagged for later.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "LME banding reports show how concentrated warrant and cash holdings are.",
+   "answer": "True",
+   "why": "They group holders into size bands, a key squeeze warning.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "An OTC swap that settles against an average price is an ____ swap.",
+   "answer": "Asian",
+   "bank": [
+    "Asian",
+    "American",
+    "European",
+    "Bermudan"
+   ],
+   "why": "Asian options and swaps settle on an average, like most physical metal prices.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "When assays differ by more than the splitting limit, an ____ lab decides.",
+   "answer": "umpire",
+   "bank": [
+    "umpire",
+    "LME",
+    "insurer",
+    "agent"
+   ],
+   "why": "The umpire's result, or a set rule around it, fixes the final assay.",
+   "point": 2
+  }
+ ]
+}

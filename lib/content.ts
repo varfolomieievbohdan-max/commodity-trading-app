@@ -36,6 +36,14 @@ export const CATEGORY_TITLES: Record<number, string> = {
   6: 'Operator workflow',
   7: 'Delivery terms and contracts',
   8: 'Documents and payment',
+  9: 'Shipping and chartering',
+  10: 'Quality, quantity and inspection',
+  11: 'Compliance and sanctions',
+  12: 'Risk basics',
+  13: 'Energy markets',
+  14: 'Metals markets',
+  15: 'Market drivers',
+  16: 'Firm profiles',
 };
 
 const byId = new Map(LESSONS.map((l) => [l.id, l]));
@@ -43,6 +51,7 @@ const byQ = new Map(LESSONS.flatMap((l) => l.questions.map((q) => [q.id, q] as c
 
 export const getLesson = (id: string) => byId.get(id);
 export const getQuestion = (id: string) => byQ.get(id);
+export const hasQuestion = (id: string) => byQ.has(id);
 export const lessonOfQuestion = (qid: string) => qid.split('-q')[0];
 
 /** A lesson is played in short parts of up to 4 key points, each saved on its own. */

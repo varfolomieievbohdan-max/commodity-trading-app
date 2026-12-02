@@ -192,7 +192,8 @@
    "type": "tf",
    "prompt": "Vitol, Trafigura, Centalion (formerly Gunvor) and Mercuria are owned mainly by their employees or partners.",
    "answer": "True",
-   "why": "These houses are private. Glencore is the exception: it is listed."
+   "why": "These houses are private. Glencore is the exception: it is listed.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -710,7 +711,8 @@
     }
    ],
    "answer": "A",
-   "why": "COMEX, part of CME Group, lists US copper futures."
+   "why": "COMEX, part of CME Group, lists US copper futures.",
+   "point": 1
   },
   {
    "type": "tf",

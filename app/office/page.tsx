@@ -13,6 +13,7 @@ import { RoomDecor } from '@/components/RoomDecor';
 import { StreakFlame } from '@/components/StreakFlame';
 import { nextLesson, roomHasContent, roomOpen } from '@/lib/access';
 import { RANKS, earnedRank, roomShare } from '@/lib/ranks';
+import { hasQuestion } from '@/lib/content';
 import { didShiftToday, dueReview, liveStreak, markRankSeen, useHydrated, useProgress } from '@/lib/progress';
 import { ROOMS, type Room, type RoomId } from '@/lib/rooms';
 
@@ -40,7 +41,7 @@ export default function Office() {
     openDoor(`/room/${room.id}/`, room.name);
   };
 
-  const due = ready ? dueReview(p).length : 0;
+  const due = ready ? dueReview(p, hasQuestion).length : 0;
   const upNext = ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r))
     .map((r) => nextLesson(p, r))
     .find(Boolean);

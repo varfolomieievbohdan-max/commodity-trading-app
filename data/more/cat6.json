@@ -565,6 +565,27 @@
     "slops"
    ],
    "why": "The heel keeps tanks cold for the next loading."
+  },
+  {
+   "type": "mc",
+   "prompt": "Who is the operator's main contact for a ship's port call?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The ship's agent"
+    },
+    {
+     "key": "B",
+     "text": "The independent inspector"
+    },
+    {
+     "key": "C",
+     "text": "The terminal's scheduler"
+    }
+   ],
+   "answer": "A",
+   "why": "The ship's agent handles the port call and keeps the operator updated.",
+   "point": 0
   }
  ],
  "6.4b": [
@@ -789,6 +810,48 @@
    "prompt": "ERCOT is the main grid operator for most of Texas.",
    "answer": "True",
    "why": "ERCOT runs the Texas grid and its power markets."
+  },
+  {
+   "type": "mc",
+   "prompt": "How does most copper and cobalt from the Congo and Zambia reach the coast?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By truck and rail"
+    },
+    {
+     "key": "B",
+     "text": "By products pipeline"
+    },
+    {
+     "key": "C",
+     "text": "By river barge to the Mediterranean"
+    }
+   ],
+   "answer": "A",
+   "why": "Trucks and rail carry African copper and cobalt to the ports, just as trucks, rail and barges move much US inland crude.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "When does ERCOT's day-ahead power market close?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10:00 Central the day before"
+    },
+    {
+     "key": "B",
+     "text": "12:00 CET the day before"
+    },
+    {
+     "key": "C",
+     "text": "9 AM Central on the day of flow"
+    }
+   ],
+   "answer": "A",
+   "why": "ERCOT runs day-ahead and real-time markets; its day-ahead market closes at 10:00 Central.",
+   "point": 10
   }
  ],
  "6.6": [
@@ -1198,7 +1261,8 @@
    "type": "tf",
    "prompt": "A ship that misses its laycan can be given a new laycan if both sides agree in writing.",
    "answer": "True",
-   "why": "Extensions are common if agreed and recorded."
+   "why": "Extensions are common if agreed and recorded.",
+   "point": 0
   }
  ]
 }

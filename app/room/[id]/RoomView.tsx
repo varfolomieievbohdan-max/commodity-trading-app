@@ -10,6 +10,7 @@ import { CATEGORY_TITLES, lessonParts } from '@/lib/content';
 import { RANKS, roomShare } from '@/lib/ranks';
 import { useHydrated, useProgress } from '@/lib/progress';
 import { getRoom, roomLessons, type RoomId } from '@/lib/rooms';
+import { interviewOpen } from '@/lib/interview';
 
 export function RoomView({ id }: { id: RoomId }) {
   const room = getRoom(id)!;
@@ -34,6 +35,21 @@ export function RoomView({ id }: { id: RoomId }) {
       <span className="mt-2 text-[11px] text-muted">
         {share.done} of {share.total} lessons complete
       </span>
+
+      {ready && open && (
+        <Link href={`/interview/${id}/`} className={`mt-6 flex items-center justify-between gap-3 border p-4 ${interviewOpen(p, room) ? 'border-brass bg-panel2' : 'border-line'}`}>
+          <span className="flex flex-col gap-1">
+            <span className={`text-[11px] tracking-[0.18em] ${interviewOpen(p, room) ? 'text-brass' : 'text-dim'}`}>THE INTERVIEW</span>
+            <span className="font-serif text-[20px] leading-tight text-cream">Sit down with the Head of Desk</span>
+            <span className="text-xs text-muted">
+              {interviewOpen(p, room)
+                ? p.interviews?.[id] ? `Best ${Math.round(p.interviews[id].best * 100)}% · 10 questions on everything so far` : '10 questions on everything you have covered'
+                : `Opens when all ${lessons.length} lessons here are done`}
+            </span>
+          </span>
+          {interviewOpen(p, room) ? <span className="text-[11px] tracking-[0.16em] text-brass">ENTER</span> : <Lock />}
+        </Link>
+      )}
 
       {ready && !open ? (
         <div className="mt-10 flex items-center gap-3 text-dim">

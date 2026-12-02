@@ -39,7 +39,17 @@ const buzz = (ms: number | number[]) => {
   } catch {}
 };
 
-export function QuestionPlayer({ questions, kicker, closeHref, onClose, requeue = true, xpPerCorrect = 10, onAnswer, onFinish }: Props) {
+/** Plays a list of questions. An empty list (e.g. every id was retired) ends at once instead of crashing. */
+export function QuestionPlayer(props: Props) {
+  const empty = props.questions.length === 0;
+  const { onFinish } = props;
+  useEffect(() => {
+    if (empty) onFinish({ firstTry: {} } as PlayerResult);
+  }, [empty, onFinish]);
+  return empty ? null : <Player {...props} />;
+}
+
+function Player({ questions, kicker, closeHref, onClose, requeue = true, xpPerCorrect = 10, onAnswer, onFinish }: Props) {
   const [queue, setQueue] = useState(() => questions.map((q) => q.id));
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);

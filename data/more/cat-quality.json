@@ -1,0 +1,1863 @@
+{
+ "10.1": [
+  {
+   "type": "mc",
+   "prompt": "A crude with a higher API gravity is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lighter, with more light products"
+    },
+    {
+     "key": "B",
+     "text": "Heavier, with a bigger fuel oil yield"
+    },
+    {
+     "key": "C",
+     "text": "Higher in sulphur than average"
+    },
+    {
+     "key": "D",
+     "text": "More acidic and corrosive"
+    }
+   ],
+   "answer": "A",
+   "why": "API runs opposite to density: high API means light oil and a richer product yield.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "A crude with 1.8% sulphur is usually called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sour"
+    },
+    {
+     "key": "B",
+     "text": "Sweet"
+    },
+    {
+     "key": "C",
+     "text": "Light"
+    },
+    {
+     "key": "D",
+     "text": "Acidic"
+    }
+   ],
+   "answer": "A",
+   "why": "Above about 0.5% sulphur, crude is called sour.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "What does TAN measure in a crude assay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acidity that corrodes refinery units"
+    },
+    {
+     "key": "B",
+     "text": "Sulphur that must be removed"
+    },
+    {
+     "key": "C",
+     "text": "Density on a degree scale"
+    },
+    {
+     "key": "D",
+     "text": "Metals that poison the refinery catalysts"
+    }
+   ],
+   "answer": "A",
+   "why": "Total acid number shows naphthenic acids. High TAN crude needs special metallurgy or careful blending.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these grades is the heaviest and most sour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Western Canadian Select"
+    },
+    {
+     "key": "B",
+     "text": "WTI Midland"
+    },
+    {
+     "key": "C",
+     "text": "Brent Blend"
+    },
+    {
+     "key": "D",
+     "text": "Arab Light from Saudi Arabia"
+    }
+   ],
+   "answer": "A",
+   "why": "WCS is about 21° API and over 3.5% sulphur.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does sour crude usually sell at a discount to sweet crude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Removing sulphur costs the refiner money"
+    },
+    {
+     "key": "B",
+     "text": "It yields more gasoline and jet fuel"
+    },
+    {
+     "key": "C",
+     "text": "It cannot be carried on large tankers"
+    },
+    {
+     "key": "D",
+     "text": "It is only sold under long term supply contracts"
+    }
+   ],
+   "answer": "A",
+   "why": "Fuels must meet tight sulphur limits, so the buyer pays less to cover hydrotreating.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Nickel and vanadium in crude matter because they:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Poison catalysts in conversion units"
+    },
+    {
+     "key": "B",
+     "text": "Raise the API gravity of the crude"
+    },
+    {
+     "key": "C",
+     "text": "Turn a sour crude into a sweet one"
+    },
+    {
+     "key": "D",
+     "text": "Help the crude flow in cold weather"
+    }
+   ],
+   "answer": "A",
+   "why": "Metals deactivate catalysts in crackers and hydrotreaters, raising costs.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A small refinery with no coker and little desulphurisation asks for a cargo. Which grade fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "WTI Midland"
+    },
+    {
+     "key": "B",
+     "text": "Maya"
+    },
+    {
+     "key": "C",
+     "text": "Western Canadian Select"
+    },
+    {
+     "key": "D",
+     "text": "Dubai"
+    }
+   ],
+   "answer": "A",
+   "why": "A simple refinery needs light sweet crude; heavy sour would leave it with high-sulphur fuel oil.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. The trader holds a heavy sour cargo. Which buyer is the most natural home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A Gulf Coast refinery with a coker"
+    },
+    {
+     "key": "B",
+     "text": "A simple hydroskimming refinery"
+    },
+    {
+     "key": "C",
+     "text": "A power plant needing 0.1% fuel"
+    },
+    {
+     "key": "D",
+     "text": "A small topping plant making naphtha"
+    }
+   ],
+   "answer": "A",
+   "why": "Cokers turn heavy residue into lighter products, so complex refiners pay most for heavy sour.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. The load-port certificate shows a TAN of 1.6 on a grade the buyer usually sees at 0.3. What do you do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the trader and check the contract spec"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, since only sulphur is priced"
+    },
+    {
+     "key": "C",
+     "text": "Ask the master to blend it on the voyage"
+    },
+    {
+     "key": "D",
+     "text": "Send the buyer a revised invoice with a discount"
+    }
+   ],
+   "answer": "A",
+   "why": "An unusual result may breach the spec and trigger a claim. Flag it early and read the quality clause.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Grades X and Y have the same API and sulphur, but X yields more diesel and less fuel oil in the buyer's refinery. How should X price against Y?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At a premium to Y"
+    },
+    {
+     "key": "B",
+     "text": "At a discount to Y"
+    },
+    {
+     "key": "C",
+     "text": "Level, since API and sulphur match"
+    },
+    {
+     "key": "D",
+     "text": "Only off its own benchmark"
+    }
+   ],
+   "answer": "A",
+   "why": "API and sulphur are a shortcut. The real value is the product yield, which the full assay shows.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Water has an API gravity of 10 degrees.",
+   "answer": "True",
+   "why": "The API scale is set so that water is 10°. Crudes heavier than water are below 10°.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "A higher API gravity means a heavier crude.",
+   "answer": "False",
+   "why": "It is the other way round: higher API means lighter crude.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Brent is usually described as a sour crude.",
+   "answer": "False",
+   "why": "Brent is about 0.4% sulphur, so it is light sweet. Dubai is the classic sour benchmark.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Refiners run a crude's assay through their planning model to see what it is worth to them.",
+   "answer": "True",
+   "why": "The linear programming model compares product value and costs across grades.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "prompt": "Crude with less than about 0.5% sulphur is called ____.",
+   "answer": "sweet",
+   "bank": [
+    "sweet",
+    "sour",
+    "heavy",
+    "acidic"
+   ],
+   "why": "Sweet crude needs less desulphurisation, so refiners pay more for it.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "The lab report listing a crude's properties and product yields is its ____.",
+   "answer": "assay",
+   "bank": [
+    "assay",
+    "recap",
+    "manifest",
+    "outturn"
+   ],
+   "why": "A full assay shows every cut's yield and quality, not just API and sulphur.",
+   "point": 2
+  }
+ ],
+ "10.2": [
+  {
+   "type": "mc",
+   "prompt": "What is the maximum sulphur content for EN 590 road diesel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 ppm"
+    },
+    {
+     "key": "B",
+     "text": "15 ppm"
+    },
+    {
+     "key": "C",
+     "text": "50 ppm"
+    },
+    {
+     "key": "D",
+     "text": "0.5%"
+    }
+   ],
+   "answer": "A",
+   "why": "EN 590 caps sulphur at 10 mg/kg. 15 ppm is the US ULSD limit.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Octane measures a gasoline's:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Resistance to knocking in the engine"
+    },
+    {
+     "key": "B",
+     "text": "Sulphur content in parts per million"
+    },
+    {
+     "key": "C",
+     "text": "Tendency to evaporate in hot weather"
+    },
+    {
+     "key": "D",
+     "text": "Ignition quality in diesel engines"
+    }
+   ],
+   "answer": "A",
+   "why": "Higher octane resists premature ignition. Evaporation is vapour pressure; diesel ignition is cetane.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "RBOB is gasoline blendstock made to be mixed with:",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 10% ethanol"
+    },
+    {
+     "key": "B",
+     "text": "About 10% butane"
+    },
+    {
+     "key": "C",
+     "text": "About 10% naphtha"
+    },
+    {
+     "key": "D",
+     "text": "About 10% biodiesel"
+    }
+   ],
+   "answer": "A",
+   "why": "Reformulated blendstock for oxygenate blending gets its ethanol at the terminal.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "What does IMO 2020 limit marine fuel sulphur to outside emission control areas?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.50%"
+    },
+    {
+     "key": "B",
+     "text": "0.10%"
+    },
+    {
+     "key": "C",
+     "text": "1.00%"
+    },
+    {
+     "key": "D",
+     "text": "3.50%"
+    }
+   ],
+   "answer": "A",
+   "why": "0.10% applies inside ECAs; 3.5% was the old global cap.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "A ship with a scrubber can still burn:",
+   "options": [
+    {
+     "key": "A",
+     "text": "High-sulphur fuel oil"
+    },
+    {
+     "key": "B",
+     "text": "Off-spec diesel"
+    },
+    {
+     "key": "C",
+     "text": "Unrefined crude oil"
+    },
+    {
+     "key": "D",
+     "text": "Only marine gasoil"
+    }
+   ],
+   "answer": "A",
+   "why": "The scrubber cleans the exhaust to an equivalent level, so HSFO stays legal.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is the main freezing point limit for Jet A-1?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No higher than −47°C"
+    },
+    {
+     "key": "B",
+     "text": "No higher than −40°C"
+    },
+    {
+     "key": "C",
+     "text": "No higher than −20°C"
+    },
+    {
+     "key": "D",
+     "text": "No higher than 0°C"
+    }
+   ],
+   "answer": "A",
+   "why": "−40°C is the US Jet A limit. Jet A-1's tighter limit suits long cold flights.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. The discharge certificate shows diesel at 13 ppm sulphur against an EN 590 contract. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cargo is off-spec and may trigger a claim"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, since 13 ppm is within the US diesel limit"
+    },
+    {
+     "key": "C",
+     "text": "The buyer must accept it at full price"
+    },
+    {
+     "key": "D",
+     "text": "The seller can resell it as Jet A-1"
+    }
+   ],
+   "answer": "A",
+   "why": "The contract spec, not another country's standard, decides. Check which inspection is final under the contract.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A shipowner with no scrubber asks if it can buy cheap 3.5% fuel oil for its own engines. What do you tell them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cannot burn or even carry it as fuel"
+    },
+    {
+     "key": "B",
+     "text": "It may burn it on the high seas only"
+    },
+    {
+     "key": "C",
+     "text": "It may burn it if it pays a carbon emissions fee"
+    },
+    {
+     "key": "D",
+     "text": "It may burn it after a port blend"
+    }
+   ],
+   "answer": "A",
+   "why": "Without a scrubber, IMO 2020 and the carriage ban rule it out.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A Eurobob cargo for a July delivery tests above the summer vapour pressure limit. What is the most likely fix?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blend in lower-vapour-pressure components"
+    },
+    {
+     "key": "B",
+     "text": "Add more butane to raise the octane"
+    },
+    {
+     "key": "C",
+     "text": "Sell it as summer grade anyway"
+    },
+    {
+     "key": "D",
+     "text": "Change the cargo to Jet A-1"
+    }
+   ],
+   "answer": "A",
+   "why": "Butane raises vapour pressure, so summer blends use less of it and more heavier components.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A jet cargo's paperwork shows a gap in its batch history. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold it until traceability is restored"
+    },
+    {
+     "key": "B",
+     "text": "Release it, as the lab tests passed"
+    },
+    {
+     "key": "C",
+     "text": "Re-label it as Jet A for the US"
+    },
+    {
+     "key": "D",
+     "text": "Blend it into a bigger jet cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "Jet must be traceable from refinery to wing. A gap can make it unsellable as aviation fuel.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "US on-road diesel has the same 10 ppm sulphur limit as EN 590.",
+   "answer": "False",
+   "why": "US ULSD allows 15 ppm; Europe's EN 590 allows 10.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Eurobob is a gasoline blendstock traded in Northwest Europe.",
+   "answer": "True",
+   "why": "It is the main European gasoline swap and barge market, mostly in the ARA region.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Since IMO 2020, high-sulphur fuel oil has no buyers at all.",
+   "answer": "False",
+   "why": "Ships with scrubbers and some power plants still burn HSFO, often at a discount to VLSFO.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Steam crackers usually prefer naphtha with a high paraffin content.",
+   "answer": "True",
+   "why": "Paraffins crack into more ethylene and propylene.",
+   "point": 5
+  },
+  {
+   "type": "fill",
+   "prompt": "A cargo that fails any limit in the contract is ____.",
+   "answer": "off-spec",
+   "bank": [
+    "off-spec",
+    "on-hire",
+    "afloat",
+    "distressed"
+   ],
+   "why": "Off-spec cargo can be discounted, blended, rejected or claimed for.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "The global marine fuel sulphur cap of 0.50% is known as IMO ____.",
+   "answer": "2020",
+   "bank": [
+    "2020",
+    "2008",
+    "2015",
+    "2023"
+   ],
+   "why": "It took effect on 1 January 2020.",
+   "point": 4
+  }
+ ],
+ "10.3": [
+  {
+   "type": "mc",
+   "prompt": "Why is gas sold by energy rather than by volume?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gas of different mixes holds different heat"
+    },
+    {
+     "key": "B",
+     "text": "Volume cannot be measured in pipelines"
+    },
+    {
+     "key": "C",
+     "text": "Energy units avoid currency risk"
+    },
+    {
+     "key": "D",
+     "text": "Regulators ban gas sales quoted in cubic metres"
+    }
+   ],
+   "answer": "A",
+   "why": "Buyers want heat, and a cubic metre of rich gas holds more than one of lean gas.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "How many MMBtu are in 1 MWh?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.412"
+    },
+    {
+     "key": "B",
+     "text": "0.293"
+    },
+    {
+     "key": "C",
+     "text": "10.000"
+    },
+    {
+     "key": "D",
+     "text": "1.055"
+    }
+   ],
+   "answer": "A",
+   "why": "1 MWh = 3.412 MMBtu. 0.293 is the reverse, MWh per MMBtu.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "A therm is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1 MMBtu"
+    },
+    {
+     "key": "B",
+     "text": "1 MMBtu"
+    },
+    {
+     "key": "C",
+     "text": "1 MWh"
+    },
+    {
+     "key": "D",
+     "text": "10 MMBtu"
+    }
+   ],
+   "answer": "A",
+   "why": "One therm is 100,000 Btu, the unit used for UK NBP gas.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Compared with GCV, the net calorific value of gas is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 10% lower"
+    },
+    {
+     "key": "B",
+     "text": "About 10% higher"
+    },
+    {
+     "key": "C",
+     "text": "Exactly the same"
+    },
+    {
+     "key": "D",
+     "text": "About 50% lower"
+    }
+   ],
+   "answer": "A",
+   "why": "NCV leaves out the heat of condensing water vapour in the exhaust.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "The Wobbe index tells you:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether gas burns the same in appliances"
+    },
+    {
+     "key": "B",
+     "text": "How much gas a ship boils off daily"
+    },
+    {
+     "key": "C",
+     "text": "The price spread between two hubs"
+    },
+    {
+     "key": "D",
+     "text": "How cold LNG must be kept on board"
+    }
+   ],
+   "answer": "A",
+   "why": "It links heating value and density, which together decide how a burner behaves.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "On an LNG carrier, the system that gauges tank levels for custody transfer is the:",
+   "options": [
+    {
+     "key": "A",
+     "text": "CTMS"
+    },
+    {
+     "key": "B",
+     "text": "VEF"
+    },
+    {
+     "key": "C",
+     "text": "SOF"
+    },
+    {
+     "key": "D",
+     "text": "NOR"
+    }
+   ],
+   "answer": "A",
+   "why": "The custody transfer measurement system reads level, temperature and pressure in each tank.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A European contract prices gas on NCV, but your purchase is on GCV. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Convert so both legs use one basis"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, the gap is tiny"
+    },
+    {
+     "key": "C",
+     "text": "Use whichever basis pays more"
+    },
+    {
+     "key": "D",
+     "text": "Ask the PRA to change its basis"
+    }
+   ],
+   "answer": "A",
+   "why": "A mismatch is about 10% of value. Book both legs on the same basis, or price the difference.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A rich LNG cargo is offered into a terminal with a low heating value limit. What is your first concern?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The gas may fail the grid's spec"
+    },
+    {
+     "key": "B",
+     "text": "The ship may be too small for the berth"
+    },
+    {
+     "key": "C",
+     "text": "The cargo will boil off too slowly"
+    },
+    {
+     "key": "D",
+     "text": "The price index may not be published"
+    }
+   ],
+   "answer": "A",
+   "why": "Gas outside Wobbe or heating value limits cannot be sent out to the grid without treatment.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. After discharge, the energy figure is lower than the trader expected. Which input do you check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The density and GCV from the cargo sample"
+    },
+    {
+     "key": "B",
+     "text": "The freight rate in the charter"
+    },
+    {
+     "key": "C",
+     "text": "The laycan in the sale contract"
+    },
+    {
+     "key": "D",
+     "text": "The Wobbe index limit at the load port terminal"
+    }
+   ],
+   "answer": "A",
+   "why": "Energy is volume × density × GCV, so the lab inputs move the invoice as much as the volume.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Henry Hub is $3.50/MMBtu. The trader asks for it in $/MWh. What do you say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About $11.94/MWh"
+    },
+    {
+     "key": "B",
+     "text": "About $1.03/MWh"
+    },
+    {
+     "key": "C",
+     "text": "About $35.00/MWh"
+    },
+    {
+     "key": "D",
+     "text": "About $3.50/MWh"
+    }
+   ],
+   "answer": "A",
+   "why": "Multiply by 3.412: 3.50 × 3.412 = 11.94.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Rich LNG has more ethane and propane than lean LNG.",
+   "answer": "True",
+   "why": "That is why rich LNG has a higher heating value per cubic metre.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Two cargoes with the same volume in cubic metres always contain the same energy.",
+   "answer": "False",
+   "why": "Density and composition differ, so energy differs too.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "GCV is always lower than NCV.",
+   "answer": "False",
+   "why": "GCV is the higher one, because it includes the heat from condensing water vapour.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "An independent surveyor usually witnesses LNG custody transfer gauging.",
+   "answer": "True",
+   "why": "Both buyer and seller rely on the figures, so a neutral party witnesses them.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "The index that shows whether gases are interchangeable in burners is the ____ index.",
+   "answer": "Wobbe",
+   "bank": [
+    "Wobbe",
+    "cetane",
+    "octane",
+    "API"
+   ],
+   "why": "Grids publish Wobbe ranges for gas they accept.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "prompt": "LNG that is nearly pure methane is called ____.",
+   "answer": "lean",
+   "bank": [
+    "lean",
+    "rich",
+    "sour",
+    "heavy"
+   ],
+   "why": "Lean LNG has a lower heating value than rich LNG.",
+   "point": 4
+  }
+ ],
+ "10.4": [
+  {
+   "type": "mc",
+   "prompt": "Which metal can be delivered against an LME copper contract?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Grade A cathode from a listed brand"
+    },
+    {
+     "key": "B",
+     "text": "Any cathode above 99% copper"
+    },
+    {
+     "key": "C",
+     "text": "Copper concentrate from a listed mine"
+    },
+    {
+     "key": "D",
+     "text": "Blister copper from a listed smelter"
+    }
+   ],
+   "answer": "A",
+   "why": "Only Grade A cathode from an LME-listed brand can be placed on warrant.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "LME aluminium must meet which specification?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P1020A"
+    },
+    {
+     "key": "B",
+     "text": "Cu-CATH-1"
+    },
+    {
+     "key": "C",
+     "text": "SHG 99.995%"
+    },
+    {
+     "key": "D",
+     "text": "ASTM B39"
+    }
+   ],
+   "answer": "A",
+   "why": "P1020A requires at least 99.7% aluminium with limits on iron and silicon.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "LME zinc must be:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Special high grade, 99.995%"
+    },
+    {
+     "key": "B",
+     "text": "Prime western grade, 98.5%"
+    },
+    {
+     "key": "C",
+     "text": "Grade A cathode, 99.99%"
+    },
+    {
+     "key": "D",
+     "text": "High grade zinc, 99.95%"
+    }
+   ],
+   "answer": "A",
+   "why": "SHG zinc at 99.995% is the only LME zinc grade.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why can an unlisted brand not be delivered on the LME?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The LME has not tested and approved it"
+    },
+    {
+     "key": "B",
+     "text": "It is always below the LME purity grade"
+    },
+    {
+     "key": "C",
+     "text": "LME warehouses are too full to take it"
+    },
+    {
+     "key": "D",
+     "text": "Its producer has no LME trading account"
+    }
+   ],
+   "answer": "A",
+   "why": "Listing proves consistent quality and sourcing. Without it, metal cannot go on warrant, whatever its purity.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "A penalty element in copper concentrate is one that:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Costs the smelter to remove or handle"
+    },
+    {
+     "key": "B",
+     "text": "Is paid for on top of the copper"
+    },
+    {
+     "key": "C",
+     "text": "Raises the concentrate's moisture limit"
+    },
+    {
+     "key": "D",
+     "text": "Lowers the treatment charge paid"
+    }
+   ],
+   "answer": "A",
+   "why": "Arsenic, mercury and bismuth add cost and risk, so the buyer deducts penalties above a threshold.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "What did the LME do in April 2024 about Russian metal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stopped accepting newly produced Russian metal"
+    },
+    {
+     "key": "B",
+     "text": "Delisted every Russian brand for good"
+    },
+    {
+     "key": "C",
+     "text": "Raised Russian metal's warehouse rent"
+    },
+    {
+     "key": "D",
+     "text": "Moved Russian metal to a separate contract"
+    }
+   ],
+   "answer": "A",
+   "why": "Metal produced on or after 13 April 2024 cannot be warranted; older stock has rules of its own.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A smelter offers copper cathode at 99.99% but its brand is not LME-listed. What do you tell the trader?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cannot be delivered on the LME"
+    },
+    {
+     "key": "B",
+     "text": "It can go on warrant after testing"
+    },
+    {
+     "key": "C",
+     "text": "It counts as Grade A automatically"
+    },
+    {
+     "key": "D",
+     "text": "It can be warranted at a discount"
+    }
+   ],
+   "answer": "A",
+   "why": "Purity alone is not enough. Only listed brands can be warranted, so the metal needs a physical buyer.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A concentrate assay shows 0.7% arsenic and the cargo is planned for China. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flag it: the cargo exceeds China's limit"
+    },
+    {
+     "key": "B",
+     "text": "Ship it, since the penalty covers it"
+    },
+    {
+     "key": "C",
+     "text": "Ask the smelter to waive the limit"
+    },
+    {
+     "key": "D",
+     "text": "Relabel it as a lower copper grade"
+    }
+   ],
+   "answer": "A",
+   "why": "Above 0.5% arsenic it cannot enter China. It needs blending or another home.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Your book takes delivery of an LME warrant and the brand is one your customer refuses. What is the usual fix?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Swap or sell the warrant for a preferred brand"
+    },
+    {
+     "key": "B",
+     "text": "Ask the LME to change the brand on the warrant"
+    },
+    {
+     "key": "C",
+     "text": "Reject the warrant as off-spec"
+    },
+    {
+     "key": "D",
+     "text": "Claim against the warehouse company"
+    }
+   ],
+   "answer": "A",
+   "why": "LME delivery gives no brand choice. Traders trade warrants with each other to get the brand customers want.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. Nickel arrives with a certificate of analysis, but the brand markings on the bundles do not match it. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold it and ask the inspector to check"
+    },
+    {
+     "key": "B",
+     "text": "Accept it, since the certificate is fine"
+    },
+    {
+     "key": "C",
+     "text": "Re-mark the bundles to match"
+    },
+    {
+     "key": "D",
+     "text": "Release it and settle any gap later"
+    }
+   ],
+   "answer": "A",
+   "why": "Mismatched markings are a fraud warning. Check before paying or releasing.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Any metal that meets the LME purity grade can be put on warrant.",
+   "answer": "False",
+   "why": "It must also come from an LME-listed brand.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "Two LME-listed brands of the same metal can sell at different physical premiums.",
+   "answer": "True",
+   "why": "Shape, consistency and origin make some brands more popular.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "The holder of a long LME position can choose which brand it receives.",
+   "answer": "False",
+   "why": "The seller chooses which warrant to deliver; the buyer gets whatever brand it holds.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "Arsenic in copper concentrate usually leads to a penalty above a set level.",
+   "answer": "True",
+   "why": "Arsenic is costly and dangerous to handle, so smelters charge for it.",
+   "point": 3
+  },
+  {
+   "type": "fill",
+   "prompt": "Metal from a brand the LME has approved is called a ____ brand.",
+   "answer": "listed",
+   "bank": [
+    "listed",
+    "prime",
+    "graded",
+    "bonded"
+   ],
+   "why": "Only listed brands can be placed on LME warrant.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "A smelter deducts a ____ for harmful elements like arsenic in concentrate.",
+   "answer": "penalty",
+   "bank": [
+    "penalty",
+    "premium",
+    "payable",
+    "contango"
+   ],
+   "why": "Penalties reduce what the miner or trader is paid.",
+   "point": 3
+  }
+ ],
+ "10.5": [
+  {
+   "type": "mc",
+   "prompt": "Which inspection firm is best known for metals and concentrate assaying?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alex Stewart"
+    },
+    {
+     "key": "B",
+     "text": "Saybolt"
+    },
+    {
+     "key": "C",
+     "text": "Platts"
+    },
+    {
+     "key": "D",
+     "text": "Worldscale"
+    }
+   ],
+   "answer": "A",
+   "why": "Alex Stewart specialises in sampling and assaying metals and concentrates.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "In a concentrate sale, the umpire is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "A third lab whose assay helps set the final figure"
+    },
+    {
+     "key": "B",
+     "text": "The broker who agreed the price"
+    },
+    {
+     "key": "C",
+     "text": "The inspector at the load port"
+    },
+    {
+     "key": "D",
+     "text": "The arbitrator hearing a contract law dispute"
+    }
+   ],
+   "answer": "A",
+   "why": "The umpire is used when the two parties' assays differ by more than the splitting limit. The contract sets how its result is applied.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "OBQ means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oil and water on board before loading"
+    },
+    {
+     "key": "B",
+     "text": "Oil left on board after discharge"
+    },
+    {
+     "key": "C",
+     "text": "The ship's average ship-to-shore ratio"
+    },
+    {
+     "key": "D",
+     "text": "Cargo lost to evaporation on the voyage"
+    }
+   ],
+   "answer": "A",
+   "why": "OBQ is measured before loading and taken out of the ship's figure. Oil left after discharge is ROB.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "An automatic line sampler at the manifold takes small grabs:",
+   "options": [
+    {
+     "key": "A",
+     "text": "In step with the flow through the transfer"
+    },
+    {
+     "key": "B",
+     "text": "Only from the first foot of the shore tank"
+    },
+    {
+     "key": "C",
+     "text": "Only from the top of each ship's tank"
+    },
+    {
+     "key": "D",
+     "text": "Once the cargo has been fully discharged"
+    }
+   ],
+   "answer": "A",
+   "why": "Flow-proportional sampling gives one sample that represents the whole parcel.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Free water in a tank is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Water lying as a separate layer under the oil"
+    },
+    {
+     "key": "B",
+     "text": "Water held in suspension within the oil"
+    },
+    {
+     "key": "C",
+     "text": "Water used to wash the tanks before loading"
+    },
+    {
+     "key": "D",
+     "text": "Ballast water in the ship's segregated tanks"
+    }
+   ],
+   "answer": "A",
+   "why": "Free water is gauged separately. Suspended water is part of BS&W, found by lab test.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "Crude is usually invoiced on net standard volume, which:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excludes water and sediment, corrected to 60°F"
+    },
+    {
+     "key": "B",
+     "text": "Includes free water and sediment at tank temperature"
+    },
+    {
+     "key": "C",
+     "text": "Adds the ship's OBQ to the shore quantity"
+    },
+    {
+     "key": "D",
+     "text": "Uses the ship's figure before the VEF"
+    }
+   ],
+   "answer": "A",
+   "why": "Buyers pay only for dry oil at a standard temperature.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. At loading, the ship's figure after OBQ and VEF is 0.6% below shore. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have a letter of protest issued before sailing"
+    },
+    {
+     "key": "B",
+     "text": "Accept it and fix it at discharge"
+    },
+    {
+     "key": "C",
+     "text": "Change the B/L to show the ship's lower figure"
+    },
+    {
+     "key": "D",
+     "text": "Ask the master to re-measure at sea"
+    }
+   ],
+   "answer": "A",
+   "why": "A protest records the gap at the time and protects a later quantity claim.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. The net outturn is 0.3% below the B/L and the contract allows 0.5%. What do you tell the trader?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No claim, the loss is inside the allowance"
+    },
+    {
+     "key": "B",
+     "text": "Claim the full 0.3% from the seller"
+    },
+    {
+     "key": "C",
+     "text": "Claim the full 0.5% allowance as the contract figure"
+    },
+    {
+     "key": "D",
+     "text": "Claim against the ship's P&I club"
+    }
+   ],
+   "answer": "A",
+   "why": "Only the part above the allowance can be claimed.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Seller's assay is Cu 28.10%, buyer's 27.85%, the splitting limit 0.20%, and the umpire finds 27.95%. The contract uses the umpire figure if it falls between the two. What is the final figure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "27.95%, the umpire's figure"
+    },
+    {
+     "key": "B",
+     "text": "28.10%, the seller's figure"
+    },
+    {
+     "key": "C",
+     "text": "27.85%, the buyer's figure"
+    },
+    {
+     "key": "D",
+     "text": "27.975%, the mean of both parties"
+    }
+   ],
+   "answer": "A",
+   "why": "The 0.25% gap is above the limit, so the umpire is used, and 27.95% lies between the two results.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. After discharge the surveyor finds 800 bbl of pumpable oil remaining on board. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Protest and press the ship to pump it ashore"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, since ROB never counts as cargo"
+    },
+    {
+     "key": "C",
+     "text": "Add it to the B/L quantity as extra cargo"
+    },
+    {
+     "key": "D",
+     "text": "Deduct it from the ship's VEF calculation"
+    }
+   ],
+   "answer": "A",
+   "why": "Pumpable ROB is cargo the receiver has paid for. Protest at once to keep the claim against the owner.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A ship that last carried diesel is loading jet fuel. What does the first-foot sample check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That the first cargo in the tanks is clean"
+    },
+    {
+     "key": "B",
+     "text": "That the shore tank has no free water"
+    },
+    {
+     "key": "C",
+     "text": "That the ship's VEF is still valid"
+    },
+    {
+     "key": "D",
+     "text": "That the B/L matches the shore figure"
+    }
+   ],
+   "answer": "A",
+   "why": "Loading stops after the first foot so a lab can confirm the tanks have not contaminated the jet.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "The contract decides which inspection result is final and binding.",
+   "answer": "True",
+   "why": "Often it is the load port result. Always read the inspection clause.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Any difference between ship and shore figures is a loss the seller must pay for.",
+   "answer": "False",
+   "why": "The ship's figure is first corrected for OBQ and VEF, and small gaps are normal measurement tolerance.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "ROB is measured after discharge.",
+   "answer": "True",
+   "why": "Remaining on board shows whether the ship delivered all the cargo it could.",
+   "point": 3
+  },
+  {
+   "type": "tf",
+   "prompt": "Free water found in the ship's tanks is paid for as cargo.",
+   "answer": "False",
+   "why": "Free water and BS&W are deducted to reach the net quantity the buyer pays for.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "The quantity measured at the discharge port is the ____.",
+   "answer": "outturn",
+   "bank": [
+    "outturn",
+    "laycan",
+    "heel",
+    "freight"
+   ],
+   "why": "Comparing the net outturn with the B/L figure shows the in-transit loss.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "If two assays differ by more than the splitting limit, an ____ lab is used.",
+   "answer": "umpire",
+   "bank": [
+    "umpire",
+    "agent",
+    "owner",
+    "issuing"
+   ],
+   "why": "The contract then sets how the umpire's result fixes the final figure.",
+   "point": 2
+  }
+ ],
+ "10.6": [
+  {
+   "type": "mc",
+   "prompt": "In blending, giveaway means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quality above spec the buyer does not pay for"
+    },
+    {
+     "key": "B",
+     "text": "Cargo lost through evaporation on a voyage"
+    },
+    {
+     "key": "C",
+     "text": "A discount for an off-spec delivery"
+    },
+    {
+     "key": "D",
+     "text": "Free storage given by the terminal"
+    }
+   ],
+   "answer": "A",
+   "why": "A good blender lands just inside every limit.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is a real limit on blending?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Importing countries' fuel specs"
+    },
+    {
+     "key": "B",
+     "text": "The ship's charter party form"
+    },
+    {
+     "key": "C",
+     "text": "The PRA's assessment methodology"
+    },
+    {
+     "key": "D",
+     "text": "The LC's presentation period"
+    }
+   ],
+   "answer": "A",
+   "why": "Rules in the EU, US and importing countries such as ECOWAS limit components and final quality, whatever the sale contract says.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "ISO 8217 is the standard for:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Marine fuels sold as bunkers"
+    },
+    {
+     "key": "B",
+     "text": "European road diesel"
+    },
+    {
+     "key": "C",
+     "text": "International jet fuel"
+    },
+    {
+     "key": "D",
+     "text": "LNG cargo measurement"
+    }
+   ],
+   "answer": "A",
+   "why": "EN 590 is road diesel; DEF STAN 91-091 and ASTM D1655 cover jet.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "The 2024 edition of ISO 8217 allows:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Distillate grades with up to 100% FAME"
+    },
+    {
+     "key": "B",
+     "text": "Residual fuel with no viscosity limits"
+    },
+    {
+     "key": "C",
+     "text": "Bunkers with no stability testing"
+    },
+    {
+     "key": "D",
+     "text": "Sulphur up to 1% outside ECAs"
+    }
+   ],
+   "answer": "A",
+   "why": "New DF grades can be pure FAME; bio-residual blends got their own table.",
+   "point": 2
+  },
+  {
+   "type": "mc",
+   "prompt": "B24 marine fuel is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "24% biodiesel blended into fuel oil"
+    },
+    {
+     "key": "B",
+     "text": "Fuel oil with 0.24% sulphur"
+    },
+    {
+     "key": "C",
+     "text": "A grade with a viscosity of 24 cSt"
+    },
+    {
+     "key": "D",
+     "text": "Fuel approved for 24 months' storage"
+    }
+   ],
+   "answer": "A",
+   "why": "The number is the share of biodiesel in the blend.",
+   "point": 4
+  },
+  {
+   "type": "mc",
+   "prompt": "How long must the sealed MARPOL bunker sample be kept on board?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At least 12 months"
+    },
+    {
+     "key": "B",
+     "text": "At least 30 days"
+    },
+    {
+     "key": "C",
+     "text": "At least 3 years"
+    },
+    {
+     "key": "D",
+     "text": "Until the next bunkering"
+    }
+   ],
+   "answer": "A",
+   "why": "The BDN is kept for three years; the MARPOL sample for at least 12 months.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A blend could use a cheap component that meets the spec but is known to cause engine problems. What do you advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do not use it, the claim risk is too high"
+    },
+    {
+     "key": "B",
+     "text": "Use it, as the spec is all that counts"
+    },
+    {
+     "key": "C",
+     "text": "Use it, but only as a small share of the blend"
+    },
+    {
+     "key": "D",
+     "text": "Use it if the price gain beats the fee"
+    }
+   ],
+   "answer": "A",
+   "why": "The Singapore case shows that one bad component can damage hundreds of ships and a firm's licence.",
+   "point": 1
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Component A is 0.30% sulphur, B is 1.00%, and the target is 0.50%. What is the most B the blend can take?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 29%"
+    },
+    {
+     "key": "B",
+     "text": "About 50%"
+    },
+    {
+     "key": "C",
+     "text": "About 20%"
+    },
+    {
+     "key": "D",
+     "text": "About 71%"
+    }
+   ],
+   "answer": "A",
+   "why": "(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6%. 71% is the share of A.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A ship reports engine trouble after bunkering and the owner claims the fuel was off-spec. What evidence decides it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tests on the samples sealed at delivery"
+    },
+    {
+     "key": "B",
+     "text": "A sample drawn from the engine weeks later"
+    },
+    {
+     "key": "C",
+     "text": "The price paid against the market"
+    },
+    {
+     "key": "D",
+     "text": "The supplier's general sales brochure"
+    }
+   ],
+   "answer": "A",
+   "why": "Samples drawn and sealed at the time of delivery show what the supplier actually delivered.",
+   "point": 3
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A B30 cargo will be stored for months and then shipped to a cold port. What do you check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oxidation stability and cold flow"
+    },
+    {
+     "key": "B",
+     "text": "Octane and vapour pressure"
+    },
+    {
+     "key": "C",
+     "text": "Wobbe index and GCV"
+    },
+    {
+     "key": "D",
+     "text": "Freezing point to Jet A-1 limits"
+    }
+   ],
+   "answer": "A",
+   "why": "FAME degrades in storage and can wax in the cold, so these are the key risks.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Blending a cargo to land exactly on spec is a normal source of trading profit.",
+   "answer": "True",
+   "why": "Traders earn by mixing cheaper components while still meeting every limit.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Once a cargo leaves the EU, any fuel can legally be blended for export.",
+   "answer": "False",
+   "why": "Importing countries set their own specs (ECOWAS caps diesel and gasoline sulphur at 50 ppm), and Dutch inspectors check fuel blended in ARA for export.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "ISO 8217:2024 limits organic chlorides in marine fuel.",
+   "answer": "True",
+   "why": "It caps them at 50 ppm and requires fuel to be free of inorganic acids.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "FAME is more stable in long storage than fossil fuel.",
+   "answer": "False",
+   "why": "Biodiesel oxidises and attracts water more easily, so storage time matters.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Quality above the spec that the buyer does not pay for is ____.",
+   "answer": "giveaway",
+   "bank": [
+    "giveaway",
+    "premium",
+    "outturn",
+    "contango"
+   ],
+   "why": "Minimising giveaway is the point of blending.",
+   "point": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "The supplier's document recording a bunker delivery is the bunker delivery ____.",
+   "answer": "note",
+   "bank": [
+    "note",
+    "receipt",
+    "order",
+    "warrant"
+   ],
+   "why": "The BDN is kept on board for three years.",
+   "point": 3
+  }
+ ]
+}

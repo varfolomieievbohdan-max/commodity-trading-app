@@ -2,7 +2,8 @@
 
 import Link from 'next/link';
 import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { CountUp } from '@/components/CountUp';
 import { Hanko } from '@/components/Hanko';
 import { QuestionPlayer, type PlayerResult } from '@/components/QuestionPlayer';
@@ -10,6 +11,7 @@ import { RealWorldCard } from '@/components/RealWorldCard';
 import { RichText } from '@/components/RichText';
 import { extraFor } from '@/lib/extras';
 import { lessonOpen } from '@/lib/access';
+import { interviewOpen } from '@/lib/interview';
 import { checksFor, getLesson, lessonParts, type Part, type Question } from '@/lib/content';
 import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
 import { XP, finishPart, liveStreak, useHydrated, useProgress } from '@/lib/progress';
@@ -116,6 +118,8 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
   const [firstTry, setFirstTry] = useState<Record<string, boolean>>({});
   const [recap, setRecap] = useState<Question[] | null>(null);
   const [leaving, setLeaving] = useState(false);
+  const router = useRouter();
+  const more = useMoreBelow(step);
 
   const advance = (ft: Record<string, boolean>) => {
     const n = step + 1;
@@ -198,7 +202,7 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
   return (
     <main className="flex min-h-dvh flex-col px-5 pb-8 pt-12">
       <div className="flex items-center justify-between">
-        <button type="button" onClick={() => (step === 0 && !Object.keys(firstTry).length ? (window.location.href = roomHref) : askLeave())} className="py-3 text-xs tracking-[0.16em] text-muted">
+        <button type="button" onClick={() => (step === 0 && !Object.keys(firstTry).length ? router.push(roomHref) : askLeave())} className="py-3 text-xs tracking-[0.16em] text-muted">
           ← {kicker.toUpperCase()}
         </button>
         <span className="py-3 text-xs tracking-[0.16em] text-dim">~5 MIN</span>
@@ -239,6 +243,20 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
 
       {/* Buttons stay pinned to the bottom of the screen, so long cards never push them out of reach. */}
       <div className="sticky bottom-0 -mx-5 mt-6 bg-ink/95 px-5 pb-2 pt-3 backdrop-blur">
+        <AnimatePresence>
+          {more && (
+            <motion.button
+              type="button"
+              initial={{ opacity: 0, y: 4 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0 }}
+              onClick={() => window.scrollBy({ top: window.innerHeight * 0.6, behavior: 'smooth' })}
+              className="pointer-events-auto absolute -top-9 left-1/2 -translate-x-1/2 rounded-full border border-line3 bg-panel2 px-3 py-1 text-[11px] tracking-[0.14em] text-muted"
+            >
+              MORE BELOW ↓
+            </motion.button>
+          )}
+        </AnimatePresence>
         <div className="mb-3 flex items-center justify-center gap-2" aria-hidden>
           {readSteps.map((_, k) => (
             <motion.span key={k} className="h-[3px] rounded-full" animate={{ width: k === readIdx ? 22 : 8, background: k <= readIdx ? '#C9A961' : '#2A2824' }} />
@@ -265,9 +283,33 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
   );
 }
 
+/** True while the page has content below the fold (e.g. a long card under the pinned buttons). */
+function useMoreBelow(dep: unknown) {
+  const [more, setMore] = useState(false);
+  useEffect(() => {
+    const check = () => setMore(document.documentElement.scrollHeight - window.innerHeight - window.scrollY > 48);
+    const t = setTimeout(check, 450); // after the card animates in
+    window.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('resize', check);
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('resize', check);
+    };
+  }, [dep]);
+  return more;
+}
+
 function LeaveSheet({ partsSaved, roomHref, onStay }: { partsSaved: number; roomHref: string; onStay: () => void }) {
+  const stay = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    stay.current?.focus();
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onStay();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onStay]);
   return (
-    <motion.div className="fixed inset-0 z-50 flex items-end bg-black/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} onClick={onStay}>
+    <motion.div className="fixed inset-0 z-50 flex items-end bg-black/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} onClick={onStay} role="dialog" aria-modal="true" aria-labelledby="leave-title">
       <motion.div
         className="w-full border-t border-line3 bg-panel px-6 pb-8 pt-6"
         initial={{ y: 40 }}
@@ -275,12 +317,12 @@ function LeaveSheet({ partsSaved, roomHref, onStay }: { partsSaved: number; room
         transition={{ type: 'spring', stiffness: 300, damping: 30 }}
         onClick={(e) => e.stopPropagation()}
       >
-        <p className="m-0 font-serif text-[24px] text-cream">Leave this part?</p>
+        <p id="leave-title" className="m-0 font-serif text-[24px] text-cream">Leave this part?</p>
         <p className="mb-5 mt-2 text-sm text-paper">
           {partsSaved > 0 ? `Your ${partsSaved === 1 ? 'first part is' : `first ${partsSaved} parts are`} saved. ` : ''}This part starts again next time.
         </p>
         <div className="flex gap-3">
-          <button type="button" onClick={onStay} className="h-12 grow rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
+          <button ref={stay} type="button" onClick={onStay} className="h-12 grow rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
             KEEP GOING
           </button>
           <Link href={roomHref} className="flex h-12 grow items-center justify-center rounded-[2px] border border-line3 text-sm tracking-[0.08em] text-muted">
@@ -378,6 +420,11 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
       })()}
 
       <motion.div className="mt-auto flex w-full flex-col gap-3 pt-10" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2 }}>
+        {!next && interviewOpen(p, roomOfLesson(lesson)) && (
+          <Link href={`/interview/${roomOfLesson(lesson).id}/`} className="flex h-14 items-center justify-center rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
+            ROOM DONE: SIT THE INTERVIEW
+          </Link>
+        )}
         {next ? (
           <Link href={`/lesson/${next.id}/`} className="flex h-14 items-center justify-center rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
             NEXT: LESSON {next.id}
@@ -388,7 +435,7 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
             FIX {summary.total - summary.right} {summary.total - summary.right === 1 ? 'MISTAKE' : 'MISTAKES'} IN REVIEW
           </Link>
         )}
-        <Link href={roomHref} className={`flex h-14 items-center justify-center rounded-[2px] text-sm tracking-[0.08em] ${next ? 'text-muted' : 'bg-cream font-semibold text-ink'}`}>
+        <Link href={roomHref} className={`flex h-14 items-center justify-center rounded-[2px] text-sm tracking-[0.08em] ${next || interviewOpen(p, roomOfLesson(lesson)) ? 'text-muted' : 'bg-cream font-semibold text-ink'}`}>
           BACK TO THE ROOM
         </Link>
         <Link href="/office/" className="py-2 text-xs tracking-[0.14em] text-dim">

@@ -6,7 +6,7 @@ import { useState } from 'react';
 import { BottomNav } from '@/components/BottomNav';
 import { Hanko } from '@/components/Hanko';
 import { QuestionPlayer, type PlayerResult } from '@/components/QuestionPlayer';
-import { getQuestion, lessonOfQuestion, type Question } from '@/lib/content';
+import { getQuestion, hasQuestion, lessonOfQuestion, type Question } from '@/lib/content';
 import { XP, dueReview, finishReview, reviewAnswer, useHydrated, useProgress } from '@/lib/progress';
 
 const SESSION = 15;
@@ -17,8 +17,8 @@ export default function Review() {
   const [session, setSession] = useState<Question[] | null>(null);
   const [done, setDone] = useState<{ right: number; total: number } | null>(null);
 
-  const due = ready ? dueReview(p) : [];
-  const pile = Object.keys(p.review).length;
+  const due = ready ? dueReview(p, hasQuestion) : [];
+  const pile = Object.keys(p.review).filter(hasQuestion).length;
 
   if (session)
     return (
@@ -75,6 +75,9 @@ export default function Review() {
             ))}
             {due.length > 5 && <li className="pl-3 text-xs text-dim">and {due.length - 5} more</li>}
           </ul>
+          <p className="mt-4 text-xs text-muted">
+            Weakest first. {due.length > SESSION ? `${due.length} due in all, about ${Math.ceil((due.length * 20) / 60)} min; sessions take ${SESSION} at a time.` : `About ${Math.max(1, Math.ceil((due.length * 20) / 60))} min.`}
+          </p>
           <motion.button
             type="button"
             whileTap={{ scale: 0.98 }}

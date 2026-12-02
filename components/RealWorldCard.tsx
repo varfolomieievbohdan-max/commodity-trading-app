@@ -35,9 +35,9 @@ export function RealWorldCard({ extra }: { extra: Extra }) {
       {(extra.kind === 'math' || extra.kind === 'table' || extra.kind === 'example') && (
         <dl className="m-0 flex flex-col">
           {extra.rows.map(([k, v], i) => (
-            <div key={k} className={`flex justify-between gap-4 py-1.5 text-sm ${i ? 'border-t border-line' : ''}`}>
+            <div key={i} className={`grid grid-cols-[minmax(0,42%)_1fr] gap-4 py-1.5 text-sm ${i ? 'border-t border-line' : ''}`}>
               <dt className="text-muted">{k}</dt>
-              <dd className={`m-0 tabular-nums ${v.startsWith('−') ? 'text-[#D98C7A]' : 'text-cream'}`}>{v}</dd>
+              <dd className={`m-0 tabular-nums ${extra.kind === 'math' ? 'text-right' : ''} ${v.startsWith('−') ? 'text-[#D98C7A]' : 'text-cream'}`}>{v}</dd>
             </div>
           ))}
         </dl>

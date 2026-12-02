@@ -1,0 +1,2893 @@
+{
+ "lessons": [
+  {
+   "id": "12.1",
+   "title": "Price risk and hedging",
+   "category": 12,
+   "keyPoints": [
+    "**Price exposure** opens when one side of a deal has a fixed price and the other does not yet, and closes when the other side fixes. A fixed-price buy is exposed from the deal date; a floating one opens day by day as it prices.",
+    "Desks hedge flat price with **futures** (exchange-traded, margined daily) or **swaps** (OTC, settled against an average). Swaps suit deals priced on a month of Platts quotes, because the hedge uses the same average.",
+    "Hedges are counted in **lots**: ICE Brent and NYMEX WTI are 1,000 barrels, ICE gasoil 100 tonnes, LME copper 25 tonnes. Convert the cargo to the contract's unit first, using a **conversion factor** such as about 7.45 bbl per tonne of gasoil.",
+    "The **hedge ratio** is hedge volume divided by exposure. Desks usually aim for 100% of the priced volume, then adjust when the final **B/L quantity** is known, since operational tolerance (typically ±5% for oil cargoes, up to ±10% for concentrates) can move the final quantity.",
+    "**Over-hedging** leaves paper with no cargo behind it; **under-hedging** leaves part of the cargo open. Either one is an unplanned price bet, so the TA checks the net position by month every day."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "risk-hedge-life",
+     "title": "When the hedge goes on and comes off",
+     "body": "The hedge lives between the two price fixes. Sell futures as the purchase prices, buy them back as the sale prices."
+    },
+    "1": {
+     "kind": "example",
+     "title": "A swap hedge for an averaged sale",
+     "rows": [
+      [
+       "Bought",
+       "Cargo at a fixed $70/bbl"
+      ],
+      [
+       "Will sell",
+       "At the June average of Platts quotes"
+      ],
+      [
+       "Hedge",
+       "Sell a June swap at $71: receive $71, pay the June average"
+      ],
+      [
+       "Locked in",
+       "Sale effectively fixed at $71, margin $1/bbl"
+      ]
+     ],
+     "body": "Illustrative. The swap's floating leg uses the same quotes as the physical sale, so the two cancel."
+    },
+    "2": {
+     "kind": "number",
+     "value": "≈ 744 bbl",
+     "title": "One ICE gasoil lot in barrels",
+     "body": "ICE delivers a 100-tonne gasoil lot as 118.35 cubic metres at a density of 0.845 kg/litre. That is about 744 barrels, so desks use roughly 7.45 bbl/t. Each product has its own factor, set by its density.",
+     "source": "ICE contract specification, 2026"
+    },
+    "3": {
+     "kind": "math",
+     "title": "Counting the lots",
+     "rows": [
+      [
+       "Crude cargo",
+       "600,000 bbl ÷ 1,000 = 600 Brent lots"
+      ],
+      [
+       "WTI barrels",
+       "50,000 bbl ÷ 1,000 = 50 WTI lots"
+      ],
+      [
+       "Diesel cargo",
+       "30,000 t ÷ 100 = 300 gasoil lots"
+      ],
+      [
+       "Copper cathode",
+       "2,000 t ÷ 25 = 80 LME lots"
+      ]
+     ],
+     "body": "Illustrative volumes. Always check the unit: gasoil lots are tonnes, so a diesel cargo booked in barrels must be converted first."
+    },
+    "4": {
+     "kind": "math",
+     "title": "An under-hedge in numbers",
+     "rows": [
+      [
+       "Cargo",
+       "600,000 bbl bought at a fixed $70"
+      ],
+      [
+       "Hedge",
+       "500 Brent lots sold at $70"
+      ],
+      [
+       "Prices fall $4",
+       "Cargo −$2.4m, futures +$2.0m"
+      ],
+      [
+       "Net",
+       "−$0.4m on the 100,000 bbl left open"
+      ]
+     ],
+     "body": "Illustrative. The unhedged sixth of the cargo was a price bet nobody chose."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "When does price exposure open on a cargo bought at a fixed price?",
+     "options": [
+      {
+       "key": "A",
+       "text": "On the day the price is agreed"
+      },
+      {
+       "key": "B",
+       "text": "When the cargo loads at the terminal"
+      },
+      {
+       "key": "C",
+       "text": "When the invoice is paid"
+      },
+      {
+       "key": "D",
+       "text": "When the sale is nominated"
+      }
+     ],
+     "answer": "A",
+     "why": "A fixed price is set on the deal date, so the trader is long from then until the sale prices.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "One ICE Brent futures lot is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "1,000 barrels"
+      },
+      {
+       "key": "B",
+       "text": "100 barrels"
+      },
+      {
+       "key": "C",
+       "text": "10,000 barrels"
+      },
+      {
+       "key": "D",
+       "text": "100 tonnes"
+      }
+     ],
+     "answer": "A",
+     "why": "Brent and WTI lots are both 1,000 barrels. Gasoil is the one quoted in tonnes.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "One ICE Low Sulphur Gasoil futures lot is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "100 tonnes"
+      },
+      {
+       "key": "B",
+       "text": "1,000 barrels"
+      },
+      {
+       "key": "C",
+       "text": "25 tonnes"
+      },
+      {
+       "key": "D",
+       "text": "1,000 tonnes"
+      }
+     ],
+     "answer": "A",
+     "why": "ICE gasoil trades in 100-tonne lots, priced in dollars per tonne.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Why do desks often hedge an average-priced physical deal with a swap?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The swap settles on the same average"
+      },
+      {
+       "key": "B",
+       "text": "Swaps never change in value over time"
+      },
+      {
+       "key": "C",
+       "text": "Swaps always cost less than futures"
+      },
+      {
+       "key": "D",
+       "text": "Swaps deliver the physical cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "A swap's floating leg can use the exact quotes and days of the physical formula, so the two legs cancel.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "A hedge ratio of 100% means:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hedge volume equals the priced exposure"
+      },
+      {
+       "key": "B",
+       "text": "The hedge also covers basis risk"
+      },
+      {
+       "key": "C",
+       "text": "Every lot is a futures contract"
+      },
+      {
+       "key": "D",
+       "text": "The cargo has been fully paid for in cash"
+      }
+     ],
+     "answer": "A",
+     "why": "Hedge ratio is hedge volume over exposure. It says nothing about basis, which is left even at 100%.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "You sold 500 Brent lots against a 600,000 bbl cargo bought at a fixed price. Prices fall $3. What is the net P&L?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Loss of $300,000"
+      },
+      {
+       "key": "B",
+       "text": "Gain of $300,000"
+      },
+      {
+       "key": "C",
+       "text": "Loss of $1.8 million"
+      },
+      {
+       "key": "D",
+       "text": "Zero, as the cargo is hedged"
+      }
+     ],
+     "answer": "A",
+     "why": "The cargo loses $1.8m, the 500 lots gain $1.5m. The 100,000 bbl left open loses $300,000.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The trader bought 30,000 t of diesel at a fixed price and wants it hedged in ICE gasoil. How many lots does the trader sell?",
+     "options": [
+      {
+       "key": "A",
+       "text": "300 lots"
+      },
+      {
+       "key": "B",
+       "text": "30 lots"
+      },
+      {
+       "key": "C",
+       "text": "3,000 lots"
+      },
+      {
+       "key": "D",
+       "text": "224 lots"
+      }
+     ],
+     "answer": "A",
+     "why": "Gasoil lots are 100 tonnes: 30,000 ÷ 100 = 300. 224 is the mistake of converting to barrels and dividing by 1,000.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A cargo bought at a fixed price is hedged with 600 sold Brent lots. It is sold at the average of 20 pricing days in May. How should the hedge come off?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buy back about 30 lots each pricing day"
+      },
+      {
+       "key": "B",
+       "text": "Buy back all 600 lots on the first day"
+      },
+      {
+       "key": "C",
+       "text": "Sell another 30 lots each pricing day"
+      },
+      {
+       "key": "D",
+       "text": "Keep all 600 lots until the cargo is paid"
+      }
+     ],
+     "answer": "A",
+     "why": "Each pricing day fixes one twentieth of the sale, so one twentieth of the hedge (30 lots) is lifted that day.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The final B/L shows 627,000 bbl against 600 Brent lots sold. What is the position?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Long 27,000 bbl, under-hedged"
+      },
+      {
+       "key": "B",
+       "text": "Short 27,000 bbl, over-hedged"
+      },
+      {
+       "key": "C",
+       "text": "Flat, as it is within tolerance"
+      },
+      {
+       "key": "D",
+       "text": "Long 627 lots of futures"
+      }
+     ],
+     "answer": "A",
+     "why": "The cargo is 27,000 bbl bigger than the hedge, so 27 more lots are needed to be flat.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A 1,000 t copper sale was cancelled but its 40 LME hedge lots are still on. What is the risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "An open paper position with no metal behind it"
+      },
+      {
+       "key": "B",
+       "text": "Basis between LME and the premium"
+      },
+      {
+       "key": "C",
+       "text": "Credit risk on the cancelled buyer"
+      },
+      {
+       "key": "D",
+       "text": "None, since LME lots simply expire without value"
+      }
+     ],
+     "answer": "A",
+     "why": "40 lots of 25 t are 1,000 t of pure price exposure now. Flag it so the trader can close or re-use them.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Under-hedging leaves part of the cargo exposed to flat-price moves.",
+     "answer": "True",
+     "why": "Only the hedged volume is protected; the rest moves with the market.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Over-hedging is safer than under-hedging, because extra lots carry no price risk.",
+     "answer": "False",
+     "why": "Extra lots are a naked paper position. They are just as risky as unhedged cargo, in the other direction.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "A cargo bought and sold on the same floating formula and pricing days has no flat-price exposure.",
+     "answer": "True",
+     "why": "Both sides price on the same quotes, so flat price cancels. Only the differentials and costs are at risk.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "A barrel-per-tonne conversion factor is the same for every oil product.",
+     "answer": "False",
+     "why": "It depends on density: light gasoline has more barrels per tonne than heavy fuel oil.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "Hedge volume divided by exposure is the hedge ____.",
+     "answer": "ratio",
+     "bank": [
+      "ratio",
+      "basis",
+      "tenor",
+      "margin"
+     ],
+     "why": "Desks normally target a ratio near 100% of the priced volume.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "One NYMEX WTI lot is 1,000 ____.",
+     "answer": "barrels",
+     "bank": [
+      "barrels",
+      "tonnes",
+      "gallons",
+      "lots"
+     ],
+     "why": "Like ICE Brent, a WTI lot is 1,000 barrels, so 1 lot covers 1,000 bbl of cargo.",
+     "point": 2
+    }
+   ]
+  },
+  {
+   "id": "12.2",
+   "title": "Basis and spread risk",
+   "category": 12,
+   "keyPoints": [
+    "**Basis** is the gap between your physical price and the benchmark you hedge with. A futures hedge removes flat price but leaves basis, so a hedged trader really holds a **spread** position.",
+    "**Location basis** (Houston vs Cushing, US Gulf vs ARA) and **quality basis** (jet vs ICE gasoil, a sour grade vs Brent) move with local supply, freight and refinery demand. A proxy hedge works only while the two prices move together.",
+    "**Timing mismatch**: the cargo and the hedge price on different days or benchmarks, such as Dated Brent around B/L against an ICE Brent futures month. Between those dates the two can drift apart.",
+    "**Roll risk**: a hedge in a near month must be rolled into the next before expiry. The roll costs or earns the **time spread**, and an expiring contract can behave strangely in a squeeze or a glut.",
+    "So a **hedged book can still lose**. TAs split P&L into flat price, basis and spreads in the P&L explain, so the trader sees which leg is hurting and can hedge it if a market exists."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "risk-basis-gap",
+     "title": "Hedged, but not risk-free",
+     "body": "Both prices fall together most days. When the physical falls faster, the futures gain does not cover the cargo loss."
+    },
+    "1": {
+     "kind": "example",
+     "title": "Jet fuel hedged with gasoil",
+     "rows": [
+      [
+       "Physical",
+       "Jet cargo priced on Platts CIF NWE jet"
+      ],
+      [
+       "Hedge",
+       "ICE gasoil futures, the liquid proxy"
+      ],
+      [
+       "Risk left",
+       "The jet vs gasoil spread, called the regrade"
+      ],
+      [
+       "Fix",
+       "Hedge the regrade with a swap if one trades"
+      ]
+     ],
+     "body": "Illustrative. Proxy hedges are normal; the TA must show the remaining spread as its own position."
+    },
+    "2": {
+     "kind": "math",
+     "title": "A hedged cargo that loses",
+     "rows": [
+      [
+       "Buy",
+       "600,000 bbl at a fixed $75"
+      ],
+      [
+       "Hedge",
+       "Sell 600 Brent futures at $75"
+      ],
+      [
+       "Sell cargo",
+       "At Dated, which averages $70: −$3.0m"
+      ],
+      [
+       "Buy back futures",
+       "At $71: +$2.4m"
+      ],
+      [
+       "Net",
+       "−$0.6m: Dated fell $1 more than futures"
+      ]
+     ],
+     "body": "Illustrative. Flat price was hedged. The loss is all basis, Dated against futures."
+    },
+    "3": {
+     "kind": "number",
+     "value": "−$37.63",
+     "title": "WTI's negative settlement",
+     "body": "On 20 April 2020, the day before expiry, NYMEX May WTI settled at minus $37.63 a barrel as Cushing storage filled. Holders who had not rolled out of May had to pay to close.",
+     "source": "CFTC, 2020"
+    },
+    "4": {
+     "kind": "case",
+     "title": "Metallgesellschaft, 1993",
+     "body": "MG's US arm sold fixed-price oil products for up to 10 years and hedged with near-month futures rolled each month. When prices fell and the curve flipped into contango, rolls and margin calls drained cash; the parent closed out at a loss of about $1.3bn, even though the long-dated sales were in the money.",
+     "source": "Penn State EBF 301 case study"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "A trader holds a physical cargo hedged with futures. What price risk is left?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Basis between cargo and hedge"
+      },
+      {
+       "key": "B",
+       "text": "None, the hedge removes it all"
+      },
+      {
+       "key": "C",
+       "text": "Only credit risk on the exchange"
+      },
+      {
+       "key": "D",
+       "text": "The full flat-price risk"
+      }
+     ],
+     "answer": "A",
+     "why": "Futures remove flat price. What remains is the gap between the cargo's price and the futures.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Hedging a jet fuel cargo with ICE gasoil leaves which risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Quality basis, the regrade"
+      },
+      {
+       "key": "B",
+       "text": "Location basis, Houston vs Cushing"
+      },
+      {
+       "key": "C",
+       "text": "Roll risk on a jet futures contract"
+      },
+      {
+       "key": "D",
+       "text": "Freight risk on the gasoil lots"
+      }
+     ],
+     "answer": "A",
+     "why": "Jet and gasoil are different products. Their spread, the regrade, is left open.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "WTI Houston weakens $1 against NYMEX WTI. Which kind of basis moved?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Location basis"
+      },
+      {
+       "key": "B",
+       "text": "Quality basis"
+      },
+      {
+       "key": "C",
+       "text": "Time spread"
+      },
+      {
+       "key": "D",
+       "text": "Crack spread"
+      }
+     ],
+     "answer": "A",
+     "why": "Same crude, different place: Houston against Cushing is a location basis.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "A trader hedging with long futures rolls into the next month in contango. The roll:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Costs the time spread"
+      },
+      {
+       "key": "B",
+       "text": "Earns the time spread"
+      },
+      {
+       "key": "C",
+       "text": "Costs nothing if done before expiry"
+      },
+      {
+       "key": "D",
+       "text": "Removes the basis risk"
+      }
+     ],
+     "answer": "A",
+     "why": "In contango the next month is dearer. Selling the cheap front and buying the dear next month costs the spread, as MG found.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "What did NYMEX May 2020 WTI settle at on 20 April 2020?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Minus $37.63 a barrel"
+      },
+      {
+       "key": "B",
+       "text": "Zero"
+      },
+      {
+       "key": "C",
+       "text": "Plus $3.76 a barrel"
+      },
+      {
+       "key": "D",
+       "text": "Minus $3.76 a barrel"
+      }
+     ],
+     "answer": "A",
+     "why": "It was the first negative settlement in the contract's history, a day before expiry.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Why does a P&L explain split results into flat price, basis and spreads?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To show which leg is making or losing money"
+      },
+      {
+       "key": "B",
+       "text": "Because the exchange requires it daily"
+      },
+      {
+       "key": "C",
+       "text": "To work out the day's margin call"
+      },
+      {
+       "key": "D",
+       "text": "To set each counterparty's credit limit"
+      }
+     ],
+     "answer": "A",
+     "why": "A hedged book's P&L sits mostly in basis and spreads, and the trader needs to see which.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The book is long a 500,000 bbl Dated-priced cargo and short ICE Brent futures. Dated weakens $1.50 against futures. What is the impact?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Loss of about $750,000"
+      },
+      {
+       "key": "B",
+       "text": "Gain of about $750,000"
+      },
+      {
+       "key": "C",
+       "text": "None, as the cargo is hedged"
+      },
+      {
+       "key": "D",
+       "text": "Loss of about $1.5 million"
+      }
+     ],
+     "answer": "A",
+     "why": "Long the physical, short the hedge: a $1.50 weaker basis on 500,000 bbl loses $750,000.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. You are long a Houston crude cargo hedged with short NYMEX WTI. Cushing gets tight while Houston is oversupplied. What happens?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Location basis moves against the book"
+      },
+      {
+       "key": "B",
+       "text": "The book gains on both legs"
+      },
+      {
+       "key": "C",
+       "text": "Nothing, location is hedged"
+      },
+      {
+       "key": "D",
+       "text": "The book gains as Houston weakens"
+      }
+     ],
+     "answer": "A",
+     "why": "Long Houston and short Cushing means you are long the Houston-Cushing spread. Cushing firming while Houston weakens narrows that spread, so the book loses.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The trader's hedge sits in the front WTI month, which expires in two days, and the cargo prices next month. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Remind the trader to roll it"
+      },
+      {
+       "key": "B",
+       "text": "Let it expire and rebook later"
+      },
+      {
+       "key": "C",
+       "text": "Add more lots in the front month"
+      },
+      {
+       "key": "D",
+       "text": "Move it into a jet fuel swap"
+      }
+     ],
+     "answer": "A",
+     "why": "A WTI future left to expiry goes to delivery at Cushing. The hedge must move to the month the cargo prices.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The trader asks why a hedged diesel cargo lost $300,000. Where do you look first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Basis and spread lines in the P&L explain"
+      },
+      {
+       "key": "B",
+       "text": "The flat-price move in ICE gasoil futures"
+      },
+      {
+       "key": "C",
+       "text": "The counterparty's credit limit"
+      },
+      {
+       "key": "D",
+       "text": "The futures margin account balance"
+      }
+     ],
+     "answer": "A",
+     "why": "Flat price was hedged, so the loss almost certainly sits in basis or spreads.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "A futures hedge turns flat-price risk into basis risk.",
+     "answer": "True",
+     "why": "That is the trade-off: basis is usually smaller and more predictable than flat price, but not zero.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "Roll risk only matters to speculators, not hedgers.",
+     "answer": "False",
+     "why": "Any hedge held in a near month must be rolled, and the roll pays or earns the time spread.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "MG's 1993 losses came from long-dated sales hedged with rolled short-dated futures.",
+     "answer": "True",
+     "why": "The mismatch in timing turned into big roll costs and margin calls when contango set in.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "If physical and futures prices both fall $5, a hedged long cargo loses $5 a barrel.",
+     "answer": "False",
+     "why": "Equal moves cancel: the cargo loses $5 and the short futures gain $5. Only basis changes hurt.",
+     "point": 0
+    },
+    {
+     "type": "fill",
+     "prompt": "The gap between a physical price and its hedge is the ____.",
+     "answer": "basis",
+     "bank": [
+      "basis",
+      "margin",
+      "tenor",
+      "ratio"
+     ],
+     "why": "Basis moves are why a hedged book's P&L still moves.",
+     "point": 0
+    },
+    {
+     "type": "fill",
+     "prompt": "Moving a hedge from an expiring month into the next is a ____.",
+     "answer": "roll",
+     "bank": [
+      "roll",
+      "fix",
+      "netback",
+      "book-out"
+     ],
+     "why": "Roll before expiry, and note the time spread paid or earned.",
+     "point": 3
+    }
+   ]
+  },
+  {
+   "id": "12.3",
+   "title": "Credit and counterparty risk",
+   "category": 12,
+   "keyPoints": [
+    "**Credit risk** is the loss if a counterparty does not pay or does not perform. The credit team sets a **credit limit** for each counterparty from its accounts and rating; trading beyond it needs approval or security.",
+    "On **open credit** the seller ships and waits to be paid. Otherwise it asks for **security**: an **LC**, an **SBLC**, a **parent company guarantee** (PCG) or **credit insurance**, each moving the risk to someone stronger.",
+    "**Exposure** = **mark-to-market** on open deals (the cost to replace them if the counterparty fails) **+ receivables** (delivered but unpaid). It is checked against the limit before each new deal and each loading.",
+    "Exposure moves with prices and loadings. A price fall raises what a buyer owes you on fixed-price sales, and one loading adds a whole cargo of receivable. Ops tells credit **before** loading, not after.",
+    "After a **default**: suspend performance where the contract allows, **terminate and close out**, **net** what each side owes, call the LC or guarantee, claim on insurance, and file in the insolvency."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "What a credit analyst looks at",
+     "rows": [
+      [
+       "Accounts",
+       "Profit, debt, cash and liquidity"
+      ],
+      [
+       "Rating",
+       "Agency or internal score"
+      ],
+      [
+       "Track record",
+       "How it has paid us before"
+      ],
+      [
+       "Country",
+       "Where it and its banks sit"
+      ],
+      [
+       "Tenor",
+       "How long our exposure lasts"
+      ]
+     ],
+     "body": "The result is a limit in dollars and often a maximum tenor. Unknown or weak names trade only with security."
+    },
+    "1": {
+     "kind": "table",
+     "title": "Ways to secure a sale",
+     "rows": [
+      [
+       "Documentary LC",
+       "Bank pays against compliant documents"
+      ],
+      [
+       "Standby LC",
+       "Bank pays only if the buyer does not"
+      ],
+      [
+       "Parent guarantee",
+       "The parent pays for its subsidiary"
+      ],
+      [
+       "Credit insurance",
+       "Insurer covers an agreed share of non-payment"
+      ],
+      [
+       "Prepayment",
+       "Buyer pays before loading"
+      ]
+     ],
+     "body": "Security is only as good as its issuer. A guarantee from a weak parent adds little."
+    },
+    "2": {
+     "kind": "figure",
+     "figure": "risk-credit-exposure",
+     "title": "Exposure against the limit",
+     "body": "When MTM plus receivables passes the limit, the extra must be covered by security or approved."
+    },
+    "3": {
+     "kind": "math",
+     "title": "Working out exposure",
+     "rows": [
+      [
+       "Receivable",
+       "500,000 bbl delivered at $70 = $35.0m"
+      ],
+      [
+       "Forward sale",
+       "300,000 bbl sold at $75; market now $70"
+      ],
+      [
+       "MTM",
+       "$5 × 300,000 = $1.5m in our favour"
+      ],
+      [
+       "Exposure",
+       "$35.0m + $1.5m = $36.5m"
+      ],
+      [
+       "Limit $30m",
+       "$6.5m over: ask for an LC or SBLC"
+      ]
+     ],
+     "body": "Illustrative. If the buyer fails, we lose the unpaid cargo and must resell the forward volume $5 lower."
+    },
+    "4": {
+     "kind": "case",
+     "title": "Hin Leong, 2020",
+     "body": "Singapore's Hin Leong sought court protection in April 2020 owing about $3.85bn to 23 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
+     "source": "Reuters, 2020; Singapore Police Force, 2024; Singapore High Court, 2026"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Who normally sets a counterparty's credit limit?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The credit team"
+      },
+      {
+       "key": "B",
+       "text": "The trader doing the deal"
+      },
+      {
+       "key": "C",
+       "text": "The operator on the cargo"
+      },
+      {
+       "key": "D",
+       "text": "The counterparty's own bank"
+      }
+     ],
+     "answer": "A",
+     "why": "Credit is independent of the front office, so the person who wants the deal does not set the limit.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Which security is a promise by the buyer's own group?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Parent company guarantee"
+      },
+      {
+       "key": "B",
+       "text": "Standby letter of credit"
+      },
+      {
+       "key": "C",
+       "text": "Credit insurance policy"
+      },
+      {
+       "key": "D",
+       "text": "Confirmed letter of credit"
+      }
+     ],
+     "answer": "A",
+     "why": "A PCG is given by the parent company; the others come from banks or insurers.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Credit exposure to a counterparty is usually measured as:",
+     "options": [
+      {
+       "key": "A",
+       "text": "MTM on open deals plus receivables"
+      },
+      {
+       "key": "B",
+       "text": "Only the invoices that are overdue"
+      },
+      {
+       "key": "C",
+       "text": "The notional value of all past deals"
+      },
+      {
+       "key": "D",
+       "text": "The margin posted at the exchange"
+      }
+     ],
+     "answer": "A",
+     "why": "Both the cost to replace open deals and the money already owed would be lost in a default.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "What does MTM exposure on an open deal represent?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The cost to replace it if they default"
+      },
+      {
+       "key": "B",
+       "text": "The full value of the cargo"
+      },
+      {
+       "key": "C",
+       "text": "The profit they have already paid us"
+      },
+      {
+       "key": "D",
+       "text": "The freight still owed on it"
+      }
+     ],
+     "answer": "A",
+     "why": "If the counterparty fails, you redo the deal at today's price. The difference is your loss.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "What is netting in a close-out?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Setting what each side owes against the other"
+      },
+      {
+       "key": "B",
+       "text": "Cancelling the whole contract with no payment due"
+      },
+      {
+       "key": "C",
+       "text": "Calling the bank under the LC"
+      },
+      {
+       "key": "D",
+       "text": "Selling the cargo to a new buyer"
+      }
+     ],
+     "answer": "A",
+     "why": "Netting turns many deals into one sum, so you do not pay in full on trades you lose while waiting for a share of an insolvent estate on trades you win.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "Credit insurance on a receivable typically:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Pays an agreed share of a non-payment loss"
+      },
+      {
+       "key": "B",
+       "text": "Pays the cargo's value at discharge"
+      },
+      {
+       "key": "C",
+       "text": "Covers price moves on the cargo"
+      },
+      {
+       "key": "D",
+       "text": "Replaces the need for KYC checks"
+      }
+     ],
+     "answer": "A",
+     "why": "Insurers cover a percentage of non-payment, under conditions, so some loss usually stays with the seller.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A buyer owes $20m for a delivered cargo and a forward deal is $3m in your favour. Its limit is $25m. The trader wants to sell it another $8m cargo. What do you flag?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Exposure would be $31m, over the limit"
+      },
+      {
+       "key": "B",
+       "text": "Exposure would be $28m, within the limit"
+      },
+      {
+       "key": "C",
+       "text": "Exposure would be $23m, within the limit"
+      },
+      {
+       "key": "D",
+       "text": "Only overdue invoices count, so no issue"
+      }
+     ],
+     "answer": "A",
+     "why": "$20m + $3m + $8m = $31m, $6m over. The deal needs security or credit approval first.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. A ship is ready to load for a buyer whose LC has not arrived, and the contract requires it before loading. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hold loading and escalate to credit"
+      },
+      {
+       "key": "B",
+       "text": "Load anyway and chase the LC after sailing"
+      },
+      {
+       "key": "C",
+       "text": "Accept a payment LOI in its place"
+      },
+      {
+       "key": "D",
+       "text": "Switch the B/L to a straight B/L"
+      }
+     ],
+     "answer": "A",
+     "why": "Once loaded, the cargo is gone. The contract gives the right to wait for the LC, so use it.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A buyer misses a payment and news says it has filed for insolvency. What comes first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tell credit and legal, and pause deliveries"
+      },
+      {
+       "key": "B",
+       "text": "Load the next nominated cargo exactly as planned"
+      },
+      {
+       "key": "C",
+       "text": "Close every exchange hedge at once"
+      },
+      {
+       "key": "D",
+       "text": "Re-invoice the cargo at a higher price"
+      }
+     ],
+     "answer": "A",
+     "why": "Stop adding exposure and let legal act on the contract's default and termination clauses.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. Prices fall $10 and you hold fixed-price forward sales to one buyer. What happens to credit exposure on that buyer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It rises, as the deals are worth more to us"
+      },
+      {
+       "key": "B",
+       "text": "It falls, as the cargo is worth less"
+      },
+      {
+       "key": "C",
+       "text": "It stays the same until loading"
+      },
+      {
+       "key": "D",
+       "text": "It moves to the exchange clearing house"
+      }
+     ],
+     "answer": "A",
+     "why": "The buyer now pays above market. If it defaults, you resell $10 lower, so MTM exposure grows.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "A parent company guarantee is only as strong as the parent behind it.",
+     "answer": "True",
+     "why": "Check the parent's own accounts; a guarantee from a shell adds nothing.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Receivables stop counting toward exposure once the invoice is sent.",
+     "answer": "False",
+     "why": "A receivable counts until the cash arrives. Sending the invoice changes nothing.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "Selling on open credit means shipping and waiting to be paid, with no security.",
+     "answer": "True",
+     "why": "Open credit relies only on the buyer's standing, so it uses up the credit limit.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "After a default, an LC beneficiary must wait for the buyer's insolvency process before claiming.",
+     "answer": "False",
+     "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer, unless the beneficiary itself is party to fraud.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "Credit exposure = MTM + ____.",
+     "answer": "receivables",
+     "bank": [
+      "receivables",
+      "margin",
+      "freight",
+      "inventory"
+     ],
+     "why": "Money already owed for delivered cargo is usually the biggest part.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "Ending all deals after a default and working out one net sum is called a ____.",
+     "answer": "close-out",
+     "bank": [
+      "close-out",
+      "roll",
+      "novation",
+      "book-out"
+     ],
+     "why": "The contract's termination clause sets how the close-out amount is calculated.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "12.4",
+   "title": "Operational and fraud risk",
+   "category": 12,
+   "keyPoints": [
+    "**Operational risk** is loss from failed processes, people or systems. Common desk errors: a **wrong nomination**, a **missed time bar**, a **booking error** in the ETRM, or a **document error** that makes an LC discrepant.",
+    "Simple controls catch most errors: **four-eyes checks**, same-day **confirmations**, daily **reconciliations** of the ETRM against brokers and invoices, and a deadline timeline per deal. Most losses follow a skipped check.",
+    "**Fraud** in commodities reuses a few tricks: **fake or double-pledged warehouse receipts**, cargo that is not what the papers say, and **circular trades** with no real goods. Qingdao in 2014 is the textbook case.",
+    "Big recent cases: Hin Leong (2020) hid losses and sold pledged oil; Trafigura's supposed nickel containers held low-value material (2023); and employee misconduct in Trafigura's Mongolian fuel business led to a loss of about $1.1bn (2024).",
+    "Controls against fraud: **KYC** on every counterparty, independent **inspection** and sampling, **collateral managers** and warehouse audits, checking receipts with the issuer, and asking why a deal looks **too good**. Escalate red flags."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "Small errors, real costs",
+     "rows": [
+      [
+       "Wrong nomination",
+       "Ship rejected or wrong grade loaded"
+      ],
+      [
+       "Missed time bar",
+       "A valid claim is lost entirely"
+      ],
+      [
+       "Booking error",
+       "Wrong position, wrong hedge, P&L surprise"
+      ],
+      [
+       "Document error",
+       "LC discrepancy, payment late or refused"
+      ]
+     ],
+     "body": "None of these is a market move, yet each can cost more than the deal's margin."
+    },
+    "1": {
+     "kind": "example",
+     "title": "A booking error caught",
+     "rows": [
+      [
+       "Trader's recap",
+       "Buy 30 kt, pricing June"
+      ],
+      [
+       "ETRM booking",
+       "Buy 30 kt, pricing July"
+      ],
+      [
+       "Effect",
+       "Report shows a June short and a July long that do not exist"
+      ],
+      [
+       "Caught by",
+       "Checking the counterparty's confirmation"
+      ]
+     ],
+     "body": "Illustrative. Left uncaught, the trader would roll or re-hedge a position that was never there."
+    },
+    "2": {
+     "kind": "figure",
+     "figure": "risk-double-pledge",
+     "title": "Double pledging",
+     "body": "At Qingdao, Dezheng used fake and repeated receipts on the same metal to borrow from many banks. Its founder was jailed for 23 years in 2018."
+    },
+    "3": {
+     "kind": "table",
+     "title": "Cases a TA should know",
+     "rows": [
+      [
+       "Qingdao, 2014",
+       "Same metal pledged many times for loans"
+      ],
+      [
+       "Mercuria and Citi, 2014",
+       "Repo metal at Qingdao went missing; court case in 2015, settled 2016"
+      ],
+      [
+       "Hin Leong, 2020",
+       "About $3.85bn owed to 23 banks; founder jailed"
+      ],
+      [
+       "Trafigura nickel, 2023",
+       "Containers held low-value material; about $577m charge"
+      ],
+      [
+       "Trafigura Mongolia, 2024",
+       "Employee misconduct in a fuel prepay and supply business; about $1.1bn loss disclosed"
+      ]
+     ],
+     "body": "Large, respected firms were caught. Fraud targets gaps in checking, not weak firms."
+    },
+    "4": {
+     "kind": "case",
+     "title": "Trafigura v Gupta, 2026",
+     "body": "In January 2026 London's High Court found Trafigura was the victim of fraud by Prateek Gupta's companies, which sold it supposed nickel cargoes from 2018 to 2022. Trafigura only inspected the containers in late 2022, after buy-backs stalled, and found no nickel.",
+     "source": "High Court, [2026] EWHC 159 (Comm); GTR, 2026"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Which is an operational risk rather than a market risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A missed demurrage time bar"
+      },
+      {
+       "key": "B",
+       "text": "A fall in Brent prices"
+      },
+      {
+       "key": "C",
+       "text": "A wider Dated-futures basis"
+      },
+      {
+       "key": "D",
+       "text": "A jump in tanker freight rates"
+      }
+     ],
+     "answer": "A",
+     "why": "It is a process failure: the claim was valid but filed too late.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "What is a four-eyes check?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A second person checks before it goes out"
+      },
+      {
+       "key": "B",
+       "text": "A trader approves their own deal twice"
+      },
+      {
+       "key": "C",
+       "text": "An inspector samples at both load and discharge ports"
+      },
+      {
+       "key": "D",
+       "text": "Two banks confirm the same LC"
+      }
+     ],
+     "answer": "A",
+     "why": "A second pair of eyes catches typos in dates, volumes and names before they cost money.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "What happened at Qingdao in 2014?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Metal was pledged several times for loans"
+      },
+      {
+       "key": "B",
+       "text": "A tanker sank while carrying a nickel cargo"
+      },
+      {
+       "key": "C",
+       "text": "The LME suspended copper trading"
+      },
+      {
+       "key": "D",
+       "text": "A refinery defaulted on its swaps"
+      }
+     ],
+     "answer": "A",
+     "why": "Dezheng used fake and repeated receipts, so several lenders thought they held the same metal.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "What did Trafigura find in containers it bought as nickel?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Low-value material instead"
+      },
+      {
+       "key": "B",
+       "text": "Nickel above the paid grade"
+      },
+      {
+       "key": "C",
+       "text": "Copper cathode mislabelled"
+      },
+      {
+       "key": "D",
+       "text": "Nickel at another warehouse"
+      }
+     ],
+     "answer": "A",
+     "why": "Papers said nickel; the boxes did not hold it. Documents alone did not prove the goods.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "A collateral manager:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Monitors goods held as security"
+      },
+      {
+       "key": "B",
+       "text": "Sets credit limits for the house"
+      },
+      {
+       "key": "C",
+       "text": "Issues LCs on behalf of buyers"
+      },
+      {
+       "key": "D",
+       "text": "Insures cargo while at sea"
+      }
+     ],
+     "answer": "A",
+     "why": "An independent firm controls the stock so a lender knows the goods exist and are not released without approval.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "Which is a classic fraud red flag?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Margins far above market for little risk"
+      },
+      {
+       "key": "B",
+       "text": "A counterparty asking for a draft contract"
+      },
+      {
+       "key": "C",
+       "text": "A buyer requesting the inspector's report"
+      },
+      {
+       "key": "D",
+       "text": "Payment received on the due date"
+      }
+     ],
+     "answer": "A",
+     "why": "If a deal looks too good, ask why. Fraudsters pay well to get financing on goods that do not exist.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. The recap says laycan 10 to 12 May; the nomination you are about to send says 10 to 12 June. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Correct it and get a colleague to check"
+      },
+      {
+       "key": "B",
+       "text": "Send it; the counterparty will spot it"
+      },
+      {
+       "key": "C",
+       "text": "Send it and correct it next week"
+      },
+      {
+       "key": "D",
+       "text": "Ask the trader to change the recap"
+      }
+     ],
+     "answer": "A",
+     "why": "The recap is the agreed term. Fix the nomination and use a four-eyes check before it goes.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A new supplier offers copper cathode $150/t below market, wants a large prepayment and refuses independent inspection. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Flag it to the trader, compliance and credit"
+      },
+      {
+       "key": "B",
+       "text": "Pay fast before the offer goes away"
+      },
+      {
+       "key": "C",
+       "text": "Negotiate a smaller prepayment"
+      },
+      {
+       "key": "D",
+       "text": "Book it and arrange inspection later"
+      }
+     ],
+     "answer": "A",
+     "why": "Below-market price, cash up front and no inspection together are classic fraud signs.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. A quality claim's time bar is 90 days from discharge. It is day 85 and the lab report is missing. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Notify the claim in time, per the contract"
+      },
+      {
+       "key": "B",
+       "text": "Wait for the report, then file it"
+      },
+      {
+       "key": "C",
+       "text": "Ask the buyer for more time after the bar passes"
+      },
+      {
+       "key": "D",
+       "text": "Drop the claim, as it is too late"
+      }
+     ],
+     "answer": "A",
+     "why": "Notify in time in the form the contract requires and chase the report. Missing the bar loses the claim.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The daily reconciliation shows 20 more Brent lots at the broker than in the ETRM. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Find the missing booking and fix it today"
+      },
+      {
+       "key": "B",
+       "text": "Ignore it, as it nets out at expiry"
+      },
+      {
+       "key": "C",
+       "text": "Close the extra 20 lots at the broker at once"
+      },
+      {
+       "key": "D",
+       "text": "Wait for month-end to reconcile"
+      }
+     ],
+     "answer": "A",
+     "why": "The risk report is wrong until the trade is booked. Find out whose trade it is before acting.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Most operational losses come from rare, complex failures, not skipped routine checks.",
+     "answer": "False",
+     "why": "Most come from simple checks not done: a date, a volume, a deadline.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A warehouse receipt can be checked directly with the warehouse that issued it.",
+     "answer": "True",
+     "why": "Verifying with the issuer, not just the counterparty, is a basic anti-fraud step.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "An LC protects the buyer against receiving the wrong goods.",
+     "answer": "False",
+     "why": "Banks deal in documents, not goods. Inspection, not the LC, checks what is in the hold or container.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Hin Leong's founder was convicted in Singapore of cheating and forgery.",
+     "answer": "True",
+     "why": "OK Lim was sentenced in 2024; the term was cut to 13.5 years on appeal in 2026.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "Pledging the same metal to several lenders is double ____.",
+     "answer": "pledging",
+     "bank": [
+      "pledging",
+      "hedging",
+      "clearing",
+      "netting"
+     ],
+     "why": "Each lender thinks it holds the metal; only one can.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "KYC stands for know your ____.",
+     "answer": "customer",
+     "bank": [
+      "customer",
+      "cargo",
+      "contract",
+      "credit"
+     ],
+     "why": "KYC checks who the counterparty is, who owns it and where its money comes from.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "12.5",
+   "title": "Liquidity and margin calls",
+   "category": 12,
+   "keyPoints": [
+    "**Initial margin** is a deposit the clearing house holds for each open futures position. **Variation margin** is the daily cash that settles price moves. Both are cash today, whatever the cargo is worth.",
+    "A hedged trader is **cash-negative when prices rise**: short futures pay margin daily, but the gain on the cargo turns to cash only when it is sold and paid, often 30 days after B/L.",
+    "The cash gap scales with size: 600 Brent lots pay $600,000 for every $1 rise. Clearing houses also raise **initial margin** when volatility jumps, so calls grow just when cash is tightest.",
+    "In 2022 European gas and power prices soared. Utilities and traders faced huge **margin calls**, and governments stepped in with emergency credit, such as Switzerland's CHF 4bn line for Axpo.",
+    "In March 2022 the **LME nickel** squeeze took prices above $100,000/t. The LME suspended trading and cancelled trades, saying record margin calls could make clearing members default.",
+    "So physical houses keep large **revolving credit facilities** (RCFs) with unused headroom, and **treasury** forecasts margin daily. Some hedges move to **OTC** lines with collateral thresholds, swapping daily cash calls for credit exposure."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "The margin words",
+     "rows": [
+      [
+       "Initial margin",
+       "Deposit per lot, set by the clearing house"
+      ],
+      [
+       "Variation margin",
+       "Daily gain or loss, paid in cash"
+      ],
+      [
+       "Margin call",
+       "Demand to top up, usually by next morning"
+      ],
+      [
+       "OTC collateral",
+       "Set by the credit agreement with the bank"
+      ],
+      [
+       "LME forwards",
+       "Losses covered as contingent variation margin, often via a broker credit line (lesson 14.4)"
+      ]
+     ],
+     "body": "Margin protects the clearing house, not you. It must be paid even when the hedge is doing its job."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "risk-margin-timing",
+     "title": "The cash gap",
+     "body": "The hedge's loss is paid tomorrow; the cargo's matching gain arrives weeks later. Bank lines fund the gap."
+    },
+    "2": {
+     "kind": "math",
+     "title": "A margin call in numbers",
+     "rows": [
+      [
+       "Hedge",
+       "Short 600 Brent lots against 600,000 bbl"
+      ],
+      [
+       "Price",
+       "Brent rises $8 in a week"
+      ],
+      [
+       "Variation margin",
+       "600 × 1,000 × $8 = $4.8m paid out"
+      ],
+      [
+       "Initial margin",
+       "May also rise if the exchange raises rates"
+      ],
+      [
+       "Cargo",
+       "Gains $4.8m, paid about 30 days after B/L"
+      ]
+     ],
+     "body": "Illustrative. P&L is flat; cash is $4.8m down until the cargo is paid."
+    },
+    "3": {
+     "kind": "number",
+     "value": "≥ €1.5 trn",
+     "title": "Europe's 2022 margin bill",
+     "body": "In September 2022 Equinor estimated that European energy firms, excluding Britain, needed at least €1.5 trillion to meet margin calls. The same week Switzerland gave Axpo a credit line of up to CHF 4bn.",
+     "source": "Equinor via Reuters, 2022; Axpo, 2022"
+    },
+    "4": {
+     "kind": "case",
+     "title": "LME nickel, March 2022",
+     "body": "On 8 March 2022 nickel passed $100,000/t in a short squeeze. The LME cancelled that morning's trades (about $12bn by value according to the court proceedings), saying margin calls of nearly $20bn could have caused a 'death spiral' of clearing member defaults. The High Court backed the LME in 2023 and the Court of Appeal in 2024.",
+     "source": "Reuters via Mining.com, 2023; Elliott v LME [2024] EWCA Civ 1168"
+    },
+    "5": {
+     "kind": "table",
+     "title": "Where the cash comes from",
+     "rows": [
+      [
+       "RCF",
+       "Committed bank line, drawn as needed"
+      ],
+      [
+       "Transactional lines",
+       "LCs and cargo finance per deal"
+      ],
+      [
+       "Borrowing base",
+       "Loans against stock and receivables"
+      ],
+      [
+       "Broker credit line",
+       "LME clearing broker covers margin up to a limit; used up fast in a squeeze"
+      ],
+      [
+       "Headroom",
+       "Unused lines kept for a stress"
+      ]
+     ],
+     "body": "A house can be right on every trade and still fail if it cannot meet a margin call."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Variation margin is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Daily cash for the change in value"
+      },
+      {
+       "key": "B",
+       "text": "A one-off deposit at the start"
+      },
+      {
+       "key": "C",
+       "text": "A fee charged by the broker"
+      },
+      {
+       "key": "D",
+       "text": "Interest on the credit line"
+      }
+     ],
+     "answer": "A",
+     "why": "Futures are marked to market every day and the move is paid in cash.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Initial margin tends to rise when:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Volatility rises"
+      },
+      {
+       "key": "B",
+       "text": "Prices drift slowly lower"
+      },
+      {
+       "key": "C",
+       "text": "The cargo is paid for"
+      },
+      {
+       "key": "D",
+       "text": "The position is closed"
+      }
+     ],
+     "answer": "A",
+     "why": "Clearing houses size initial margin to likely moves; bigger swings mean bigger deposits.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Why is a hedged trader cash-negative when prices rise?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The short hedge pays before the cargo is paid"
+      },
+      {
+       "key": "B",
+       "text": "The cargo loses value as prices rise"
+      },
+      {
+       "key": "C",
+       "text": "The bank cancels its letters of credit for the cargo"
+      },
+      {
+       "key": "D",
+       "text": "Freight costs rise with oil prices"
+      }
+     ],
+     "answer": "A",
+     "why": "The futures loss is cash today; the matching cargo gain is cash only at payment.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "What did Equinor estimate in September 2022?",
+     "options": [
+      {
+       "key": "A",
+       "text": "At least €1.5 trillion of margin needs"
+      },
+      {
+       "key": "B",
+       "text": "€1.5 billion of losses at Equinor"
+      },
+      {
+       "key": "C",
+       "text": "€150 billion of LNG imports for 2023"
+      },
+      {
+       "key": "D",
+       "text": "€15 trillion of gas sold forward"
+      }
+     ],
+     "answer": "A",
+     "why": "Its gas and power head said European firms, excluding Britain, faced margin calls of that size.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Why did the LME cancel nickel trades in March 2022, by its own account?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Margin calls risked member defaults"
+      },
+      {
+       "key": "B",
+       "text": "A warehouse fire stopped deliveries"
+      },
+      {
+       "key": "C",
+       "text": "Brokers had entered trades twice"
+      },
+      {
+       "key": "D",
+       "text": "Russia banned nickel exports"
+      }
+     ],
+     "answer": "A",
+     "why": "The LME said about $20bn of margin calls risked multiple clearing member defaults.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "What is an RCF?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A committed bank line drawn as needed"
+      },
+      {
+       "key": "B",
+       "text": "A clearing house default fund for members"
+      },
+      {
+       "key": "C",
+       "text": "A type of LC for one cargo"
+      },
+      {
+       "key": "D",
+       "text": "A margin rate for options"
+      }
+     ],
+     "answer": "A",
+     "why": "Revolving credit facilities are the main source of cash for margin and working capital.",
+     "point": 5
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The book is short 400 WTI lots as a hedge. WTI rises $5 today. What variation margin is due?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$2.0 million paid out"
+      },
+      {
+       "key": "B",
+       "text": "$2.0 million received"
+      },
+      {
+       "key": "C",
+       "text": "$200,000 paid out"
+      },
+      {
+       "key": "D",
+       "text": "$20 million paid out"
+      }
+     ],
+     "answer": "A",
+     "why": "400 × 1,000 bbl × $5 = $2.0m. Short futures lose when prices rise, so the book pays.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. Brent jumps $10 overnight. The book is short 1,500 lots hedging cargoes. Treasury asks for tomorrow's margin. What do you send?",
+     "options": [
+      {
+       "key": "A",
+       "text": "About $15m out, plus any IM change"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, as the cargoes offset the loss"
+      },
+      {
+       "key": "C",
+       "text": "About $1.5m out, plus any IM change"
+      },
+      {
+       "key": "D",
+       "text": "About $15m coming in to the book"
+      }
+     ],
+     "answer": "A",
+     "why": "1,500 × 1,000 × $10 = $15m payable. The cargo gain does not pay the call.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. Treasury says the RCF has little headroom and prices are rising fast. What might the trader consider?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Cutting size or moving hedges to OTC lines"
+      },
+      {
+       "key": "B",
+       "text": "Adding more futures to the hedge"
+      },
+      {
+       "key": "C",
+       "text": "Delaying the margin payment by about a week"
+      },
+      {
+       "key": "D",
+       "text": "Paying margin from the buyer's LC"
+      }
+     ],
+     "answer": "A",
+     "why": "Smaller exchange positions, or OTC lines with an unsecured threshold, reduce the cash call, but they use up credit limits. A missed call is a default.",
+     "point": 5
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. A big cargo payment is delayed 10 days by a document problem in a heavy margin week. Why does treasury care?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Cash it planned for margin arrives late"
+      },
+      {
+       "key": "B",
+       "text": "The hedge stops working until paid"
+      },
+      {
+       "key": "C",
+       "text": "The LC expires automatically"
+      },
+      {
+       "key": "D",
+       "text": "The exchange raises initial margin"
+      }
+     ],
+     "answer": "A",
+     "why": "Physical receipts fund paper outflows. A late payment widens the cash gap.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A perfectly hedged book cannot face a liquidity problem.",
+     "answer": "False",
+     "why": "P&L can be flat while cash runs out: margin is paid now, cargo cash comes later.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Variation margin on futures is paid in cash, usually daily.",
+     "answer": "True",
+     "why": "Clearing houses settle gains and losses every day, sometimes intraday in stress.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "OTC swaps with a bank always require daily cash margin, just like futures.",
+     "answer": "False",
+     "why": "Bilateral swaps follow the credit agreement, which may allow an unsecured threshold before collateral is called.",
+     "point": 5
+    },
+    {
+     "type": "tf",
+     "prompt": "In 2022 Switzerland granted Axpo a credit line of up to CHF 4 billion.",
+     "answer": "True",
+     "why": "It was a backstop so Axpo could meet collateral calls in volatile power markets.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "The deposit held for each open futures position is ____ margin.",
+     "answer": "initial",
+     "bank": [
+      "initial",
+      "variation",
+      "credit",
+      "gross"
+     ],
+     "why": "Initial margin stays posted while the position is open; variation margin moves daily.",
+     "point": 0
+    },
+    {
+     "type": "fill",
+     "prompt": "The risk of not having cash when it is needed is ____ risk.",
+     "answer": "liquidity",
+     "bank": [
+      "liquidity",
+      "basis",
+      "credit",
+      "country"
+     ],
+     "why": "Liquidity, not losses, is what broke many firms in 2022.",
+     "point": 1
+    }
+   ]
+  },
+  {
+   "id": "12.6",
+   "title": "Freight, FX and country risk",
+   "category": 12,
+   "keyPoints": [
+    "**Freight risk** sits with whoever charters: the seller on CFR, the buyer on FOB. An arb priced with $20/t freight loses margin if rates rise before the ship is fixed, so traders fix early or hedge.",
+    "**FFAs** (forward freight agreements) are cash-settled swaps on Baltic Exchange route assessments, such as **TD3C**, VLCC Middle East Gulf to China. Charterers buy FFAs to lock in freight; shipowners sell them.",
+    "**FX risk** arises when a price or cost is not in US dollars: a euro sale, local port costs, or a metals sale in yuan. Treasury hedges with **FX forwards** for the payment date.",
+    "**Country risk** covers sanctions, export bans, capital controls, war and expropriation. Insurers write **war risk** and **political risk** cover, and banks may require them before financing a deal.",
+    "**VaR** (value at risk) estimates a loss that should be exceeded only on a small share of days, such as 1 day in 20 at 95%. It says little about how bad the worst days get.",
+    "**Stress tests** revalue the book under extreme moves, like April 2020 oil or 2022 gas. A daily **risk report** shows positions by month, P&L, VaR against limits, stress results and credit exposure."
+   ],
+   "cards": {
+    "0": {
+     "kind": "math",
+     "title": "Freight that moved",
+     "rows": [
+      [
+       "Arb sheet",
+       "Freight $20/t × 90,000 t = $1.8m"
+      ],
+      [
+       "Fixed a week later",
+       "$25/t × 90,000 t = $2.25m"
+      ],
+      [
+       "Cost",
+       "$5/t × 90,000 t = $450,000 off the margin"
+      ]
+     ],
+     "body": "Illustrative. An FFA bought on the arb day would have gained as rates rose and offset most of it."
+    },
+    "1": {
+     "kind": "table",
+     "title": "Some Baltic routes",
+     "rows": [
+      [
+       "TD3C",
+       "VLCC, Middle East Gulf to China"
+      ],
+      [
+       "TD20",
+       "Suezmax, West Africa to Europe"
+      ],
+      [
+       "TC2",
+       "MR products, Europe to US Atlantic coast"
+      ],
+      [
+       "Cleared on",
+       "ICE, SGX and EEX"
+      ]
+     ],
+     "body": "Your ship rarely sails the exact index route, so FFAs leave freight basis risk too."
+    },
+    "2": {
+     "kind": "math",
+     "title": "An unhedged euro sale",
+     "rows": [
+      [
+       "Sale",
+       "€7m of gasoil, paid in 60 days"
+      ],
+      [
+       "Booked at",
+       "EUR/USD 1.10 = $7.70m"
+      ],
+      [
+       "At payment",
+       "EUR/USD 1.05 = $7.35m"
+      ],
+      [
+       "Loss",
+       "$350,000"
+      ],
+      [
+       "Hedge",
+       "Sell €7m forward on the deal date"
+      ]
+     ],
+     "body": "Illustrative, ignoring forward points. The margin on the cargo was probably smaller than the FX loss."
+    },
+    "3": {
+     "kind": "number",
+     "value": "0.5 to 1%",
+     "title": "Red Sea war-risk cover, 2024",
+     "body": "After Houthi attacks on ships began, war-risk cover for one Red Sea transit rose from about 0.05% to between 0.5% and 1% of a ship's value in early 2024, highest for US-, UK- or Israel-linked ships. Many tankers went round the Cape instead, adding days and freight.",
+     "source": "Reuters; Lloyd's List, 2024"
+    },
+    "4": {
+     "kind": "figure",
+     "figure": "risk-var-dist",
+     "title": "What VaR measures",
+     "body": "VaR marks where the worst 5% of days begin. It does not say how far into that tail a bad day can go."
+    },
+    "5": {
+     "kind": "table",
+     "title": "The daily risk report",
+     "rows": [
+      [
+       "Positions",
+       "Net by product and month, physical and paper"
+      ],
+      [
+       "P&L",
+       "Day, month and year, with the explain"
+      ],
+      [
+       "VaR",
+       "Against the desk's limit"
+      ],
+      [
+       "Stress",
+       "Loss in set scenarios, such as 2020 or 2022"
+      ],
+      [
+       "Credit",
+       "Exposure against each counterparty limit"
+      ]
+     ],
+     "body": "Risk produces it; the TA should be able to explain every line for the trader's book."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "On a CFR sale, who carries freight risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The seller, who charters the ship"
+      },
+      {
+       "key": "B",
+       "text": "The buyer, who charters the ship"
+      },
+      {
+       "key": "C",
+       "text": "The shipowner, until discharge"
+      },
+      {
+       "key": "D",
+       "text": "The insurer, under the cargo policy"
+      }
+     ],
+     "answer": "A",
+     "why": "On CFR the seller fixes and pays for the ship, so a freight rise comes out of its margin.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "An FFA is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "A cash-settled swap on a freight route"
+      },
+      {
+       "key": "B",
+       "text": "A charter party for one voyage"
+      },
+      {
+       "key": "C",
+       "text": "A war-risk insurance policy"
+      },
+      {
+       "key": "D",
+       "text": "A Baltic Exchange broker licence"
+      }
+     ],
+     "answer": "A",
+     "why": "FFAs settle against Baltic Exchange route assessments; no ship changes hands.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "TD3C refers to:",
+     "options": [
+      {
+       "key": "A",
+       "text": "VLCC freight, Middle East Gulf to China"
+      },
+      {
+       "key": "B",
+       "text": "MR freight, Europe to the US East Coast"
+      },
+      {
+       "key": "C",
+       "text": "Suezmax freight, West Africa to Europe"
+      },
+      {
+       "key": "D",
+       "text": "Capesize freight, Brazil to China"
+      }
+     ],
+     "answer": "A",
+     "why": "TD3C is the benchmark crude tanker route and the most traded tanker FFA.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "A 1-day 95% VaR of $2m means:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Losses above $2m on about 1 day in 20"
+      },
+      {
+       "key": "B",
+       "text": "The book can never lose over $2m a day"
+      },
+      {
+       "key": "C",
+       "text": "The book loses $2m on 95% of days"
+      },
+      {
+       "key": "D",
+       "text": "The desk must hold $2m of margin"
+      }
+     ],
+     "answer": "A",
+     "why": "VaR is a threshold. On the worst 5% of days, losses go beyond it by an amount VaR does not show.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "What does a stress test add to VaR?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Losses in extreme scenarios"
+      },
+      {
+       "key": "B",
+       "text": "A forecast of tomorrow's price"
+      },
+      {
+       "key": "C",
+       "text": "The desk's average daily profit"
+      },
+      {
+       "key": "D",
+       "text": "Each counterparty's credit limit"
+      }
+     ],
+     "answer": "A",
+     "why": "VaR describes normal days; stress tests ask what a 2020 or 2022 type move would cost.",
+     "point": 5
+    },
+    {
+     "type": "mc",
+     "prompt": "Which of these is a country risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Capital controls that block payment"
+      },
+      {
+       "key": "B",
+       "text": "A wider Dated-futures basis"
+      },
+      {
+       "key": "C",
+       "text": "A wrong vessel nomination"
+      },
+      {
+       "key": "D",
+       "text": "A rise in initial margin"
+      }
+     ],
+     "answer": "A",
+     "why": "Capital controls are a government action that can trap money owed to you.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A €7m sale was booked at EUR/USD 1.10, payable in 60 days. The euro falls to 1.05 and nothing was hedged. What is the dollar loss?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$350,000"
+      },
+      {
+       "key": "B",
+       "text": "$500,000"
+      },
+      {
+       "key": "C",
+       "text": "$35,000"
+      },
+      {
+       "key": "D",
+       "text": "$700,000"
+      }
+     ],
+     "answer": "A",
+     "why": "€7m × 0.05 = $350,000. A forward on the deal date would have locked in $7.70m.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The trader sold a CFR cargo using $20/t freight but has not fixed a ship, and rates are rising. What do you suggest?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Fix a ship now or buy an FFA"
+      },
+      {
+       "key": "B",
+       "text": "Switch the sale to FOB on our own"
+      },
+      {
+       "key": "C",
+       "text": "Sell an FFA to profit from the rise"
+      },
+      {
+       "key": "D",
+       "text": "Wait, as freight is the buyer's cost"
+      }
+     ],
+     "answer": "A",
+     "why": "The seller pays freight on CFR. Fixing or buying an FFA locks the cost; selling one doubles the risk.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator on a CFR cargo. The ship must pass the Red Sea and the war-risk insurer quotes a large extra premium. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tell the trader and chartering first"
+      },
+      {
+       "key": "B",
+       "text": "Pay it and record the cost after discharge"
+      },
+      {
+       "key": "C",
+       "text": "Send the ship without war-risk cover"
+      },
+      {
+       "key": "D",
+       "text": "Charge it to the buyer as an FOB cost"
+      }
+     ],
+     "answer": "A",
+     "why": "Route and premium change the deal's economics; the trader may prefer the Cape or to pass costs on if the contract allows.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The risk report shows the desk's VaR at 110% of its limit. What happens next?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The trader cuts risk or gets approval"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, as VaR is only a rough guide anyway"
+      },
+      {
+       "key": "C",
+       "text": "Risk raises the limit automatically"
+      },
+      {
+       "key": "D",
+       "text": "The TA re-hedges the book alone"
+      }
+     ],
+     "answer": "A",
+     "why": "A limit breach must be fixed or approved by risk management. The TA does not trade without the trader.",
+     "point": 5
+    },
+    {
+     "type": "tf",
+     "prompt": "VaR tells you the largest loss the book can suffer.",
+     "answer": "False",
+     "why": "VaR is a threshold for a confidence level. Tail losses can be far larger, which is why stress tests exist.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Charterers buy FFAs to protect against rising freight rates.",
+     "answer": "True",
+     "why": "If rates rise, the FFA pays out and offsets the higher cost of the ship.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A sale priced in euros carries FX risk for a trader that reports in US dollars.",
+     "answer": "True",
+     "why": "The dollar value of the euro receivable changes every day until it is paid or hedged.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "Political risk insurance covers losses from normal market price moves.",
+     "answer": "False",
+     "why": "It covers events such as expropriation, war or blocked payments, not price risk.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "Swaps on Baltic freight routes are called ____.",
+     "answer": "FFAs",
+     "bank": [
+      "FFAs",
+      "LCs",
+      "EFPs",
+      "OSPs"
+     ],
+     "why": "Forward freight agreements let traders and owners lock in freight.",
+     "point": 1
+    },
+    {
+     "type": "fill",
+     "prompt": "Revaluing the book under extreme scenarios is a ____ test.",
+     "answer": "stress",
+     "bank": [
+      "stress",
+      "credit",
+      "margin",
+      "basis"
+     ],
+     "why": "Stress tests catch what VaR misses: rare, very large moves.",
+     "point": 5
+    }
+   ]
+  },
+  {
+   "id": "12.7",
+   "title": "Options and trade finance basics",
+   "category": 12,
+   "keyPoints": [
+    "A **put** gives the right to sell at a strike price; a **call** the right to buy. The buyer pays a **premium** and can lose no more than that. A put sets a **floor** under a long cargo or a producer's output.",
+    "A **collar** buys a put and sells a call, often at zero net premium: the floor is paid for by giving up gains above the cap. Miners and producers use collars in **hedging programmes** for future output.",
+    "**Delta** is how much an option's value moves for a $1 move in the underlying. Risk shows options as **delta-equivalent lots**, so 100 puts with a delta of −0.4 count as about 40 lots short.",
+    "LME forwards settle on their prompt date, so unrealised losses before then are covered with collateral as **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
+    "Houses fund themselves with a **revolving credit facility** (RCF), usually unsecured and on Loan Market Association (LMA) terms, and a **borrowing base**: loans secured on stock and receivables at an agreed **advance rate**, reported to the banks every month or more often.",
+    "In a **metal repo** a bank buys stock and the trader buys it back later at a higher price. A **collateral manager agreement** (CMA) has an independent firm hold the goods to the bank's order. Qingdao showed both fail if no one checks the metal."
+   ],
+   "cards": {
+    "0": {
+     "kind": "math",
+     "title": "A put as a floor",
+     "rows": [
+      [
+       "Position",
+       "Long 1,000 t copper stock"
+      ],
+      [
+       "Hedge",
+       "Buy 40 LME puts, strike $13,000, premium $300/t"
+      ],
+      [
+       "Copper falls to $12,000",
+       "Stock −$1,000/t; put pays +$1,000/t"
+      ],
+      [
+       "Net",
+       "Floor at $13,000 − $300 = $12,700/t"
+      ],
+      [
+       "Copper rises",
+       "Keep the upside, minus the $300 premium"
+      ]
+     ],
+     "body": "Illustrative prices. 40 lots × 25 t = 1,000 t. The premium is the cost of keeping the upside."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "risk-collar",
+     "title": "How a collar shapes revenue",
+     "body": "Below the put strike revenue is floored; above the call strike it is capped. In between the producer gets the market price."
+    },
+    "2": {
+     "kind": "math",
+     "title": "Options in delta terms",
+     "rows": [
+      [
+       "Options",
+       "Bought 100 Brent puts"
+      ],
+      [
+       "Delta",
+       "−0.4 each"
+      ],
+      [
+       "Delta-equivalent",
+       "100 × −0.4 = −40 lots"
+      ],
+      [
+       "Hedge effect",
+       "Like being short 40 futures for small moves"
+      ]
+     ],
+     "body": "Illustrative. Delta changes as prices move, so the equivalent position must be recalculated daily."
+    },
+    "3": {
+     "kind": "table",
+     "title": "LME margin in practice",
+     "rows": [
+      [
+       "Initial margin",
+       "Posted against each open position"
+      ],
+      [
+       "Contingent variation margin",
+       "Covers unrealised P&L on forwards until prompt"
+      ],
+      [
+       "Broker credit line",
+       "Broker funds margin for the client up to a limit"
+      ],
+      [
+       "Over the line",
+       "Client must post cash, often the same day"
+      ]
+     ],
+     "body": "In a spike like nickel's in March 2022, a line can be used up within hours, so houses watch broker headroom daily."
+    },
+    "4": {
+     "kind": "table",
+     "title": "Two ways a house borrows",
+     "rows": [
+      [
+       "RCF",
+       "Committed, usually unsecured; covenants on net worth and leverage"
+      ],
+      [
+       "Borrowing base",
+       "Secured on stock and receivables"
+      ],
+      [
+       "Advance rate",
+       "Share of eligible collateral the bank lends against"
+      ],
+      [
+       "Reporting",
+       "Regular borrowing base certificate to the agent bank"
+      ]
+     ],
+     "body": "The TA and Ops feed the borrowing base: a cargo not booked or a receivable overdue may not count as eligible."
+    },
+    "5": {
+     "kind": "case",
+     "title": "Mercuria v Citi, 2015",
+     "body": "Citi had bought metal at Qingdao from Mercuria under repos, to be bought back later. After the 2014 fraud came to light, the London High Court ruled in 2015 that endorsed warehouse receipts were not good delivery of the metal, so Citi lost its claim for about $270m. The two sides settled in 2016.",
+     "source": "GTR, 2015 and 2018; [2015] EWHC 1481 (Comm)"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What does a put option give its buyer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The right to sell at the strike"
+      },
+      {
+       "key": "B",
+       "text": "The duty to buy at the strike"
+      },
+      {
+       "key": "C",
+       "text": "The right to buy at the strike"
+      },
+      {
+       "key": "D",
+       "text": "The duty to sell at the strike"
+      }
+     ],
+     "answer": "A",
+     "why": "A put is a right, not an obligation, to sell. It gains as prices fall.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "What is the most an option buyer can lose?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The premium paid"
+      },
+      {
+       "key": "B",
+       "text": "The strike price"
+      },
+      {
+       "key": "C",
+       "text": "The full cargo value"
+      },
+      {
+       "key": "D",
+       "text": "Unlimited amounts"
+      }
+     ],
+     "answer": "A",
+     "why": "The buyer can always let the option expire, so the loss stops at the premium.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "A zero-cost collar for a producer means:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buying a put paid for by selling a call"
+      },
+      {
+       "key": "B",
+       "text": "Buying a call paid for by selling a put"
+      },
+      {
+       "key": "C",
+       "text": "Buying both a put and a call"
+      },
+      {
+       "key": "D",
+       "text": "Selling futures at no commission"
+      }
+     ],
+     "answer": "A",
+     "why": "The sold call's premium funds the put, so the producer gives up upside above the cap.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "An option's delta measures:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Its value change for a $1 price move"
+      },
+      {
+       "key": "B",
+       "text": "Its premium as a share of the strike"
+      },
+      {
+       "key": "C",
+       "text": "The days left until expiry"
+      },
+      {
+       "key": "D",
+       "text": "The broker's margin on the option"
+      }
+     ],
+     "answer": "A",
+     "why": "Delta lets risk convert options into equivalent futures lots.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "On the LME, unrealised P&L on open forwards is covered by:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Contingent variation margin"
+      },
+      {
+       "key": "B",
+       "text": "Daily cash settlement like ICE"
+      },
+      {
+       "key": "C",
+       "text": "The warehouse receipt"
+      },
+      {
+       "key": "D",
+       "text": "The TC/RC on concentrates"
+      }
+     ],
+     "answer": "A",
+     "why": "LME forwards settle at prompt, so losses before then are margined as contingent variation margin.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "What is a borrowing base facility?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A loan secured on stock and receivables"
+      },
+      {
+       "key": "B",
+       "text": "An unsecured corporate bond"
+      },
+      {
+       "key": "C",
+       "text": "A clearing house default fund"
+      },
+      {
+       "key": "D",
+       "text": "A letter of credit for one cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "The amount available rises and falls with eligible stock and receivables.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The book holds 100 Brent puts with a delta of −0.3. How does risk show them?",
+     "options": [
+      {
+       "key": "A",
+       "text": "About 30 lots short"
+      },
+      {
+       "key": "B",
+       "text": "About 100 lots short"
+      },
+      {
+       "key": "C",
+       "text": "About 30 lots long"
+      },
+      {
+       "key": "D",
+       "text": "Zero, options are not counted"
+      }
+     ],
+     "answer": "A",
+     "why": "100 × −0.3 = −30 lots. Puts gain when prices fall, like a short.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A miner client wants a floor under next year's copper sales but cannot pay a premium. What structure fits?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A collar: buy puts, sell calls"
+      },
+      {
+       "key": "B",
+       "text": "Buy calls and sell puts"
+      },
+      {
+       "key": "C",
+       "text": "Buy puts and pay the premium"
+      },
+      {
+       "key": "D",
+       "text": "Buy copper futures"
+      }
+     ],
+     "answer": "A",
+     "why": "A collar can cost nothing upfront; the price is giving up gains above the call strike.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. Nickel jumps 20% in a morning and the clearing broker says your credit line is 90% used. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tell the trader and treasury right away"
+      },
+      {
+       "key": "B",
+       "text": "Wait for the close to see the final move"
+      },
+      {
+       "key": "C",
+       "text": "Open new positions before the line fills"
+      },
+      {
+       "key": "D",
+       "text": "Ask Ops to cancel open warrants"
+      }
+     ],
+     "answer": "A",
+     "why": "Once the line is full, the broker calls for cash, often the same day. Treasury needs time to fund it.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. Metal under a CMA is due to be released to a buyer, but the bank's release order has not come. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Wait for the bank's release order"
+      },
+      {
+       "key": "B",
+       "text": "Release it; the buyer has paid us"
+      },
+      {
+       "key": "C",
+       "text": "Release half now and half later"
+      },
+      {
+       "key": "D",
+       "text": "Ask the warehouse to skip the order"
+      }
+     ],
+     "answer": "A",
+     "why": "Under a CMA the goods are held to the bank's order. Releasing without it breaches the financing and the CMA.",
+     "point": 5
+    },
+    {
+     "type": "tf",
+     "prompt": "Selling a call caps the producer's upside above the strike.",
+     "answer": "True",
+     "why": "The call buyer takes the gain above the strike, which is why a collar costs little.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "An option's delta stays fixed until expiry.",
+     "answer": "False",
+     "why": "Delta changes with price, time and volatility, so delta-equivalent positions are recalculated daily.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "An RCF is usually secured on specific cargoes.",
+     "answer": "False",
+     "why": "An RCF is usually unsecured. Cargo-by-cargo security belongs to borrowing base and transactional lines.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "A collateral manager holds goods to the order of the financing bank.",
+     "answer": "True",
+     "why": "That control is the bank's security. If the manager is careless or complicit, it is worth little.",
+     "point": 5
+    },
+    {
+     "type": "fill",
+     "prompt": "The price paid to buy an option is the ____.",
+     "answer": "premium",
+     "bank": [
+      "premium",
+      "strike",
+      "delta",
+      "margin"
+     ],
+     "why": "The premium is paid upfront and is the buyer's maximum loss.",
+     "point": 0
+    },
+    {
+     "type": "fill",
+     "prompt": "In a metal ____ a bank buys stock and the trader buys it back later.",
+     "answer": "repo",
+     "bank": [
+      "repo",
+      "collar",
+      "swap",
+      "tender"
+     ],
+     "why": "A repo works like a secured loan: the price gap is the financing cost.",
+     "point": 5
+    }
+   ]
+  }
+ ]
+}
