@@ -8,13 +8,13 @@ import { Clocks } from '@/components/Clocks';
 import { useDoor } from '@/components/DoorTransition';
 import { Lock } from '@/components/Lock';
 import { Npcs } from '@/components/Npcs';
-import { Promotion } from '@/components/Promotion';
+import { PromotionGate } from '@/components/Promotion';
 import { RoomDecor } from '@/components/RoomDecor';
 import { StreakFlame } from '@/components/StreakFlame';
 import { nextLesson, roomHasContent, roomOpen } from '@/lib/access';
-import { RANKS, earnedRank, roomShare } from '@/lib/ranks';
+import { RANKS, earnedRank, nextRankNeeds, roomShare } from '@/lib/ranks';
 import { hasQuestion } from '@/lib/content';
-import { didShiftToday, dueReview, liveStreak, markRankSeen, useHydrated, useProgress } from '@/lib/progress';
+import { didShiftToday, dueReview, liveStreak, useHydrated, useProgress } from '@/lib/progress';
 import { ROOMS, type Room, type RoomId } from '@/lib/rooms';
 
 const pct = (v: number, of: number) => `${(v / of) * 100}%`;
@@ -28,7 +28,6 @@ export default function Office() {
   const rank = earnedRank(p);
   const openIds = useMemo(() => new Set(ROOMS.filter((r) => roomOpen(p, r)).map((r) => r.id)), [p]);
   const streak = liveStreak(p);
-  const promoted = ready && !p.demo && rank > p.rank;
 
   const say = (msg: string) => {
     setToast(msg);
@@ -42,9 +41,16 @@ export default function Office() {
   };
 
   const due = ready ? dueReview(p, hasQuestion).length : 0;
-  const upNext = ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r))
-    .map((r) => nextLesson(p, r))
-    .find(Boolean);
+  // What to continue: a half-played lesson first, then the rooms the next promotion needs
+  // (your chosen track before the other), then everything else that is open.
+  const upNext = useMemo(() => {
+    const mine = p.track === 'ta' ? 'traders-desk' : p.track === 'ops' ? 'operations-room' : null;
+    const needed = nextRankNeeds(p).flatMap((n) => (n.href ? [n.href.split('/')[2]] : []));
+    const score = (id: string) => (needed.includes(id) ? (id === mine ? 0 : 1) : 2);
+    const rooms = ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r));
+    const lessons = [...rooms].sort((a, b) => score(a.id) - score(b.id)).map((r) => nextLesson(p, r)).filter((l) => !!l);
+    return lessons.find((l) => p.parts[l.id]) ?? lessons[0];
+  }, [p, openIds]);
 
   return (
     <main className="flex min-h-dvh flex-col px-5 pb-24 pt-12">
@@ -55,7 +61,7 @@ export default function Office() {
         </Link>
         <span className="flex items-center gap-1.5 text-[13px] font-semibold">
           <StreakFlame lit={ready && didShiftToday(p)} />
-          {ready ? `${streak}-day streak` : ''}
+          {ready ? (streak ? `${streak}-day streak` : 'Start your streak today') : ''}
         </span>
       </div>
 
@@ -111,7 +117,9 @@ export default function Office() {
                     <span className="flex flex-col gap-0.5">
                       <span className={`font-serif leading-[1.1] text-cream ${isFloor ? 'text-2xl' : 'text-xl'}`}>{room.name}</span>
                       <span className="text-[11px] text-muted">
-                        {roomHasContent(room) ? `${room.short} · ${Math.round(share.share * 100)}% done` : 'Coming soon'}
+                        {roomHasContent(room)
+                          ? `${(p.track === 'ta' && room.id === 'traders-desk') || (p.track === 'ops' && room.id === 'operations-room') ? 'Your track' : room.short} · ${Math.round(share.share * 100)}% done`
+                          : 'Coming soon'}
                       </span>
                     </span>
                     {isFloor && <span className="text-[11px] tracking-[0.16em] text-brass">ENTER</span>}
@@ -119,7 +127,7 @@ export default function Office() {
                 </>
               ) : (
                 <span className="absolute bottom-3 left-3 flex flex-col gap-1 text-dim">
-                  <span className="text-[9px] tracking-[0.16em]">RANK {room.unlockRank}</span>
+                  <span className="text-[11px] tracking-[0.14em]">{roomHasContent(room) ? `RANK ${room.unlockRank}` : 'COMING LATER'}</span>
                   <span className="flex items-center gap-1.5 font-serif text-base leading-[1.1]">
                     {w > 150 && <Lock />}
                     {room.name}
@@ -174,7 +182,7 @@ export default function Office() {
         )}
       </AnimatePresence>
 
-      <AnimatePresence>{promoted && <Promotion rank={rank} onClose={() => markRankSeen(rank)} />}</AnimatePresence>
+      <PromotionGate />
 
       <BottomNav />
     </main>

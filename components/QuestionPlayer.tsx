@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { AnimatePresence, motion, useAnimationControls, useReducedMotion } from 'framer-motion';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Question } from '@/lib/content';
 import { Bar } from './Bar';
 
@@ -88,11 +88,14 @@ function Player({ questions, kicker, closeHref, onClose, requeue = true, xpPerCo
     [picked, q, firstTry, requeue, pos, onAnswer],
   );
 
+  // One advance per question: a double tap on CONTINUE (its panel is still fading out) must not skip ahead.
+  const advanced = useRef(-1);
   const next = useCallback(() => {
-    if (picked === null) return;
+    if (picked === null || advanced.current === pos) return;
+    advanced.current = pos;
     if (pos + 1 >= queue.length) return onFinish({ firstTry });
     setPicked(null);
-    setPos((p) => p + 1);
+    setPos(pos + 1);
   }, [picked, pos, queue.length, onFinish, firstTry]);
 
   // Keyboard: A-D / 1-4 / T-F to answer, Enter or Space to continue.

@@ -1,6 +1,8 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
+import { useState } from 'react';
+import { Onboarding } from '@/components/Onboarding';
 import { Hanko } from '@/components/Hanko';
 import { useDoor } from '@/components/DoorTransition';
 import { startCareer, useHydrated, useProgress } from '@/lib/progress';
@@ -17,9 +19,16 @@ export default function Welcome() {
   const ready = useHydrated();
   const returning = ready && p.started;
 
+  const [onboarding, setOnboarding] = useState(false);
   const go = () => {
+    if (!returning) return setOnboarding(true);
     startCareer();
     openDoor('/office/', 'The Office');
+  };
+  const begin = (track: Parameters<typeof startCareer>[0]) => {
+    startCareer(track);
+    setOnboarding(false);
+    openDoor('/lesson/1.1/', 'Your first lesson');
   };
 
   return (
@@ -71,6 +80,7 @@ export default function Welcome() {
           {returning ? `${p.xp} XP on the books` : 'Your progress stays on this device.'}
         </p>
       </motion.div>
+      <AnimatePresence>{onboarding && <Onboarding onDone={begin} onClose={() => setOnboarding(false)} />}</AnimatePresence>
     </main>
   );
 }

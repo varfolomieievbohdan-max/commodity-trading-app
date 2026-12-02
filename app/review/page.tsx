@@ -42,7 +42,7 @@ export default function Review() {
     <main className="flex min-h-dvh flex-col px-6 pb-28 pt-12">
       <span className="label text-brass">Spaced repetition</span>
       <h1 className="mb-1 mt-2 font-serif text-[38px] font-medium leading-none">Review</h1>
-      <p className="mb-8 text-[13px] text-muted">Every question you answer comes back: misses today, right answers after 3 days, then at longer gaps until they stick.</p>
+      <p className="mb-8 text-[13px] text-muted">Misses come back today, then at longer gaps until they stick. About one in three right answers returns after a week as a spot check.</p>
 
       {done && (
         <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mb-6 flex items-center gap-4 border border-brass bg-panel2 p-4">
