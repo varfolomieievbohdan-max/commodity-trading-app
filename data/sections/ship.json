@@ -101,7 +101,8 @@
       }
      ],
      "answer": "A",
-     "why": "A VLCC is about 200,000 to 320,000 dwt, or about 2 million barrels. A Suezmax carries about half that."
+     "why": "A VLCC is about 200,000 to 320,000 dwt, or about 2 million barrels. A Suezmax carries about half that.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -125,7 +126,8 @@
       }
      ],
      "answer": "A",
-     "why": "Medium Range tankers carry most mid-sized clean product cargoes, such as the TC2 route from Europe to the US East Coast."
+     "why": "Medium Range tankers carry most mid-sized clean product cargoes, such as the TC2 route from Europe to the US East Coast.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -149,7 +151,8 @@
       }
      ],
      "answer": "A",
-     "why": "LNG is a liquid sold by energy content, but ships are built and chartered by tank volume in cbm."
+     "why": "LNG is a liquid sold by energy content, but ships are built and chartered by tank volume in cbm.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -173,7 +176,8 @@
       }
      ],
      "answer": "A",
-     "why": "Deadweight includes cargo, fuel, water and stores, so the cargo is a bit less than the dwt."
+     "why": "Deadweight includes cargo, fuel, water and stores, so the cargo is a bit less than the dwt.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -197,7 +201,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cathode bundles move in containers or as break bulk; concentrates move in bulk on dry cargo ships."
+     "why": "Cathode bundles move in containers or as break bulk; concentrates move in bulk on dry cargo ships.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -221,7 +226,8 @@
       }
      ],
      "answer": "A",
-     "why": "Very Large Gas Carriers hold about 80,000 to 90,000 cbm, or about 44,000 tonnes of propane and butane."
+     "why": "Very Large Gas Carriers hold about 80,000 to 90,000 cbm, or about 44,000 tonnes of propane and butane.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -245,7 +251,8 @@
       }
      ],
      "answer": "A",
-     "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated."
+     "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -269,7 +276,8 @@
       }
      ],
      "answer": "A",
-     "why": "75,000 tonnes is the standard LR2 cargo on the TC1 route."
+     "why": "75,000 tonnes is the standard LR2 cargo on the TC1 route.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -293,7 +301,8 @@
       }
      ],
      "answer": "A",
-     "why": "Many European ports and refiners take 1 million barrel cargoes. A VLCC is cheaper per barrel only if the buyer can take 2 million barrels."
+     "why": "Many European ports and refiners take 1 million barrel cargoes. A VLCC is cheaper per barrel only if the buyer can take 2 million barrels.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -317,31 +326,36 @@
       }
      ],
      "answer": "A",
-     "why": "Small concentrate parcels go on Handysize or Supramax bulkers, often geared, or are co-loaded with other parcels."
+     "why": "Small concentrate parcels go on Handysize or Supramax bulkers, often geared, or are co-loaded with other parcels.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "A Suezmax is named because it is about the largest tanker that can transit the Suez Canal fully laden.",
      "answer": "True",
-     "why": "Its laden draft fits the canal. Bigger ships must lighten first or sail round the Cape."
+     "why": "Its laden draft fits the canal. Bigger ships must lighten first or sail round the Cape.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "A fully laden VLCC can transit the Suez Canal.",
      "answer": "False",
-     "why": "A full VLCC is too deep. It can unload part of its cargo into the SUMED pipeline, transit in ballast, or go round the Cape."
+     "why": "A full VLCC is too deep. It can unload part of its cargo into the SUMED pipeline, transit in ballast, or go round the Cape.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "The biggest available ship always gives the trader the best economics.",
      "answer": "False",
-     "why": "Freight per barrel falls with size, but the cargo must suit the buyer, the ports and the trader's position."
+     "why": "Freight per barrel falls with size, but the cargo must suit the buyer, the ports and the trader's position.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Capesize bulkers were named because they were too big for the canals and sailed round the capes.",
      "answer": "True",
-     "why": "Historically they could not use Panama or Suez laden and went round the Cape of Good Hope or Cape Horn."
+     "why": "Historically they could not use Panama or Suez laden and went round the Cape of Good Hope or Cape Horn.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -353,7 +367,8 @@
       "VLCC",
       "MR"
      ],
-     "why": "Long Range 1. LR2s are about 80,000 to 160,000 dwt and MRs about 25,000 to 55,000 dwt."
+     "why": "Long Range 1. LR2s are about 80,000 to 160,000 dwt and MRs about 25,000 to 55,000 dwt.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -365,7 +380,8 @@
       "dwt",
       "laycan"
      ],
-     "why": "Port depth sets maximum draft, so a big ship may only part-load at a shallow port."
+     "why": "Port depth sets maximum draft, so a big ship may only part-load at a shallow port.",
+     "point": 4
     }
    ]
   },
@@ -523,7 +539,8 @@
       }
      ],
      "answer": "A",
-     "why": "The owner prices fuel and port costs into the freight. Under a time charter, the charterer pays them."
+     "why": "The owner prices fuel and port costs into the freight. Under a time charter, the charterer pays them.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -547,7 +564,8 @@
       }
      ],
      "answer": "A",
-     "why": "The charterer controls where the ship goes, so it pays the voyage costs on top of daily hire."
+     "why": "The charterer controls where the ship goes, so it pays the voyage costs on top of daily hire.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -571,7 +589,8 @@
       }
      ],
      "answer": "A",
-     "why": "Under a COA the owner promises capacity, not a named ship, for regular cargoes."
+     "why": "Under a COA the owner promises capacity, not a named ship, for regular cargoes.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -595,7 +614,8 @@
       }
      ],
      "answer": "A",
-     "why": "Worldscale points are a percentage of the flat rate for that route."
+     "why": "Worldscale points are a percentage of the flat rate for that route.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -619,7 +639,8 @@
       }
      ],
      "answer": "A",
-     "why": "$12.00 x 0.75 = $9.00 per tonne."
+     "why": "$12.00 x 0.75 = $9.00 per tonne.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -643,7 +664,8 @@
       }
      ],
      "answer": "A",
-     "why": "TCE = (freight minus voyage costs) / voyage days, so owners can compare voyage and time charter work."
+     "why": "TCE = (freight minus voyage costs) / voyage days, so owners can compare voyage and time charter work.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -667,7 +689,8 @@
       }
      ],
      "answer": "A",
-     "why": "A fixture on subjects can still fall away. Nominate the ship only once it is fully fixed."
+     "why": "A fixture on subjects can still fall away. Nominate the ship only once it is fully fixed.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -691,7 +714,8 @@
       }
      ],
      "answer": "A",
-     "why": "Regular flows suit COAs or time charters, which secure ships and lock in cost. Swaps hedge price but do not provide a ship."
+     "why": "Regular flows suit COAs or time charters, which secure ships and lock in cost. Swaps hedge price but do not provide a ship.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -715,7 +739,8 @@
       }
      ],
      "answer": "A",
-     "why": "($3.0m - $1.0m) / 40 days = $50,000 a day."
+     "why": "($3.0m - $1.0m) / 40 days = $50,000 a day.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -739,31 +764,36 @@
       }
      ],
      "answer": "A",
-     "why": "Before: 2.00 - 1.50 - 0.30 = +$0.20. After: 2.00 - 2.40 - 0.30 = -$0.70."
+     "why": "Before: 2.00 - 1.50 - 0.30 = +$0.20. After: 2.00 - 2.40 - 0.30 = -$0.70.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "A shipbroker usually owns the ship being fixed.",
      "answer": "False",
-     "why": "Brokers act as intermediaries between owners and charterers and earn a commission."
+     "why": "Brokers act as intermediaries between owners and charterers and earn a commission.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Worldscale flat rates are published again each year.",
      "answer": "True",
-     "why": "New flat rates take effect every 1 January, reflecting bunker prices and port costs."
+     "why": "New flat rates take effect every 1 January, reflecting bunker prices and port costs.",
+     "point": 3
     },
     {
      "type": "tf",
-     "prompt": "On a voyage charter, the owner pays for waiting time beyond laytime.",
-     "answer": "False",
-     "why": "Time beyond laytime is paid by the charterer as demurrage."
+     "prompt": "On a voyage charter, the charterer pays the owner freight for the trip, not daily hire.",
+     "answer": "True",
+     "why": "Freight is the price of the voyage. Daily hire is how a time charter is paid.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Traders can hedge freight with forward freight agreements (FFAs).",
      "answer": "True",
-     "why": "FFAs settle against Baltic route indices, such as TD3C, and are cleared on exchanges."
+     "why": "FFAs settle against Baltic route indices, such as TD3C, and are cleared on exchanges.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -775,7 +805,8 @@
       "hire",
       "TCE"
      ],
-     "why": "Lump sums are common on products and part-cargoes where tonnes vary."
+     "why": "Lump sums are common on products and part-cargoes where tonnes vary.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -787,7 +818,8 @@
       "demurrage",
       "despatch"
      ],
-     "why": "Hire runs per day whether the ship is working or waiting."
+     "why": "Hire runs per day whether the ship is working or waiting.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -811,7 +843,8 @@
       }
      ],
      "answer": "A",
-     "why": "The phase-in was 40% of 2024 emissions, 70% of 2025 and 100% from 2026."
+     "why": "The phase-in was 40% of 2024 emissions, 70% of 2025 and 100% from 2026.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -835,13 +868,15 @@
       }
      ],
      "answer": "A",
-     "why": "40 x 25 = 1,000 t; 1,000 x $550 = $550,000."
+     "why": "40 x 25 = 1,000 t; 1,000 x $550 = $550,000.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "All emissions on a voyage from Rotterdam to New York fall under the EU ETS.",
      "answer": "False",
-     "why": "Voyages between an EU and a non-EU port count 50%; voyages within the EU and time in EU ports count 100%."
+     "why": "Voyages between an EU and a non-EU port count 50%; voyages within the EU and time in EU ports count 100%.",
+     "point": 5
     }
    ]
   },
@@ -990,7 +1025,8 @@
       }
      ],
      "answer": "A",
-     "why": "GENCON is a dry cargo voyage form, NYPE a time charter form and UCP 600 the rules for letters of credit."
+     "why": "GENCON is a dry cargo voyage form, NYPE a time charter form and UCP 600 the rules for letters of credit.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1014,7 +1050,8 @@
       }
      ],
      "answer": "A",
-     "why": "The cancelling date protects the charterer. It may cancel or agree a new laycan."
+     "why": "The cancelling date protects the charterer. It may cancel or agree a new laycan.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1038,7 +1075,8 @@
       }
      ],
      "answer": "A",
-     "why": "Laytime is the time the charterer may use to load and discharge before demurrage starts."
+     "why": "Laytime is the time the charterer may use to load and discharge before demurrage starts.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1062,7 +1100,8 @@
       }
      ],
      "answer": "A",
-     "why": "18 / 24 x $48,000 = $36,000."
+     "why": "18 / 24 x $48,000 = $36,000.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1086,7 +1125,8 @@
       }
      ],
      "answer": "A",
-     "why": "Asbatankvoy shares these delays: demurrage runs at half rate."
+     "why": "Asbatankvoy shares these delays: demurrage runs at half rate.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1110,7 +1150,8 @@
       }
      ],
      "answer": "A",
-     "why": "Wording like 'demurrage as per charter party' passes the CP terms to the buyer."
+     "why": "Wording like 'demurrage as per charter party' passes the CP terms to the buyer.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1134,7 +1175,8 @@
       }
      ],
      "answer": "A",
-     "why": "A fresh NOR when the ship is ready protects the claim, while keeping the first NOR's position open."
+     "why": "A fresh NOR when the ship is ready protects the claim, while keeping the first NOR's position open.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1158,7 +1200,8 @@
       }
      ],
      "answer": "A",
-     "why": "Owners may claim on day 60, too late for you to pass it on. Align time bars or claim early."
+     "why": "Owners may claim on day 60, too late for you to pass it on. Align time bars or claim early.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1182,7 +1225,8 @@
       }
      ],
      "answer": "A",
-     "why": "Going outside the CP is a deviation unless the owner agrees, and it can affect insurance."
+     "why": "Going outside the CP is a deviation unless the owner agrees, and it can affect insurance.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1206,31 +1250,36 @@
       }
      ],
      "answer": "A",
-     "why": "Reversible laytime pools both ports: 40 + 50 = 90, less 72 = 18 hours."
+     "why": "Reversible laytime pools both ports: 40 + 50 = 90, less 72 = 18 hours.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Once a ship is on demurrage, laytime exceptions such as shifting usually stop applying.",
      "answer": "True",
-     "why": "'Once on demurrage, always on demurrage': exceptions only interrupt laytime unless the CP says otherwise."
+     "why": "'Once on demurrage, always on demurrage': exceptions only interrupt laytime unless the CP says otherwise.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Shellvoy and BPVOY are forms for dry bulk cargoes such as copper concentrate.",
      "answer": "False",
-     "why": "They are tanker voyage forms from oil majors. Dry cargo uses forms such as GENCON."
+     "why": "They are tanker voyage forms from oil majors. Dry cargo uses forms such as GENCON.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Most tanker charter parties pay the charterer despatch for finishing early.",
      "answer": "False",
-     "why": "Despatch is common in dry cargo but rare in tanker CPs."
+     "why": "Despatch is common in dry cargo but rare in tanker CPs.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "An unauthorised deviation can put the owner in breach and threaten insurance cover.",
      "answer": "True",
-     "why": "That is why CPs list allowed deviations and Ops gets changes agreed in writing."
+     "why": "That is why CPs list allowed deviations and Ops gets changes agreed in writing.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -1242,7 +1291,8 @@
       "B/L",
       "Q88"
      ],
-     "why": "The Notice of Readiness starts the laytime clock under the CP's terms."
+     "why": "The Notice of Readiness starts the laytime clock under the CP's terms.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -1254,7 +1304,8 @@
       "hire",
       "freight"
      ],
-     "why": "Demurrage is liquidated damages for delay, at a daily rate set in the CP."
+     "why": "Demurrage is liquidated damages for delay, at a daily rate set in the CP.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1278,7 +1329,8 @@
       }
      ],
      "answer": "A",
-     "why": "WIBON lets the ship tender a valid NOR while waiting for a berth, so congestion counts as laytime."
+     "why": "WIBON lets the ship tender a valid NOR while waiting for a berth, so congestion counts as laytime.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1302,13 +1354,15 @@
       }
      ],
      "answer": "A",
-     "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage."
+     "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Under a berth charter without WIBON, time waiting at anchorage for a berth normally counts as laytime.",
      "answer": "False",
-     "why": "Without WIBON or similar wording, a berth charter ship has not arrived until it reaches the berth, so the owner bears the wait."
+     "why": "Without WIBON or similar wording, a berth charter ship has not arrived until it reaches the berth, so the owner bears the wait.",
+     "point": 5
     }
    ]
   },
@@ -1437,7 +1491,8 @@
       }
      ],
      "answer": "A",
-     "why": "ARA is Europe's main oil storage and trading hub, with its weekly stock report on Thursdays."
+     "why": "ARA is Europe's main oil storage and trading hub, with its weekly stock report on Thursdays.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1461,7 +1516,8 @@
       }
      ],
      "answer": "A",
-     "why": "Fujairah, in the UAE, is a major storage and bunker hub on the Gulf of Oman."
+     "why": "Fujairah, in the UAE, is a major storage and bunker hub on the Gulf of Oman.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1485,7 +1541,8 @@
       }
      ],
      "answer": "A",
-     "why": "If spot is above forward, the market is in backwardation and pays you to sell now, not store."
+     "why": "If spot is above forward, the market is in backwardation and pays you to sell now, not store.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1509,7 +1566,8 @@
       }
      ],
      "answer": "A",
-     "why": "Money tied up in the cargo costs interest every month it sits in a tank."
+     "why": "Money tied up in the cargo costs interest every month it sits in a tank.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1533,7 +1591,8 @@
       }
      ],
      "answer": "A",
-     "why": "Bonded means held under customs control, duty and VAT unpaid, which suits re-export."
+     "why": "Bonded means held under customs control, duty and VAT unpaid, which suits re-export.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1557,7 +1616,8 @@
       }
      ],
      "answer": "A",
-     "why": "A VLCC on hire costs far more per barrel than a tank lease, so it needs a steep contango."
+     "why": "A VLCC on hire costs far more per barrel than a tank lease, so it needs a steep contango.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1581,7 +1641,8 @@
       }
      ],
      "answer": "A",
-     "why": "0.90 - (0.45 + 0.30 + 0.05) = +$0.10 per barrel per month."
+     "why": "0.90 - (0.45 + 0.30 + 0.05) = +$0.10 per barrel per month.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1605,7 +1666,8 @@
       }
      ],
      "answer": "A",
-     "why": "$60,000 x 30 = $1.8m; $1.8m / 2 mb = $0.90 per barrel."
+     "why": "$60,000 x 30 = $1.8m; $1.8m / 2 mb = $0.90 per barrel.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1629,7 +1691,8 @@
       }
      ],
      "answer": "A",
-     "why": "The lease includes the terminal rules. Breaching them risks the lease and the product."
+     "why": "The lease includes the terminal rules. Breaching them risks the lease and the product.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1653,31 +1716,36 @@
       }
      ],
      "answer": "A",
-     "why": "Falling stocks signal tightness, which supports cracks and prompt spreads."
+     "why": "Falling stocks signal tightness, which supports cracks and prompt spreads.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Cushing, the WTI delivery hub, is a coastal tank farm on the US Gulf.",
      "answer": "False",
-     "why": "Cushing is inland, in Oklahoma, linked by pipelines to the Gulf Coast."
+     "why": "Cushing is inland, in Oklahoma, linked by pipelines to the Gulf Coast.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "In April 2020 a WTI futures contract settled below zero.",
      "answer": "True",
-     "why": "May WTI settled at minus $37.63 on 20 April 2020, as storage at Cushing ran short."
+     "why": "May WTI settled at minus $37.63 on 20 April 2020, as storage at Cushing ran short.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Floating storage is usually cheaper than onshore tanks.",
      "answer": "False",
-     "why": "Ship hire is costly, so traders float oil only when onshore space runs out or the contango is very steep."
+     "why": "Ship hire is costly, so traders float oil only when onshore space runs out or the contango is very steep.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Metal on LME warrant must sit in an LME-approved warehouse.",
      "answer": "True",
-     "why": "A warrant is a title document issued by an LME-listed warehouse."
+     "why": "A warrant is a title document issued by an LME-listed warehouse.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1689,7 +1757,8 @@
       "strategic",
       "tank"
      ],
-     "why": "Floating storage appears when contango pays for the ship hire."
+     "why": "Floating storage appears when contango pays for the ship hire.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -1701,7 +1770,8 @@
       "private",
       "floating"
      ],
-     "why": "Duty is paid only when goods clear customs into the country."
+     "why": "Duty is paid only when goods clear customs into the country.",
+     "point": 4
     }
    ]
   },
@@ -1788,7 +1858,8 @@
       }
      ],
      "answer": "A",
-     "why": "Malacca carried about 23.2 mb/d against about 20.9 mb/d through Hormuz."
+     "why": "Malacca carried about 23.2 mb/d against about 20.9 mb/d through Hormuz.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1812,7 +1883,8 @@
       }
      ],
      "answer": "A",
-     "why": "Saudi Arabia's East-West line reaches Yanbu on the Red Sea and the UAE's line reaches Fujairah. Together they carried well under half the lost flow in 2026."
+     "why": "Saudi Arabia's East-West line reaches Yanbu on the Red Sea and the UAE's line reaches Fujairah. Together they carried well under half the lost flow in 2026.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1836,7 +1908,8 @@
       }
      ],
      "answer": "A",
-     "why": "SUMED runs from the Red Sea to the Mediterranean in Egypt. ADCOP bypasses Hormuz to Fujairah."
+     "why": "SUMED runs from the Red Sea to the Mediterranean in Egypt. ADCOP bypasses Hormuz to Fujairah.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1860,7 +1933,8 @@
       }
      ],
      "answer": "A",
-     "why": "Attacks from Yemen made owners and insurers route ships round the Cape."
+     "why": "Attacks from Yemen made owners and insurers route ships round the Cape.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1884,7 +1958,8 @@
       }
      ],
      "answer": "A",
-     "why": "Each lock transit uses fresh water from Gatun Lake, which fell in the El Nino drought."
+     "why": "Each lock transit uses fresh water from Gatun Lake, which fell in the El Nino drought.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1908,7 +1983,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Cape is open ocean, so it cannot be blocked, but it adds thousands of miles."
+     "why": "The Cape is open ocean, so it cannot be blocked, but it adds thousands of miles.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1932,7 +2008,8 @@
       }
      ],
      "answer": "A",
-     "why": "A longer voyage costs more freight, more days of money tied up and different insurance."
+     "why": "A longer voyage costs more freight, more days of money tied up and different insurance.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1956,7 +2033,8 @@
       }
      ],
      "answer": "A",
-     "why": "Yanbu is fed by the East-West pipeline, so it avoids Hormuz. Its exports rose above 5 mb/d in 2026."
+     "why": "Yanbu is fed by the East-West pipeline, so it avoids Hormuz. Its exports rose above 5 mb/d in 2026.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1980,7 +2058,8 @@
       }
      ],
      "answer": "A",
-     "why": "In 2023-24 many VLGCs went round the Cape, and later avoided Suez too because of the Red Sea."
+     "why": "In 2023-24 many VLGCs went round the Cape, and later avoided Suez too because of the Red Sea.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2004,37 +2083,43 @@
       }
      ],
      "answer": "A",
-     "why": "Freight is a global market. Ships tied up on longer voyages leave fewer ships for everyone."
+     "why": "Freight is a global market. Ships tied up on longer voyages leave fewer ships for everyone.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "The Turkish Straits link the Black Sea to the Mediterranean.",
      "answer": "True",
-     "why": "The Bosphorus and Dardanelles carry Russian and Kazakh oil out of the Black Sea."
+     "why": "The Bosphorus and Dardanelles carry Russian and Kazakh oil out of the Black Sea.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Most Qatari LNG can leave the Gulf without passing Hormuz.",
      "answer": "False",
-     "why": "Qatar has no route around Hormuz, so its LNG exports depend on the strait."
+     "why": "Qatar has no route around Hormuz, so its LNG exports depend on the strait.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "EIA data show oil flows through Bab el-Mandeb roughly halved between 2023 and 2024.",
      "answer": "True",
-     "why": "From 9.3 mb/d to 4.1 mb/d, as ships went round the Cape instead."
+     "why": "From 9.3 mb/d to 4.1 mb/d, as ships went round the Cape instead.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Going round the Cape of Good Hope shortens the trip from the Gulf to Europe.",
      "answer": "False",
-     "why": "It adds roughly two weeks compared with Suez."
+     "why": "It adds roughly two weeks compared with Suez.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "In March 2026 IEA members agreed a 400 million barrel emergency stock release.",
      "answer": "True",
-     "why": "It was the largest in the IEA's history, agreed on 11 March 2026."
+     "why": "It was the largest in the IEA's history, agreed on 11 March 2026.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -2046,7 +2131,8 @@
       "Gibraltar",
       "Dover"
      ],
-     "why": "Mainly Qatari and UAE LNG, which has no other way out."
+     "why": "Mainly Qatari and UAE LNG, which has no other way out.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -2058,7 +2144,8 @@
       "deadweight",
       "Worldscale"
      ],
-     "why": "More tonne-miles from the same trade means more ship demand and higher rates."
+     "why": "More tonne-miles from the same trade means more ship demand and higher rates.",
+     "point": 3
     }
    ]
   },
@@ -2190,7 +2277,8 @@
       }
      ],
      "answer": "A",
-     "why": "(A) is all risks subject to exclusions; (B) and (C) cover listed perils only."
+     "why": "(A) is all risks subject to exclusions; (B) and (C) cover listed perils only.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2214,7 +2302,8 @@
       }
      ],
      "answer": "A",
-     "why": "P&I means protection and indemnity: pollution, crew injury, wreck removal and cargo claims."
+     "why": "P&I means protection and indemnity: pollution, crew injury, wreck removal and cargo claims.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2238,7 +2327,8 @@
       }
      ],
      "answer": "A",
-     "why": "The 12 clubs share large claims and buy reinsurance together."
+     "why": "The 12 clubs share large claims and buy reinsurance together.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2262,7 +2352,8 @@
       }
      ],
      "answer": "A",
-     "why": "Underwriters quote an additional premium as a percentage of hull value for each entry."
+     "why": "Underwriters quote an additional premium as a percentage of hull value for each entry.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2286,7 +2377,8 @@
       }
      ],
      "answer": "A",
-     "why": "Each interest pays its share in proportion to its saved value, under the York-Antwerp Rules."
+     "why": "Each interest pays its share in proportion to its saved value, under the York-Antwerp Rules.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2310,7 +2402,8 @@
       }
      ],
      "answer": "A",
-     "why": "CIF requires minimum cover; CIP, used for containers and multimodal, requires ICC (A)."
+     "why": "CIF requires minimum cover; CIP, used for containers and multimodal, requires ICC (A).",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2334,7 +2427,8 @@
       }
      ],
      "answer": "A",
-     "why": "Under FOB, risk passes on board, so the buyer insures from loading."
+     "why": "Under FOB, risk passes on board, so the buyer insures from loading.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2358,7 +2452,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cargo insurers usually give a GA guarantee so the cargo can be released while the adjuster works."
+     "why": "Cargo insurers usually give a GA guarantee so the cargo can be released while the adjuster works.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2382,7 +2477,8 @@
       }
      ],
      "answer": "A",
-     "why": "CPs usually make the charterer pay war risk premiums for listed areas."
+     "why": "CPs usually make the charterer pay war risk premiums for listed areas.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2406,31 +2502,36 @@
       }
      ],
      "answer": "A",
-     "why": "A non-matching certificate is a discrepancy, so the bank can refuse payment."
+     "why": "A non-matching certificate is a discrepancy, so the bank can refuse payment.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Hull and machinery insurance covers the owner's liability for oil pollution.",
      "answer": "False",
-     "why": "Pollution liability is a P&I risk; H&M covers physical damage to the ship."
+     "why": "Pollution liability is a P&I risk; H&M covers physical damage to the ship.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "The York-Antwerp Rules govern how general average is adjusted.",
      "answer": "True",
-     "why": "Bills of lading and CPs name a version, such as the 1994, 2016 or 2024 Rules."
+     "why": "Bills of lading and CPs name a version, such as the 1994, 2016 or 2024 Rules.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Normal cargo and hull policies cover war risks unless excluded.",
      "answer": "False",
-     "why": "War and strikes are excluded and must be bought separately."
+     "why": "War and strikes are excluded and must be bought separately.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Under CFR, the seller pays freight but the buyer usually insures the cargo.",
      "answer": "True",
-     "why": "Risk passes at loading, so the buyer insures the voyage."
+     "why": "Risk passes at loading, so the buyer insures the voyage.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -2442,7 +2543,8 @@
       "JWC",
       "war"
      ],
-     "why": "P&I clubs are mutuals owned by the shipowners they insure."
+     "why": "P&I clubs are mutuals owned by the shipowners they insure.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -2454,7 +2556,8 @@
       "risk",
       "loss"
      ],
-     "why": "'Average' is an old word for loss; general means all parties share it."
+     "why": "'Average' is an old word for loss; general means all parties share it.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2478,7 +2581,8 @@
       }
      ],
      "answer": "A",
-     "why": "The charterer chooses where the ship goes, so it pays the extra cost of a risky area."
+     "why": "The charterer chooses where the ship goes, so it pays the extra cost of a risky area.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -2502,13 +2606,15 @@
       }
      ],
      "answer": "A",
-     "why": "War clauses let the owner refuse a dangerous area, and following the clause is not a breach. The desk must re-plan supply."
+     "why": "War clauses let the owner refuse a dangerous area, and following the clause is not a breach. The desk must re-plan supply.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Under a BIMCO sanctions clause, the owner must follow any order even if it exposes the ship to sanctions.",
      "answer": "False",
-     "why": "The clause lets the owner refuse orders that would expose it to sanctions."
+     "why": "The clause lets the owner refuse orders that would expose it to sanctions.",
+     "point": 5
     }
    ]
   }

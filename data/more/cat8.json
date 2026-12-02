@@ -746,7 +746,8 @@
     }
    ],
    "answer": "A",
-   "why": "Strict compliance: documents must match the LC's terms."
+   "why": "Strict compliance: documents must match the LC's terms.",
+   "point": 2
   },
   {
    "type": "scenario",

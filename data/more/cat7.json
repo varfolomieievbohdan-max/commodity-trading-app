@@ -94,7 +94,8 @@
     }
    ],
    "answer": "A",
-   "why": "On a delivered term the seller owns the voyage risk until the cargo arrives."
+   "why": "On a delivered term the seller owns the voyage risk until the cargo arrives.",
+   "point": 4
   },
   {
    "type": "scenario",

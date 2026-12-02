@@ -48,12 +48,39 @@ src = json.load(open(sys.argv[1]))
 # Extra questions written straight for the app live in data/more/cat*.json, keyed by lesson id.
 import glob
 RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops', 7: 'senior', 8: 'senior'}
+# Question ids must never move: saved review progress and data/fixes are keyed by them.
+# data/qids.json maps a fingerprint (lesson + question text as written) to its id. A known question keeps
+# its id; a new or reworded one gets the next unused number in its lesson. Ids are never reused.
+import hashlib
+QIDS_PATH = 'data/qids.json'
+try:
+    QIDS = json.load(open(QIDS_PATH))
+except FileNotFoundError:
+    QIDS = {}
+def fingerprint(lesson, q):
+    text = re.sub(r'\s+', ' ', q['prompt'].strip().lower())
+    return lesson + ':' + hashlib.sha1(text.encode()).hexdigest()[:12]
+def used_numbers(lesson):
+    return {int(v.rsplit('-q', 1)[1]) for v in QIDS.values() if v.rsplit('-q', 1)[0] == lesson}
+def stable_id(lesson, q, taken):
+    fp = fingerprint(lesson, q)
+    qid = QIDS.get(fp)
+    if qid is None or qid in taken:
+        n = max(used_numbers(lesson) | {int(t.rsplit('-q', 1)[1]) for t in taken if t.rsplit('-q', 1)[0] == lesson} | {0}) + 1
+        qid = f"{lesson}-q{n}"
+        if fp not in QIDS:
+            QIDS[fp] = qid
+    taken.add(qid)
+    return qid
+TAKEN = set()
+for l in src:
+    for q in l['questions']:
+        q['id'] = stable_id(l['id'], q, TAKEN)
 for f in sorted(glob.glob('data/more/cat*.json')):
     more = json.load(open(f))
     for l in src:
         for q in more.get(l['id'], []):
-            n = len(l['questions']) + 1
-            q = {**q, 'id': f"{l['id']}-q{n}", 'rank': RANK.get(l['category'], 'senior'), '_curated_bank': 'bank' in q}
+            q = {**q, 'id': stable_id(l['id'], q, TAKEN), 'rank': RANK.get(l['category'], 'senior'), '_curated_bank': 'bank' in q}
             if q.get('options'):
                 # Drafts list the right option first; shuffle per question (stable seed) and re-letter.
                 opts = list(q['options'])
@@ -108,6 +135,7 @@ def toks(t):
     t = re.sub(r"[*_`]", " ", t.lower())
     return {w[:6] for w in re.findall(r"[a-z0-9$%/.-]+", t) if len(w) > 2 and w not in STOP}
 extras = json.load(open('data/extras.json'))
+WEAK, NOQ = [], []
 for l in src:
     pts = []
     for i, k in enumerate(l['keyPoints']):
@@ -117,8 +145,19 @@ for l in src:
     for q in l['questions']:
         opt = ' '.join(o['text'] for o in q.get('options', []) if o['key'] == q['answer'])
         qt = toks(' '.join([q['prompt'], q['why'], q['answer'] if q['type'] in ('fill', 'tf') else '', opt]))
+        if isinstance(q.get('point'), int) and 0 <= q['point'] < len(pts):
+            continue  # the author declared which point it tests
         scores = [len(qt & kp) * 2 + len(qt & ct) for kp, ct in pts]
         q['point'] = max(range(len(pts)), key=lambda i: (scores[i], -i))
+        if max(scores) == 0 or sorted(scores)[-1] == sorted(scores)[-2] if len(scores) > 1 else False:
+            WEAK.append(q['id'])
+    tested = {q['point'] for q in l['questions']}
+    NOQ.extend(f"{l['id']}:{i}" for i in range(len(pts)) if i not in tested)
 
 json.dump(src, open('data/lessons.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(dict(sorted(QIDS.items())), open(QIDS_PATH, 'w'), indent=0)
+if WEAK:
+    print(f'{len(WEAK)} questions tied to a point by a weak guess (add "point" to them):', ' '.join(WEAK[:40]))
+if NOQ:
+    print(f'{len(NOQ)} key points with no question:', ' '.join(NOQ))
 print('lessons', len(src), 'questions', sum(len(l['questions']) for l in src))

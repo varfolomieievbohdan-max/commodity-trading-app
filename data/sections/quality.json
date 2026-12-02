@@ -105,7 +105,8 @@
       }
      ],
      "answer": "A",
-     "why": "API runs opposite to density: high API means light oil and a richer product yield."
+     "why": "API runs opposite to density: high API means light oil and a richer product yield.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -129,7 +130,8 @@
       }
      ],
      "answer": "A",
-     "why": "Above about 0.5% sulphur, crude is called sour."
+     "why": "Above about 0.5% sulphur, crude is called sour.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -153,7 +155,8 @@
       }
      ],
      "answer": "A",
-     "why": "Total acid number shows naphthenic acids. High TAN crude needs special metallurgy or careful blending."
+     "why": "Total acid number shows naphthenic acids. High TAN crude needs special metallurgy or careful blending.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -177,7 +180,8 @@
       }
      ],
      "answer": "A",
-     "why": "WCS is about 21° API and over 3.5% sulphur."
+     "why": "WCS is about 21° API and over 3.5% sulphur.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -201,7 +205,8 @@
       }
      ],
      "answer": "A",
-     "why": "Fuels must meet tight sulphur limits, so the buyer pays less to cover hydrotreating."
+     "why": "Fuels must meet tight sulphur limits, so the buyer pays less to cover hydrotreating.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -225,7 +230,8 @@
       }
      ],
      "answer": "A",
-     "why": "Metals deactivate catalysts in crackers and hydrotreaters, raising costs."
+     "why": "Metals deactivate catalysts in crackers and hydrotreaters, raising costs.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -249,7 +255,8 @@
       }
      ],
      "answer": "A",
-     "why": "A simple refinery needs light sweet crude; heavy sour would leave it with high-sulphur fuel oil."
+     "why": "A simple refinery needs light sweet crude; heavy sour would leave it with high-sulphur fuel oil.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -273,7 +280,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cokers turn heavy residue into lighter products, so complex refiners pay most for heavy sour."
+     "why": "Cokers turn heavy residue into lighter products, so complex refiners pay most for heavy sour.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -297,7 +305,8 @@
       }
      ],
      "answer": "A",
-     "why": "An unusual result may breach the spec and trigger a claim. Flag it early and read the quality clause."
+     "why": "An unusual result may breach the spec and trigger a claim. Flag it early and read the quality clause.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -321,31 +330,36 @@
       }
      ],
      "answer": "A",
-     "why": "API and sulphur are a shortcut. The real value is the product yield, which the full assay shows."
+     "why": "API and sulphur are a shortcut. The real value is the product yield, which the full assay shows.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Water has an API gravity of 10 degrees.",
      "answer": "True",
-     "why": "The API scale is set so that water is 10°. Crudes heavier than water are below 10°."
+     "why": "The API scale is set so that water is 10°. Crudes heavier than water are below 10°.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "A higher API gravity means a heavier crude.",
      "answer": "False",
-     "why": "It is the other way round: higher API means lighter crude."
+     "why": "It is the other way round: higher API means lighter crude.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Brent is usually described as a sour crude.",
      "answer": "False",
-     "why": "Brent is about 0.4% sulphur, so it is light sweet. Dubai is the classic sour benchmark."
+     "why": "Brent is about 0.4% sulphur, so it is light sweet. Dubai is the classic sour benchmark.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Refiners run a crude's assay through their planning model to see what it is worth to them.",
      "answer": "True",
-     "why": "The linear programming model compares product value and costs across grades."
+     "why": "The linear programming model compares product value and costs across grades.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -357,7 +371,8 @@
       "heavy",
       "acidic"
      ],
-     "why": "Sweet crude needs less desulphurisation, so refiners pay more for it."
+     "why": "Sweet crude needs less desulphurisation, so refiners pay more for it.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -369,7 +384,8 @@
       "manifest",
       "outturn"
      ],
-     "why": "A full assay shows every cut's yield and quality, not just API and sulphur."
+     "why": "A full assay shows every cut's yield and quality, not just API and sulphur.",
+     "point": 2
     }
    ]
   },
@@ -515,7 +531,8 @@
       }
      ],
      "answer": "A",
-     "why": "EN 590 caps sulphur at 10 mg/kg. 15 ppm is the US ULSD limit."
+     "why": "EN 590 caps sulphur at 10 mg/kg. 15 ppm is the US ULSD limit.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -539,7 +556,8 @@
       }
      ],
      "answer": "A",
-     "why": "Higher octane resists premature ignition. Evaporation is vapour pressure; diesel ignition is cetane."
+     "why": "Higher octane resists premature ignition. Evaporation is vapour pressure; diesel ignition is cetane.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -563,7 +581,8 @@
       }
      ],
      "answer": "A",
-     "why": "Reformulated blendstock for oxygenate blending gets its ethanol at the terminal."
+     "why": "Reformulated blendstock for oxygenate blending gets its ethanol at the terminal.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -587,7 +606,8 @@
       }
      ],
      "answer": "A",
-     "why": "0.10% applies inside ECAs; 3.5% was the old global cap."
+     "why": "0.10% applies inside ECAs; 3.5% was the old global cap.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -611,7 +631,8 @@
       }
      ],
      "answer": "A",
-     "why": "The scrubber cleans the exhaust to an equivalent level, so HSFO stays legal."
+     "why": "The scrubber cleans the exhaust to an equivalent level, so HSFO stays legal.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -635,7 +656,8 @@
       }
      ],
      "answer": "A",
-     "why": "−40°C is the US Jet A limit. Jet A-1's tighter limit suits long cold flights."
+     "why": "−40°C is the US Jet A limit. Jet A-1's tighter limit suits long cold flights.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -659,7 +681,8 @@
       }
      ],
      "answer": "A",
-     "why": "The contract spec, not another country's standard, decides. Check which inspection is final under the contract."
+     "why": "The contract spec, not another country's standard, decides. Check which inspection is final under the contract.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -683,7 +706,8 @@
       }
      ],
      "answer": "A",
-     "why": "Without a scrubber, IMO 2020 and the carriage ban rule it out."
+     "why": "Without a scrubber, IMO 2020 and the carriage ban rule it out.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -707,7 +731,8 @@
       }
      ],
      "answer": "A",
-     "why": "Butane raises vapour pressure, so summer blends use less of it and more heavier components."
+     "why": "Butane raises vapour pressure, so summer blends use less of it and more heavier components.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -731,31 +756,36 @@
       }
      ],
      "answer": "A",
-     "why": "Jet must be traceable from refinery to wing. A gap can make it unsellable as aviation fuel."
+     "why": "Jet must be traceable from refinery to wing. A gap can make it unsellable as aviation fuel.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "US on-road diesel has the same 10 ppm sulphur limit as EN 590.",
      "answer": "False",
-     "why": "US ULSD allows 15 ppm; Europe's EN 590 allows 10."
+     "why": "US ULSD allows 15 ppm; Europe's EN 590 allows 10.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Eurobob is a gasoline blendstock traded in Northwest Europe.",
      "answer": "True",
-     "why": "It is the main European gasoline swap and barge market, mostly in the ARA region."
+     "why": "It is the main European gasoline swap and barge market, mostly in the ARA region.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Since IMO 2020, high-sulphur fuel oil has no buyers at all.",
      "answer": "False",
-     "why": "Ships with scrubbers and some power plants still burn HSFO, often at a discount to VLSFO."
+     "why": "Ships with scrubbers and some power plants still burn HSFO, often at a discount to VLSFO.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Steam crackers usually prefer naphtha with a high paraffin content.",
      "answer": "True",
-     "why": "Paraffins crack into more ethylene and propylene."
+     "why": "Paraffins crack into more ethylene and propylene.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -767,7 +797,8 @@
       "afloat",
       "distressed"
      ],
-     "why": "Off-spec cargo can be discounted, blended, rejected or claimed for."
+     "why": "Off-spec cargo can be discounted, blended, rejected or claimed for.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -779,7 +810,8 @@
       "2015",
       "2023"
      ],
-     "why": "It took effect on 1 January 2020."
+     "why": "It took effect on 1 January 2020.",
+     "point": 4
     }
    ]
   },
@@ -880,7 +912,8 @@
       }
      ],
      "answer": "A",
-     "why": "Buyers want heat, and a cubic metre of rich gas holds more than one of lean gas."
+     "why": "Buyers want heat, and a cubic metre of rich gas holds more than one of lean gas.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -904,7 +937,8 @@
       }
      ],
      "answer": "A",
-     "why": "1 MWh = 3.412 MMBtu. 0.293 is the reverse, MWh per MMBtu."
+     "why": "1 MWh = 3.412 MMBtu. 0.293 is the reverse, MWh per MMBtu.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -928,7 +962,8 @@
       }
      ],
      "answer": "A",
-     "why": "One therm is 100,000 Btu, the unit used for UK NBP gas."
+     "why": "One therm is 100,000 Btu, the unit used for UK NBP gas.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -952,7 +987,8 @@
       }
      ],
      "answer": "A",
-     "why": "NCV leaves out the heat of condensing water vapour in the exhaust."
+     "why": "NCV leaves out the heat of condensing water vapour in the exhaust.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -976,7 +1012,8 @@
       }
      ],
      "answer": "A",
-     "why": "It links heating value and density, which together decide how a burner behaves."
+     "why": "It links heating value and density, which together decide how a burner behaves.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1000,7 +1037,8 @@
       }
      ],
      "answer": "A",
-     "why": "The custody transfer measurement system reads level, temperature and pressure in each tank."
+     "why": "The custody transfer measurement system reads level, temperature and pressure in each tank.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1024,7 +1062,8 @@
       }
      ],
      "answer": "A",
-     "why": "A mismatch is about 10% of value. Book both legs on the same basis, or price the difference."
+     "why": "A mismatch is about 10% of value. Book both legs on the same basis, or price the difference.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1048,7 +1087,8 @@
       }
      ],
      "answer": "A",
-     "why": "Gas outside Wobbe or heating value limits cannot be sent out to the grid without treatment."
+     "why": "Gas outside Wobbe or heating value limits cannot be sent out to the grid without treatment.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1072,7 +1112,8 @@
       }
      ],
      "answer": "A",
-     "why": "Energy is volume × density × GCV, so the lab inputs move the invoice as much as the volume."
+     "why": "Energy is volume × density × GCV, so the lab inputs move the invoice as much as the volume.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1096,31 +1137,36 @@
       }
      ],
      "answer": "A",
-     "why": "Multiply by 3.412: 3.50 × 3.412 = 11.94."
+     "why": "Multiply by 3.412: 3.50 × 3.412 = 11.94.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Rich LNG has more ethane and propane than lean LNG.",
      "answer": "True",
-     "why": "That is why rich LNG has a higher heating value per cubic metre."
+     "why": "That is why rich LNG has a higher heating value per cubic metre.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Two cargoes with the same volume in cubic metres always contain the same energy.",
      "answer": "False",
-     "why": "Density and composition differ, so energy differs too."
+     "why": "Density and composition differ, so energy differs too.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "GCV is always lower than NCV.",
      "answer": "False",
-     "why": "GCV is the higher one, because it includes the heat from condensing water vapour."
+     "why": "GCV is the higher one, because it includes the heat from condensing water vapour.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "An independent surveyor usually witnesses LNG custody transfer gauging.",
      "answer": "True",
-     "why": "Both buyer and seller rely on the figures, so a neutral party witnesses them."
+     "why": "Both buyer and seller rely on the figures, so a neutral party witnesses them.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -1132,7 +1178,8 @@
       "octane",
       "API"
      ],
-     "why": "Grids publish Wobbe ranges for gas they accept."
+     "why": "Grids publish Wobbe ranges for gas they accept.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -1144,7 +1191,8 @@
       "sour",
       "heavy"
      ],
-     "why": "Lean LNG has a lower heating value than rich LNG."
+     "why": "Lean LNG has a lower heating value than rich LNG.",
+     "point": 4
     }
    ]
   },
@@ -1232,7 +1280,8 @@
       }
      ],
      "answer": "A",
-     "why": "Only Grade A cathode from an LME-listed brand can be placed on warrant."
+     "why": "Only Grade A cathode from an LME-listed brand can be placed on warrant.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1256,7 +1305,8 @@
       }
      ],
      "answer": "A",
-     "why": "P1020A requires at least 99.7% aluminium with limits on iron and silicon."
+     "why": "P1020A requires at least 99.7% aluminium with limits on iron and silicon.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1280,7 +1330,8 @@
       }
      ],
      "answer": "A",
-     "why": "SHG zinc at 99.995% is the only LME zinc grade."
+     "why": "SHG zinc at 99.995% is the only LME zinc grade.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1304,7 +1355,8 @@
       }
      ],
      "answer": "A",
-     "why": "Listing proves consistent quality and sourcing. Without it, metal cannot go on warrant, whatever its purity."
+     "why": "Listing proves consistent quality and sourcing. Without it, metal cannot go on warrant, whatever its purity.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1328,7 +1380,8 @@
       }
      ],
      "answer": "A",
-     "why": "Arsenic, mercury and bismuth add cost and risk, so the buyer deducts penalties above a threshold."
+     "why": "Arsenic, mercury and bismuth add cost and risk, so the buyer deducts penalties above a threshold.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1352,7 +1405,8 @@
       }
      ],
      "answer": "A",
-     "why": "Metal produced on or after 13 April 2024 cannot be warranted; older stock has rules of its own."
+     "why": "Metal produced on or after 13 April 2024 cannot be warranted; older stock has rules of its own.",
+     "point": 0
     },
     {
      "type": "scenario",
@@ -1376,7 +1430,8 @@
       }
      ],
      "answer": "A",
-     "why": "Purity alone is not enough. Only listed brands can be warranted, so the metal needs a physical buyer."
+     "why": "Purity alone is not enough. Only listed brands can be warranted, so the metal needs a physical buyer.",
+     "point": 0
     },
     {
      "type": "scenario",
@@ -1400,7 +1455,8 @@
       }
      ],
      "answer": "A",
-     "why": "Above 0.5% arsenic it cannot enter China. It needs blending or another home."
+     "why": "Above 0.5% arsenic it cannot enter China. It needs blending or another home.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1424,7 +1480,8 @@
       }
      ],
      "answer": "A",
-     "why": "LME delivery gives no brand choice. Traders trade warrants with each other to get the brand customers want."
+     "why": "LME delivery gives no brand choice. Traders trade warrants with each other to get the brand customers want.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1448,31 +1505,36 @@
       }
      ],
      "answer": "A",
-     "why": "Mismatched markings are a fraud warning. Check before paying or releasing."
+     "why": "Mismatched markings are a fraud warning. Check before paying or releasing.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Any metal that meets the LME purity grade can be put on warrant.",
      "answer": "False",
-     "why": "It must also come from an LME-listed brand."
+     "why": "It must also come from an LME-listed brand.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Two LME-listed brands of the same metal can sell at different physical premiums.",
      "answer": "True",
-     "why": "Shape, consistency and origin make some brands more popular."
+     "why": "Shape, consistency and origin make some brands more popular.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "The holder of a long LME position can choose which brand it receives.",
      "answer": "False",
-     "why": "The seller chooses which warrant to deliver; the buyer gets whatever brand it holds."
+     "why": "The seller chooses which warrant to deliver; the buyer gets whatever brand it holds.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Arsenic in copper concentrate usually leads to a penalty above a set level.",
      "answer": "True",
-     "why": "Arsenic is costly and dangerous to handle, so smelters charge for it."
+     "why": "Arsenic is costly and dangerous to handle, so smelters charge for it.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -1484,7 +1546,8 @@
       "graded",
       "bonded"
      ],
-     "why": "Only listed brands can be placed on LME warrant."
+     "why": "Only listed brands can be placed on LME warrant.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -1496,7 +1559,8 @@
       "payable",
       "contango"
      ],
-     "why": "Penalties reduce what the miner or trader is paid."
+     "why": "Penalties reduce what the miner or trader is paid.",
+     "point": 3
     }
    ]
   },
@@ -1608,7 +1672,8 @@
       }
      ],
      "answer": "A",
-     "why": "Alex Stewart specialises in sampling and assaying metals and concentrates."
+     "why": "Alex Stewart specialises in sampling and assaying metals and concentrates.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1632,7 +1697,8 @@
       }
      ],
      "answer": "A",
-     "why": "The umpire is used when the two parties' assays differ by more than the splitting limit. The contract sets how its result is applied."
+     "why": "The umpire is used when the two parties' assays differ by more than the splitting limit. The contract sets how its result is applied.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1656,7 +1722,8 @@
       }
      ],
      "answer": "A",
-     "why": "OBQ is measured before loading and taken out of the ship's figure. Oil left after discharge is ROB."
+     "why": "OBQ is measured before loading and taken out of the ship's figure. Oil left after discharge is ROB.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1680,7 +1747,8 @@
       }
      ],
      "answer": "A",
-     "why": "Flow-proportional sampling gives one sample that represents the whole parcel."
+     "why": "Flow-proportional sampling gives one sample that represents the whole parcel.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1704,7 +1772,8 @@
       }
      ],
      "answer": "A",
-     "why": "Free water is gauged separately. Suspended water is part of BS&W, found by lab test."
+     "why": "Free water is gauged separately. Suspended water is part of BS&W, found by lab test.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1728,7 +1797,8 @@
       }
      ],
      "answer": "A",
-     "why": "Buyers pay only for dry oil at a standard temperature."
+     "why": "Buyers pay only for dry oil at a standard temperature.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1752,7 +1822,8 @@
       }
      ],
      "answer": "A",
-     "why": "A protest records the gap at the time and protects a later quantity claim."
+     "why": "A protest records the gap at the time and protects a later quantity claim.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1776,7 +1847,8 @@
       }
      ],
      "answer": "A",
-     "why": "Only the part above the allowance can be claimed."
+     "why": "Only the part above the allowance can be claimed.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1800,7 +1872,8 @@
       }
      ],
      "answer": "A",
-     "why": "The 0.25% gap is above the limit, so the umpire is used, and 27.95% lies between the two results."
+     "why": "The 0.25% gap is above the limit, so the umpire is used, and 27.95% lies between the two results.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1824,7 +1897,8 @@
       }
      ],
      "answer": "A",
-     "why": "Pumpable ROB is cargo the receiver has paid for. Protest at once to keep the claim against the owner."
+     "why": "Pumpable ROB is cargo the receiver has paid for. Protest at once to keep the claim against the owner.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1848,31 +1922,36 @@
       }
      ],
      "answer": "A",
-     "why": "Loading stops after the first foot so a lab can confirm the tanks have not contaminated the jet."
+     "why": "Loading stops after the first foot so a lab can confirm the tanks have not contaminated the jet.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "The contract decides which inspection result is final and binding.",
      "answer": "True",
-     "why": "Often it is the load port result. Always read the inspection clause."
+     "why": "Often it is the load port result. Always read the inspection clause.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Any difference between ship and shore figures is a loss the seller must pay for.",
      "answer": "False",
-     "why": "The ship's figure is first corrected for OBQ and VEF, and small gaps are normal measurement tolerance."
+     "why": "The ship's figure is first corrected for OBQ and VEF, and small gaps are normal measurement tolerance.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "ROB is measured after discharge.",
      "answer": "True",
-     "why": "Remaining on board shows whether the ship delivered all the cargo it could."
+     "why": "Remaining on board shows whether the ship delivered all the cargo it could.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Free water found in the ship's tanks is paid for as cargo.",
      "answer": "False",
-     "why": "Free water and BS&W are deducted to reach the net quantity the buyer pays for."
+     "why": "Free water and BS&W are deducted to reach the net quantity the buyer pays for.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1884,7 +1963,8 @@
       "heel",
       "freight"
      ],
-     "why": "Comparing the net outturn with the B/L figure shows the in-transit loss."
+     "why": "Comparing the net outturn with the B/L figure shows the in-transit loss.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1896,7 +1976,8 @@
       "owner",
       "issuing"
      ],
-     "why": "The contract then sets how the umpire's result fixes the final figure."
+     "why": "The contract then sets how the umpire's result fixes the final figure.",
+     "point": 2
     }
    ]
   },
@@ -2018,7 +2099,8 @@
       }
      ],
      "answer": "A",
-     "why": "A good blender lands just inside every limit."
+     "why": "A good blender lands just inside every limit.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2042,7 +2124,8 @@
       }
      ],
      "answer": "A",
-     "why": "Rules in the EU, US and many importing countries limit components and final quality."
+     "why": "Rules in the EU, US and many importing countries limit components and final quality.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2066,7 +2149,8 @@
       }
      ],
      "answer": "A",
-     "why": "EN 590 is road diesel; DEF STAN 91-091 and ASTM D1655 cover jet."
+     "why": "EN 590 is road diesel; DEF STAN 91-091 and ASTM D1655 cover jet.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2090,7 +2174,8 @@
       }
      ],
      "answer": "A",
-     "why": "New DF grades can be pure FAME; bio-residual blends got their own table."
+     "why": "New DF grades can be pure FAME; bio-residual blends got their own table.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2114,7 +2199,8 @@
       }
      ],
      "answer": "A",
-     "why": "The number is the share of biodiesel in the blend."
+     "why": "The number is the share of biodiesel in the blend.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -2138,7 +2224,8 @@
       }
      ],
      "answer": "A",
-     "why": "The BDN is kept for three years; the MARPOL sample for at least 12 months."
+     "why": "The BDN is kept for three years; the MARPOL sample for at least 12 months.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2162,7 +2249,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Singapore case shows that one bad component can damage hundreds of ships and a firm's licence."
+     "why": "The Singapore case shows that one bad component can damage hundreds of ships and a firm's licence.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -2186,7 +2274,8 @@
       }
      ],
      "answer": "A",
-     "why": "(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6%. 71% is the share of A."
+     "why": "(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6%. 71% is the share of A.",
+     "point": 0
     },
     {
      "type": "scenario",
@@ -2210,7 +2299,8 @@
       }
      ],
      "answer": "A",
-     "why": "Samples drawn and sealed at the time of delivery show what the supplier actually delivered."
+     "why": "Samples drawn and sealed at the time of delivery show what the supplier actually delivered.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2234,31 +2324,36 @@
       }
      ],
      "answer": "A",
-     "why": "FAME degrades in storage and can wax in the cold, so these are the key risks."
+     "why": "FAME degrades in storage and can wax in the cold, so these are the key risks.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Blending a cargo to land exactly on spec is a normal source of trading profit.",
      "answer": "True",
-     "why": "Traders earn by mixing cheaper components while still meeting every limit."
+     "why": "Traders earn by mixing cheaper components while still meeting every limit.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Once a cargo leaves the EU, any fuel can legally be blended for export.",
      "answer": "False",
-     "why": "Importing countries set their own specs (ECOWAS caps diesel and gasoline sulphur at 50 ppm), and Dutch inspectors check fuel blended in ARA for export."
+     "why": "Importing countries set their own specs (ECOWAS caps diesel and gasoline sulphur at 50 ppm), and Dutch inspectors check fuel blended in ARA for export.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "ISO 8217:2024 limits organic chlorides in marine fuel.",
      "answer": "True",
-     "why": "It caps them at 50 ppm and requires fuel to be free of inorganic acids."
+     "why": "It caps them at 50 ppm and requires fuel to be free of inorganic acids.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "FAME is more stable in long storage than fossil fuel.",
      "answer": "False",
-     "why": "Biodiesel oxidises and attracts water more easily, so storage time matters."
+     "why": "Biodiesel oxidises and attracts water more easily, so storage time matters.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -2270,7 +2365,8 @@
       "outturn",
       "contango"
      ],
-     "why": "Minimising giveaway is the point of blending."
+     "why": "Minimising giveaway is the point of blending.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -2282,7 +2378,8 @@
       "order",
       "warrant"
      ],
-     "why": "The BDN is kept on board for three years."
+     "why": "The BDN is kept on board for three years.",
+     "point": 3
     }
    ]
   }

@@ -200,7 +200,8 @@
     }
    ],
    "answer": "A",
-   "why": "Currency moves on non-dollar deals show up under FX."
+   "why": "Currency moves on non-dollar deals show up under FX.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -306,7 +307,8 @@
     }
    ],
    "answer": "A",
-   "why": "Credit checks limits against what is booked, so late booking hides exposure."
+   "why": "Credit checks limits against what is booked, so late booking hides exposure.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -416,7 +418,8 @@
     "indemnity",
     "authority"
    ],
-   "why": "An LC replaces counterparty credit risk with bank risk."
+   "why": "An LC replaces counterparty credit risk with bank risk.",
+   "point": 5
   },
   {
    "type": "fill",
@@ -776,7 +779,8 @@
     }
    ],
    "answer": "A",
-   "why": "Versions keep an audit trail of the numbers behind each decision."
+   "why": "Versions keep an audit trail of the numbers behind each decision.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -824,7 +828,8 @@
     }
    ],
    "answer": "A",
-   "why": "Risk owns the official P&L and marks."
+   "why": "Risk owns the official P&L and marks.",
+   "point": 5
   },
   {
    "type": "tf",
@@ -862,7 +867,8 @@
     "note",
     "map"
    ],
-   "why": "An audit trail lets anyone trace each number back."
+   "why": "An audit trail lets anyone trace each number back.",
+   "point": 2
   },
   {
    "type": "scenario",

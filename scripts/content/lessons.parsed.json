@@ -207,7 +207,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "1.2-q5",
@@ -651,7 +652,8 @@
     "why": "Risk is the official P&L, so mismatches must be explained.",
     "prompt": "The TA's P&L figures should match what Risk reports.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "2.1-q5",
@@ -697,7 +699,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "2.2-q2",
@@ -802,7 +805,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 0
    },
    {
     "id": "2.3-q2",
@@ -1919,7 +1923,8 @@
      }
     ],
     "answer": "B",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 1
    },
    {
     "id": "4.4-q2",
@@ -1953,7 +1958,8 @@
     "why": "Flows narrow the price gap and push up freight.",
     "prompt": "When many traders exploit an arb, it tends to close.",
     "answer": "True",
-    "rank": "intern"
+    "rank": "intern",
+    "point": 3
    },
    {
     "id": "4.4-q4",
@@ -2322,7 +2328,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "id": "5.2-q3",
@@ -2382,7 +2389,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 2
    },
    {
     "id": "5.2-q7",
@@ -2451,7 +2459,8 @@
     "why": "The position report would be wrong overnight.",
     "prompt": "Booking a deal the next morning is fine if the trader is busy.",
     "answer": "False",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 1
    },
    {
     "id": "5.3-q3",
@@ -2721,7 +2730,8 @@
      }
     ],
     "answer": "B",
-    "rank": "ta"
+    "rank": "ta",
+    "point": 3
    },
    {
     "id": "5.6-q2",
@@ -3392,7 +3402,8 @@
     "why": "Unconfirmed nominations are cut.",
     "prompt": "A gas nomination flows as soon as it is sent, even before the other side confirms.",
     "answer": "False",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "id": "6.5-q6",
@@ -3430,7 +3441,8 @@
     "why": "European gas days run 06:00 to 06:00 CET instead.",
     "prompt": "The US NAESB gas day runs from 9 AM to 9 AM ____ time.",
     "answer": "Central",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 5
    },
    {
     "id": "6.5-q9",
@@ -3635,7 +3647,8 @@
      }
     ],
     "answer": "A",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 1
    }
   ]
  },
@@ -3681,7 +3694,8 @@
     "why": "The contract, charter or insurance may set a tolerance for normal loss.",
     "prompt": "Some cargo loss in transit is normal and may fall within an agreed tolerance.",
     "answer": "True",
-    "rank": "ops"
+    "rank": "ops",
+    "point": 2
    },
    {
     "id": "6.7-q3",

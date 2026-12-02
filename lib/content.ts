@@ -51,6 +51,7 @@ const byQ = new Map(LESSONS.flatMap((l) => l.questions.map((q) => [q.id, q] as c
 
 export const getLesson = (id: string) => byId.get(id);
 export const getQuestion = (id: string) => byQ.get(id);
+export const hasQuestion = (id: string) => byQ.has(id);
 export const lessonOfQuestion = (qid: string) => qid.split('-q')[0];
 
 /** A lesson is played in short parts of up to 4 key points, each saved on its own. */

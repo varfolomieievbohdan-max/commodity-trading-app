@@ -157,7 +157,8 @@
       }
      ],
      "answer": "A",
-     "why": "Term means repeated liftings over months or years, not a single cargo."
+     "why": "Term means repeated liftings over months or years, not a single cargo.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -181,7 +182,8 @@
       }
      ],
      "answer": "A",
-     "why": "The prepayment is repaid in kind: the trader takes cargoes and sells them."
+     "why": "The prepayment is repaid in kind: the trader takes cargoes and sells them.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -205,7 +207,8 @@
       }
      ],
      "answer": "A",
-     "why": "The plant only processes for a fee. Title stays with the trader, who sells the output."
+     "why": "The plant only processes for a fee. Title stays with the trader, who sells the output.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -229,7 +232,8 @@
       }
      ],
      "answer": "A",
-     "why": "Evergreen contracts roll over automatically, so the notice date is the real deadline."
+     "why": "Evergreen contracts roll over automatically, so the notice date is the real deadline.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -253,7 +257,8 @@
       }
      ],
      "answer": "A",
-     "why": "Traders fund prepayments mostly through bank syndicates or risk participations, often with credit insurance, so most of the risk is off their own balance sheet."
+     "why": "Traders fund prepayments mostly through bank syndicates or risk participations, often with credit insurance, so most of the risk is off their own balance sheet.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -277,7 +282,8 @@
       }
      ],
      "answer": "A",
-     "why": "Repayment depends on future cargoes. No production or a state default means no repayment."
+     "why": "Repayment depends on future cargoes. No production or a state default means no repayment.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -301,7 +307,8 @@
       }
      ],
      "answer": "A",
-     "why": "The programme starts the monthly cycle: check laycans and volumes, then nominate a ship on time."
+     "why": "The programme starts the monthly cycle: check laycans and volumes, then nominate a ship on time.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -325,7 +332,8 @@
       }
      ],
      "answer": "A",
-     "why": "Volume flexibility is there for this. Force majeure does not cover a deal that just became unattractive."
+     "why": "Volume flexibility is there for this. Force majeure does not cover a deal that just became unattractive.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -349,7 +357,8 @@
       }
      ],
      "answer": "A",
-     "why": "Notice must arrive in the form and time the contract requires, or the contract rolls on."
+     "why": "Notice must arrive in the form and time the contract requires, or the contract rolls on.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -373,31 +382,36 @@
       }
      ],
      "answer": "A",
-     "why": "Missed deliveries mean the prepayment is not being repaid. Credit and legal may need to use the security or call a default."
+     "why": "Missed deliveries mean the prepayment is not being repaid. Credit and legal may need to use the security or call a default.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "A prepayment usually gives the trader the producer's output, not just interest on the loan.",
      "answer": "True",
-     "why": "The point of a prepayment is supply: the trader earns on marketing the cargoes."
+     "why": "The point of a prepayment is supply: the trader earns on marketing the cargoes.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Under a tolling agreement, the refinery buys the crude from the trader and sells the products back.",
      "answer": "False",
-     "why": "The trader keeps title throughout. The refinery is paid a fee for processing."
+     "why": "The trader keeps title throughout. The refinery is paid a fee for processing.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Over-lifting or under-lifting the annual volume of a term contract has no consequences.",
      "answer": "False",
-     "why": "Contracts set tolerances. Outside them you may pay penalties, lose cargoes or breach the contract."
+     "why": "Contracts set tolerances. Outside them you may pay penalties, lose cargoes or breach the contract.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Term contracts often fix the volume but let the price float with a benchmark.",
      "answer": "True",
-     "why": "Most term deals price off a benchmark average plus a differential agreed for the year."
+     "why": "Most term deals price off a benchmark average plus a differential agreed for the year.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -409,7 +423,8 @@
       "prepayment",
       "evergreen"
      ],
-     "why": "In tolling the trader supplies the feed, pays the fee and takes the metal."
+     "why": "In tolling the trader supplies the feed, pays the fee and takes the metal.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -421,7 +436,8 @@
       "premium",
       "demurrage"
      ],
-     "why": "Prepayments are how trading houses secure supply from cash-hungry mines and NOCs."
+     "why": "Prepayments are how trading houses secure supply from cash-hungry mines and NOCs.",
+     "point": 1
     }
    ]
   },
@@ -574,7 +590,8 @@
       }
      ],
      "answer": "A",
-     "why": "The master holds the legal terms; each deal needs only its commercial details."
+     "why": "The master holds the legal terms; each deal needs only its commercial details.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -598,7 +615,8 @@
       }
      ],
      "answer": "A",
-     "why": "Most US gas deals sit under the NAESB Base Contract for Sale and Purchase of Natural Gas."
+     "why": "Most US gas deals sit under the NAESB Base Contract for Sale and Purchase of Natural Gas.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -622,7 +640,8 @@
       }
      ],
      "answer": "A",
-     "why": "ISDA documents derivatives; NAESB, EFET and MSPAs cover physical delivery."
+     "why": "ISDA documents derivatives; NAESB, EFET and MSPAs cover physical delivery.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -646,7 +665,8 @@
       }
      ],
      "answer": "A",
-     "why": "The CSA sets thresholds and the collateral each side posts as exposure changes."
+     "why": "The CSA sets thresholds and the collateral each side posts as exposure changes.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -670,7 +690,8 @@
       }
      ],
      "answer": "A",
-     "why": "EFET (the European Federation of Energy Traders) publishes the standard gas and power masters."
+     "why": "EFET (the European Federation of Energy Traders) publishes the standard gas and power masters.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -694,7 +715,8 @@
       }
      ],
      "answer": "A",
-     "why": "All trades under the master are valued and netted, so the firm faces one figure and the insolvent side cannot cherry-pick."
+     "why": "All trades under the master are valued and netted, so the firm faces one figure and the insolvent side cannot cherry-pick.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -718,7 +740,8 @@
       }
      ],
      "answer": "A",
-     "why": "Physical US gas needs a NAESB plus an approved, credit-checked counterparty before the first flow."
+     "why": "Physical US gas needs a NAESB plus an approved, credit-checked counterparty before the first flow.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -742,7 +765,8 @@
       }
      ],
      "answer": "A",
-     "why": "The confirmation can override the master, so an unchallenged wrong date may bind you."
+     "why": "The confirmation can override the master, so an unchallenged wrong date may bind you.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -766,7 +790,8 @@
       }
      ],
      "answer": "A",
-     "why": "Without an MSPA the full terms must be agreed for this cargo, often on the seller's template, before the trade binds. That is why LNG desks keep MSPAs with many counterparties."
+     "why": "Without an MSPA the full terms must be agreed for this cargo, often on the seller's template, before the trade binds. That is why LNG desks keep MSPAs with many counterparties.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -790,31 +815,36 @@
       }
      ],
      "answer": "A",
-     "why": "Close-out netting under the master turns 20 trades into one net amount."
+     "why": "Close-out netting under the master turns 20 trades into one net amount.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "A confirmation usually overrides the master agreement for that specific trade.",
      "answer": "True",
-     "why": "The master's order of precedence normally puts the confirmation first, for that deal only."
+     "why": "The master's order of precedence normally puts the confirmation first, for that deal only.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Each NAESB trade needs its own set of credit and default terms.",
      "answer": "False",
-     "why": "Credit and default terms sit in the base contract and elections, signed once."
+     "why": "Credit and default terms sit in the base contract and elections, signed once.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "ISDA Master Agreements are used mainly for physical LNG cargoes.",
      "answer": "False",
-     "why": "ISDA covers OTC derivatives. Physical LNG uses MSPAs or one-off SPAs."
+     "why": "ISDA covers OTC derivatives. Physical LNG uses MSPAs or one-off SPAs.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Two parties can tailor an EFET General Agreement through its Election Sheet.",
      "answer": "True",
-     "why": "The Election Sheet changes or adds terms, much like NAESB Special Provisions."
+     "why": "The Election Sheet changes or adds terms, much like NAESB Special Provisions.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -826,7 +856,8 @@
       "Invoice",
       "Nomination"
      ],
-     "why": "The Transaction Confirmation records one deal's volume, price, point and dates."
+     "why": "The Transaction Confirmation records one deal's volume, price, point and dates.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -838,7 +869,8 @@
       "Election",
       "Provision"
      ],
-     "why": "The CSA is an annex to the ISDA Schedule."
+     "why": "The CSA is an annex to the ISDA Schedule.",
+     "point": 3
     }
    ]
   },
@@ -992,7 +1024,8 @@
       }
      ],
      "answer": "A",
-     "why": "The timesheet applies the contract's laytime rules to the SOF times."
+     "why": "The timesheet applies the contract's laytime rules to the SOF times.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1016,7 +1049,8 @@
       }
      ],
      "answer": "A",
-     "why": "Inspectors measure ullage and convert it to cargo volume using tank tables."
+     "why": "Inspectors measure ullage and convert it to cargo volume using tank tables.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1040,7 +1074,8 @@
       }
      ],
      "answer": "A",
-     "why": "The manifest is built from the B/Ls and goes to customs and the port."
+     "why": "The manifest is built from the B/Ls and goes to customs and the port.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1064,7 +1099,8 @@
       }
      ],
      "answer": "A",
-     "why": "The warrant is a bearer document of title, now held in LMEsword."
+     "why": "The warrant is a bearer document of title, now held in LMEsword.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1088,7 +1124,8 @@
       }
      ],
      "answer": "A",
-     "why": "Concentrates are paid on dry metric tonnes, so moisture is deducted from the wet weight."
+     "why": "Concentrates are paid on dry metric tonnes, so moisture is deducted from the wet weight.",
+     "point": 5
     },
     {
      "type": "mc",
@@ -1112,7 +1149,8 @@
       }
      ],
      "answer": "A",
-     "why": "The packing list lets the receiver check every bundle arrived."
+     "why": "The packing list lets the receiver check every bundle arrived.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1136,7 +1174,8 @@
       }
      ],
      "answer": "A",
-     "why": "An invalid NOR may not start laytime, which changes the demurrage."
+     "why": "An invalid NOR may not start laytime, which changes the demurrage.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1160,7 +1199,8 @@
       }
      ],
      "answer": "A",
-     "why": "Excepted time does not count as laytime or demurrage."
+     "why": "Excepted time does not count as laytime or demurrage.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1184,7 +1224,8 @@
       }
      ],
      "answer": "A",
-     "why": "Fake or double-pledged receipts have caused big frauds. Check the warehouse and the receipt directly."
+     "why": "Fake or double-pledged receipts have caused big frauds. Check the warehouse and the receipt directly.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1208,31 +1249,36 @@
       }
      ],
      "answer": "A",
-     "why": "The final invoice reflects the true content; the overpayment goes back by credit note."
+     "why": "The final invoice reflects the true content; the overpayment goes back by credit note.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "The SOF is usually signed by the ship's master and the agent.",
      "answer": "True",
-     "why": "Signatures make it evidence. Add a protest or remark if you disagree with a time."
+     "why": "Signatures make it evidence. Add a protest or remark if you disagree with a time.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "An LME warrant can be issued for metal in any private warehouse.",
      "answer": "False",
-     "why": "Warrants only cover LME-brand metal in LME-approved warehouses."
+     "why": "Warrants only cover LME-brand metal in LME-approved warehouses.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "A provisional invoice is the final word on price, so no further payment follows.",
      "answer": "False",
-     "why": "The final invoice trues up price, weight and assay; a debit or credit note follows."
+     "why": "The final invoice trues up price, weight and assay; a debit or credit note follows.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "The ullage report gives the inspector the data to calculate each tank's volume.",
      "answer": "True",
-     "why": "Ullage, temperature and water readings are converted with tank tables into standard volume."
+     "why": "Ullage, temperature and water readings are converted with tank tables into standard volume.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -1244,7 +1290,8 @@
       "freight",
       "ullage"
      ],
-     "why": "Demurrage compensates the owner for extra time the ship is held."
+     "why": "Demurrage compensates the owner for extra time the ship is held.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -1256,7 +1303,8 @@
       "insurance",
       "ullage"
      ],
-     "why": "Seller and buyer exchange assays; an umpire decides if they differ by too much."
+     "why": "Seller and buyer exchange assays; an umpire decides if they differ by too much.",
+     "point": 5
     }
    ]
   },
@@ -1397,7 +1445,8 @@
       }
      ],
      "answer": "A",
-     "why": "KYC is about identity, ownership and reputation, before any trade."
+     "why": "KYC is about identity, ownership and reputation, before any trade.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1421,7 +1470,8 @@
       }
      ],
      "answer": "A",
-     "why": "Ownership chains are traced up to real people, not just holding companies."
+     "why": "Ownership chains are traced up to real people, not just holding companies.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1445,7 +1495,8 @@
       }
      ],
      "answer": "A",
-     "why": "Family members of senior officials are treated as PEPs."
+     "why": "Family members of senior officials are treated as PEPs.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1469,7 +1520,8 @@
       }
      ],
      "answer": "A",
-     "why": "PEPs are not banned, but the bribery risk needs closer checks and senior approval."
+     "why": "PEPs are not banned, but the bribery risk needs closer checks and senior approval.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1493,7 +1545,8 @@
       }
      ],
      "answer": "A",
-     "why": "Negative news can reveal risks that registers and lists do not show."
+     "why": "Negative news can reveal risks that registers and lists do not show.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1517,7 +1570,8 @@
       }
      ],
      "answer": "A",
-     "why": "A counterparty can be sold, or its owner designated, at any time."
+     "why": "A counterparty can be sold, or its owner designated, at any time.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1541,7 +1595,8 @@
       }
      ],
      "answer": "A",
-     "why": "The deal must not bind until the counterparty is approved. Booking under another name is worse."
+     "why": "The deal must not bind until the counterparty is approved. Booking under another name is worse.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1565,7 +1620,8 @@
       }
      ],
      "answer": "A",
-     "why": "Offshore holding companies are normal; hidden owners are not. Trace the chain to the beneficial owners."
+     "why": "Offshore holding companies are normal; hidden owners are not. Trace the chain to the beneficial owners.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1589,7 +1645,8 @@
       }
      ],
      "answer": "A",
-     "why": "Compliance decides whether the risk is acceptable and records why."
+     "why": "Compliance decides whether the risk is acceptable and records why.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1613,31 +1670,36 @@
       }
      ],
      "answer": "A",
-     "why": "Under the 50% rule the counterparty may now be blocked. Act only on legal advice."
+     "why": "Under the 50% rule the counterparty may now be blocked. Act only on legal advice.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Trading with a company owned by a PEP is always banned.",
      "answer": "False",
-     "why": "It is allowed with enhanced due diligence and senior approval."
+     "why": "It is allowed with enhanced due diligence and senior approval.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "KYC applies only to buyers, because sellers receive our money.",
      "answer": "False",
-     "why": "Paying a sanctioned or corrupt seller is just as unlawful as selling to one."
+     "why": "Paying a sanctioned or corrupt seller is just as unlawful as selling to one.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "A trade with an unapproved counterparty can expose the firm, not just the trader, to legal liability.",
      "answer": "True",
-     "why": "Sanctions and money laundering laws apply to the company, which is why systems block such bookings."
+     "why": "Sanctions and money laundering laws apply to the company, which is why systems block such bookings.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Many firms screen the vessels, banks and agents in a deal, not only the counterparty.",
      "answer": "True",
-     "why": "Any party in the chain can bring sanctions or bribery risk."
+     "why": "Any party in the chain can bring sanctions or bribery risk.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -1649,7 +1711,8 @@
       "nominal",
       "minority"
      ],
-     "why": "Beneficial ownership looks through nominees and holding companies."
+     "why": "Beneficial ownership looks through nominees and holding companies.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -1661,7 +1724,8 @@
       "employed",
       "engaged"
      ],
-     "why": "Their public role makes them a bribery and corruption risk."
+     "why": "Their public role makes them a bribery and corruption risk.",
+     "point": 2
     }
    ]
   },
@@ -1790,7 +1854,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Office of Foreign Assets Control, part of the US Treasury."
+     "why": "The Office of Foreign Assets Control, part of the US Treasury.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1814,7 +1879,8 @@
       }
      ],
      "answer": "A",
-     "why": "The State Secretariat for Economic Affairs; FINMA is the financial markets supervisor."
+     "why": "The State Secretariat for Economic Affairs; FINMA is the financial markets supervisor.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1838,7 +1904,8 @@
       }
      ],
      "answer": "A",
-     "why": "Blocked owners' stakes are added together; at 50% or more the company is blocked."
+     "why": "Blocked owners' stakes are added together; at 50% or more the company is blocked.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1862,7 +1929,8 @@
       }
      ],
      "answer": "A",
-     "why": "$47.60 applied from September 2025, then $44.10 from February 2026, frozen in July 2026. $60 is still the US level."
+     "why": "$47.60 applied from September 2025, then $44.10 from February 2026, frozen in July 2026. $60 is still the US level.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1886,7 +1954,8 @@
       }
      ],
      "answer": "A",
-     "why": "They never see the price, so they rely on attestations from their customers."
+     "why": "They never see the price, so they rely on attestations from their customers.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1910,7 +1979,8 @@
       }
      ],
      "answer": "A",
-     "why": "Sectoral measures target specific dealings, such as new debt, rather than everything."
+     "why": "Sectoral measures target specific dealings, such as new debt, rather than everything.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1934,7 +2004,8 @@
       }
      ],
      "answer": "A",
-     "why": "OFAC adds up the stakes of blocked owners: 55% means blocked."
+     "why": "OFAC adds up the stakes of blocked owners: 55% means blocked.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1958,7 +2029,8 @@
       }
      ],
      "answer": "A",
-     "why": "Switzerland (SECO) mirrors the EU and UK cap of $44.10, and the Greek owner and IG club are EU/UK service providers, so an above-cap cargo cannot use them. Also check the seller: much Russian crude now comes from US-designated Rosneft or Lukoil entities."
+     "why": "Switzerland (SECO) mirrors the EU and UK cap of $44.10, and the Greek owner and IG club are EU/UK service providers, so an above-cap cargo cannot use them. Also check the seller: much Russian crude now comes from US-designated Rosneft or Lukoil entities.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1982,7 +2054,8 @@
       }
      ],
      "answer": "A",
-     "why": "Venezuela trade is allowed only within specific general licences, which change."
+     "why": "Venezuela trade is allowed only within specific general licences, which change.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -2006,31 +2079,36 @@
       }
      ],
      "answer": "A",
-     "why": "Relabelled Iranian oil is a known pattern. A paper certificate does not outweigh the vessel's history."
+     "why": "Relabelled Iranian oil is a known pattern. A paper certificate does not outweigh the vessel's history.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "A company on no sanctions list can still be blocked under the 50% rule.",
      "answer": "True",
-     "why": "Ownership by blocked persons is enough."
+     "why": "Ownership by blocked persons is enough.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "The US and EU have always applied the same Russian crude price cap.",
      "answer": "False",
-     "why": "Both started at $60 in 2022, but the EU and UK lowered theirs in 2025 and 2026 while the US kept $60."
+     "why": "Both started at $60 in 2022, but the EU and UK lowered theirs in 2025 and 2026 while the US kept $60.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "UN sanctions on Iran were reimposed in September 2025.",
      "answer": "True",
-     "why": "The UK, France and Germany triggered the snapback mechanism, restoring UN measures."
+     "why": "The UK, France and Germany triggered the snapback mechanism, restoring UN measures.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "OFAC general licences in 2026 unblocked PdVSA entirely.",
      "answer": "False",
-     "why": "They authorise specific oil activities. PdVSA remains a blocked entity."
+     "why": "They authorise specific oil activities. PdVSA remains a blocked entity.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -2042,7 +2120,8 @@
       "UBO",
       "KYC"
      ],
-     "why": "Specially Designated Nationals and Blocked Persons."
+     "why": "Specially Designated Nationals and Blocked Persons.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -2054,7 +2133,8 @@
       "SECO",
       "FCA"
      ],
-     "why": "The Office of Financial Sanctions Implementation."
+     "why": "The Office of Financial Sanctions Implementation.",
+     "point": 0
     }
    ]
   },
@@ -2191,7 +2271,8 @@
       }
      ],
      "answer": "A",
-     "why": "Call sign and MMSI change with the flag; the IMO number stays with the hull for life."
+     "why": "Call sign and MMSI change with the flag; the IMO number stays with the hull for life.",
+     "point": 5
     },
     {
      "type": "mc",
@@ -2215,7 +2296,8 @@
       }
      ],
      "answer": "A",
-     "why": "Gaps can have innocent causes, but long gaps near sanctioned areas are a red flag."
+     "why": "Gaps can have innocent causes, but long gaps near sanctioned areas are a red flag.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2239,7 +2321,8 @@
       }
      ],
      "answer": "A",
-     "why": "Spoofing hides where the ship really is, such as an Iranian or Russian port."
+     "why": "Spoofing hides where the ship really is, such as an Iranian or Russian port.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2263,7 +2346,8 @@
       }
      ],
      "answer": "A",
-     "why": "Open registries are legal; a fake one means no state really oversees the ship."
+     "why": "Open registries are legal; a fake one means no state really oversees the ship.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2287,7 +2371,8 @@
       }
      ],
      "answer": "A",
-     "why": "IG clubs cover spills, collisions and wreck removal up to very high limits."
+     "why": "IG clubs cover spills, collisions and wreck removal up to very high limits.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -2311,7 +2396,8 @@
       }
      ],
      "answer": "A",
-     "why": "Lightering and cargo consolidation are routine; hidden STS is a sanctions red flag."
+     "why": "Lightering and cargo consolidation are routine; hidden STS is a sanctions red flag.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2335,7 +2421,8 @@
       }
      ],
      "answer": "A",
-     "why": "A long gap near Iran needs a documented, checkable explanation before acceptance."
+     "why": "A long gap near Iran needs a documented, checkable explanation before acceptance.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -2359,7 +2446,8 @@
       }
      ],
      "answer": "A",
-     "why": "Age plus flag hopping fits the shadow fleet profile. Full screening first."
+     "why": "Age plus flag hopping fits the shadow fleet profile. Full screening first.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2383,7 +2471,8 @@
       }
      ],
      "answer": "A",
-     "why": "Weak cover leaves the charterer and cargo exposed if something goes wrong."
+     "why": "Weak cover leaves the charterer and cargo exposed if something goes wrong.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2407,31 +2496,36 @@
       }
      ],
      "answer": "A",
-     "why": "A ship missing from its claimed registry may be falsely flagged or stateless."
+     "why": "A ship missing from its claimed registry may be falsely flagged or stateless.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "A ship can change its name and flag, but its IMO number stays the same.",
      "answer": "True",
-     "why": "That is why screening starts from the IMO number."
+     "why": "That is why screening starts from the IMO number.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "All STS transfers are a sign of sanctions evasion.",
      "answer": "False",
-     "why": "Many are routine, such as lightering large tankers."
+     "why": "Many are routine, such as lightering large tankers.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Shadow fleet tankers are usually young ships with top insurance.",
      "answer": "False",
-     "why": "They are typically old, often over 15 or 20 years, with weak or unknown cover."
+     "why": "They are typically old, often over 15 or 20 years, with weak or unknown cover.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "AIS history is part of standard sanctions screening of a vessel.",
      "answer": "True",
-     "why": "Gaps, spoofing and port calls show where a ship has really been."
+     "why": "Gaps, spoofing and port calls show where a ship has really been.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -2443,7 +2537,8 @@
       "ETA",
       "AIS"
      ],
-     "why": "Ship-to-ship."
+     "why": "Ship-to-ship.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -2455,7 +2550,8 @@
       "signing",
       "keeping"
      ],
-     "why": "Each new flag can reset the paper trail for a while."
+     "why": "Each new flag can reset the paper trail for a while.",
+     "point": 3
     }
    ]
   },
@@ -2571,7 +2667,8 @@
       }
      ],
      "answer": "A",
-     "why": "Section 7 applies when an associated person bribes for the company, unless it had adequate procedures."
+     "why": "Section 7 applies when an associated person bribes for the company, unless it had adequate procedures.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2595,7 +2692,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Foreign Corrupt Practices Act covers foreign public officials, including staff of state oil companies."
+     "why": "The Foreign Corrupt Practices Act covers foreign public officials, including staff of state oil companies.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2619,7 +2717,8 @@
       }
      ],
      "answer": "A",
-     "why": "Agents received 'commissions' and passed part on to officials."
+     "why": "Agents received 'commissions' and passed part on to officials.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2643,7 +2742,8 @@
       }
      ],
      "answer": "A",
-     "why": "Gunvor paid over $661m over bribes to Ecuadorian officials."
+     "why": "Gunvor paid over $661m over bribes to Ecuadorian officials.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2667,7 +2767,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Brazil case was resolved in the US in 2024; Angola was the Swiss case."
+     "why": "The Brazil case was resolved in the US in 2024; Angola was the Swiss case.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2691,7 +2792,8 @@
       }
      ],
      "answer": "A",
-     "why": "They are illegal under the UK Bribery Act and banned by trading house policies."
+     "why": "They are illegal under the UK Bribery Act and banned by trading house policies.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2715,7 +2817,8 @@
       }
      ],
      "answer": "A",
-     "why": "This is a facilitation payment. Paying through the agent is still bribery."
+     "why": "This is a facilitation payment. Paying through the agent is still bribery.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2739,7 +2842,8 @@
       }
      ],
      "answer": "A",
-     "why": "A family link to an official is a major red flag and needs full due diligence and approval."
+     "why": "A family link to an official is a major red flag and needs full due diligence and approval.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -2763,7 +2867,8 @@
       }
      ],
      "answer": "A",
-     "why": "Lavish hospitality during a tender can look like an inducement."
+     "why": "Lavish hospitality during a tender can look like an inducement.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2787,31 +2892,36 @@
       }
      ],
      "answer": "A",
-     "why": "Payments to unrelated jurisdictions are a classic way to hide bribes."
+     "why": "Payments to unrelated jurisdictions are a classic way to hide bribes.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "The FCPA was repealed in 2025.",
      "answer": "False",
-     "why": "It was paused for review in early 2025, then enforced under new DOJ guidelines. It remains law."
+     "why": "It was paused for review in early 2025, then enforced under new DOJ guidelines. It remains law.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Under UK law a company can be guilty if someone acting for it pays a bribe, unless it had adequate procedures.",
      "answer": "True",
-     "why": "That is the failure to prevent offence in section 7."
+     "why": "That is the failure to prevent offence in section 7.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "The trading house bribery cases led only to company fines, never to individual convictions.",
      "answer": "False",
-     "why": "Individuals were convicted too, including a former Vitol trader in the US and a former Trafigura executive in Switzerland."
+     "why": "Individuals were convicted too, including a former Vitol trader in the US and a former Trafigura executive in Switzerland.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Glencore paid more than $1 billion to US authorities in 2022.",
      "answer": "True",
-     "why": "Over $1.1bn covering bribery and market manipulation."
+     "why": "Over $1.1bn covering bribery and market manipulation.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -2823,7 +2933,8 @@
       "disclose",
       "record"
      ],
-     "why": "Firms need adequate procedures to defend themselves."
+     "why": "Firms need adequate procedures to defend themselves.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -2835,7 +2946,8 @@
       "insurers",
       "auditors"
      ],
-     "why": "That is why agents face the toughest due diligence."
+     "why": "That is why agents face the toughest due diligence.",
+     "point": 1
     }
    ]
   },
@@ -2956,7 +3068,8 @@
       }
      ],
      "answer": "A",
-     "why": "REMIT is the EU regulation on wholesale energy market integrity and transparency."
+     "why": "REMIT is the EU regulation on wholesale energy market integrity and transparency.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2980,7 +3093,8 @@
       }
      ],
      "answer": "A",
-     "why": "Fake orders create a false picture of supply or demand."
+     "why": "Fake orders create a false picture of supply or demand.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -3004,7 +3118,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Federal Energy Regulatory Commission; the CFTC covers futures and swaps."
+     "why": "The Federal Energy Regulatory Commission; the CFTC covers futures and swaps.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -3028,7 +3143,8 @@
       }
      ],
      "answer": "A",
-     "why": "Outages are inside information; publication levels the field."
+     "why": "Outages are inside information; publication levels the field.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -3052,7 +3168,8 @@
       }
      ],
      "answer": "A",
-     "why": "They stop one firm from cornering a contract, especially near expiry."
+     "why": "They stop one firm from cornering a contract, especially near expiry.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -3076,7 +3193,8 @@
       }
      ],
      "answer": "A",
-     "why": "It manages conflicts and the risk of insider dealing."
+     "why": "It manages conflicts and the risk of insider dealing.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -3100,7 +3218,8 @@
       }
      ],
      "answer": "A",
-     "why": "Business talk must be recorded. Deleting messages makes it worse."
+     "why": "Business talk must be recorded. Deleting messages makes it worse.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -3124,7 +3243,8 @@
       }
      ],
      "answer": "A",
-     "why": "Non-public, price-moving information must stay behind the barrier."
+     "why": "Non-public, price-moving information must stay behind the barrier.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -3148,7 +3268,8 @@
       }
      ],
      "answer": "A",
-     "why": "That is manipulation of a benchmark; the method of placing it does not change that."
+     "why": "That is manipulation of a benchmark; the method of placing it does not change that.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -3172,31 +3293,36 @@
       }
      ],
      "answer": "A",
-     "why": "Coordinating prices with a competitor is collusion and possibly manipulation."
+     "why": "Coordinating prices with a competitor is collusion and possibly manipulation.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "MAR applies to commodity derivatives such as exchange-traded futures.",
      "answer": "True",
-     "why": "MAR covers financial instruments, including commodity futures and options."
+     "why": "MAR covers financial instruments, including commodity futures and options.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Physical trades cannot manipulate prices; only futures can.",
      "answer": "False",
-     "why": "Physical deals feed PRA and index prices, as the BP and Glencore cases showed."
+     "why": "Physical deals feed PRA and index prices, as the BP and Glencore cases showed.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Using WhatsApp for business is fine if the trader saves the chat.",
      "answer": "False",
-     "why": "Only approved, recorded channels are allowed; regulators fined firms heavily for this."
+     "why": "Only approved, recorded channels are allowed; regulators fined firms heavily for this.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "REMIT requires firms to report wholesale energy trades to ACER.",
      "answer": "True",
-     "why": "Trade reporting lets ACER monitor for abuse across the EU."
+     "why": "Trade reporting lets ACER monitor for abuse across the EU.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -3208,7 +3334,8 @@
       "EMIR",
       "NAESB"
      ],
-     "why": "MAR covers financial instruments; REMIT covers wholesale energy products."
+     "why": "MAR covers financial instruments; REMIT covers wholesale energy products.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -3220,7 +3347,8 @@
       "netting",
       "scalping"
      ],
-     "why": "Spoofing is a criminal offence in the US under the Dodd-Frank Act."
+     "why": "Spoofing is a criminal offence in the US under the Dodd-Frank Act.",
+     "point": 1
     }
    ]
   },
@@ -3348,7 +3476,8 @@
       }
      ],
      "answer": "A",
-     "why": "The OECD Guidance underpins LME rules and EU law."
+     "why": "The OECD Guidance underpins LME rules and EU law.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -3372,7 +3501,8 @@
       }
      ],
      "answer": "A",
-     "why": "Systems, identify, respond, audit, report."
+     "why": "Systems, identify, respond, audit, report.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -3396,7 +3526,8 @@
       }
      ],
      "answer": "A",
-     "why": "These are the minerals linked to conflict financing in the DRC region."
+     "why": "These are the minerals linked to conflict financing in the DRC region.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -3420,7 +3551,8 @@
       }
      ],
      "answer": "A",
-     "why": "Scope 3 covers the value chain outside the firm's own operations and bought energy."
+     "why": "Scope 3 covers the value chain outside the firm's own operations and bought energy.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -3444,7 +3576,8 @@
       }
      ],
      "answer": "A",
-     "why": "A delisted brand cannot be delivered against LME contracts."
+     "why": "A delisted brand cannot be delivered against LME contracts.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -3468,7 +3601,8 @@
       }
      ],
      "answer": "A",
-     "why": "Covered goods include iron and steel, aluminium, cement, fertilisers, electricity and hydrogen."
+     "why": "Covered goods include iron and steel, aluminium, cement, fertilisers, electricity and hydrogen.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -3492,7 +3626,8 @@
       }
      ],
      "answer": "A",
-     "why": "The OECD approach is to assess and manage risk, not to buy blind or drop a whole country."
+     "why": "The OECD approach is to assess and manage risk, not to buy blind or drop a whole country.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -3516,7 +3651,8 @@
       }
      ],
      "answer": "A",
-     "why": "Buyers need product carbon data for their Scope 3 and CBAM."
+     "why": "Buyers need product carbon data for their Scope 3 and CBAM.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -3540,7 +3676,8 @@
       }
      ],
      "answer": "A",
-     "why": "Default values carry a penalty mark-up, so missing data usually costs the importer more."
+     "why": "Default values carry a penalty mark-up, so missing data usually costs the importer more.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -3564,31 +3701,36 @@
       }
      ],
      "answer": "A",
-     "why": "Banks must check their own exposure, so traders keep evidence ready."
+     "why": "Banks must check their own exposure, so traders keep evidence ready.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "The OECD Guidance tells companies to stop buying from any high-risk area at once.",
      "answer": "False",
-     "why": "It asks companies to manage risks, and to suspend or end only where risks cannot be fixed."
+     "why": "It asks companies to manage risks, and to suspend or end only where risks cannot be fixed.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Banks ask for emissions data partly because they report their own financed emissions.",
      "answer": "True",
-     "why": "A lender's footprint includes its borrowers' emissions."
+     "why": "A lender's footprint includes its borrowers' emissions.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Scope 2 covers emissions from burning the fuel a trader sells.",
      "answer": "False",
-     "why": "That is Scope 3. Scope 2 is bought electricity and heat."
+     "why": "That is Scope 3. Scope 2 is bought electricity and heat.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "The LME stopped accepting Russian metal produced on or after 13 April 2024.",
      "answer": "True",
-     "why": "It followed US and UK sanctions on Russian aluminium, copper and nickel."
+     "why": "It followed US and UK sanctions on Russian aluminium, copper and nickel.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -3600,7 +3742,8 @@
       "price",
       "survey"
      ],
-     "why": "Step 4 is a third-party audit of the due diligence."
+     "why": "Step 4 is a third-party audit of the due diligence.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -3612,7 +3755,8 @@
       "REEs",
       "base metals"
      ],
-     "why": "The conflict minerals."
+     "why": "The conflict minerals.",
+     "point": 3
     }
    ]
   },
@@ -3738,7 +3882,8 @@
       }
      ],
      "answer": "A",
-     "why": "The LME acted after the US and UK sanctions of April 2024."
+     "why": "The LME acted after the US and UK sanctions of April 2024.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -3762,7 +3907,8 @@
       }
      ],
      "answer": "A",
-     "why": "The ban covered new Russian aluminium, copper and nickel."
+     "why": "The ban covered new Russian aluminium, copper and nickel.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -3786,7 +3932,8 @@
       }
      ],
      "answer": "A",
-     "why": "Primary aluminium imports were phased out over about a year."
+     "why": "Primary aluminium imports were phased out over about a year.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -3810,7 +3957,8 @@
       }
      ],
      "answer": "A",
-     "why": "The mill certificate gives production details; the certificate of origin gives the country."
+     "why": "The mill certificate gives production details; the certificate of origin gives the country.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -3834,7 +3982,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Uyghur Forced Labor Prevention Act targets the Xinjiang Uyghur Autonomous Region."
+     "why": "The Uyghur Forced Labor Prevention Act targets the Xinjiang Uyghur Autonomous Region.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -3858,7 +4007,8 @@
       }
      ],
      "answer": "A",
-     "why": "It was adopted in 2024 with a three-year lead time."
+     "why": "It was adopted in 2024 with a three-year lead time.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -3882,7 +4032,8 @@
       }
      ],
      "answer": "A",
-     "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out."
+     "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -3906,7 +4057,8 @@
       }
      ],
      "answer": "A",
-     "why": "Without production date and origin you cannot clear sanctions, tariffs or LME rules."
+     "why": "Without production date and origin you cannot clear sanctions, tariffs or LME rules.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -3930,7 +4082,8 @@
       }
      ],
      "answer": "A",
-     "why": "UFLPA covers all goods, and the importer must rebut the presumption with evidence."
+     "why": "UFLPA covers all goods, and the importer must rebut the presumption with evidence.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -3954,31 +4107,36 @@
       }
      ],
      "answer": "A",
-     "why": "Pre-April 2024 metal can still be delivered under conditions, but sanctions and buyers may restrict it."
+     "why": "Pre-April 2024 metal can still be delivered under conditions, but sanctions and buyers may restrict it.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Russian metal produced before 13 April 2024 can still be delivered on the LME, under conditions.",
      "answer": "True",
-     "why": "The ban applies to metal made on or after that date."
+     "why": "The ban applies to metal made on or after that date.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "The US charges a 200% tariff on Russian aluminium.",
      "answer": "True",
-     "why": "It has applied since March 2023."
+     "why": "It has applied since March 2023.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Under the UFLPA, US customs must prove forced labour before goods are stopped.",
      "answer": "False",
-     "why": "The law presumes it for Xinjiang-linked goods; the importer must prove otherwise."
+     "why": "The law presumes it for Xinjiang-linked goods; the importer must prove otherwise.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "A certificate of origin alone settles everything, so production date never matters.",
      "answer": "False",
-     "why": "Production date decides whether Russian metal falls under the 2024 bans and LME rules."
+     "why": "Production date decides whether Russian metal falls under the 2024 bans and LME rules.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -3990,7 +4148,8 @@
       "REMIT",
       "CBAM"
      ],
-     "why": "The Uyghur Forced Labor Prevention Act, in force since June 2022."
+     "why": "The Uyghur Forced Labor Prevention Act, in force since June 2022.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -4002,7 +4161,33 @@
       "ullage",
       "quantity"
      ],
-     "why": "Also called a certificate of analysis."
+     "why": "Also called a certificate of analysis.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "A US buyer's aluminium arrives with the wrong certificate of origin. What is the most likely result?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A wrong duty bill or goods held at customs"
+      },
+      {
+       "key": "B",
+       "text": "The LME delists the smelter's brand"
+      },
+      {
+       "key": "C",
+       "text": "The freight rate is worked out again"
+      },
+      {
+       "key": "D",
+       "text": "The cargo insurance becomes void"
+      }
+     ],
+     "answer": "A",
+     "why": "US Section 232 tariffs and the EU's CBAM depend on where and how metal was made, so a wrong origin paper means a wrong duty bill or a customs hold.",
+     "point": 3
     }
    ]
   }

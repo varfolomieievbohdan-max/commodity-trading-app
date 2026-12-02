@@ -22,7 +22,8 @@
     }
    ],
    "answer": "A",
-   "why": "A fixed price is set on the deal date, so the trader is long from then until the sale prices."
+   "why": "A fixed price is set on the deal date, so the trader is long from then until the sale prices.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -46,7 +47,8 @@
     }
    ],
    "answer": "A",
-   "why": "Brent and WTI lots are both 1,000 barrels. Gasoil is the one quoted in tonnes."
+   "why": "Brent and WTI lots are both 1,000 barrels. Gasoil is the one quoted in tonnes.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -70,7 +72,8 @@
     }
    ],
    "answer": "A",
-   "why": "ICE gasoil trades in 100-tonne lots, priced in dollars per tonne."
+   "why": "ICE gasoil trades in 100-tonne lots, priced in dollars per tonne.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -94,7 +97,8 @@
     }
    ],
    "answer": "A",
-   "why": "A swap's floating leg can use the exact quotes and days of the physical formula, so the two legs cancel."
+   "why": "A swap's floating leg can use the exact quotes and days of the physical formula, so the two legs cancel.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -118,7 +122,8 @@
     }
    ],
    "answer": "A",
-   "why": "Hedge ratio is hedge volume over exposure. It says nothing about basis, which is left even at 100%."
+   "why": "Hedge ratio is hedge volume over exposure. It says nothing about basis, which is left even at 100%.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -142,7 +147,8 @@
     }
    ],
    "answer": "A",
-   "why": "The cargo loses $1.8m, the 500 lots gain $1.5m. The 100,000 bbl left open loses $300,000."
+   "why": "The cargo loses $1.8m, the 500 lots gain $1.5m. The 100,000 bbl left open loses $300,000.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -166,7 +172,8 @@
     }
    ],
    "answer": "A",
-   "why": "Gasoil lots are 100 tonnes: 30,000 ÷ 100 = 300. 224 is the mistake of converting to barrels and dividing by 1,000."
+   "why": "Gasoil lots are 100 tonnes: 30,000 ÷ 100 = 300. 224 is the mistake of converting to barrels and dividing by 1,000.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -190,7 +197,8 @@
     }
    ],
    "answer": "A",
-   "why": "Each pricing day fixes one twentieth of the sale, so one twentieth of the hedge (30 lots) is lifted that day."
+   "why": "Each pricing day fixes one twentieth of the sale, so one twentieth of the hedge (30 lots) is lifted that day.",
+   "point": 0
   },
   {
    "type": "scenario",
@@ -214,7 +222,8 @@
     }
    ],
    "answer": "A",
-   "why": "The cargo is 27,000 bbl bigger than the hedge, so 27 more lots are needed to be flat."
+   "why": "The cargo is 27,000 bbl bigger than the hedge, so 27 more lots are needed to be flat.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -238,31 +247,36 @@
     }
    ],
    "answer": "A",
-   "why": "40 lots of 25 t are 1,000 t of pure price exposure now. Flag it so the trader can close or re-use them."
+   "why": "40 lots of 25 t are 1,000 t of pure price exposure now. Flag it so the trader can close or re-use them.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "Under-hedging leaves part of the cargo exposed to flat-price moves.",
    "answer": "True",
-   "why": "Only the hedged volume is protected; the rest moves with the market."
+   "why": "Only the hedged volume is protected; the rest moves with the market.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "Over-hedging is safer than under-hedging, because extra lots carry no price risk.",
    "answer": "False",
-   "why": "Extra lots are a naked paper position. They are just as risky as unhedged cargo, in the other direction."
+   "why": "Extra lots are a naked paper position. They are just as risky as unhedged cargo, in the other direction.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "A cargo bought and sold on the same floating formula and pricing days has no flat-price exposure.",
    "answer": "True",
-   "why": "Both sides price on the same quotes, so flat price cancels. Only the differentials and costs are at risk."
+   "why": "Both sides price on the same quotes, so flat price cancels. Only the differentials and costs are at risk.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "A barrel-per-tonne conversion factor is the same for every oil product.",
    "answer": "False",
-   "why": "It depends on density: light gasoline has more barrels per tonne than heavy fuel oil."
+   "why": "It depends on density: light gasoline has more barrels per tonne than heavy fuel oil.",
+   "point": 2
   },
   {
    "type": "fill",
@@ -274,7 +288,8 @@
     "tenor",
     "margin"
    ],
-   "why": "Desks normally target a ratio near 100% of the priced volume."
+   "why": "Desks normally target a ratio near 100% of the priced volume.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -286,7 +301,8 @@
     "gallons",
     "lots"
    ],
-   "why": "Like ICE Brent, a WTI lot is 1,000 barrels, so 1 lot covers 1,000 bbl of cargo."
+   "why": "Like ICE Brent, a WTI lot is 1,000 barrels, so 1 lot covers 1,000 bbl of cargo.",
+   "point": 2
   }
  ],
  "12.2": [
@@ -312,7 +328,8 @@
     }
    ],
    "answer": "A",
-   "why": "Futures remove flat price. What remains is the gap between the cargo's price and the futures."
+   "why": "Futures remove flat price. What remains is the gap between the cargo's price and the futures.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -336,7 +353,8 @@
     }
    ],
    "answer": "A",
-   "why": "Jet and gasoil are different products. Their spread, the regrade, is left open."
+   "why": "Jet and gasoil are different products. Their spread, the regrade, is left open.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -360,7 +378,8 @@
     }
    ],
    "answer": "A",
-   "why": "Same crude, different place: Houston against Cushing is a location basis."
+   "why": "Same crude, different place: Houston against Cushing is a location basis.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -384,7 +403,8 @@
     }
    ],
    "answer": "A",
-   "why": "In contango the next month is dearer. Selling the cheap front and buying the dear next month costs the spread, as MG found."
+   "why": "In contango the next month is dearer. Selling the cheap front and buying the dear next month costs the spread, as MG found.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -408,7 +428,8 @@
     }
    ],
    "answer": "A",
-   "why": "It was the first negative settlement in the contract's history, a day before expiry."
+   "why": "It was the first negative settlement in the contract's history, a day before expiry.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -432,7 +453,8 @@
     }
    ],
    "answer": "A",
-   "why": "A hedged book's P&L sits mostly in basis and spreads, and the trader needs to see which."
+   "why": "A hedged book's P&L sits mostly in basis and spreads, and the trader needs to see which.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -456,7 +478,8 @@
     }
    ],
    "answer": "A",
-   "why": "Long the physical, short the hedge: a $1.50 weaker basis on 500,000 bbl loses $750,000."
+   "why": "Long the physical, short the hedge: a $1.50 weaker basis on 500,000 bbl loses $750,000.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -480,7 +503,8 @@
     }
    ],
    "answer": "A",
-   "why": "Long Houston and short Cushing means you are long the Houston-Cushing spread. Cushing firming while Houston weakens narrows that spread, so the book loses."
+   "why": "Long Houston and short Cushing means you are long the Houston-Cushing spread. Cushing firming while Houston weakens narrows that spread, so the book loses.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -504,7 +528,8 @@
     }
    ],
    "answer": "A",
-   "why": "A WTI future left to expiry goes to delivery at Cushing. The hedge must move to the month the cargo prices."
+   "why": "A WTI future left to expiry goes to delivery at Cushing. The hedge must move to the month the cargo prices.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -528,31 +553,36 @@
     }
    ],
    "answer": "A",
-   "why": "Flat price was hedged, so the loss almost certainly sits in basis or spreads."
+   "why": "Flat price was hedged, so the loss almost certainly sits in basis or spreads.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "A futures hedge turns flat-price risk into basis risk.",
    "answer": "True",
-   "why": "That is the trade-off: basis is usually smaller and more predictable than flat price, but not zero."
+   "why": "That is the trade-off: basis is usually smaller and more predictable than flat price, but not zero.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "Roll risk only matters to speculators, not hedgers.",
    "answer": "False",
-   "why": "Any hedge held in a near month must be rolled, and the roll pays or earns the time spread."
+   "why": "Any hedge held in a near month must be rolled, and the roll pays or earns the time spread.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "MG's 1993 losses came from long-dated sales hedged with rolled short-dated futures.",
    "answer": "True",
-   "why": "The mismatch in timing turned into big roll costs and margin calls when contango set in."
+   "why": "The mismatch in timing turned into big roll costs and margin calls when contango set in.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "If physical and futures prices both fall $5, a hedged long cargo loses $5 a barrel.",
    "answer": "False",
-   "why": "Equal moves cancel: the cargo loses $5 and the short futures gain $5. Only basis changes hurt."
+   "why": "Equal moves cancel: the cargo loses $5 and the short futures gain $5. Only basis changes hurt.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -564,7 +594,8 @@
     "tenor",
     "ratio"
    ],
-   "why": "Basis moves are why a hedged book's P&L still moves."
+   "why": "Basis moves are why a hedged book's P&L still moves.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -576,7 +607,8 @@
     "netback",
     "book-out"
    ],
-   "why": "Roll before expiry, and note the time spread paid or earned."
+   "why": "Roll before expiry, and note the time spread paid or earned.",
+   "point": 3
   }
  ],
  "12.3": [
@@ -602,7 +634,8 @@
     }
    ],
    "answer": "A",
-   "why": "Credit is independent of the front office, so the person who wants the deal does not set the limit."
+   "why": "Credit is independent of the front office, so the person who wants the deal does not set the limit.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -626,7 +659,8 @@
     }
    ],
    "answer": "A",
-   "why": "A PCG is given by the parent company; the others come from banks or insurers."
+   "why": "A PCG is given by the parent company; the others come from banks or insurers.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -650,7 +684,8 @@
     }
    ],
    "answer": "A",
-   "why": "Both the cost to replace open deals and the money already owed would be lost in a default."
+   "why": "Both the cost to replace open deals and the money already owed would be lost in a default.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -674,7 +709,8 @@
     }
    ],
    "answer": "A",
-   "why": "If the counterparty fails, you redo the deal at today's price. The difference is your loss."
+   "why": "If the counterparty fails, you redo the deal at today's price. The difference is your loss.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -698,7 +734,8 @@
     }
    ],
    "answer": "A",
-   "why": "Netting turns many deals into one sum, so you are not paying gross while only claiming gross."
+   "why": "Netting turns many deals into one sum, so you are not paying gross while only claiming gross.",
+   "point": 4
   },
   {
    "type": "mc",
@@ -722,7 +759,8 @@
     }
    ],
    "answer": "A",
-   "why": "Insurers cover a percentage of non-payment, under conditions, so some loss usually stays with the seller."
+   "why": "Insurers cover a percentage of non-payment, under conditions, so some loss usually stays with the seller.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -746,7 +784,8 @@
     }
    ],
    "answer": "A",
-   "why": "$20m + $3m + $8m = $31m, $6m over. The deal needs security or credit approval first."
+   "why": "$20m + $3m + $8m = $31m, $6m over. The deal needs security or credit approval first.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -770,7 +809,8 @@
     }
    ],
    "answer": "A",
-   "why": "Once loaded, the cargo is gone. The contract gives the right to wait for the LC, so use it."
+   "why": "Once loaded, the cargo is gone. The contract gives the right to wait for the LC, so use it.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -794,7 +834,8 @@
     }
    ],
    "answer": "A",
-   "why": "Stop adding exposure and let legal act on the contract's default and termination clauses."
+   "why": "Stop adding exposure and let legal act on the contract's default and termination clauses.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -818,31 +859,36 @@
     }
    ],
    "answer": "A",
-   "why": "The buyer now pays above market. If it defaults, you resell $10 lower, so MTM exposure grows."
+   "why": "The buyer now pays above market. If it defaults, you resell $10 lower, so MTM exposure grows.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "A parent company guarantee is only as strong as the parent behind it.",
    "answer": "True",
-   "why": "Check the parent's own accounts; a guarantee from a shell adds nothing."
+   "why": "Check the parent's own accounts; a guarantee from a shell adds nothing.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "Receivables stop counting toward exposure once the invoice is sent.",
    "answer": "False",
-   "why": "A receivable counts until the cash arrives. Sending the invoice changes nothing."
+   "why": "A receivable counts until the cash arrives. Sending the invoice changes nothing.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Selling on open credit means shipping and waiting to be paid, with no security.",
    "answer": "True",
-   "why": "Open credit relies only on the buyer's standing, so it uses up the credit limit."
+   "why": "Open credit relies only on the buyer's standing, so it uses up the credit limit.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "After a default, an LC beneficiary must wait for the buyer's insolvency process before claiming.",
    "answer": "False",
-   "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer, unless the beneficiary itself is party to fraud."
+   "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer, unless the beneficiary itself is party to fraud.",
+   "point": 4
   },
   {
    "type": "fill",
@@ -854,7 +900,8 @@
     "freight",
     "inventory"
    ],
-   "why": "Money already owed for delivered cargo is usually the biggest part."
+   "why": "Money already owed for delivered cargo is usually the biggest part.",
+   "point": 2
   },
   {
    "type": "fill",
@@ -866,7 +913,8 @@
     "novation",
     "book-out"
    ],
-   "why": "The contract's termination clause sets how the close-out amount is calculated."
+   "why": "The contract's termination clause sets how the close-out amount is calculated.",
+   "point": 4
   }
  ],
  "12.4": [
@@ -892,7 +940,8 @@
     }
    ],
    "answer": "A",
-   "why": "It is a process failure: the claim was valid but filed too late."
+   "why": "It is a process failure: the claim was valid but filed too late.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -916,7 +965,8 @@
     }
    ],
    "answer": "A",
-   "why": "A second pair of eyes catches typos in dates, volumes and names before they cost money."
+   "why": "A second pair of eyes catches typos in dates, volumes and names before they cost money.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -940,7 +990,8 @@
     }
    ],
    "answer": "A",
-   "why": "Dezheng used fake and repeated receipts, so several lenders thought they held the same metal."
+   "why": "Dezheng used fake and repeated receipts, so several lenders thought they held the same metal.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -964,7 +1015,8 @@
     }
    ],
    "answer": "A",
-   "why": "Papers said nickel; the boxes did not hold it. Documents alone did not prove the goods."
+   "why": "Papers said nickel; the boxes did not hold it. Documents alone did not prove the goods.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -988,7 +1040,8 @@
     }
    ],
    "answer": "A",
-   "why": "An independent firm controls the stock so a lender knows the goods exist and are not released without approval."
+   "why": "An independent firm controls the stock so a lender knows the goods exist and are not released without approval.",
+   "point": 4
   },
   {
    "type": "mc",
@@ -1012,7 +1065,8 @@
     }
    ],
    "answer": "A",
-   "why": "If a deal looks too good, ask why. Fraudsters pay well to get financing on goods that do not exist."
+   "why": "If a deal looks too good, ask why. Fraudsters pay well to get financing on goods that do not exist.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -1036,7 +1090,8 @@
     }
    ],
    "answer": "A",
-   "why": "The recap is the agreed term. Fix the nomination and use a four-eyes check before it goes."
+   "why": "The recap is the agreed term. Fix the nomination and use a four-eyes check before it goes.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1060,7 +1115,8 @@
     }
    ],
    "answer": "A",
-   "why": "Below-market price, cash up front and no inspection together are classic fraud signs."
+   "why": "Below-market price, cash up front and no inspection together are classic fraud signs.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -1084,7 +1140,8 @@
     }
    ],
    "answer": "A",
-   "why": "Notify in time in the form the contract requires and chase the report. Missing the bar loses the claim."
+   "why": "Notify in time in the form the contract requires and chase the report. Missing the bar loses the claim.",
+   "point": 0
   },
   {
    "type": "scenario",
@@ -1108,31 +1165,36 @@
     }
    ],
    "answer": "A",
-   "why": "The risk report is wrong until the trade is booked. Find out whose trade it is before acting."
+   "why": "The risk report is wrong until the trade is booked. Find out whose trade it is before acting.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "Most operational losses come from rare, complex failures, not skipped routine checks.",
    "answer": "False",
-   "why": "Most come from simple checks not done: a date, a volume, a deadline."
+   "why": "Most come from simple checks not done: a date, a volume, a deadline.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "A warehouse receipt can be checked directly with the warehouse that issued it.",
    "answer": "True",
-   "why": "Verifying with the issuer, not just the counterparty, is a basic anti-fraud step."
+   "why": "Verifying with the issuer, not just the counterparty, is a basic anti-fraud step.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "An LC protects the buyer against receiving the wrong goods.",
    "answer": "False",
-   "why": "Banks deal in documents, not goods. Inspection, not the LC, checks what is in the hold or container."
+   "why": "Banks deal in documents, not goods. Inspection, not the LC, checks what is in the hold or container.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "Hin Leong's founder was convicted in Singapore of cheating and forgery.",
    "answer": "True",
-   "why": "OK Lim was sentenced in 2024; the term was cut to 13.5 years on appeal in 2026."
+   "why": "OK Lim was sentenced in 2024; the term was cut to 13.5 years on appeal in 2026.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -1144,7 +1206,8 @@
     "clearing",
     "netting"
    ],
-   "why": "Each lender thinks it holds the metal; only one can."
+   "why": "Each lender thinks it holds the metal; only one can.",
+   "point": 2
   },
   {
    "type": "fill",
@@ -1156,7 +1219,8 @@
     "contract",
     "credit"
    ],
-   "why": "KYC checks who the counterparty is, who owns it and where its money comes from."
+   "why": "KYC checks who the counterparty is, who owns it and where its money comes from.",
+   "point": 4
   }
  ],
  "12.5": [
@@ -1182,7 +1246,8 @@
     }
    ],
    "answer": "A",
-   "why": "Futures are marked to market every day and the move is paid in cash."
+   "why": "Futures are marked to market every day and the move is paid in cash.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1206,7 +1271,8 @@
     }
    ],
    "answer": "A",
-   "why": "Clearing houses size initial margin to likely moves; bigger swings mean bigger deposits."
+   "why": "Clearing houses size initial margin to likely moves; bigger swings mean bigger deposits.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -1230,7 +1296,8 @@
     }
    ],
    "answer": "A",
-   "why": "The futures loss is cash today; the matching cargo gain is cash only at payment."
+   "why": "The futures loss is cash today; the matching cargo gain is cash only at payment.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -1254,7 +1321,8 @@
     }
    ],
    "answer": "A",
-   "why": "Its gas and power head said European firms, excluding Britain, faced margin calls of that size."
+   "why": "Its gas and power head said European firms, excluding Britain, faced margin calls of that size.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -1278,7 +1346,8 @@
     }
    ],
    "answer": "A",
-   "why": "The LME said about $20bn of margin calls risked multiple clearing member defaults."
+   "why": "The LME said about $20bn of margin calls risked multiple clearing member defaults.",
+   "point": 4
   },
   {
    "type": "mc",
@@ -1302,7 +1371,8 @@
     }
    ],
    "answer": "A",
-   "why": "Revolving credit facilities are the main source of cash for margin and working capital."
+   "why": "Revolving credit facilities are the main source of cash for margin and working capital.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -1326,7 +1396,8 @@
     }
    ],
    "answer": "A",
-   "why": "400 × 1,000 bbl × $5 = $2.0m. Short futures lose when prices rise, so the book pays."
+   "why": "400 × 1,000 bbl × $5 = $2.0m. Short futures lose when prices rise, so the book pays.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -1350,7 +1421,8 @@
     }
    ],
    "answer": "A",
-   "why": "1,500 × 1,000 × $10 = $15m payable. The cargo gain does not pay the call."
+   "why": "1,500 × 1,000 × $10 = $15m payable. The cargo gain does not pay the call.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -1374,7 +1446,8 @@
     }
    ],
    "answer": "A",
-   "why": "Smaller exchange positions, or OTC lines with an unsecured threshold, reduce the cash call, but they use up credit limits. A missed call is a default."
+   "why": "Smaller exchange positions, or OTC lines with an unsecured threshold, reduce the cash call, but they use up credit limits. A missed call is a default.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -1398,31 +1471,36 @@
     }
    ],
    "answer": "A",
-   "why": "Physical receipts fund paper outflows. A late payment widens the cash gap."
+   "why": "Physical receipts fund paper outflows. A late payment widens the cash gap.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "A perfectly hedged book cannot face a liquidity problem.",
    "answer": "False",
-   "why": "P&L can be flat while cash runs out: margin is paid now, cargo cash comes later."
+   "why": "P&L can be flat while cash runs out: margin is paid now, cargo cash comes later.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "Variation margin on futures is paid in cash, usually daily.",
    "answer": "True",
-   "why": "Clearing houses settle gains and losses every day, sometimes intraday in stress."
+   "why": "Clearing houses settle gains and losses every day, sometimes intraday in stress.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "OTC swaps with a bank always require daily cash margin, just like futures.",
    "answer": "False",
-   "why": "Bilateral swaps follow the credit agreement, which may allow an unsecured threshold before collateral is called."
+   "why": "Bilateral swaps follow the credit agreement, which may allow an unsecured threshold before collateral is called.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "In 2022 Switzerland granted Axpo a credit line of up to CHF 4 billion.",
    "answer": "True",
-   "why": "It was a backstop so Axpo could meet collateral calls in volatile power markets."
+   "why": "It was a backstop so Axpo could meet collateral calls in volatile power markets.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -1434,7 +1512,8 @@
     "credit",
     "gross"
    ],
-   "why": "Initial margin stays posted while the position is open; variation margin moves daily."
+   "why": "Initial margin stays posted while the position is open; variation margin moves daily.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -1446,7 +1525,8 @@
     "credit",
     "country"
    ],
-   "why": "Liquidity, not losses, is what broke many firms in 2022."
+   "why": "Liquidity, not losses, is what broke many firms in 2022.",
+   "point": 1
   }
  ],
  "12.6": [
@@ -1472,7 +1552,8 @@
     }
    ],
    "answer": "A",
-   "why": "On CFR the seller fixes and pays for the ship, so a freight rise comes out of its margin."
+   "why": "On CFR the seller fixes and pays for the ship, so a freight rise comes out of its margin.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1496,7 +1577,8 @@
     }
    ],
    "answer": "A",
-   "why": "FFAs settle against Baltic Exchange route assessments; no ship changes hands."
+   "why": "FFAs settle against Baltic Exchange route assessments; no ship changes hands.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -1520,7 +1602,8 @@
     }
    ],
    "answer": "A",
-   "why": "TD3C is the benchmark crude tanker route and the most traded tanker FFA."
+   "why": "TD3C is the benchmark crude tanker route and the most traded tanker FFA.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -1544,7 +1627,8 @@
     }
    ],
    "answer": "A",
-   "why": "VaR is a threshold. On the worst 5% of days, losses go beyond it by an amount VaR does not show."
+   "why": "VaR is a threshold. On the worst 5% of days, losses go beyond it by an amount VaR does not show.",
+   "point": 4
   },
   {
    "type": "mc",
@@ -1568,7 +1652,8 @@
     }
    ],
    "answer": "A",
-   "why": "VaR describes normal days; stress tests ask what a 2020 or 2022 type move would cost."
+   "why": "VaR describes normal days; stress tests ask what a 2020 or 2022 type move would cost.",
+   "point": 5
   },
   {
    "type": "mc",
@@ -1592,7 +1677,8 @@
     }
    ],
    "answer": "A",
-   "why": "Capital controls are a government action that can trap money owed to you."
+   "why": "Capital controls are a government action that can trap money owed to you.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1616,7 +1702,8 @@
     }
    ],
    "answer": "A",
-   "why": "€7m × 0.05 = $350,000. A forward on the deal date would have locked in $7.70m."
+   "why": "€7m × 0.05 = $350,000. A forward on the deal date would have locked in $7.70m.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -1640,7 +1727,8 @@
     }
    ],
    "answer": "A",
-   "why": "The seller pays freight on CFR. Fixing or buying an FFA locks the cost; selling one doubles the risk."
+   "why": "The seller pays freight on CFR. Fixing or buying an FFA locks the cost; selling one doubles the risk.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1664,7 +1752,8 @@
     }
    ],
    "answer": "A",
-   "why": "Route and premium change the deal's economics; the trader may prefer the Cape or to pass costs on if the contract allows."
+   "why": "Route and premium change the deal's economics; the trader may prefer the Cape or to pass costs on if the contract allows.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1688,31 +1777,36 @@
     }
    ],
    "answer": "A",
-   "why": "A limit breach must be fixed or approved by risk management. The TA does not trade without the trader."
+   "why": "A limit breach must be fixed or approved by risk management. The TA does not trade without the trader.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "VaR tells you the largest loss the book can suffer.",
    "answer": "False",
-   "why": "VaR is a threshold for a confidence level. Tail losses can be far larger, which is why stress tests exist."
+   "why": "VaR is a threshold for a confidence level. Tail losses can be far larger, which is why stress tests exist.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "Charterers buy FFAs to protect against rising freight rates.",
    "answer": "True",
-   "why": "If rates rise, the FFA pays out and offsets the higher cost of the ship."
+   "why": "If rates rise, the FFA pays out and offsets the higher cost of the ship.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "A sale priced in euros carries FX risk for a trader that reports in US dollars.",
    "answer": "True",
-   "why": "The dollar value of the euro receivable changes every day until it is paid or hedged."
+   "why": "The dollar value of the euro receivable changes every day until it is paid or hedged.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Political risk insurance covers losses from normal market price moves.",
    "answer": "False",
-   "why": "It covers events such as expropriation, war or blocked payments, not price risk."
+   "why": "It covers events such as expropriation, war or blocked payments, not price risk.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -1724,7 +1818,8 @@
     "EFPs",
     "OSPs"
    ],
-   "why": "Forward freight agreements let traders and owners lock in freight."
+   "why": "Forward freight agreements let traders and owners lock in freight.",
+   "point": 1
   },
   {
    "type": "fill",
@@ -1736,7 +1831,8 @@
     "margin",
     "basis"
    ],
-   "why": "Stress tests catch what VaR misses: rare, very large moves."
+   "why": "Stress tests catch what VaR misses: rare, very large moves.",
+   "point": 5
   }
  ],
  "12.7": [
@@ -1762,7 +1858,8 @@
     }
    ],
    "answer": "A",
-   "why": "A put is a right, not an obligation, to sell. It gains as prices fall."
+   "why": "A put is a right, not an obligation, to sell. It gains as prices fall.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1786,7 +1883,8 @@
     }
    ],
    "answer": "A",
-   "why": "The buyer can always let the option expire, so the loss stops at the premium."
+   "why": "The buyer can always let the option expire, so the loss stops at the premium.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1810,7 +1908,8 @@
     }
    ],
    "answer": "A",
-   "why": "The sold call's premium funds the put, so the producer gives up upside above the cap."
+   "why": "The sold call's premium funds the put, so the producer gives up upside above the cap.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -1834,7 +1933,8 @@
     }
    ],
    "answer": "A",
-   "why": "Delta lets risk convert options into equivalent futures lots."
+   "why": "Delta lets risk convert options into equivalent futures lots.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -1858,7 +1958,8 @@
     }
    ],
    "answer": "A",
-   "why": "LME forwards settle at prompt, so losses before then are margined as contingent variation margin."
+   "why": "LME forwards settle at prompt, so losses before then are margined as contingent variation margin.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -1882,7 +1983,8 @@
     }
    ],
    "answer": "A",
-   "why": "The amount available rises and falls with eligible stock and receivables."
+   "why": "The amount available rises and falls with eligible stock and receivables.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -1906,7 +2008,8 @@
     }
    ],
    "answer": "A",
-   "why": "100 × −0.3 = −30 lots. Puts gain when prices fall, like a short."
+   "why": "100 × −0.3 = −30 lots. Puts gain when prices fall, like a short.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -1930,7 +2033,8 @@
     }
    ],
    "answer": "A",
-   "why": "A collar can cost nothing upfront; the price is giving up gains above the call strike."
+   "why": "A collar can cost nothing upfront; the price is giving up gains above the call strike.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1954,7 +2058,8 @@
     }
    ],
    "answer": "A",
-   "why": "Once the line is full, the broker calls for cash, often the same day. Treasury needs time to fund it."
+   "why": "Once the line is full, the broker calls for cash, often the same day. Treasury needs time to fund it.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1978,31 +2083,36 @@
     }
    ],
    "answer": "A",
-   "why": "Under a CMA the goods are held to the bank's order. Releasing without it breaches the financing and the CMA."
+   "why": "Under a CMA the goods are held to the bank's order. Releasing without it breaches the financing and the CMA.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "Selling a call caps the producer's upside above the strike.",
    "answer": "True",
-   "why": "The call buyer takes the gain above the strike, which is why a collar costs little."
+   "why": "The call buyer takes the gain above the strike, which is why a collar costs little.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "An option's delta stays fixed until expiry.",
    "answer": "False",
-   "why": "Delta changes with price, time and volatility, so delta-equivalent positions are recalculated daily."
+   "why": "Delta changes with price, time and volatility, so delta-equivalent positions are recalculated daily.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "An RCF is usually secured on specific cargoes.",
    "answer": "False",
-   "why": "An RCF is usually unsecured. Cargo-by-cargo security belongs to borrowing base and transactional lines."
+   "why": "An RCF is usually unsecured. Cargo-by-cargo security belongs to borrowing base and transactional lines.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "A collateral manager holds goods to the order of the financing bank.",
    "answer": "True",
-   "why": "That control is the bank's security. If the manager is careless or complicit, it is worth little."
+   "why": "That control is the bank's security. If the manager is careless or complicit, it is worth little.",
+   "point": 5
   },
   {
    "type": "fill",
@@ -2014,7 +2124,8 @@
     "delta",
     "margin"
    ],
-   "why": "The premium is paid upfront and is the buyer's maximum loss."
+   "why": "The premium is paid upfront and is the buyer's maximum loss.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -2026,7 +2137,8 @@
     "swap",
     "tender"
    ],
-   "why": "A repo works like a secured loan: the price gap is the financing cost."
+   "why": "A repo works like a secured loan: the price gap is the financing cost.",
+   "point": 5
   }
  ]
 }

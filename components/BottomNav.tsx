@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { motion } from 'framer-motion';
+import { hasQuestion } from '@/lib/content';
 import { dueReview, useProgress } from '@/lib/progress';
 
 const TABS = [
@@ -14,7 +15,7 @@ const TABS = [
 
 export function BottomNav() {
   const path = usePathname();
-  const due = dueReview(useProgress()).length;
+  const due = dueReview(useProgress(), hasQuestion).length;
   return (
     <nav className="safe-bottom fixed bottom-0 left-1/2 z-30 grid w-full max-w-[430px] -translate-x-1/2 grid-cols-4 border-t border-line bg-ink/95 text-center text-[11px] tracking-[0.08em] backdrop-blur">
       {TABS.map((t) => {

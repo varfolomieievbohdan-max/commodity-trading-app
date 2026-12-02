@@ -29,10 +29,38 @@ const DEFAULT: Progress = {
 let state: Progress | null = null;
 const listeners = new Set<() => void>();
 
+const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+const isDay = (x: unknown): x is string => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x);
+const num = (x: unknown, d: number) => (typeof x === 'number' && Number.isFinite(x) ? x : d);
+
+/** Keep only the entries of a saved record that pass `ok`, so one bad field never crashes the app. */
+function pick<T>(x: unknown, ok: (v: Record<string, unknown>) => boolean): Record<string, T> {
+  if (!isObj(x)) return {};
+  return Object.fromEntries(Object.entries(x).filter(([, v]) => isObj(v) && ok(v))) as Record<string, T>;
+}
+
+/** Read saved progress field by field, falling back to defaults for anything malformed. */
+export function sanitize(raw: unknown): Progress {
+  if (!isObj(raw)) return DEFAULT;
+  const st = isObj(raw.streak) ? raw.streak : {};
+  return {
+    v: 1,
+    started: raw.started === true,
+    xp: Math.max(0, num(raw.xp, 0)),
+    completed: pick(raw.completed, (v) => typeof v.best === 'number'),
+    streak: { count: Math.max(0, num(st.count, 0)), last: isDay(st.last) ? st.last : null },
+    review: pick(raw.review, (v) => typeof v.box === 'number' && isDay(v.due)),
+    parts: pick(raw.parts, (v) => typeof v.done === 'number' && typeof v.right === 'number' && typeof v.total === 'number'),
+    interviews: pick(raw.interviews, (v) => typeof v.best === 'number'),
+    rank: Math.max(1, num(raw.rank, 1)),
+    demo: raw.demo === true,
+  };
+}
+
 function load(): Progress {
   try {
     const s = localStorage.getItem(KEY);
-    if (s) return { ...DEFAULT, ...JSON.parse(s) };
+    if (s) return sanitize(JSON.parse(s));
   } catch {}
   return DEFAULT;
 }
@@ -135,13 +163,25 @@ export function reviewAnswer(qid: string, correct: boolean) {
   });
 }
 
-export function finishInterview(roomId: string, score: number, xp: number) {
+/** An interview miss goes into review for today; right answers leave the review schedule alone. No XP here. */
+export function markMissed(qid: string) {
   const today = todayKey();
+  update((p) => ({ ...p, review: { ...p.review, [qid]: { box: 0, due: today } } }));
+}
+
+/**
+ * Record an interview. XP is paid only for improving on your best, so re-sits cannot farm it.
+ * Returns the XP actually paid.
+ */
+export function finishInterview(roomId: string, score: number, xpFor: (score: number) => number): number {
+  const today = todayKey();
+  const prevBest = get().interviews[roomId]?.best;
+  const paid = prevBest === undefined ? xpFor(score) : score > prevBest ? Math.max(0, xpFor(score) - xpFor(prevBest)) : 0;
   update((p) => {
-    const prev = p.interviews?.[roomId];
-    const interviews = { ...(p.interviews ?? {}), [roomId]: { best: Math.max(prev?.best ?? 0, score), at: today } };
-    return { ...p, interviews, xp: p.xp + xp, streak: { count: nextStreak(p.streak.last, p.streak.count, today), last: today } };
+    const interviews = { ...p.interviews, [roomId]: { best: Math.max(prevBest ?? 0, score), at: today } };
+    return { ...p, interviews, xp: p.xp + paid, streak: { count: nextStreak(p.streak.last, p.streak.count, today), last: today } };
   });
+  return paid;
 }
 
 export function finishReview() {
@@ -149,8 +189,15 @@ export function finishReview() {
   update((p) => ({ ...p, streak: { count: nextStreak(p.streak.last, p.streak.count, today), last: today } }));
 }
 
-export const dueReview = (p: Progress, today = todayKey()) =>
-  Object.entries(p.review).filter(([, r]) => r.due <= today).map(([id]) => id);
+/**
+ * Question ids due for review, weakest first (lowest box, then oldest due date).
+ * Pass `known` to drop ids that no longer exist in the content.
+ */
+export const dueReview = (p: Progress, known?: (id: string) => boolean, today = todayKey()) =>
+  Object.entries(p.review)
+    .filter(([id, r]) => r.due <= today && (!known || known(id)))
+    .sort(([, a], [, b]) => a.box - b.box || a.due.localeCompare(b.due))
+    .map(([id]) => id);
 
 export const liveStreak = (p: Progress) => (streakAlive(p.streak.last, todayKey()) ? p.streak.count : 0);
 export const didShiftToday = (p: Progress) => p.streak.last === todayKey();

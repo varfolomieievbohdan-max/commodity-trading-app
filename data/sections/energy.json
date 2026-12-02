@@ -101,7 +101,8 @@
       }
      ],
      "answer": "A",
-     "why": "Light sweet crude yields more gasoline and diesel and needs less sulphur removal."
+     "why": "Light sweet crude yields more gasoline and diesel and needs less sulphur removal.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -125,7 +126,8 @@
       }
      ],
      "answer": "A",
-     "why": "API rises as density falls. WTI Midland is around 42°; heavy Canadian crude is around 21°."
+     "why": "API rises as density falls. WTI Midland is around 42°; heavy Canadian crude is around 21°.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -149,7 +151,8 @@
       }
      ],
      "answer": "A",
-     "why": "The US made a record of about 13.6 mb/d, led by the Permian."
+     "why": "The US made a record of about 13.6 mb/d, led by the Permian.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -173,7 +176,8 @@
       }
      ],
      "answer": "A",
-     "why": "Roughly a fifth of world oil use, which is why its closure in 2026 was such a shock."
+     "why": "Roughly a fifth of world oil use, which is why its closure in 2026 was such a shock.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -197,7 +201,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cokers and crackers upgrade the heavy bottom of the barrel. Splitting by boiling range is the CDU's job."
+     "why": "Cokers and crackers upgrade the heavy bottom of the barrel. Splitting by boiling range is the CDU's job.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -221,7 +226,8 @@
       }
      ],
      "answer": "A",
-     "why": "Their crackers and cokers turn cheap heavy crude into high-value products, so the discount is their margin."
+     "why": "Their crackers and cokers turn cheap heavy crude into high-value products, so the discount is their margin.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -245,7 +251,8 @@
       }
      ],
      "answer": "A",
-     "why": "700 ÷ 7.45 = $93.96/bbl, minus $70 Brent gives about $23.96/bbl."
+     "why": "700 ÷ 7.45 = $93.96/bbl, minus $70 Brent gives about $23.96/bbl.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -269,7 +276,8 @@
       }
      ],
      "answer": "A",
-     "why": "With Gulf crude stuck, Asia bid up US, Brazilian and other Atlantic barrels."
+     "why": "With Gulf crude stuck, Asia bid up US, Brazilian and other Atlantic barrels.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -293,7 +301,8 @@
       }
      ],
      "answer": "A",
-     "why": "Without a coker or cracker the heavy residue stays heavy, so the cheap price may not be cheap enough."
+     "why": "Without a coker or cracker the heavy residue stays heavy, so the cheap price may not be cheap enough.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -317,31 +326,36 @@
       }
      ],
      "answer": "A",
-     "why": "A wide spread rewards complex refiners that can run heavy sour crude."
+     "why": "A wide spread rewards complex refiners that can run heavy sour crude.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Sweet crude has low sulphur.",
      "answer": "True",
-     "why": "Sweet means low sulphur; sour means high sulphur."
+     "why": "Sweet means low sulphur; sour means high sulphur.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "A simple hydroskimming refinery can turn most of its residue into diesel.",
      "answer": "False",
-     "why": "It has no conversion units, so residue leaves as fuel oil. Conversion needs a complex refinery."
+     "why": "It has no conversion units, so residue leaves as fuel oil. Conversion needs a complex refinery.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "China and India are among the world's largest crude importers.",
      "answer": "True",
-     "why": "Their buying decides where much Middle East, Russian and Atlantic crude goes."
+     "why": "Their buying decides where much Middle East, Russian and Atlantic crude goes.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "A crack spread measures the cost of shipping crude to a refinery.",
      "answer": "False",
-     "why": "It is product value minus crude cost, a rough refining margin. Freight is a separate input."
+     "why": "It is product value minus crude cost, a rough refining margin. Freight is a separate input.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -353,7 +367,8 @@
       "light",
       "waxy"
      ],
-     "why": "Sour crude needs more treatment, so it usually trades at a discount."
+     "why": "Sour crude needs more treatment, so it usually trades at a discount.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -365,7 +380,8 @@
       "FCC",
       "hydrotreater"
      ],
-     "why": "Every refinery has a crude distillation unit; complex ones add conversion units after it."
+     "why": "Every refinery has a crude distillation unit; complex ones add conversion units after it.",
+     "point": 3
     }
    ]
   },
@@ -481,7 +497,8 @@
       }
      ],
      "answer": "A",
-     "why": "Middle distillates sit between the light ends and the heavy residue."
+     "why": "Middle distillates sit between the light ends and the heavy residue.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -505,7 +522,8 @@
       }
      ],
      "answer": "A",
-     "why": "Crackers turn naphtha into ethylene and other building blocks; some is blended into gasoline."
+     "why": "Crackers turn naphtha into ethylene and other building blocks; some is blended into gasoline.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -529,7 +547,8 @@
       }
      ],
      "answer": "A",
-     "why": "Medium Range tankers are the workhorses of clean products. VLCCs and Suezmaxes carry crude; Q-Max carries LNG."
+     "why": "Medium Range tankers are the workhorses of clean products. VLCCs and Suezmaxes carry crude; Q-Max carries LNG.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -553,7 +572,8 @@
       }
      ],
      "answer": "A",
-     "why": "ECAs such as the North Sea, Baltic, North America and, since May 2025, the Mediterranean cap sulphur at 0.10%. Outside them the IMO 2020 global cap is 0.50%."
+     "why": "ECAs such as the North Sea, Baltic, North America and, since May 2025, the Mediterranean cap sulphur at 0.10%. Outside them the IMO 2020 global cap is 0.50%.",
+     "point": 5
     },
     {
      "type": "mc",
@@ -577,7 +597,8 @@
       }
      ],
      "answer": "A",
-     "why": "The crude ban came first, on 5 December 2022; products followed two months later."
+     "why": "The crude ban came first, on 5 December 2022; products followed two months later.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -601,7 +622,8 @@
       }
      ],
      "answer": "A",
-     "why": "Short voyages and refinery shortfalls in Latin America make it the natural outlet."
+     "why": "Short voyages and refinery shortfalls in Latin America make it the natural outlet.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -625,7 +647,8 @@
       }
      ],
      "answer": "A",
-     "why": "Summer grade costs more to make and demand is about to peak, so gasoline firms in spring."
+     "why": "Summer grade costs more to make and demand is about to peak, so gasoline firms in spring.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -649,7 +672,8 @@
       }
      ],
      "answer": "A",
-     "why": "Russian diesel used to be Europe's largest import source; the ban pulled in US, Indian and Middle East barrels."
+     "why": "Russian diesel used to be Europe's largest import source; the ban pulled in US, Indian and Middle East barrels.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -673,7 +697,8 @@
       }
      ],
      "answer": "A",
-     "why": "Scrubbers clean the exhaust, so the ship can burn cheaper HSFO and still comply."
+     "why": "Scrubbers clean the exhaust, so the ship can burn cheaper HSFO and still comply.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -697,31 +722,36 @@
       }
      ],
      "answer": "A",
-     "why": "US refiners ran hard and made record jet; Nigeria's Dangote also exported more."
+     "why": "US refiners ran hard and made record jet; Nigeria's Dangote also exported more.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Heating oil demand usually peaks in winter.",
      "answer": "True",
-     "why": "Cold weather lifts heating demand in the US Northeast and Europe."
+     "why": "Cold weather lifts heating demand in the US Northeast and Europe.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Refined products are mostly shipped on VLCCs.",
      "answer": "False",
-     "why": "Products move on MRs, LRs and barges. VLCCs are crude carriers."
+     "why": "Products move on MRs, LRs and barges. VLCCs are crude carriers.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "After the 2023 EU ban, Russian diesel largely found new buyers such as Turkey and Brazil.",
      "answer": "True",
-     "why": "Flows were rerouted rather than lost, on longer voyages."
+     "why": "Flows were rerouted rather than lost, on longer voyages.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Singapore is a small bunker port compared with Rotterdam.",
      "answer": "False",
-     "why": "Singapore is the world's largest bunkering port, with record sales in 2025."
+     "why": "Singapore is the world's largest bunkering port, with record sales in 2025.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -733,7 +763,8 @@
       "residue",
       "kerosene"
      ],
-     "why": "Bunker traders sell fuel to ships in ports such as Singapore, Rotterdam and Fujairah."
+     "why": "Bunker traders sell fuel to ships in ports such as Singapore, Rotterdam and Fujairah.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -745,7 +776,8 @@
       "API",
       "cetane"
      ],
-     "why": "Reid vapour pressure measures how easily gasoline evaporates; summer limits are tighter."
+     "why": "Reid vapour pressure measures how easily gasoline evaporates; summer limits are tighter.",
+     "point": 2
     }
    ]
   },
@@ -870,7 +902,8 @@
       }
      ],
      "answer": "A",
-     "why": "It is where many pipelines meet, and the delivery point for NYMEX natural gas futures."
+     "why": "It is where many pipelines meet, and the delivery point for NYMEX natural gas futures.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -894,7 +927,8 @@
       }
      ],
      "answer": "A",
-     "why": "NBP trades in pence per therm and Henry Hub in $/MMBtu."
+     "why": "NBP trades in pence per therm and Henry Hub in $/MMBtu.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -918,7 +952,8 @@
       }
      ],
      "answer": "A",
-     "why": "Moving gas is expensive and tied to routes, so arbitrage cannot close gaps as easily as in oil."
+     "why": "Moving gas is expensive and tied to routes, so arbitrage cannot close gaps as easily as in oil.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -942,7 +977,8 @@
       }
      ],
      "answer": "A",
-     "why": "The window replaced the fixed 1 November date, and deviations are allowed in difficult markets."
+     "why": "The window replaced the fixed 1 November date, and deviations are allowed in difficult markets.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -966,7 +1002,8 @@
       }
      ],
      "answer": "A",
-     "why": "That is roughly ten times normal levels, driven by Russian supply cuts."
+     "why": "That is roughly ten times normal levels, driven by Russian supply cuts.",
+     "point": 5
     },
     {
      "type": "mc",
@@ -990,7 +1027,8 @@
       }
      ],
      "answer": "A",
-     "why": "Spot and short-term deals were banned in 2026; long-term contracts follow from 1 January 2027."
+     "why": "Spot and short-term deals were banned in 2026; long-term contracts follow from 1 January 2027.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1014,7 +1052,8 @@
       }
      ],
      "answer": "A",
-     "why": "The €8 spread beats the €5 cost, locking in about €3/MWh."
+     "why": "The €8 spread beats the €5 cost, locking in about €3/MWh.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1038,7 +1077,8 @@
       }
      ],
      "answer": "A",
-     "why": "Gas is stranded in West Texas, so local basis collapses until new pipes open."
+     "why": "Gas is stranded in West Texas, so local basis collapses until new pipes open.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1062,7 +1102,8 @@
       }
      ],
      "answer": "A",
-     "why": "Low stocks mean Europe must outbid Asia for flexible cargoes all winter."
+     "why": "Low stocks mean Europe must outbid Asia for flexible cargoes all winter.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1086,31 +1127,36 @@
       }
      ],
      "answer": "A",
-     "why": "Henry Hub reflects cheap domestic shale; TTF reflects the cost of pulling in imported LNG."
+     "why": "Henry Hub reflects cheap domestic shale; TTF reflects the cost of pulling in imported LNG.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "TTF and NBP are virtual hubs: gas anywhere in the national grid can change hands there.",
      "answer": "True",
-     "why": "Unlike Henry Hub, they are not a single physical location."
+     "why": "Unlike Henry Hub, they are not a single physical location.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Gas is usually injected into storage in winter and withdrawn in summer.",
      "answer": "False",
-     "why": "It is the reverse: inject when demand is low in summer, withdraw in winter."
+     "why": "It is the reverse: inject when demand is low in summer, withdraw in winter.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "In 2025 the EU loosened the storage rules, allowing deviations from the 90% target in difficult markets.",
      "answer": "True",
-     "why": "Regulation (EU) 2025/1733 extended the rules to the end of 2027 with more flexibility."
+     "why": "Regulation (EU) 2025/1733 extended the rules to the end of 2027 with more flexibility.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Since 2022 Europe has replaced most lost Russian pipeline gas with coal.",
      "answer": "False",
-     "why": "Coal helped briefly, but LNG imports and lower demand did most of the work."
+     "why": "Coal helped briefly, but LNG imports and lower demand did most of the work.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -1122,7 +1168,8 @@
       "regasification",
       "nomination"
      ],
-     "why": "Injection season runs roughly April to October."
+     "why": "Injection season runs roughly April to October.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -1134,7 +1181,8 @@
       "barrels",
       "tonnes"
      ],
-     "why": "Use it to convert TTF in €/MWh into $/MMBtu."
+     "why": "Use it to convert TTF in €/MWh into $/MMBtu.",
+     "point": 1
     }
    ]
   },
@@ -1247,7 +1295,8 @@
       }
      ],
      "answer": "A",
-     "why": "At -162°C methane is liquid at normal pressure. LPG liquefies at about -42°C."
+     "why": "At -162°C methane is liquid at normal pressure. LPG liquefies at about -42°C.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1271,7 +1320,8 @@
       }
      ],
      "answer": "A",
-     "why": "Liquefaction plants cost billions and take years to build, so new trains set future supply."
+     "why": "Liquefaction plants cost billions and take years to build, so new trains set future supply.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1295,7 +1345,8 @@
       }
      ],
      "answer": "A",
-     "why": "The buyer lifts at the loading port and controls the voyage and destination."
+     "why": "The buyer lifts at the loading port and controls the voyage and destination.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1319,7 +1370,8 @@
       }
      ],
      "answer": "A",
-     "why": "Golden Pass, owned by QatarEnergy and ExxonMobil, is in Texas. Sabine Pass started in 2016."
+     "why": "Golden Pass, owned by QatarEnergy and ExxonMobil, is in Texas. Sabine Pass started in 2016.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1343,7 +1395,8 @@
       }
      ],
      "answer": "A",
-     "why": "From 77 Mtpa today. 437 Mt was total world LNG trade in 2025."
+     "why": "From 77 Mtpa today. 437 Mt was total world LNG trade in 2025.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1367,7 +1420,8 @@
       }
      ],
      "answer": "A",
-     "why": "The buyer can send each cargo wherever the netback is best."
+     "why": "The buyer can send each cargo wherever the netback is best.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1391,7 +1445,8 @@
       }
      ],
      "answer": "A",
-     "why": "Some LNG warms and evaporates every day; contracts allow for it."
+     "why": "Some LNG warms and evaporates every day; contracts allow for it.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -1415,7 +1470,8 @@
       }
      ],
      "answer": "A",
-     "why": "Asia nets 15.5 - 1.0 = $14.5 against Europe's $14.7. Compare netbacks, not headline prices."
+     "why": "Asia nets 15.5 - 1.0 = $14.5 against Europe's $14.7. Compare netbacks, not headline prices.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1439,7 +1495,8 @@
       }
      ],
      "answer": "A",
-     "why": "Losing Qatari supply sends Asian and European buyers after the same flexible cargoes."
+     "why": "Losing Qatari supply sends Asian and European buyers after the same flexible cargoes.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1463,31 +1520,36 @@
       }
      ],
      "answer": "A",
-     "why": "Under DES the seller carries the voyage until delivery at the buyer's terminal."
+     "why": "Under DES the seller carries the voyage until delivery at the buyer's terminal.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "LNG takes up about 1/600 of the volume of the gas.",
      "answer": "True",
-     "why": "That shrinkage is what makes shipping gas economic."
+     "why": "That shrinkage is what makes shipping gas economic.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "The US was the world's largest LNG exporter in 2025.",
      "answer": "True",
-     "why": "It led Australia and Qatar, at about 15 Bcf/d."
+     "why": "It led Australia and Qatar, at about 15 Bcf/d.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Under DES, the buyer carries the risk during the sea voyage.",
      "answer": "False",
-     "why": "Under DES the seller carries it. Under FOB the buyer does."
+     "why": "Under DES the seller carries it. Under FOB the buyer does.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "An Iranian strike in 2026 knocked out about half of Qatar's LNG capacity.",
      "answer": "False",
-     "why": "It hit two trains, about 17% of capacity, with repairs expected to take years."
+     "why": "It hit two trains, about 17% of capacity, with repairs expected to take years.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1499,7 +1561,8 @@
       "boil-off",
       "fractionation"
      ],
-     "why": "Regas terminals, including floating ones, warm LNG and send gas into the grid."
+     "why": "Regas terminals, including floating ones, warm LNG and send gas into the grid.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -1511,7 +1574,8 @@
       "ullage",
       "flash"
      ],
-     "why": "The heel is LNG kept aboard on purpose to keep tanks cold."
+     "why": "The heel is LNG kept aboard on purpose to keep tanks cold.",
+     "point": 1
     }
    ]
   },
@@ -1607,7 +1671,8 @@
       }
      ],
      "answer": "A",
-     "why": "The ISO dispatches plants and runs the day-ahead and real-time markets."
+     "why": "The ISO dispatches plants and runs the day-ahead and real-time markets.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1631,7 +1696,8 @@
       }
      ],
      "answer": "A",
-     "why": "SDAC moved from 24 hourly prices to 96 quarter-hour prices a day."
+     "why": "SDAC moved from 24 hourly prices to 96 quarter-hour prices a day.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1655,7 +1721,8 @@
       }
      ],
      "answer": "A",
-     "why": "All dispatched plants earn the price of the marginal plant."
+     "why": "All dispatched plants earn the price of the marginal plant.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1679,7 +1746,8 @@
       }
      ],
      "answer": "A",
-     "why": "Subsidies, contracts or start-up costs make some plants run even at negative prices."
+     "why": "Subsidies, contracts or start-up costs make some plants run even at negative prices.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1703,7 +1771,8 @@
       }
      ],
      "answer": "A",
-     "why": "Texas runs its own grid, so it cannot import much power in a crisis."
+     "why": "Texas runs its own grid, so it cannot import much power in a crisis.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -1727,7 +1796,8 @@
       }
      ],
      "answer": "A",
-     "why": "Corporates and utilities use PPAs to buy wind and solar output for years."
+     "why": "Corporates and utilities use PPAs to buy wind and solar output for years.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1751,7 +1821,8 @@
       }
      ],
      "answer": "A",
-     "why": "Low demand and a flood of zero-cost renewables push prices down."
+     "why": "Low demand and a flood of zero-cost renewables push prices down.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1775,7 +1846,8 @@
       }
      ],
      "answer": "A",
-     "why": "In an energy-only market, scarcity shows up as price spikes."
+     "why": "In an energy-only market, scarcity shows up as price spikes.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1799,7 +1871,8 @@
       }
      ],
      "answer": "A",
-     "why": "Batteries arbitrage the daily price shape that solar creates."
+     "why": "Batteries arbitrage the daily price shape that solar creates.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1823,31 +1896,36 @@
       }
      ],
      "answer": "A",
-     "why": "Gas sets much US power, so gas and power books sit side by side in Houston."
+     "why": "Gas sets much US power, so gas and power books sit side by side in Houston.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Power prices can move from negative to thousands of dollars per MWh in the same day.",
      "answer": "True",
-     "why": "With little storage, real-time prices react to every surprise in supply and demand."
+     "why": "With little storage, real-time prices react to every surprise in supply and demand.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "In Europe, gas plants often set the power price because they are the marginal plant.",
      "answer": "True",
-     "why": "That is why TTF and European power prices move together."
+     "why": "That is why TTF and European power prices move together.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Germany had fewer negative-price hours in 2025 than in 2024.",
      "answer": "False",
-     "why": "It had 573 in 2025, up from 457, as solar kept growing."
+     "why": "It had 573 in 2025, up from 457, as solar kept growing.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "ERCOT's peak demand record still dates from 2023.",
      "answer": "False",
-     "why": "Demand set a new record above 91 GW in July 2026."
+     "why": "Demand set a new record above 91 GW in July 2026.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1859,7 +1937,8 @@
       "load",
       "spark"
      ],
-     "why": "The merit order explains why the marginal plant sets the price."
+     "why": "The merit order explains why the marginal plant sets the price.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -1871,7 +1950,8 @@
       "SBLC",
       "LOI"
      ],
-     "why": "A power purchase agreement, often signed for 10 years or more."
+     "why": "A power purchase agreement, often signed for 10 years or more.",
+     "point": 5
     }
    ]
   },
@@ -1983,7 +2063,8 @@
       }
      ],
      "answer": "A",
-     "why": "About 6.6 mb/d of 13.6 mb/d, or 48%."
+     "why": "About 6.6 mb/d of 13.6 mb/d, or 48%.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2007,7 +2088,8 @@
       }
      ],
      "answer": "A",
-     "why": "New wells must keep coming to hold output, so drilling follows price within months."
+     "why": "New wells must keep coming to hold output, so drilling follows price within months.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2031,7 +2113,8 @@
       }
      ],
      "answer": "A",
-     "why": "WTI futures deliver there, so Cushing stocks drive WTI time spreads."
+     "why": "WTI futures deliver there, so Cushing stocks drive WTI time spreads.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2055,7 +2138,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Louisiana Offshore Oil Port is deep-water. Texas ports part-load VLCCs and top up offshore."
+     "why": "The Louisiana Offshore Oil Port is deep-water. Texas ports part-load VLCCs and top up offshore.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2079,7 +2163,8 @@
       }
      ],
      "answer": "A",
-     "why": "13.6 mb/d is total production. Exports were about 4 mb/d, down slightly from 2024."
+     "why": "13.6 mb/d is total production. Exports were about 4 mb/d, down slightly from 2024.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2103,7 +2188,8 @@
       }
      ],
      "answer": "A",
-     "why": "It shows US stocks, Cushing, refinery runs, imports and exports. COT and the rig count come out on Fridays."
+     "why": "It shows US stocks, Cushing, refinery runs, imports and exports. COT and the rig count come out on Fridays.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -2127,7 +2213,8 @@
       }
      ],
      "answer": "A",
-     "why": "Scarce barrels at the delivery point make prompt WTI dearer than later months."
+     "why": "Scarce barrels at the delivery point make prompt WTI dearer than later months.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -2151,7 +2238,8 @@
       }
      ],
      "answer": "A",
-     "why": "Associated gas comes out with the oil, so the oil revenue carries the loss on gas."
+     "why": "Associated gas comes out with the oil, so the oil revenue carries the loss on gas.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2175,7 +2263,8 @@
       }
      ],
      "answer": "A",
-     "why": "Longs who could not take delivery had to pay to exit."
+     "why": "Longs who could not take delivery had to pay to exit.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -2199,31 +2288,36 @@
       }
      ],
      "answer": "A",
-     "why": "Cokers and crackers turn discounted heavy crude into high-value products."
+     "why": "Cokers and crackers turn discounted heavy crude into high-value products.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "The US is both the world's largest crude producer and largest LNG exporter.",
      "answer": "True",
-     "why": "Both titles held in 2025, and the 2026 crisis made the US the key swing supplier."
+     "why": "Both titles held in 2025, and the 2026 crisis made the US the key swing supplier.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Most US crude exports leave from the East Coast.",
      "answer": "False",
-     "why": "They leave from the Gulf Coast, led by Corpus Christi and Houston."
+     "why": "They leave from the Gulf Coast, led by Corpus Christi and Houston.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Waha gas prices can turn negative when Permian pipelines are full.",
      "answer": "True",
-     "why": "Stranded associated gas has nowhere to go until new pipes open."
+     "why": "Stranded associated gas has nowhere to go until new pipes open.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Gulf Coast refineries are mostly simple hydroskimmers.",
      "answer": "False",
-     "why": "They are mostly complex, built to run heavy sour crude."
+     "why": "They are mostly complex, built to run heavy sour crude.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -2235,7 +2329,8 @@
       "sour",
       "residue"
      ],
-     "why": "Permian gas output rises with oil drilling, whatever the gas price."
+     "why": "Permian gas output rises with oil drilling, whatever the gas price.",
+     "point": 2
     },
     {
      "type": "fill",
@@ -2247,7 +2342,8 @@
       "Midland",
       "Henry Hub"
      ],
-     "why": "Cushing and Midland are inland hubs; Henry Hub is a gas hub."
+     "why": "Cushing and Midland are inland hubs; Henry Hub is a gas hub.",
+     "point": 3
     }
    ]
   },
@@ -2359,7 +2455,8 @@
       }
      ],
      "answer": "A",
-     "why": "US crude delivered to Rotterdam now often sets Dated Brent."
+     "why": "US crude delivered to Rotterdam now often sets Dated Brent.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2383,7 +2480,8 @@
       }
      ],
      "answer": "A",
-     "why": "It travels through Russia by pipeline, so it needs careful sanctions checks even though it is not Russian."
+     "why": "It travels through Russia by pipeline, so it needs careful sanctions checks even though it is not Russian.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2407,7 +2505,8 @@
       }
      ],
      "answer": "A",
-     "why": "Africa's largest refinery, it buys crude that used to be exported and sells products that used to be imported."
+     "why": "Africa's largest refinery, it buys crude that used to be exported and sells products that used to be imported.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2431,7 +2530,8 @@
       }
      ],
      "answer": "A",
-     "why": "OSPs are differentials to a benchmark such as Dubai/Oman, set each month by the NOC."
+     "why": "OSPs are differentials to a benchmark such as Dubai/Oman, set each month by the NOC.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2455,7 +2555,8 @@
       }
      ],
      "answer": "A",
-     "why": "Discounted Urals and other grades moved east and south."
+     "why": "Discounted Urals and other grades moved east and south.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -2479,7 +2580,8 @@
       }
      ],
      "answer": "A",
-     "why": "Set in January 2026 at 15% below the average Urals price. In July 2026 the EU froze it at $44.10 for a year instead of raising it. The US still applies $60."
+     "why": "Set in January 2026 at 15% below the average Urals price. In July 2026 the EU froze it at $44.10 for a year instead of raising it. The US still applies $60.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2503,7 +2605,8 @@
       }
      ],
      "answer": "A",
-     "why": "WAF light sweet crude is a classic Atlantic grade sold to Europe and Asia."
+     "why": "WAF light sweet crude is a classic Atlantic grade sold to Europe and Asia.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2527,7 +2630,8 @@
       }
      ],
      "answer": "A",
-     "why": "Compliance comes before price. Even CPC Blend, which is Kazakh, needs checks because it loads in Russia."
+     "why": "Compliance comes before price. Even CPC Blend, which is Kazakh, needs checks because it loads in Russia.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -2551,7 +2655,8 @@
       }
      ],
      "answer": "A",
-     "why": "The East-West pipeline carries crude across the kingdom to Yanbu, bypassing Hormuz."
+     "why": "The East-West pipeline carries crude across the kingdom to Yanbu, bypassing Hormuz.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2575,31 +2680,36 @@
       }
      ],
      "answer": "A",
-     "why": "A wide EFS makes Brent-linked crude dear for Asian buyers, so the arb east closes."
+     "why": "A wide EFS makes Brent-linked crude dear for Asian buyers, so the arb east closes.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Kurdish crude exports through the Kirkuk-Ceyhan pipeline restarted in September 2025 after a halt of about two and a half years.",
      "answer": "True",
-     "why": "Flows restarted on 27 September 2025, adding sour barrels to the Mediterranean."
+     "why": "Flows restarted on 27 September 2025, adding sour barrels to the Mediterranean.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Since 2022 the big Geneva houses have been the main shippers of Russian crude to India.",
      "answer": "False",
-     "why": "They stepped back; much of the trade moved to less known traders and a shadow fleet."
+     "why": "They stepped back; much of the trade moved to less known traders and a shadow fleet.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Johan Sverdrup is part of the Dated Brent basket.",
      "answer": "False",
-     "why": "It is Norway's biggest field but medium sour and not in the basket."
+     "why": "It is Norway's biggest field but medium sour and not in the basket.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "In November 2025 Gunvor dropped its bid for Lukoil's foreign assets after the US Treasury opposed it.",
      "answer": "True",
-     "why": "The Treasury called Gunvor the 'Kremlin's puppet', and Gunvor withdrew."
+     "why": "The Treasury called Gunvor the 'Kremlin's puppet', and Gunvor withdrew.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -2611,7 +2721,8 @@
       "cap",
       "book"
      ],
-     "why": "They often have opaque owners and weak insurance, a risk for everyone at sea."
+     "why": "They often have opaque owners and weak insurance, a risk for everyone at sea.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -2623,7 +2734,8 @@
       "Basrah",
       "Ceyhan"
      ],
-     "why": "Fujairah, on the Gulf of Oman, is also a big storage and bunkering hub."
+     "why": "Fujairah, on the Gulf of Oman, is also a big storage and bunkering hub.",
+     "point": 3
     }
    ]
   },
@@ -2727,7 +2839,8 @@
       }
      ],
      "answer": "A",
-     "why": "The annual contract quantity is the base volume; the ADP then schedules it."
+     "why": "The annual contract quantity is the base volume; the ADP then schedules it.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2751,7 +2864,8 @@
       }
      ],
      "answer": "A",
-     "why": "With an MSPA signed, each spot deal only needs a short confirmation."
+     "why": "With an MSPA signed, each spot deal only needs a short confirmation.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2775,7 +2889,8 @@
       }
      ],
      "answer": "A",
-     "why": "It fixes dates, cargoes and ships for the contract year."
+     "why": "It fixes dates, cargoes and ships for the contract year.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2799,7 +2914,8 @@
       }
      ],
      "answer": "A",
-     "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway."
+     "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2823,7 +2939,8 @@
       }
      ],
      "answer": "A",
-     "why": "Slopes apply to a lagged Brent average, so oil-indexed LNG reacts to oil with a delay."
+     "why": "Slopes apply to a lagged Brent average, so oil-indexed LNG reacts to oil with a delay.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2847,7 +2964,8 @@
       }
      ],
      "answer": "A",
-     "why": "A moved ADP slot affects the ship schedule, loading berth and storage at both ends."
+     "why": "A moved ADP slot affects the ship schedule, loading berth and storage at both ends.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -2871,7 +2989,8 @@
       }
      ],
      "answer": "A",
-     "why": "The fixed fee is owed whether or not the cargo lifts. It is why US projects could be financed."
+     "why": "The fixed fee is owed whether or not the cargo lifts. It is why US projects could be financed.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2895,7 +3014,8 @@
       }
      ],
      "answer": "A",
-     "why": "Many DES deals allow diversion with an agreed profit split."
+     "why": "Many DES deals allow diversion with an agreed profit split.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2919,31 +3039,36 @@
       }
      ],
      "answer": "A",
-     "why": "Oil-indexed: $10.50. US: 4.03 + 2.50 + 2.00 = $8.53."
+     "why": "Oil-indexed: $10.50. US: 4.03 + 2.50 + 2.00 = $8.53.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Take-or-pay protects the LNG project because buyers pay even if they do not lift.",
      "answer": "True",
-     "why": "That steady income is what lenders finance."
+     "why": "That steady income is what lenders finance.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "US FOB LNG cargoes usually carry strict destination clauses.",
      "answer": "False",
-     "why": "US offtake is mostly destination-free, which portfolio players value."
+     "why": "US offtake is mostly destination-free, which portfolio players value.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "In 2020 buyers cancelled more than 100 US LNG cargoes but kept paying fixed fees.",
      "answer": "True",
-     "why": "Cancellations cut US output that summer, but terminal revenue held up."
+     "why": "Cancellations cut US output that summer, but terminal revenue held up.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "An MSPA commits both sides to deliver a fixed volume every year.",
      "answer": "False",
-     "why": "An MSPA is only a framework; volume is set cargo by cargo in confirmations."
+     "why": "An MSPA is only a framework; volume is set cargo by cargo in confirmations.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -2955,7 +3080,8 @@
       "MSPA",
       "SPA"
      ],
-     "why": "The ACQ sets the volume; the ADP spreads it across the year."
+     "why": "The ACQ sets the volume; the ADP spreads it across the year.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -2967,7 +3093,8 @@
       "basis",
       "spread"
      ],
-     "why": "A 12.5% slope means $10 of LNG for every $80 of Brent, before the constant."
+     "why": "A 12.5% slope means $10 of LNG for every $80 of Brent, before the constant.",
+     "point": 4
     }
    ]
   },
@@ -3088,7 +3215,8 @@
       }
      ],
      "answer": "A",
-     "why": "Brent is the Atlantic benchmark; Dubai/Oman is the East of Suez one."
+     "why": "Brent is the Atlantic benchmark; Dubai/Oman is the East of Suez one.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -3112,7 +3240,8 @@
       }
      ],
      "answer": "A",
-     "why": "20 partials make a 500,000-barrel cargo."
+     "why": "20 partials make a 500,000-barrel cargo.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -3136,7 +3265,8 @@
       }
      ],
      "answer": "A",
-     "why": "The basket is Dubai, Oman, Upper Zakum, al-Shaheen and Murban. WTI Midland is in Dated Brent."
+     "why": "The basket is Dubai, Oman, Upper Zakum, al-Shaheen and Murban. WTI Midland is in Dated Brent.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -3160,7 +3290,8 @@
       }
      ],
      "answer": "A",
-     "why": "IFAD launched them in 2021; Oman futures trade on GME."
+     "why": "IFAD launched them in 2021; Oman futures trade on GME.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -3184,7 +3315,8 @@
       }
      ],
      "answer": "A",
-     "why": "Saudi sales to Europe and the US use other benchmarks."
+     "why": "Saudi sales to Europe and the US use other benchmarks.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -3208,7 +3340,8 @@
       }
      ],
      "answer": "A",
-     "why": "Convergence turns paper partials into a real 500 kb cargo; the seller picks the grade."
+     "why": "Convergence turns paper partials into a real 500 kb cargo; the seller picks the grade.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -3232,7 +3365,8 @@
       }
      ],
      "answer": "A",
-     "why": "A higher OSP makes term Saudi barrels dearer, so spot alternatives look better."
+     "why": "A higher OSP makes term Saudi barrels dearer, so spot alternatives look better.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -3256,7 +3390,8 @@
       }
      ],
      "answer": "A",
-     "why": "A narrow EFS makes Brent-linked barrels cheaper against Dubai-linked ones."
+     "why": "A narrow EFS makes Brent-linked barrels cheaper against Dubai-linked ones.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -3280,31 +3415,36 @@
       }
      ],
      "answer": "A",
-     "why": "Unconverged partials settle financially at the month-end assessment."
+     "why": "Unconverged partials settle financially at the month-end assessment.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "The seller of a converged Dubai cargo chooses which basket grade to deliver.",
      "answer": "True",
-     "why": "So the cheapest deliverable grade tends to set the Dubai price."
+     "why": "So the cheapest deliverable grade tends to set the Dubai price.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Murban futures trade on NYMEX.",
      "answer": "False",
-     "why": "They trade on ICE Futures Abu Dhabi."
+     "why": "They trade on ICE Futures Abu Dhabi.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "A narrow Brent-Dubai EFS helps Atlantic Basin crude compete in Asia.",
      "answer": "True",
-     "why": "Brent-linked crude becomes cheaper relative to Dubai-linked crude."
+     "why": "Brent-linked crude becomes cheaper relative to Dubai-linked crude.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Saudi OSPs to Asia are fixed once a year.",
      "answer": "False",
-     "why": "They are set monthly, usually early in the month."
+     "why": "They are set monthly, usually early in the month.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -3316,7 +3456,8 @@
       "roll",
       "net"
      ],
-     "why": "Convergence is how the paper window becomes physical."
+     "why": "Convergence is how the paper window becomes physical.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -3328,7 +3469,8 @@
       "ADP",
       "MOC"
      ],
-     "why": "Official selling price, a differential to a benchmark such as Oman/Dubai."
+     "why": "Official selling price, a differential to a benchmark such as Oman/Dubai.",
+     "point": 3
     }
    ]
   }

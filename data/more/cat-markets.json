@@ -22,7 +22,8 @@
     }
    ],
    "answer": "A",
-   "why": "Refiners are the buyers of crude, so their runs are crude demand."
+   "why": "Refiners are the buyers of crude, so their runs are crude demand.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -46,7 +47,8 @@
     }
    ],
    "answer": "A",
-   "why": "Smelters consume concentrate; mine output is the supply side."
+   "why": "Smelters consume concentrate; mine output is the supply side.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -70,7 +72,8 @@
     }
    ],
    "answer": "A",
-   "why": "Draws tighten the prompt, so it trades above later months."
+   "why": "Draws tighten the prompt, so it trades above later months.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -94,7 +97,8 @@
     }
    ],
    "answer": "A",
-   "why": "EIA's Wednesday report gives US crude and product stocks, runs and trade."
+   "why": "EIA's Wednesday report gives US crude and product stocks, runs and trade.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -118,7 +122,8 @@
     }
    ],
    "answer": "A",
-   "why": "The same tonnes or barrels mean more when demand is lower."
+   "why": "The same tonnes or barrels mean more when demand is lower.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -142,7 +147,8 @@
     }
    ],
    "answer": "A",
-   "why": "The prompt is where stocks are drawn or built, so near spreads move first."
+   "why": "The prompt is where stocks are drawn or built, so near spreads move first.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -166,7 +172,8 @@
     }
    ],
    "answer": "A",
-   "why": "Lost runs mean the refinery buys less crude; product cracks usually firm."
+   "why": "Lost runs mean the refinery buys less crude; product cracks usually firm.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -190,7 +197,8 @@
     }
    ],
    "answer": "A",
-   "why": "Physical trading below paper signals more prompt barrels than buyers want."
+   "why": "Physical trading below paper signals more prompt barrels than buyers want.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -214,7 +222,8 @@
     }
    ],
    "answer": "A",
-   "why": "Stocks are the scorecard. If they disagree, supply or demand estimates are wrong."
+   "why": "Stocks are the scorecard. If they disagree, supply or demand estimates are wrong.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -238,31 +247,36 @@
     }
    ],
    "answer": "A",
-   "why": "Turnarounds take refineries offline, so they buy less crude for a few weeks."
+   "why": "Turnarounds take refineries offline, so they buy less crude for a few weeks.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "A refinery outage is bullish for both crude and products in that region.",
    "answer": "False",
-   "why": "It cuts crude demand (bearish crude) and product supply (bullish products)."
+   "why": "It cuts crude demand (bearish crude) and product supply (bullish products).",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Inventories are where a surplus or deficit becomes visible.",
    "answer": "True",
-   "why": "A surplus builds stocks and a deficit draws them."
+   "why": "A surplus builds stocks and a deficit draws them.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "Contango usually appears when stocks are building.",
    "answer": "True",
-   "why": "Ample prompt supply pushes prompt prices below later months, which pays for storage."
+   "why": "Ample prompt supply pushes prompt prices below later months, which pays for storage.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "A good market view never needs to say what would change it.",
    "answer": "False",
-   "why": "Interviewers and traders want the risk to your view and the signal you would watch."
+   "why": "Interviewers and traders want the risk to your view and the signal you would watch.",
+   "point": 4
   },
   {
    "type": "fill",
@@ -274,7 +288,8 @@
     "500",
     "150"
    ],
-   "why": "0.5 x 100 = 50 million barrels."
+   "why": "0.5 x 100 = 50 million barrels.",
+   "point": 1
   },
   {
    "type": "fill",
@@ -286,7 +301,8 @@
     "stocks",
     "exports"
    ],
-   "why": "Runs are how much crude refiners process."
+   "why": "Runs are how much crude refiners process.",
+   "point": 0
   }
  ],
  "15.2": [
@@ -312,7 +328,8 @@
     }
    ],
    "answer": "A",
-   "why": "It created OPEC+, bringing Russia and other non-OPEC producers into coordinated cuts."
+   "why": "It created OPEC+, bringing Russia and other non-OPEC producers into coordinated cuts.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -336,7 +353,8 @@
     }
    ],
    "answer": "A",
-   "why": "The UAE announced the exit on 28 April 2026. Angola had left OPEC earlier, in 2024."
+   "why": "The UAE announced the exit on 28 April 2026. Angola had left OPEC earlier, in 2024.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -360,7 +378,8 @@
     }
    ],
    "answer": "A",
-   "why": "It endorsed the capacity assessment but pushed 2027 output levels to the 6 June 2027 meeting."
+   "why": "It endorsed the capacity assessment but pushed 2027 output levels to the 6 June 2027 meeting.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -384,7 +403,8 @@
     }
    ],
    "answer": "A",
-   "why": "The 2.2 mb/d layer went in 2025 and the 1.65 mb/d layer by September 2026."
+   "why": "The 2.2 mb/d layer went in 2025 and the 1.65 mb/d layer by September 2026.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -408,7 +428,8 @@
     }
    ],
    "answer": "A",
-   "why": "It is production capacity, not stocks, usually measured as what can come on within weeks."
+   "why": "It is production capacity, not stocks, usually measured as what can come on within weeks.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -432,7 +453,8 @@
     }
    ],
    "answer": "A",
-   "why": "Rigs must be hired, wells drilled and completed, so output follows price by months."
+   "why": "Rigs must be hired, wells drilled and completed, so output follows price by months.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -456,7 +478,8 @@
     }
    ],
    "answer": "A",
-   "why": "Pledges are not barrels. Ship-tracking and surveys show what actually left port."
+   "why": "Pledges are not barrels. Ship-tracking and surveys show what actually left port.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -480,7 +503,8 @@
     }
    ],
    "answer": "A",
-   "why": "Spare barrels need a route to market; the strait was effectively closed."
+   "why": "Spare barrels need a route to market; the strait was effectively closed.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -504,7 +528,8 @@
     }
    ],
    "answer": "A",
-   "why": "Fewer rigs today mean fewer new wells and weaker output some months later."
+   "why": "Fewer rigs today mean fewer new wells and weaker output some months later.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -528,31 +553,36 @@
     }
    ],
    "answer": "A",
-   "why": "Prices move on surprise: the gap between the decision and what the market expected."
+   "why": "Prices move on surprise: the gap between the decision and what the market expected.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "OPEC quotas and actual production are always the same.",
    "answer": "False",
-   "why": "Members can under- or overproduce; desks track actual output."
+   "why": "Members can under- or overproduce; desks track actual output.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "Most of the world's spare oil capacity sits in Saudi Arabia and other Gulf producers.",
    "answer": "True",
-   "why": "That is why a Hormuz closure traps much of it."
+   "why": "That is why a Hormuz closure traps much of it.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "The UAE stayed in OPEC+ after leaving OPEC.",
    "answer": "False",
-   "why": "It left both OPEC and OPEC+ from 1 May 2026."
+   "why": "It left both OPEC and OPEC+ from 1 May 2026.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "US shale output can respond to higher prices, but with a lag of months.",
    "answer": "True",
-   "why": "Drilling and completing wells takes time."
+   "why": "Drilling and completing wells takes time.",
+   "point": 4
   },
   {
    "type": "fill",
@@ -564,7 +594,8 @@
     "strategic",
     "seasonal"
    ],
-   "why": "Compensation cuts make up for past overproduction."
+   "why": "Compensation cuts make up for past overproduction.",
+   "point": 5
   },
   {
    "type": "fill",
@@ -576,7 +607,8 @@
     "2016",
     "1945"
    ],
-   "why": "It was founded in Baghdad in 1960; OPEC+ followed in 2016."
+   "why": "It was founded in Baghdad in 1960; OPEC+ followed in 2016.",
+   "point": 0
   }
  ],
  "15.3": [
@@ -602,7 +634,8 @@
     }
    ],
    "answer": "A",
-   "why": "China is by far the largest copper consumer, at more than half of world demand."
+   "why": "China is by far the largest copper consumer, at more than half of world demand.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -626,7 +659,8 @@
     }
    ],
    "answer": "A",
-   "why": "Teapots are independent, mostly in Shandong province."
+   "why": "Teapots are independent, mostly in Shandong province.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -650,7 +684,8 @@
     }
    ],
    "answer": "A",
-   "why": "The Ministry of Commerce issues crude import quotas to non-state importers."
+   "why": "The Ministry of Commerce issues crude import quotas to non-state importers.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -674,7 +709,8 @@
     }
    ],
    "answer": "A",
-   "why": "Sanctioned grades trade at discounts that suit price-sensitive teapots."
+   "why": "Sanctioned grades trade at discounts that suit price-sensitive teapots.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -698,7 +734,8 @@
     }
    ],
    "answer": "A",
-   "why": "India's growing economy and vehicle fleet drive demand while China's growth slows."
+   "why": "India's growing economy and vehicle fleet drive demand while China's growth slows.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -722,7 +759,8 @@
     }
    ],
    "answer": "A",
-   "why": "Fewer new buildings mean less wiring and plumbing; EVs and grids add demand."
+   "why": "Fewer new buildings mean less wiring and plumbing; EVs and grids add demand.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -746,7 +784,8 @@
     }
    ],
    "answer": "A",
-   "why": "With little quota left, teapots buy less until the next year's batch is issued."
+   "why": "With little quota left, teapots buy less until the next year's batch is issued.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -770,7 +809,8 @@
     }
    ],
    "answer": "A",
-   "why": "The IMF noted that Chinese commercial and strategic stocks helped absorb the shock."
+   "why": "The IMF noted that Chinese commercial and strategic stocks helped absorb the shock.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -794,7 +834,8 @@
     }
    ],
    "answer": "A",
-   "why": "High premiums and falling local stocks show strong Chinese import demand."
+   "why": "High premiums and falling local stocks show strong Chinese import demand.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -818,31 +859,36 @@
     }
    ],
    "answer": "A",
-   "why": "Indian refiners buy from many origins, so tenders are chances to place cargoes."
+   "why": "Indian refiners buy from many origins, so tenders are chances to place cargoes.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "China is the world's largest crude oil importer.",
    "answer": "True",
-   "why": "Its imports run at around 11 mb/d."
+   "why": "Its imports run at around 11 mb/d.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "Teapot refiners can import as much crude as they like.",
    "answer": "False",
-   "why": "They need import quotas from the state."
+   "why": "They need import quotas from the state.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "EVs, grids and solar have added to Chinese copper demand.",
    "answer": "True",
-   "why": "They offset part of the fall in property demand."
+   "why": "They offset part of the fall in property demand.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "India is the world's largest oil consumer.",
    "answer": "False",
-   "why": "It is third, after the US and China."
+   "why": "It is third, after the US and China.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -854,7 +900,8 @@
     "Sichuan",
     "Yunnan"
    ],
-   "why": "Shandong hosts the cluster of independent refiners."
+   "why": "Shandong hosts the cluster of independent refiners.",
+   "point": 1
   },
   {
    "type": "fill",
@@ -866,7 +913,8 @@
     "spreads",
     "tariffs"
    ],
-   "why": "Stockpiling when cheap gives a buffer for shocks."
+   "why": "Stockpiling when cheap gives a buffer for shocks.",
+   "point": 2
   }
  ],
  "15.4": [
@@ -892,7 +940,8 @@
     }
    ],
    "answer": "A",
-   "why": "The shortage was in cargoes available now, so the physical price rose far above paper: $144 against about $110-118."
+   "why": "The shortage was in cargoes available now, so the physical price rose far above paper: $144 against about $110-118.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -916,7 +965,8 @@
     }
    ],
    "answer": "A",
-   "why": "CFTC and ICE COT data split open interest by trader type, including managed money."
+   "why": "CFTC and ICE COT data split open interest by trader type, including managed money.",
+   "point": 5
   },
   {
    "type": "mc",
@@ -940,7 +990,8 @@
     }
    ],
    "answer": "A",
-   "why": "June 2025 was the earlier 12-day war; 1 May 2026 is when the UAE left OPEC."
+   "why": "June 2025 was the earlier 12-day war; 1 May 2026 is when the UAE left OPEC.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -964,7 +1015,8 @@
     }
    ],
    "answer": "A",
-   "why": "It was the largest ever. 172 mb was the US share."
+   "why": "It was the largest ever. 172 mb was the US share.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -988,7 +1040,8 @@
     }
    ],
    "answer": "A",
-   "why": "Habshan-Fujairah is the UAE's bypass; Kirkuk-Ceyhan carries Iraqi crude to Türkiye."
+   "why": "Habshan-Fujairah is the UAE's bypass; Kirkuk-Ceyhan carries Iraqi crude to Türkiye.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1012,7 +1065,8 @@
     }
    ],
    "answer": "A",
-   "why": "Sanctioned barrels find new buyers, often via shadow fleets, at wider discounts."
+   "why": "Sanctioned barrels find new buyers, often via shadow fleets, at wider discounts.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -1036,7 +1090,8 @@
     }
    ],
    "answer": "A",
-   "why": "Atlantic hurricanes shut offshore platforms, refineries and export docks."
+   "why": "Atlantic hurricanes shut offshore platforms, refineries and export docks.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1060,7 +1115,8 @@
     }
    ],
    "answer": "A",
-   "why": "Safety and exposure come first: where are our vessels and cargoes?"
+   "why": "Safety and exposure come first: where are our vessels and cargoes?",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -1084,7 +1140,8 @@
     }
    ],
    "answer": "A",
-   "why": "Closures cut products supply and delay loadings; cracks and Gulf Coast differentials move."
+   "why": "Closures cut products supply and delay loadings; cracks and Gulf Coast differentials move.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1108,7 +1165,8 @@
     }
    ],
    "answer": "A",
-   "why": "Whether FM applies depends on the clause wording and notice rules."
+   "why": "Whether FM applies depends on the clause wording and notice rules.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -1132,31 +1190,36 @@
     }
    ],
    "answer": "A",
-   "why": "If barrels keep moving, the premium built on fear tends to come out."
+   "why": "If barrels keep moving, the premium built on fear tends to come out.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "A chokepoint threat often moves freight and insurance before it moves supply.",
    "answer": "True",
-   "why": "Owners demand more, insurers raise war-risk premiums, and some ships wait."
+   "why": "Owners demand more, insurers raise war-risk premiums, and some ships wait.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "Sanctions on a producer always remove its barrels from the world market.",
    "answer": "False",
-   "why": "They usually reroute barrels to buyers willing to take them at a discount."
+   "why": "They usually reroute barrels to buyers willing to take them at a discount.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "On a disruption day, prompt spreads often move more than flat price.",
    "answer": "True",
-   "why": "The shortage is immediate, so the prompt tightens most."
+   "why": "The shortage is immediate, so the prompt tightens most.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "Gulf spare capacity can always replace a Hormuz outage.",
    "answer": "False",
-   "why": "Most of it sits behind the strait and needs the same route."
+   "why": "Most of it sits behind the strait and needs the same route.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -1168,7 +1231,8 @@
     "fair",
     "free"
    ],
-   "why": "Force majeure clauses set what counts and how to give notice."
+   "why": "Force majeure clauses set what counts and how to give notice.",
+   "point": 4
   },
   {
    "type": "fill",
@@ -1180,7 +1244,8 @@
     "Suez",
     "Malacca"
    ],
-   "why": "Houthi attacks there since late 2023 pushed many ships round the Cape."
+   "why": "Houthi attacks there since late 2023 pushed many ships round the Cape.",
+   "point": 0
   }
  ],
  "15.5": [
@@ -1206,7 +1271,8 @@
     }
    ],
    "answer": "A",
-   "why": "TTF is Europe's gas hub price; JKM is the Asian LNG marker."
+   "why": "TTF is Europe's gas hub price; JKM is the Asian LNG marker.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1230,7 +1296,8 @@
     }
    ],
    "answer": "A",
-   "why": "Two of 14 trains were damaged, about 12.8 Mt a year."
+   "why": "Two of 14 trains were damaged, about 12.8 Mt a year.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1254,7 +1321,8 @@
     }
    ],
    "answer": "A",
-   "why": "Electrification needs copper for cables, motors and transformers."
+   "why": "Electrification needs copper for cables, motors and transformers.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -1278,7 +1346,8 @@
     }
    ],
    "answer": "A",
-   "why": "The region must buy products it used to make."
+   "why": "The region must buy products it used to make.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -1302,7 +1371,8 @@
     }
    ],
    "answer": "A",
-   "why": "STEO is EIA's and OMR is the IEA's; COT is the CFTC's positions report."
+   "why": "STEO is EIA's and OMR is the IEA's; COT is the CFTC's positions report.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -1326,7 +1396,8 @@
     }
    ],
    "answer": "A",
-   "why": "Cancelled warrants are earmarked for delivery out of warehouses."
+   "why": "Cancelled warrants are earmarked for delivery out of warehouses.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1350,7 +1421,8 @@
     }
    ],
    "answer": "A",
-   "why": "Lead with the few moves that affect the book."
+   "why": "Lead with the few moves that affect the book.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -1374,7 +1446,8 @@
     }
    ],
    "answer": "A",
-   "why": "Ship-tracking is fast but revised as voyages complete."
+   "why": "Ship-tracking is fast but revised as voyages complete.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1398,7 +1471,8 @@
     }
    ],
    "answer": "A",
-   "why": "Interviewers test structured thinking: direction, why, how to trade, what could go wrong."
+   "why": "Interviewers test structured thinking: direction, why, how to trade, what could go wrong.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -1422,31 +1496,36 @@
     }
    ],
    "answer": "A",
-   "why": "Less local refining tightens California gasoline. Imports from Asia and the Gulf Coast must be pulled in, so local cracks firm."
+   "why": "Less local refining tightens California gasoline. Imports from Asia and the Gulf Coast must be pulled in, so local cracks firm.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "EIA's weekly petroleum status report normally comes out on Wednesday.",
    "answer": "True",
-   "why": "It shows US crude and product stocks, runs and trade."
+   "why": "It shows US crude and product stocks, runs and trade.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "Ship-tracking data from Kpler or Vortexa is never revised.",
    "answer": "False",
-   "why": "Estimates change as cargoes discharge and data improves."
+   "why": "Estimates change as cargoes discharge and data improves.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "A good interview market view gives a direction and the risk to it.",
    "answer": "True",
-   "why": "It shows judgement, not just facts."
+   "why": "It shows judgement, not just facts.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "The LNG wave means Gulf events no longer matter for gas prices.",
    "answer": "False",
-   "why": "Qatar is a top exporter; damage there moved TTF and JKM in 2026."
+   "why": "Qatar is a top exporter; damage there moved TTF and JKM in 2026.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -1458,7 +1537,8 @@
     "Outlook",
     "Survey"
    ],
-   "why": "The OMR comes out mid-month with the IEA's balance."
+   "why": "The OMR comes out mid-month with the IEA's balance.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -1470,7 +1550,8 @@
     "2022",
     "2027"
    ],
-   "why": "Petroineos turned it into an import terminal in 2025."
+   "why": "Petroineos turned it into an import terminal in 2025.",
+   "point": 2
   }
  ],
  "16.1": [
@@ -1496,7 +1577,8 @@
     }
    ],
    "answer": "A",
-   "why": "Geneva 2004 is Mercuria; 1974 is Marc Rich + Co; 1993 is Trafigura."
+   "why": "Geneva 2004 is Mercuria; 1974 is Marc Rich + Co; 1993 is Trafigura.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1520,7 +1602,8 @@
     }
    ],
    "answer": "A",
-   "why": "Vitol is privately held by its senior staff."
+   "why": "Vitol is privately held by its senior staff.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1544,7 +1627,8 @@
     }
    ],
    "answer": "A",
-   "why": "That is roughly 8% of world oil demand."
+   "why": "That is roughly 8% of world oil demand.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1568,7 +1652,8 @@
     }
    ],
    "answer": "A",
-   "why": "The others are linked to Vitol, Trafigura and Gunvor."
+   "why": "The others are linked to Vitol, Trafigura and Gunvor.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -1592,7 +1677,8 @@
     }
    ],
    "answer": "A",
-   "why": "Its CFO called 2025 a year of transition towards metals, physical LNG and shipping."
+   "why": "Its CFO called 2025 a year of transition towards metals, physical LNG and shipping.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -1616,7 +1702,8 @@
     }
    ],
    "answer": "A",
-   "why": "About $4.2bn in 2025 against about $8bn in 2024."
+   "why": "About $4.2bn in 2025 against about $8bn in 2024.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1640,7 +1727,8 @@
     }
    ],
    "answer": "A",
-   "why": "Assets give the trading books captive flows, optionality and market insight."
+   "why": "Assets give the trading books captive flows, optionality and market insight.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1664,7 +1752,8 @@
     }
    ],
    "answer": "A",
-   "why": "Mercuria is diversifying hard; non-oil was about 65% of the business in 2025."
+   "why": "Mercuria is diversifying hard; non-oil was about 65% of the business in 2025.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -1688,7 +1777,8 @@
     }
    ],
    "answer": "A",
-   "why": "Dislocations create price gaps that a physical network can capture."
+   "why": "Dislocations create price gaps that a physical network can capture.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1712,31 +1802,36 @@
     }
    ],
    "answer": "A",
-   "why": "With tanks and ships a house can store in contango or release stock into backwardation, earning the spread."
+   "why": "With tanks and ships a house can store in contango or release stock into backwardation, earning the spread.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "Mercuria was founded in 2004.",
    "answer": "True",
-   "why": "Dunand and Jaeggi set it up in Geneva."
+   "why": "Dunand and Jaeggi set it up in Geneva.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Vitol is listed on the London Stock Exchange.",
    "answer": "False",
-   "why": "It is privately owned by its employees."
+   "why": "It is privately owned by its employees.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "Vitol owns refining capacity and service stations as well as trading.",
    "answer": "True",
-   "why": "About 1.2 mb/d of refining and over 10,000 stations."
+   "why": "About 1.2 mb/d of refining and over 10,000 stations.",
+   "point": 1
   },
   {
    "type": "tf",
    "prompt": "Mercuria has paid out all its 2026 profits as dividends.",
    "answer": "False",
-   "why": "Reports say it is keeping profits to grow equity for metals and LNG."
+   "why": "Reports say it is keeping profits to grow equity for metals and LNG.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -1748,7 +1843,8 @@
     "2020",
     "2008"
    ],
-   "why": "The deal made Mercuria one of the top five independents."
+   "why": "The deal made Mercuria one of the top five independents.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -1760,7 +1856,33 @@
     "coal",
     "LPG"
    ],
-   "why": "LNG volumes rose from 18 Mt in 2024."
+   "why": "LNG volumes rose from 18 Mt in 2024.",
+   "point": 0
+  },
+  {
+   "type": "mc",
+   "prompt": "Which roles do Vitol and Mercuria usually hire graduates into?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Analyst and operator roles"
+    },
+    {
+     "key": "B",
+     "text": "Senior trader roles"
+    },
+    {
+     "key": "C",
+     "text": "Partner and board roles"
+    },
+    {
+     "key": "D",
+     "text": "Exchange floor broker roles"
+    }
+   ],
+   "answer": "A",
+   "why": "Both are lean, trader-led houses that bring graduates in as analysts and operators before any move toward trading.",
+   "point": 4
   }
  ],
  "16.2": [
@@ -1786,7 +1908,8 @@
     }
    ],
    "answer": "A",
-   "why": "So its 'first half' runs from October to March."
+   "why": "So its 'first half' runs from October to March.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1810,7 +1933,8 @@
     }
    ],
    "answer": "A",
-   "why": "Dauphin and other former Marc Rich traders set it up."
+   "why": "Dauphin and other former Marc Rich traders set it up.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -1834,7 +1958,8 @@
     }
    ],
    "answer": "A",
-   "why": "$2.7bn was its full FY2025 profit."
+   "why": "$2.7bn was its full FY2025 profit.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -1858,7 +1983,8 @@
     }
    ],
    "answer": "A",
-   "why": "A management buyout in 1994 renamed it Glencore."
+   "why": "A management buyout in 1994 renamed it Glencore.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -1882,7 +2008,8 @@
     }
    ],
    "answer": "A",
-   "why": "Its oil desk is in London, but the head office is in Baar, canton Zug."
+   "why": "Its oil desk is in London, but the head office is in Baar, canton Zug.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -1906,7 +2033,8 @@
     }
    ],
    "answer": "A",
-   "why": "Nyrstar runs zinc and lead smelters."
+   "why": "Nyrstar runs zinc and lead smelters.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -1930,7 +2058,8 @@
     }
    ],
    "answer": "A",
-   "why": "Glencore owns mines and smelters and publishes results as a listed company."
+   "why": "Glencore owns mines and smelters and publishes results as a listed company.",
+   "point": 3
   },
   {
    "type": "scenario",
@@ -1954,7 +2083,8 @@
     }
    ],
    "answer": "A",
-   "why": "Fraud thrives where stock checks and document controls are weak."
+   "why": "Fraud thrives where stock checks and document controls are weak.",
+   "point": 2
   },
   {
    "type": "scenario",
@@ -1978,7 +2108,8 @@
     }
    ],
    "answer": "A",
-   "why": "The Iran war disrupted flows and widened spreads in energy."
+   "why": "The Iran war disrupted flows and widened spreads in energy.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -2002,31 +2133,36 @@
     }
    ],
    "answer": "A",
-   "why": "The Commercial programme covers trading, deals desk and operations."
+   "why": "The Commercial programme covers trading, deals desk and operations.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "Glencore is privately owned by its traders.",
    "answer": "False",
-   "why": "It has been listed since 2011."
+   "why": "It has been listed since 2011.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "Trafigura was convicted of bribery in a Swiss court in 2025 over Angola.",
    "answer": "True",
-   "why": "The Federal Criminal Court fined the company and jailed a former executive."
+   "why": "The Federal Criminal Court fined the company and jailed a former executive.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Glencore and Rio Tinto completed a merger in 2026.",
    "answer": "False",
-   "why": "Talks ended in February 2026 over valuation."
+   "why": "Talks ended in February 2026 over valuation.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "Glencore's marketing arm trades third-party material as well as its own mine output.",
    "answer": "True",
-   "why": "It buys, ships and sells for others too."
+   "why": "It buys, ships and sells for others too.",
+   "point": 4
   },
   {
    "type": "fill",
@@ -2038,7 +2174,8 @@
     "2013",
     "2004"
    ],
-   "why": "In 2013 it merged with Xstrata."
+   "why": "In 2013 it merged with Xstrata.",
+   "point": 3
   },
   {
    "type": "fill",
@@ -2050,7 +2187,8 @@
     "Hardy",
     "Dunand"
    ],
-   "why": "Nagle runs Glencore, Hardy runs Vitol and Dunand runs Mercuria."
+   "why": "Nagle runs Glencore, Hardy runs Vitol and Dunand runs Mercuria.",
+   "point": 1
   }
  ],
  "16.3": [
@@ -2076,7 +2214,8 @@
     }
    ],
    "answer": "A",
-   "why": "Timchenko sold his stake in 2014."
+   "why": "Timchenko sold his stake in 2014.",
+   "point": 0
   },
   {
    "type": "mc",
@@ -2100,7 +2239,8 @@
     }
    ],
    "answer": "A",
-   "why": "Litasco is Lukoil's arm; Castleton is CCI."
+   "why": "Litasco is Lukoil's arm; Castleton is CCI.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -2124,7 +2264,8 @@
     }
    ],
    "answer": "A",
-   "why": "Hardy runs Vitol, Nagle Glencore and Holtum Trafigura."
+   "why": "Hardy runs Vitol, Nagle Glencore and Holtum Trafigura.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -2148,7 +2289,8 @@
     }
    ],
    "answer": "A",
-   "why": "The Treasury called Gunvor the Kremlin's puppet, and it withdrew."
+   "why": "The Treasury called Gunvor the Kremlin's puppet, and it withdrew.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -2172,7 +2314,8 @@
     }
    ],
    "answer": "A",
-   "why": "Geneva stays a main trading office."
+   "why": "Geneva stays a main trading office.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -2196,7 +2339,8 @@
     }
    ],
    "answer": "A",
-   "why": "Banks and counterparties pulled back from the sanctioned group."
+   "why": "Banks and counterparties pulled back from the sanctioned group.",
+   "point": 4
   },
   {
    "type": "scenario",
@@ -2220,7 +2364,8 @@
     }
    ],
    "answer": "A",
-   "why": "Using the current name shows you follow the industry."
+   "why": "Using the current name shows you follow the industry.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -2244,7 +2389,8 @@
     }
    ],
    "answer": "A",
-   "why": "Dealing with a sanctioned party can be unlawful; Compliance must clear it."
+   "why": "Dealing with a sanctioned party can be unlawful; Compliance must clear it.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -2268,7 +2414,8 @@
     }
    ],
    "answer": "A",
-   "why": "Banks fear penalties and reputational damage from sanctioned links."
+   "why": "Banks fear penalties and reputational damage from sanctioned links.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -2292,31 +2439,36 @@
     }
    ],
    "answer": "A",
-   "why": "Upstream and midstream assets feed its US gas and LNG books."
+   "why": "Upstream and midstream assets feed its US gas and LNG books.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "Gunvor's 2025 profit was a record.",
    "answer": "False",
-   "why": "It fell 85% to $104m after writedowns."
+   "why": "It fell 85% to $104m after writedowns.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Centalion's chairman and CEO is based in Houston.",
    "answer": "True",
-   "why": "Gary Pedersen is based in Houston."
+   "why": "Gary Pedersen is based in Houston.",
+   "point": 2
   },
   {
    "type": "tf",
    "prompt": "Centalion moved its main trading office out of Geneva.",
    "answer": "False",
-   "why": "Geneva remains a main trading office; only the legal home moves."
+   "why": "Geneva remains a main trading office; only the legal home moves.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "Timchenko sold his Gunvor stake before US sanctions hit him in 2014.",
    "answer": "True",
-   "why": "He sold shortly before the US sanctioned him in March 2014."
+   "why": "He sold shortly before the US sanctioned him in March 2014.",
+   "point": 0
   },
   {
    "type": "fill",
@@ -2328,7 +2480,8 @@
     "Totsa",
     "Petco"
    ],
-   "why": "Unipec is Sinopec's arm and Totsa is TotalEnergies' trading arm."
+   "why": "Unipec is Sinopec's arm and Totsa is TotalEnergies' trading arm.",
+   "point": 4
   },
   {
    "type": "fill",
@@ -2340,7 +2493,8 @@
     "listing",
     "spin-off"
    ],
-   "why": "Staff partners bought the founder's stake."
+   "why": "Staff partners bought the founder's stake.",
+   "point": 2
   }
  ],
  "16.4": [
@@ -2366,7 +2520,8 @@
     }
    ],
    "answer": "A",
-   "why": "Managers and backers bought it in 2012 and renamed it CCI."
+   "why": "Managers and backers bought it in 2012 and renamed it CCI.",
+   "point": 1
   },
   {
    "type": "mc",
@@ -2390,7 +2545,8 @@
     }
    ],
    "answer": "A",
-   "why": "Oaktree backed the deal that created Hartree."
+   "why": "Oaktree backed the deal that created Hartree.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -2414,7 +2570,8 @@
     }
    ],
    "answer": "A",
-   "why": "Like CCI, it is based in Stamford, with trading in Houston and elsewhere."
+   "why": "Like CCI, it is based in Stamford, with trading in Houston and elsewhere.",
+   "point": 3
   },
   {
    "type": "mc",
@@ -2438,7 +2595,8 @@
     }
    ],
    "answer": "A",
-   "why": "The deal closed in July 2025."
+   "why": "The deal closed in July 2025.",
+   "point": 2
   },
   {
    "type": "mc",
@@ -2462,7 +2620,8 @@
     }
    ],
    "answer": "A",
-   "why": "Schedulers nominate and track volumes on pipelines."
+   "why": "Schedulers nominate and track volumes on pipelines.",
+   "point": 4
   },
   {
    "type": "mc",
@@ -2486,7 +2645,8 @@
     }
    ],
    "answer": "A",
-   "why": "Fewer people know them and many roles are filled directly, not via big schemes."
+   "why": "Fewer people know them and many roles are filled directly, not via big schemes.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -2510,7 +2670,8 @@
     }
    ],
    "answer": "A",
-   "why": "Firm-specific knowledge stands out more than general facts."
+   "why": "Firm-specific knowledge stands out more than general facts.",
+   "point": 1
   },
   {
    "type": "scenario",
@@ -2534,7 +2695,8 @@
     }
    ],
    "answer": "A",
-   "why": "Learn the timely and intraday cycles and say so honestly."
+   "why": "Learn the timely and intraday cycles and say so honestly.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -2558,7 +2720,8 @@
     }
    ],
    "answer": "A",
-   "why": "Visa sponsorship varies; check before you invest time."
+   "why": "Visa sponsorship varies; check before you invest time.",
+   "point": 5
   },
   {
    "type": "scenario",
@@ -2582,31 +2745,36 @@
     }
    ],
    "answer": "A",
-   "why": "Smaller teams often give juniors real tasks early."
+   "why": "Smaller teams often give juniors real tasks early.",
+   "point": 5
   },
   {
    "type": "tf",
    "prompt": "Freepoint paid more than $98m in 2023 to settle a Brazil bribery case.",
    "answer": "True",
-   "why": "It related to Petrobras business."
+   "why": "It related to Petrobras business.",
+   "point": 3
   },
   {
    "type": "tf",
    "prompt": "CCI is headquartered in Houston.",
    "answer": "False",
-   "why": "Its head office is in Stamford, Connecticut; it has a Houston office."
+   "why": "Its head office is in Stamford, Connecticut; it has a Houston office.",
+   "point": 0
   },
   {
    "type": "tf",
    "prompt": "Macquarie is a large marketer of physical natural gas in North America.",
    "answer": "True",
-   "why": "It ranks among the top gas marketers by volume."
+   "why": "It ranks among the top gas marketers by volume.",
+   "point": 4
   },
   {
    "type": "tf",
    "prompt": "Hartree Partners only trades power.",
    "answer": "False",
-   "why": "It trades oil, gas, power, metals and more."
+   "why": "It trades oil, gas, power, metals and more.",
+   "point": 2
   },
   {
    "type": "fill",
@@ -2618,7 +2786,8 @@
     "Blackstone",
     "KKR"
    ],
-   "why": "Oaktree backed the buyout of Hess Energy Trading."
+   "why": "Oaktree backed the buyout of Hess Energy Trading.",
+   "point": 2
   },
   {
    "type": "fill",
@@ -2630,7 +2799,8 @@
     "2004",
     "2020"
    ],
-   "why": "It was set up in Stamford with Stone Point Capital."
+   "why": "It was set up in Stamford with Stone Point Capital.",
+   "point": 3
   }
  ]
 }

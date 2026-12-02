@@ -8,8 +8,8 @@ import { Hanko } from '@/components/Hanko';
 import { InterviewScene, type Mood } from '@/components/InterviewScene';
 import { Lock } from '@/components/Lock';
 import { getLesson, lessonOfQuestion, type Question } from '@/lib/content';
-import { INTERVIEW_LENGTH, coveredLessons, interviewOpen, pickInterview, reaction, verdict } from '@/lib/interview';
-import { XP, finishInterview, reviewAnswer, useHydrated, useProgress } from '@/lib/progress';
+import { INTERVIEW_LENGTH, PASS, coveredLessons, interviewOpen, pickInterview, reaction, verdict } from '@/lib/interview';
+import { XP, finishInterview, markMissed, useHydrated, useProgress } from '@/lib/progress';
 import { getRoom, roomLessons, type RoomId } from '@/lib/rooms';
 
 type Phase = 'intro' | 'ask' | 'result';
@@ -25,6 +25,12 @@ function choices(q: Question): { key: string; text: string }[] {
   return a;
 }
 
+/** Interview XP: the review rate per right answer plus a bonus for an offer. Paid only on a new best. */
+const interviewXp = (score: number) => Math.round(score * INTERVIEW_LENGTH) * XP.review + (score >= PASS ? 30 : 0);
+
+/** "the Trading Floor", "the Chartering room". */
+const roomPhrase = (name: string) => (/(Room|Floor|Desk|Suite|Vault|Library|Boardroom)$/.test(name) ? `the ${name}` : `the ${name} room`);
+
 const promptText = (q: Question) => (q.type === 'tf' ? `True or false: ${q.prompt}` : q.prompt.replace(/_{3,}/g, '_____'));
 
 export function InterviewView({ id }: { id: RoomId }) {
@@ -38,6 +44,7 @@ export function InterviewView({ id }: { id: RoomId }) {
   const [mood, setMood] = useState<Mood>('talking');
   const [results, setResults] = useState<Record<string, boolean>>({});
   const [line, setLine] = useState('');
+  const [paid, setPaid] = useState(0);
 
   const open = ready && interviewOpen(p, room);
   const q = qs[pos];
@@ -58,7 +65,7 @@ export function InterviewView({ id }: { id: RoomId }) {
     const ok = key === q.answer;
     setPicked(key);
     setResults((r) => ({ ...r, [q.id]: ok }));
-    reviewAnswer(q.id, ok);
+    if (!ok) markMissed(q.id);
     setLine(reaction(ok));
     setMood(ok ? 'nod' : 'shake');
     setTimeout(() => setMood('talking'), 1000);
@@ -73,7 +80,7 @@ export function InterviewView({ id }: { id: RoomId }) {
     }
     const right = Object.values(results).filter(Boolean).length;
     const score = right / qs.length;
-    finishInterview(room.id, score, right * XP.review + (score >= 0.8 ? 30 : 0));
+    setPaid(finishInterview(room.id, score, interviewXp));
     setLine(verdict(score).title);
     setPhase('result');
     setMood('talking');
@@ -88,8 +95,8 @@ export function InterviewView({ id }: { id: RoomId }) {
   const bubble =
     phase === 'intro'
       ? open
-        ? `Take a seat. You've finished the ${room.name}. I'll ask you ${INTERVIEW_LENGTH} questions on everything you've covered so far. Answer as if you're already on my desk.`
-        : `Come back when you've finished every lesson in the ${room.name}. Then we'll talk.`
+        ? `Take a seat. You've finished ${roomPhrase(room.name)}. I'll ask you ${INTERVIEW_LENGTH} questions on everything you've covered so far. Answer as if you're already on my desk.`
+        : `Come back when you've finished every lesson in ${roomPhrase(room.name)}. Then we'll talk.`
       : phase === 'result'
         ? `${v.title} ${v.line}`
         : picked === null
@@ -128,7 +135,7 @@ export function InterviewView({ id }: { id: RoomId }) {
 
       <div className="px-6">
         {/* speech bubble, pointing up at him */}
-        <div className="relative mt-4">
+        <div className="relative mt-4" aria-live="polite">
           <div className="absolute -top-[7px] left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-l border-t border-line3 bg-panel2" />
           <AnimatePresence mode="wait">
             <motion.div
@@ -142,6 +149,7 @@ export function InterviewView({ id }: { id: RoomId }) {
               <span className={`label ${phase === 'ask' && picked !== null && !results[q!.id] ? 'text-hanko' : 'text-brass'}`}>
                 {phase === 'ask' ? (picked === null ? 'The Head of Desk asks' : results[q!.id] ? 'Right' : 'Wrong') : 'The Head of Desk'}
               </span>
+              {phase === 'ask' && picked !== null && <p className="mt-2 text-[13px] leading-snug text-muted">{promptText(q!)}</p>}
               <p className={`mt-2 ${phase === 'ask' && picked === null ? 'font-serif text-[21px] leading-[1.25] text-cream' : 'text-[15px] leading-relaxed text-paper'}`}>{bubble}</p>
               {phase === 'ask' && picked !== null && !results[q!.id] && (
                 <p className="mt-2 text-[13px] text-muted">
@@ -157,7 +165,7 @@ export function InterviewView({ id }: { id: RoomId }) {
             {open ? (
               <>
                 <span className="text-xs text-muted">
-                  Questions come from {lessonsCovered} lessons you have covered. Answers go into your review pile.
+                  Questions come from {lessonsCovered} lessons you have covered. Misses go into your review pile; XP is paid when you beat your best.
                   {best !== undefined ? ` Your best so far: ${Math.round(best * 100)}%.` : ''}
                 </span>
                 <motion.button type="button" whileTap={{ scale: 0.98 }} onClick={start} className="mt-2 w-full bg-cream py-4 text-sm font-semibold tracking-[0.16em] text-ink">
@@ -189,6 +197,8 @@ export function InterviewView({ id }: { id: RoomId }) {
                   className={`border p-3.5 text-left text-[15px] transition-colors ${isRight ? 'border-brass bg-[#1C1A12] text-cream' : isWrong ? 'border-hanko bg-[#2A1512] text-cream' : picked !== null ? 'border-line text-dim' : 'border-line3 text-cream'}`}
                 >
                   {o.text}
+                  {isRight && <span className="ml-2 text-[11px] tracking-[0.12em] text-brass">✓ CORRECT</span>}
+                  {isWrong && <span className="ml-2 text-[11px] tracking-[0.12em] text-hanko">✗ YOUR ANSWER</span>}
                 </motion.button>
               );
             })}
@@ -210,7 +220,9 @@ export function InterviewView({ id }: { id: RoomId }) {
                 <span className="font-serif text-[34px] leading-none text-cream">
                   {right} / {qs.length}
                 </span>
-                <span className="text-xs text-muted">{Math.round(score * 100)}% · offer at 80%</span>
+                <span className="text-xs text-muted">
+                  {Math.round(score * 100)}% · offer at {Math.round(PASS * 100)}% · {paid ? `+${paid} XP` : 'no new XP (beat your best to earn more)'}
+                </span>
               </div>
             </div>
             {missed.length > 0 && (

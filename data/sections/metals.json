@@ -162,7 +162,8 @@
       }
      ],
      "answer": "A",
-     "why": "Silver is a precious metal. The six base metals are copper, aluminium, zinc, nickel, lead and tin."
+     "why": "Silver is a precious metal. The six base metals are copper, aluminium, zinc, nickel, lead and tin.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -186,7 +187,8 @@
       }
      ],
      "answer": "A",
-     "why": "A zinc coating protects steel from rust, so zinc demand follows steel and construction."
+     "why": "A zinc coating protects steel from rust, so zinc demand follows steel and construction.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -210,7 +212,8 @@
       }
      ],
      "answer": "A",
-     "why": "USGS puts China at about 45 Mt out of 74 Mt."
+     "why": "USGS puts China at about 45 Mt out of 74 Mt.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -234,7 +237,8 @@
       }
      ],
      "answer": "A",
-     "why": "Indonesia mined about 2.6 Mt of 3.9 Mt in 2025, far ahead of the Philippines."
+     "why": "Indonesia mined about 2.6 Mt of 3.9 Mt in 2025, far ahead of the Philippines.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -258,7 +262,8 @@
       }
      ],
      "answer": "A",
-     "why": "Aluminium has more tonnes, but copper's much higher price makes it the largest market by value."
+     "why": "Aluminium has more tonnes, but copper's much higher price makes it the largest market by value.",
+     "point": 4
     },
     {
      "type": "mc",
@@ -282,7 +287,8 @@
       }
      ],
      "answer": "A",
-     "why": "Stainless steel is the biggest outlet. Batteries are the fastest-growing slice, not the largest."
+     "why": "Stainless steel is the biggest outlet. Batteries are the fastest-growing slice, not the largest.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -306,7 +312,8 @@
       }
      ],
      "answer": "A",
-     "why": "China uses about 58% of refined copper, so falling imports usually point to softer demand."
+     "why": "China uses about 58% of refined copper, so falling imports usually point to softer demand.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -330,7 +337,8 @@
       }
      ],
      "answer": "A",
-     "why": "Indonesia supplies about two-thirds of mined nickel, so its quotas move the market."
+     "why": "Indonesia supplies about two-thirds of mined nickel, so its quotas move the market.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -354,7 +362,8 @@
       }
      ],
      "answer": "A",
-     "why": "Construction uses wiring, window frames and galvanised steel, so property is a key demand signal."
+     "why": "Construction uses wiring, window frames and galvanised steel, so property is a key demand signal.",
+     "point": 0
     },
     {
      "type": "scenario",
@@ -378,31 +387,36 @@
       }
      ],
      "answer": "A",
-     "why": "The others are smelters (your customers), miners (the sellers) or exchanges, not rival traders."
+     "why": "The others are smelters (your customers), miners (the sellers) or exchanges, not rival traders.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Copper is the largest base metals market by tonnage.",
      "answer": "False",
-     "why": "Aluminium is larger by tonnage (about 74 Mt). Copper is larger by value."
+     "why": "Aluminium is larger by tonnage (about 74 Mt). Copper is larger by value.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "China produces close to half of the world's refined copper.",
      "answer": "True",
-     "why": "About 14 Mt of about 29 Mt in 2025, using a lot of imported concentrate."
+     "why": "About 14 Mt of about 29 Mt in 2025, using a lot of imported concentrate.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Lead's main use is solder for electronics.",
      "answer": "False",
-     "why": "Most lead goes into lead-acid batteries. Tin is the solder metal."
+     "why": "Most lead goes into lead-acid batteries. Tin is the solder metal.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "IXM, a metals trader, is owned by the Chinese miner CMOC.",
      "answer": "True",
-     "why": "CMOC bought IXM in 2019, giving it a trading arm for its mine output."
+     "why": "CMOC bought IXM in 2019, giving it a trading arm for its mine output.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -414,7 +428,8 @@
       "toxic",
       "brittle"
      ],
-     "why": "Aluminium weighs about a third as much as steel, which saves fuel in transport."
+     "why": "Aluminium weighs about a third as much as steel, which saves fuel in transport.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -426,7 +441,8 @@
       "Japan",
       "UAE"
      ],
-     "why": "Chile mined about 5.3 Mt and the DRC about 3.2 Mt in 2025 (USGS)."
+     "why": "Chile mined about 5.3 Mt and the DRC about 3.2 Mt in 2025 (USGS).",
+     "point": 3
     }
    ]
   },
@@ -538,7 +554,8 @@
       }
      ],
      "answer": "A",
-     "why": "The smelter melts concentrate to make blister and anode; the refinery then makes cathode."
+     "why": "The smelter melts concentrate to make blister and anode; the refinery then makes cathode.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -562,7 +579,8 @@
       }
      ],
      "answer": "A",
-     "why": "Bauxite is the ore. It is refined into alumina, which is then smelted into aluminium."
+     "why": "Bauxite is the ore. It is refined into alumina, which is then smelted into aluminium.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -586,7 +604,8 @@
       }
      ],
      "answer": "A",
-     "why": "Concentrate value depends on the assay and deductions, not just the metal price."
+     "why": "Concentrate value depends on the assay and deductions, not just the metal price.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -610,7 +629,8 @@
       }
      ],
      "answer": "A",
-     "why": "Refined desks trade finished metal that fabricators turn into semis."
+     "why": "Refined desks trade finished metal that fabricators turn into semis.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -634,7 +654,8 @@
       }
      ],
      "answer": "A",
-     "why": "LME nickel must be high-purity Class 1. Indonesian nickel pig iron goes into stainless steel."
+     "why": "LME nickel must be high-purity Class 1. Indonesian nickel pig iron goes into stainless steel.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -658,7 +679,8 @@
       }
      ],
      "answer": "A",
-     "why": "The prepayment secures supply that the trader can blend and place with smelters."
+     "why": "The prepayment secures supply that the trader can blend and place with smelters.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -682,7 +704,8 @@
       }
      ],
      "answer": "A",
-     "why": "Blending is a core concentrate desk skill: it turns hard-to-place lots into saleable feed."
+     "why": "Blending is a core concentrate desk skill: it turns hard-to-place lots into saleable feed.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -706,7 +729,8 @@
       }
      ],
      "answer": "A",
-     "why": "Billet is a refined, shaped product sold to fabricators."
+     "why": "Billet is a refined, shaped product sold to fabricators.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -730,7 +754,8 @@
       }
      ],
      "answer": "A",
-     "why": "Smelters can switch part of their feed to scrap when concentrate is short."
+     "why": "Smelters can switch part of their feed to scrap when concentrate is short.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -754,31 +779,36 @@
       }
      ],
      "answer": "A",
-     "why": "Assets secure flows but can lose money for years, as Nyrstar's need for support showed."
+     "why": "Assets secure flows but can lose money for years, as Nyrstar's need for support showed.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Semis such as wire rod and sheet are made by fabricators from refined metal.",
      "answer": "True",
-     "why": "Fabricators turn cathode, ingot and slab into semi-finished shapes."
+     "why": "Fabricators turn cathode, ingot and slab into semi-finished shapes.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Aluminium smelting uses little electricity, so power prices hardly matter.",
      "answer": "False",
-     "why": "Smelting is very power-hungry; power cost is the biggest swing factor."
+     "why": "Smelting is very power-hungry; power cost is the biggest swing factor.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Scrap is irrelevant to copper smelters and refiners.",
      "answer": "False",
-     "why": "Scrap is a major feed, and its use rises when concentrate is short."
+     "why": "Scrap is a major feed, and its use rises when concentrate is short.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "Trafigura owns the zinc and lead smelter group Nyrstar.",
      "answer": "True",
-     "why": "Trafigura took control of Nyrstar in 2019."
+     "why": "Trafigura took control of Nyrstar in 2019.",
+     "point": 5
     },
     {
      "type": "fill",
@@ -790,7 +820,8 @@
       "concentrates",
       "anodes"
      ],
-     "why": "Semi-finished products sit between refined metal and the final goods."
+     "why": "Semi-finished products sit between refined metal and the final goods.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -802,7 +833,8 @@
       "netting",
       "allocation"
      ],
-     "why": "Offtakes, often paired with prepayments, are how traders secure concentrate supply."
+     "why": "Offtakes, often paired with prepayments, are how traders secure concentrate supply.",
+     "point": 2
     }
    ]
   },
@@ -951,7 +983,8 @@
       }
      ],
      "answer": "A",
-     "why": "96.5% of 30.0 is 28.95, a deduction of 1.05 units, which is more than the 1-unit minimum."
+     "why": "96.5% of 30.0 is 28.95, a deduction of 1.05 units, which is more than the 1-unit minimum.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -975,7 +1008,8 @@
       }
      ],
      "answer": "A",
-     "why": "TC pays for smelting the whole concentrate; RC pays for refining the payable copper."
+     "why": "TC pays for smelting the whole concentrate; RC pays for refining the payable copper.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -999,7 +1033,8 @@
       }
      ],
      "answer": "A",
-     "why": "Antofagasta and Chinese smelters agreed zero in December 2025."
+     "why": "Antofagasta and Chinese smelters agreed zero in December 2025.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1023,7 +1058,8 @@
       }
      ],
      "answer": "A",
-     "why": "Too many smelters chased too little concentrate, so they paid to secure feed."
+     "why": "Too many smelters chased too little concentrate, so they paid to secure feed.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1047,7 +1083,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cargoes above 0.5% arsenic must go elsewhere or be blended down."
+     "why": "Cargoes above 0.5% arsenic must go elsewhere or be blended down.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1071,7 +1108,8 @@
       }
      ],
      "answer": "A",
-     "why": "Gold and silver earn credits. Arsenic is harmful and costly to handle."
+     "why": "Gold and silver earn credits. Arsenic is harmful and costly to handle.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1095,7 +1133,8 @@
       }
      ],
      "answer": "A",
-     "why": "Payment and TC follow dry weight, so 100 fewer dmt lowers both value and TC."
+     "why": "Payment and TC follow dry weight, so 100 fewer dmt lowers both value and TC.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1119,7 +1158,8 @@
       }
      ],
      "answer": "A",
-     "why": "China bars imports above 0.5% arsenic, so the cargo must be blended or rerouted."
+     "why": "China bars imports above 0.5% arsenic, so the cargo must be blended or rerouted.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1143,7 +1183,8 @@
       }
      ],
      "answer": "A",
-     "why": "TC is deducted from the seller's value. A negative TC adds to it."
+     "why": "TC is deducted from the seller's value. A negative TC adds to it.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1167,31 +1208,36 @@
       }
      ],
      "answer": "A",
-     "why": "The final invoice uses final assays, weights and the QP price; the difference is settled by note."
+     "why": "The final invoice uses final assays, weights and the QP price; the difference is settled by note.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "RC is charged per pound of payable metal.",
      "answer": "True",
-     "why": "That is why RC is quoted in cents per pound, applied to the payable copper."
+     "why": "That is why RC is quoted in cents per pound, applied to the payable copper.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "A negative TC means the miner pays the smelter more.",
      "answer": "False",
-     "why": "A negative TC means the smelter pays the miner, adding to the miner's net value."
+     "why": "A negative TC means the smelter pays the miner, adding to the miner's net value.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Gold and silver in copper concentrate can be paid as credits.",
      "answer": "True",
-     "why": "Precious metals above a minimum content are paid at a payable rate, less a refining charge."
+     "why": "Precious metals above a minimum content are paid at a payable rate, less a refining charge.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Payment and TC are based on wet tonnes.",
      "answer": "False",
-     "why": "Both use dry metric tonnes; moisture is not paid for."
+     "why": "Both use dry metric tonnes; moisture is not paid for.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1203,7 +1249,8 @@
       "long",
       "gross"
      ],
-     "why": "Water is excluded, so TC follows dry weight."
+     "why": "Water is excluded, so TC follows dry weight.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1215,7 +1262,8 @@
       "tariff",
       "quota"
      ],
-     "why": "Price reporters such as Fastmarkets publish spot TC/RC indices that newer contracts reference."
+     "why": "Price reporters such as Fastmarkets publish spot TC/RC indices that newer contracts reference.",
+     "point": 2
     }
    ]
   },
@@ -1344,7 +1392,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cash is T+2, the nearest standard prompt."
+     "why": "Cash is T+2, the nearest standard prompt.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1368,7 +1417,8 @@
       }
      ],
      "answer": "A",
-     "why": "Daily prompts run to 3M, weekly Wednesdays to 6M, then monthly."
+     "why": "Daily prompts run to 3M, weekly Wednesdays to 6M, then monthly.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1392,7 +1442,8 @@
       }
      ],
      "answer": "A",
-     "why": "A borrower takes metal in now and gives it back later."
+     "why": "A borrower takes metal in now and gives it back later.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1416,7 +1467,8 @@
       }
      ],
      "answer": "A",
-     "why": "The Ring's second session around midday produces the official prices."
+     "why": "The Ring's second session around midday produces the official prices.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1440,7 +1492,8 @@
       }
      ],
      "answer": "A",
-     "why": "Near cheaper than far is contango."
+     "why": "Near cheaper than far is contango.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1464,7 +1517,8 @@
       }
      ],
      "answer": "A",
-     "why": "It is the LME's clearing house and central counterparty."
+     "why": "It is the LME's clearing house and central counterparty.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -1488,7 +1542,8 @@
       }
      ],
      "answer": "A",
-     "why": "Moving a short later is a carry: buy back the near prompt, sell the new date."
+     "why": "Moving a short later is a carry: buy back the near prompt, sell the new date.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1512,7 +1567,8 @@
       }
      ],
      "answer": "A",
-     "why": "The contango pays more than the cost of carry, about $40/t."
+     "why": "The contango pays more than the cost of carry, about $40/t.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1536,7 +1592,8 @@
       }
      ],
      "answer": "A",
-     "why": "To roll a short you buy the dear near date and sell the cheaper far date."
+     "why": "To roll a short you buy the dear near date and sell the cheaper far date.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -1560,31 +1617,36 @@
       }
      ],
      "answer": "A",
-     "why": "The broker's credit line may cover part of it, but a 20% move can blow through the line, and LME Clear wants collateral at once, long before the physical gain turns into cash."
+     "why": "The broker's credit line may cover part of it, but a 20% move can blow through the line, and LME Clear wants collateral at once, long before the physical gain turns into cash.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "The 3M prompt date moves forward every business day.",
      "answer": "True",
-     "why": "3M is a rolling date, always about three months from today's cash date."
+     "why": "3M is a rolling date, always about three months from today's cash date.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Lending means buying the near date and selling a later one.",
      "answer": "False",
-     "why": "That is borrowing. Lending sells near and buys far."
+     "why": "That is borrowing. Lending sells near and buys far.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Official prices are used for margin, while closing prices price physical contracts.",
      "answer": "False",
-     "why": "It is the other way round: official prices price contracts, closing prices value positions."
+     "why": "It is the other way round: official prices price contracts, closing prices value positions.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "LMEselect runs from 01:00 to 19:00 London time.",
      "answer": "True",
-     "why": "Asian hours start at 01:00 London, which is why the 2022 nickel spike hit overnight."
+     "why": "Asian hours start at 01:00 London, which is why the 2022 nickel spike hit overnight.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1596,7 +1658,8 @@
       "settlement",
       "warrant"
      ],
-     "why": "Tom-next is the shortest carry, used to manage positions near expiry."
+     "why": "Tom-next is the shortest carry, used to manage positions near expiry.",
+     "point": 1
     },
     {
      "type": "fill",
@@ -1608,7 +1671,8 @@
       "carry",
       "premium"
      ],
-     "why": "Backwardation signals tight nearby supply."
+     "why": "Backwardation signals tight nearby supply.",
+     "point": 2
     }
    ]
   },
@@ -1733,7 +1797,8 @@
       }
      ],
      "answer": "A",
-     "why": "The short picks brand and location, which is why delivered metal can be in an awkward place."
+     "why": "The short picks brand and location, which is why delivered metal can be in an awkward place.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1757,7 +1822,8 @@
       }
      ],
      "answer": "A",
-     "why": "Copper, aluminium, zinc and lead are 25 t; tin is 5 t."
+     "why": "Copper, aluminium, zinc and lead are 25 t; tin is 5 t.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -1781,7 +1847,8 @@
       }
      ],
      "answer": "A",
-     "why": "Cancelled metal is leaving the deliverable pool, but one holder moving metal can drive it."
+     "why": "Cancelled metal is leaving the deliverable pool, but one holder moving metal can drive it.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -1805,7 +1872,8 @@
       }
      ],
      "answer": "A",
-     "why": "Midwest is in cents per pound on top of LME, delivered Midwest."
+     "why": "Midwest is in cents per pound on top of LME, delivered Midwest.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -1829,7 +1897,8 @@
       }
      ],
      "answer": "A",
-     "why": "Users paid more for metal they could actually get, outside the queue."
+     "why": "Users paid more for metal they could actually get, outside the queue.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -1853,7 +1922,8 @@
       }
      ],
      "answer": "A",
-     "why": "Suppliers and Japanese buyers agree it each quarter, on top of LME cash."
+     "why": "Suppliers and Japanese buyers agree it each quarter, on top of LME cash.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1877,7 +1947,8 @@
       }
      ],
      "answer": "A",
-     "why": "Premium spread of $65 minus $35 costs. The hedge removes LME price risk, not the premium margin."
+     "why": "Premium spread of $65 minus $35 costs. The hedge removes LME price risk, not the premium margin.",
+     "point": 5
     },
     {
      "type": "scenario",
@@ -1901,7 +1972,8 @@
       }
      ],
      "answer": "A",
-     "why": "Duty-paid metal has cleared EU customs; your offer must cover that duty."
+     "why": "Duty-paid metal has cleared EU customs; your offer must cover that duty.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -1925,7 +1997,8 @@
       }
      ],
      "answer": "A",
-     "why": "The seller chose the location, so the buyer pays to swap or move the metal."
+     "why": "The seller chose the location, so the buyer pays to swap or move the metal.",
+     "point": 0
     },
     {
      "type": "scenario",
@@ -1949,31 +2022,36 @@
       }
      ],
      "answer": "A",
-     "why": "LME hedges do not cover premiums; premium risk needs its own management."
+     "why": "LME hedges do not cover premiums; premium risk needs its own management.",
+     "point": 5
     },
     {
      "type": "tf",
      "prompt": "Cancelled metal leaves the warehouse the same day.",
      "answer": "False",
-     "why": "It joins a load-out queue, which can take weeks or, at worst, years."
+     "why": "It joins a load-out queue, which can take weeks or, at worst, years.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Physical metal usually sells at the LME price plus a premium.",
      "answer": "True",
-     "why": "The premium pays for location, brand, form and duty status."
+     "why": "The premium pays for location, brand, form and duty status.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "The LME price includes delivery to the consumer's plant.",
      "answer": "False",
-     "why": "LME is metal in an LME warehouse; getting it to the plant costs the premium."
+     "why": "LME is metal in an LME warehouse; getting it to the plant costs the premium.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "US tariffs are a key reason the Midwest premium rose above $1/lb in 2026.",
      "answer": "True",
-     "why": "The 50% tariff on imported aluminium feeds directly into the US premium."
+     "why": "The 50% tariff on imported aluminium feeds directly into the US premium.",
+     "point": 4
     },
     {
      "type": "fill",
@@ -1985,7 +2063,8 @@
       "nomination",
       "recap"
      ],
-     "why": "Warrants are held electronically and change hands when LME positions deliver."
+     "why": "Warrants are held electronically and change hands when LME positions deliver.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -1997,7 +2076,8 @@
       "exempt",
       "owed"
      ],
-     "why": "Duty-paid metal has cleared EU customs, so it carries a higher premium."
+     "why": "Duty-paid metal has cleared EU customs, so it carries a higher premium.",
+     "point": 3
     }
    ]
   },
@@ -2089,7 +2169,8 @@
       }
      ],
      "answer": "A",
-     "why": "It more than doubled in hours, mostly in Asian trading on 8 March."
+     "why": "It more than doubled in hours, mostly in Asian trading on 8 March.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2113,7 +2194,8 @@
       }
      ],
      "answer": "A",
-     "why": "Tsingshan mainly made nickel pig iron and matte, not Class 1 brands on the LME list."
+     "why": "Tsingshan mainly made nickel pig iron and matte, not Class 1 brands on the LME list.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2137,7 +2219,8 @@
       }
      ],
      "answer": "A",
-     "why": "Fake or duplicate receipts let one stock back many loans."
+     "why": "Fake or duplicate receipts let one stock back many loans.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2161,7 +2244,8 @@
       }
      ],
      "answer": "A",
-     "why": "Inspections found low-value material instead of nickel."
+     "why": "Inspections found low-value material instead of nickel.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2185,7 +2269,8 @@
       }
      ],
      "answer": "A",
-     "why": "JPMorgan held the warrants for the metal in Access World's Rotterdam warehouse."
+     "why": "JPMorgan held the warrants for the metal in Access World's Rotterdam warehouse.",
+     "point": 3
     },
     {
      "type": "mc",
@@ -2209,7 +2294,8 @@
       }
      ],
      "answer": "A",
-     "why": "Elliott and Jane Street lost in the High Court in November 2023 and in the Court of Appeal in October 2024."
+     "why": "Elliott and Jane Street lost in the High Court in November 2023 and in the Court of Appeal in October 2024.",
+     "point": 0
     },
     {
      "type": "scenario",
@@ -2233,7 +2319,8 @@
       }
      ],
      "answer": "A",
-     "why": "Refusing inspection is a classic red flag in both the Trafigura and Qingdao cases."
+     "why": "Refusing inspection is a classic red flag in both the Trafigura and Qingdao cases.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2257,7 +2344,8 @@
       }
      ],
      "answer": "A",
-     "why": "A short is only safe if you can deliver or fund the margin through a squeeze."
+     "why": "A short is only safe if you can deliver or fund the margin through a squeeze.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2281,7 +2369,8 @@
       }
      ],
      "answer": "A",
-     "why": "Duplicate or mismatched receipts were at the heart of Qingdao."
+     "why": "Duplicate or mismatched receipts were at the heart of Qingdao.",
+     "point": 4
     },
     {
      "type": "scenario",
@@ -2305,31 +2394,36 @@
       }
      ],
      "answer": "A",
-     "why": "In the Gupta case the judge found no binding duty to repurchase, so the buyer was left with the metal."
+     "why": "In the Gupta case the judge found no binding duty to repurchase, so the buyer was left with the metal.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "The LME cancelled nickel trades executed on 8 March 2022.",
      "answer": "True",
-     "why": "It cancelled the trades done that morning, about $12bn by value per the court record, and suspended the market until 16 March."
+     "why": "It cancelled the trades done that morning, about $12bn by value per the court record, and suspended the market until 16 March.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "An LME warrant guarantees the metal is there, so inspection is never needed.",
      "answer": "False",
-     "why": "The 2023 stones case showed that even warrants can hide bad metal."
+     "why": "The 2023 stones case showed that even warrants can hide bad metal.",
+     "point": 3
     },
     {
      "type": "tf",
      "prompt": "Trafigura's problems surfaced when the counterparty stopped buying back cargoes.",
      "answer": "True",
-     "why": "From 2022 Gupta's companies stopped repurchasing, so Trafigura inspected and found the fraud."
+     "why": "From 2022 Gupta's companies stopped repurchasing, so Trafigura inspected and found the fraud.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "Elliott won its claim against the LME over the cancelled trades.",
      "answer": "False",
-     "why": "The High Court dismissed it in 2023 and the Court of Appeal upheld that in 2024."
+     "why": "The High Court dismissed it in 2023 and the Court of Appeal upheld that in 2024.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -2341,7 +2435,8 @@
       "booking",
       "netting"
      ],
-     "why": "Double financing uses one stock as collateral for several loans. Also called double pledging (lesson 12.4)."
+     "why": "Double financing uses one stock as collateral for several loans. Also called double pledging (lesson 12.4).",
+     "point": 1
     },
     {
      "type": "fill",
@@ -2353,7 +2448,8 @@
       "Nyrstar",
       "Codelco"
      ],
-     "why": "Tsingshan, a big stainless and nickel producer, held a large short."
+     "why": "Tsingshan, a big stainless and nickel producer, held a large short.",
+     "point": 0
     }
    ]
   },
@@ -2478,7 +2574,8 @@
       }
      ],
      "answer": "A",
-     "why": "Lifting an equal slice each day makes the hedge average the same way as the physical price."
+     "why": "Lifting an equal slice each day makes the hedge average the same way as the physical price.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2502,7 +2599,8 @@
       }
      ],
      "answer": "A",
-     "why": "Monthly average futures settle against the month's average, matching average-priced deals."
+     "why": "Monthly average futures settle against the month's average, matching average-priced deals.",
+     "point": 0
     },
     {
      "type": "mc",
@@ -2526,7 +2624,8 @@
       }
      ],
      "answer": "A",
-     "why": "Traded Average Price Options suit hedgers whose physical deals price on averages."
+     "why": "Traded Average Price Options suit hedgers whose physical deals price on averages.",
+     "point": 1
     },
     {
      "type": "mc",
@@ -2550,7 +2649,8 @@
       }
      ],
      "answer": "A",
-     "why": "Only the payable metal earns the LME price, so that is the price exposure."
+     "why": "Only the payable metal earns the LME price, so that is the price exposure.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2574,7 +2674,8 @@
       }
      ],
      "answer": "A",
-     "why": "The balance waits for final weights, assays and the QP price."
+     "why": "The balance waits for final weights, assays and the QP price.",
+     "point": 2
     },
     {
      "type": "mc",
@@ -2598,7 +2699,8 @@
       }
      ],
      "answer": "A",
-     "why": "The LME introduced 15% daily limits on all metals after the nickel crisis."
+     "why": "The LME introduced 15% daily limits on all metals after the nickel crisis.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2622,7 +2724,8 @@
       }
      ],
      "answer": "A",
-     "why": "In backwardation later months are cheaper, so a buyer declares the later QP."
+     "why": "In backwardation later months are cheaper, so a buyer declares the later QP.",
+     "point": 1
     },
     {
      "type": "scenario",
@@ -2646,7 +2749,8 @@
       }
      ],
      "answer": "A",
-     "why": "You are now over-hedged by 25 t, so reduce the short."
+     "why": "You are now over-hedged by 25 t, so reduce the short.",
+     "point": 2
     },
     {
      "type": "scenario",
@@ -2670,7 +2774,8 @@
       }
      ],
      "answer": "A",
-     "why": "A dominant holder can squeeze shorts; the LME's lending rules cap how far, but the roll can still be costly."
+     "why": "A dominant holder can squeeze shorts; the LME's lending rules cap how far, but the roll can still be costly.",
+     "point": 3
     },
     {
      "type": "scenario",
@@ -2694,37 +2799,43 @@
       }
      ],
      "answer": "A",
-     "why": "In July 2025 exempting cathode wiped out the premium within a day."
+     "why": "In July 2025 exempting cathode wiped out the premium within a day.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "A seller who lets the buyer declare the QP is short an option.",
      "answer": "True",
-     "why": "The buyer chooses the month that suits them best, at the seller's expense."
+     "why": "The buyer chooses the month that suits them best, at the seller's expense.",
+     "point": 1
     },
     {
      "type": "tf",
      "prompt": "Physical metal priced on a monthly average is best hedged with one 3rd-Wednesday prompt and no daily lifting.",
      "answer": "False",
-     "why": "A single prompt leaves average-price risk; use daily lifting, monthly average futures or swaps."
+     "why": "A single prompt leaves average-price risk; use daily lifting, monthly average futures or swaps.",
+     "point": 0
     },
     {
      "type": "tf",
      "prompt": "Splitting limits and umpire rules can apply to penalty elements as well as payable metal.",
      "answer": "True",
-     "why": "Contracts set exchange and umpire rules for each element that affects value."
+     "why": "Contracts set exchange and umpire rules for each element that affects value.",
+     "point": 2
     },
     {
      "type": "tf",
      "prompt": "The 2025 US Section 232 copper tariff put 50% on refined cathode from August 2025.",
      "answer": "False",
-     "why": "The 50% applied to semis; refined cathode was exempted, with a phased tariff only flagged for later."
+     "why": "The 50% applied to semis; refined cathode was exempted, with a phased tariff only flagged for later.",
+     "point": 4
     },
     {
      "type": "tf",
      "prompt": "LME banding reports show how concentrated warrant and cash holdings are.",
      "answer": "True",
-     "why": "They group holders into size bands, a key squeeze warning."
+     "why": "They group holders into size bands, a key squeeze warning.",
+     "point": 3
     },
     {
      "type": "fill",
@@ -2736,7 +2847,8 @@
       "European",
       "Bermudan"
      ],
-     "why": "Asian options and swaps settle on an average, like most physical metal prices."
+     "why": "Asian options and swaps settle on an average, like most physical metal prices.",
+     "point": 0
     },
     {
      "type": "fill",
@@ -2748,7 +2860,8 @@
       "insurer",
       "agent"
      ],
-     "why": "The umpire's result, or a set rule around it, fixes the final assay."
+     "why": "The umpire's result, or a set rule around it, fixes the final assay.",
+     "point": 2
     }
    ]
   }
