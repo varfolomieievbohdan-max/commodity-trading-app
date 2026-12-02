@@ -177,6 +177,56 @@ function HormuzBypass() {
   );
 }
 
+function LngAdp() {
+  const months = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
+  const x = (i: number) => 30 + i * 22;
+  return (
+    <svg viewBox="0 0 300 124">
+      <Box x={6} y={8} w={88} h={32} label="SPA" sub="ACQ, price, terms" hi />
+      <Arrow x1={94} y1={24} x2={104} y2={24} />
+      <Box x={106} y={8} w={88} h={32} label="ADP" sub="yearly slots" />
+      <Arrow x1={194} y1={24} x2={204} y2={24} />
+      <Box x={206} y={8} w={88} h={32} label="Cargo" sub="ship, dates, size" />
+      <line x1={22} y1={80} x2={286} y2={80} stroke={D} />
+      {months.map((m, i) => (
+        <g key={i}>
+          <circle cx={x(i) - 5} cy={70} r={3} fill={B} />
+          <circle cx={x(i) + 5} cy={70} r={3} fill={B} />
+          <T x={x(i)} y={93} size={8}>
+            {m}
+          </T>
+        </g>
+      ))}
+      <T x={150} y={60} size={8} fill={C}>One contract year: 24 cargo slots</T>
+      <T x={150} y={114} size={8}>Illustrative. Take-or-pay applies to the yearly total.</T>
+    </svg>
+  );
+}
+
+function DubaiPartials() {
+  const sq: [number, number][] = [];
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 5; c++) sq.push([10 + c * 16, 30 + r * 16]);
+  const grades = ['Dubai', 'Oman', 'Upper Zakum', 'al-Shaheen', 'Murban'];
+  return (
+    <svg viewBox="0 0 300 124">
+      <T x={8} y={20} anchor="start" size={8} fill={C}>20 partials of 25 kb</T>
+      {sq.map(([a, b], i) => (
+        <rect key={i} x={a} y={b} width={12} height={12} fill="none" stroke={B} strokeWidth="1" />
+      ))}
+      <Arrow x1={92} y1={60} x2={112} y2={60} />
+      <Box x={114} y={44} w={70} h={32} label="Cargo" sub="500 kb" hi />
+      <Arrow x1={184} y1={60} x2={202} y2={60} />
+      <T x={206} y={26} anchor="start" size={8} fill={C}>Seller picks:</T>
+      {grades.map((g, i) => (
+        <T key={g} x={206} y={40 + i * 13} anchor="start" size={8}>
+          {g}
+        </T>
+      ))}
+      <T x={150} y={116} size={8}>The cheapest grade in the basket sets Dubai</T>
+    </svg>
+  );
+}
+
 export const FIGURES_ENERGY: Record<string, () => React.ReactElement> = {
   'energy-refinery': Refinery,
   'energy-product-seasons': ProductSeasons,
@@ -186,4 +236,6 @@ export const FIGURES_ENERGY: Record<string, () => React.ReactElement> = {
   'energy-us-flows': UsFlows,
   'energy-geneva-flows': GenevaFlows,
   'energy-hormuz-bypass': HormuzBypass,
+  'energy-lng-adp': LngAdp,
+  'energy-dubai-partials': DubaiPartials,
 };

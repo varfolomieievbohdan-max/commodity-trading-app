@@ -226,19 +226,19 @@
     },
     {
      "key": "B",
-     "text": "JERA, Kogas, Shell and TotalEnergies SE"
+     "text": "Aurubis, Boliden, Jiangxi Copper and Tongling"
     },
     {
      "key": "C",
-     "text": "Aramco Trading, Unipec and ADNOC"
+     "text": "Codelco, Freeport, BHP and Antofagasta"
     },
     {
      "key": "D",
-     "text": "ERCOT, PJM, EEX and EPEX SPOT"
+     "text": "LME Clear, SHFE, COMEX and SGX"
     }
    ],
    "answer": "A",
-   "why": "These are major base metals traders. The others are LNG buyers, oil NOC traders or power markets."
+   "why": "The others are smelters (your customers), miners (the sellers) or exchanges, not rival traders."
   },
   {
    "type": "tf",
@@ -292,7 +292,7 @@
  "14.2": [
   {
    "type": "mc",
-   "prompt": "Which step turns copper concentrate into metal?",
+   "prompt": "Which step turns copper concentrate into blister or anode copper?",
    "options": [
     {
      "key": "A",
@@ -524,7 +524,7 @@
     },
     {
      "key": "D",
-     "text": "That owning it breaks UCP 600 rules"
+     "text": "That smelter TCs no longer matter to the desk"
     }
    ],
    "answer": "A",
@@ -738,7 +738,7 @@
     },
     {
      "key": "C",
-     "text": "Ask the master to dry the cargo"
+     "text": "Use the load-port moisture, as it was lower"
     },
     {
      "key": "D",
@@ -1092,7 +1092,7 @@
    "options": [
     {
      "key": "A",
-     "text": "Cash for the variation margin call"
+     "text": "Cash or collateral for the margin call"
     },
     {
      "key": "B",
@@ -1108,7 +1108,7 @@
     }
    ],
    "answer": "A",
-   "why": "LME Clear calls margin on the hedge long before the physical gain turns into cash."
+   "why": "The broker's credit line may cover part of it, but a 20% move can blow through the line, and LME Clear wants collateral at once, long before the physical gain turns into cash."
   },
   {
    "type": "tf",
@@ -1214,11 +1214,11 @@
    "options": [
     {
      "key": "A",
-     "text": "Less free metal and a tighter market"
+     "text": "Possible tightness; check who cancelled"
     },
     {
      "key": "B",
-     "text": "A surplus of metal in warehouses"
+     "text": "A surplus of metal in the warehouses"
     },
     {
      "key": "C",
@@ -1226,11 +1226,11 @@
     },
     {
      "key": "D",
-     "text": "A drop in regional premiums"
+     "text": "A drop in regional premiums overall"
     }
    ],
    "answer": "A",
-   "why": "Cancelled metal is leaving, so less is available to deliver."
+   "why": "Cancelled metal is leaving the deliverable pool, but one holder moving metal can drive it."
   },
   {
    "type": "mc",
@@ -1592,7 +1592,7 @@
     }
    ],
    "answer": "A",
-   "why": "Elliott and Jane Street lost in 2023 and again on appeal in 2024."
+   "why": "Elliott and Jane Street lost in the High Court in November 2023 and in the Court of Appeal in October 2024."
   },
   {
    "type": "scenario",
@@ -1694,7 +1694,7 @@
    "type": "tf",
    "prompt": "The LME cancelled nickel trades executed on 8 March 2022.",
    "answer": "True",
-   "why": "It cancelled the day's trades and suspended the market until 16 March."
+   "why": "It cancelled the trades done that morning, about $12bn by value per the court record, and suspended the market until 16 March."
   },
   {
    "type": "tf",
@@ -1724,7 +1724,7 @@
     "booking",
     "netting"
    ],
-   "why": "Double financing uses one stock as collateral for several loans."
+   "why": "Double financing uses one stock as collateral for several loans. Also called double pledging (lesson 12.4)."
   },
   {
    "type": "fill",
@@ -1737,6 +1737,302 @@
     "Codelco"
    ],
    "why": "Tsingshan, a big stainless and nickel producer, held a large short."
+  }
+ ],
+ "14.7": [
+  {
+   "type": "mc",
+   "prompt": "A cathode sale prices on the June average of LME cash settlement. How is the hedge usually lifted?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy back 1/n of the tonnage each June pricing day"
+    },
+    {
+     "key": "B",
+     "text": "Buy back all of it on the first of June"
+    },
+    {
+     "key": "C",
+     "text": "Buy back all of it on the third Wednesday"
+    },
+    {
+     "key": "D",
+     "text": "Leave it open until the final invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "Lifting an equal slice each day makes the hedge average the same way as the physical price."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which LME contract lets you hedge a monthly average in one trade?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monthly average futures"
+    },
+    {
+     "key": "B",
+     "text": "The 3M outright future"
+    },
+    {
+     "key": "C",
+     "text": "A tom-next carry"
+    },
+    {
+     "key": "D",
+     "text": "A cash-to-3M carry"
+    }
+   ],
+   "answer": "A",
+   "why": "Monthly average futures settle against the month's average, matching average-priced deals."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is a TAPO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An LME option on a monthly average price"
+    },
+    {
+     "key": "B",
+     "text": "A penalty for arsenic in concentrate"
+    },
+    {
+     "key": "C",
+     "text": "A Japanese quarterly premium"
+    },
+    {
+     "key": "D",
+     "text": "A warrant held in a queue"
+    }
+   ],
+   "answer": "A",
+   "why": "Traded Average Price Options suit hedgers whose physical deals price on averages."
+  },
+  {
+   "type": "mc",
+   "prompt": "In a concentrate deal, what should the price hedge cover?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The payable metal"
+    },
+    {
+     "key": "B",
+     "text": "The contained metal"
+    },
+    {
+     "key": "C",
+     "text": "The wet weight"
+    },
+    {
+     "key": "D",
+     "text": "The TC amount"
+    }
+   ],
+   "answer": "A",
+   "why": "Only the payable metal earns the LME price, so that is the price exposure."
+  },
+  {
+   "type": "mc",
+   "prompt": "What share of provisional value does a provisional invoice usually pay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "90 to 95%"
+    },
+    {
+     "key": "B",
+     "text": "50%"
+    },
+    {
+     "key": "C",
+     "text": "100%"
+    },
+    {
+     "key": "D",
+     "text": "10 to 20%"
+    }
+   ],
+   "answer": "A",
+   "why": "The balance waits for final weights, assays and the QP price."
+  },
+  {
+   "type": "mc",
+   "prompt": "Since 2022, what daily price limit applies to LME metals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "15%"
+    },
+    {
+     "key": "B",
+     "text": "5%"
+    },
+    {
+     "key": "C",
+     "text": "50%"
+    },
+    {
+     "key": "D",
+     "text": "None"
+    }
+   ],
+   "answer": "A",
+   "why": "The LME introduced 15% daily limits on all metals after the nickel crisis."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your buyer can declare M+1 or M+3 after arrival. The curve is in steep backwardation. Which month do you expect them to pick?",
+   "options": [
+    {
+     "key": "A",
+     "text": "M+3, the cheaper later month"
+    },
+    {
+     "key": "B",
+     "text": "M+1, the dearer nearby month"
+    },
+    {
+     "key": "C",
+     "text": "Neither, they must take M+2"
+    },
+    {
+     "key": "D",
+     "text": "It makes no difference to price"
+    }
+   ],
+   "answer": "A",
+   "why": "In backwardation later months are cheaper, so a buyer declares the later QP."
+  },
+  {
+   "type": "scenario",
+   "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You hedged 2,275 t. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy back 25 t of the LME hedge"
+    },
+    {
+     "key": "B",
+     "text": "Sell another 25 t on the LME"
+    },
+    {
+     "key": "C",
+     "text": "Keep the hedge, assays do not matter"
+    },
+    {
+     "key": "D",
+     "text": "Cancel the provisional invoice"
+    }
+   ],
+   "answer": "A",
+   "why": "You are now over-hedged by 25 t, so reduce the short."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Banding reports show one holder with over 50% of nearby warrants and cash, and spreads are tightening. You must roll a short. What do you raise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Squeeze risk and whether lending rules apply"
+    },
+    {
+     "key": "B",
+     "text": "Whether to add more shorts now"
+    },
+    {
+     "key": "C",
+     "text": "Whether TC/RCs will rise"
+    },
+    {
+     "key": "D",
+     "text": "Whether to change the warrant brand"
+    }
+   ],
+   "answer": "A",
+   "why": "A dominant holder can squeeze shorts; the LME's lending rules cap how far, but the roll can still be costly."
+  },
+  {
+   "type": "scenario",
+   "prompt": "COMEX copper trades well above LME before a tariff decision. Your trader wants to ship cathode to the US. What risk do you flag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The arb can collapse if tariffs change"
+    },
+    {
+     "key": "B",
+     "text": "US freight rates may double overnight"
+    },
+    {
+     "key": "C",
+     "text": "LME warrants cannot be exported"
+    },
+    {
+     "key": "D",
+     "text": "COMEX copper is only cash-settled"
+    }
+   ],
+   "answer": "A",
+   "why": "In July 2025 exempting cathode wiped out the premium within a day."
+  },
+  {
+   "type": "tf",
+   "prompt": "A seller who lets the buyer declare the QP is short an option.",
+   "answer": "True",
+   "why": "The buyer chooses the month that suits them best, at the seller's expense."
+  },
+  {
+   "type": "tf",
+   "prompt": "Physical metal priced on a monthly average is best hedged with one 3rd-Wednesday prompt and no daily lifting.",
+   "answer": "False",
+   "why": "A single prompt leaves average-price risk; use daily lifting, monthly average futures or swaps."
+  },
+  {
+   "type": "tf",
+   "prompt": "Splitting limits and umpire rules can apply to penalty elements as well as payable metal.",
+   "answer": "True",
+   "why": "Contracts set exchange and umpire rules for each element that affects value."
+  },
+  {
+   "type": "tf",
+   "prompt": "The 2025 US Section 232 copper tariff put 50% on refined cathode from August 2025.",
+   "answer": "False",
+   "why": "The 50% applied to semis; refined cathode was exempted, with a phased tariff only flagged for later."
+  },
+  {
+   "type": "tf",
+   "prompt": "LME banding reports show how concentrated warrant and cash holdings are.",
+   "answer": "True",
+   "why": "They group holders into size bands, a key squeeze warning."
+  },
+  {
+   "type": "fill",
+   "prompt": "An OTC swap that settles against an average price is an ____ swap.",
+   "answer": "Asian",
+   "bank": [
+    "Asian",
+    "American",
+    "European",
+    "Bermudan"
+   ],
+   "why": "Asian options and swaps settle on an average, like most physical metal prices."
+  },
+  {
+   "type": "fill",
+   "prompt": "When assays differ by more than the splitting limit, an ____ lab decides.",
+   "answer": "umpire",
+   "bank": [
+    "umpire",
+    "LME",
+    "insurer",
+    "agent"
+   ],
+   "why": "The umpire's result, or a set rule around it, fixes the final assay."
   }
  ]
 }

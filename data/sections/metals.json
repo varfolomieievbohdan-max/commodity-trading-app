@@ -9,8 +9,8 @@
     "Each metal has a main job. **Copper** carries electricity, **aluminium** is light, **zinc** galvanises steel, **lead** goes into car batteries, **tin** into solder and tinplate, and **nickel** mostly into stainless steel, with a growing slice for EV batteries.",
     "**China** is the centre of gravity. It makes about 61% of the world's primary aluminium and 48% of its refined copper, and uses about 58% of refined copper, so Chinese demand and policy set the tone on every metals desk.",
     "Mine supply is concentrated. **Chile**, the **DRC** and Peru lead copper mining, and **Indonesia** mines about two-thirds of the world's nickel. A strike, export ban or quota change in one country can move the whole market.",
-    "**Copper** is the biggest market by value: about 29 Mt refined in 2025, worth roughly $350bn at 2026 prices. **Aluminium** is the biggest by tonnage, about 74 Mt. Tin is tiny, so it swings hardest.",
-    "Physical flows run through producer-traders such as **Glencore** and independents such as **Trafigura**, **Mercuria** and **IXM**, plus Concord, Traxys and Ocean Partners. Their edge is logistics, finance and blending, not guessing the price."
+    "**Copper** is the biggest market by value: about 29 Mt refined in 2025, worth roughly $400bn at late-2026 prices. **Aluminium** is the biggest by tonnage, about 74 Mt. Tin is tiny, so it swings hardest.",
+    "Physical flows run through producer-traders such as **Glencore** and independents such as **Trafigura**, **Mercuria** and **IXM**, plus specialists such as Concord, Traxys and Ocean Partners. Their edge is logistics, finance and blending, not guessing the price."
    ],
    "cards": {
     "0": {
@@ -32,6 +32,10 @@
       [
        "Nickel (3M)",
        "$16,140/t"
+      ],
+      [
+       "Lead",
+       "$1,880/t"
       ],
       [
        "Tin (3M)",
@@ -90,22 +94,22 @@
      "rows": [
       [
        "Copper",
-       "≈ 29 Mt × ≈ $12,000 ≈ $350bn"
+       "≈ 29 Mt × ≈ $13,800 ≈ $400bn"
       ],
       [
        "Aluminium",
-       "≈ 74 Mt × ≈ $2,800 ≈ $210bn"
+       "≈ 74 Mt × ≈ $3,000 ≈ $220bn"
       ],
       [
        "Nickel",
-       "≈ 3.9 Mt × ≈ $15,000 ≈ $60bn"
+       "≈ 3.9 Mt mined × ≈ $16,000 ≈ $60bn"
       ],
       [
        "Tin",
-       "≈ 0.3 Mt × ≈ $45,000 ≈ $13bn"
+       "≈ 0.3 Mt × ≈ $47,000 ≈ $14bn"
       ]
      ],
-     "body": "Rough values using 2025 output (USGS, 2026) and round 2026 prices. A small market like tin can move 5% on one smelter outage."
+     "body": "Rough values using 2025 output (USGS, 2026) and November 2026 LME prices. A small market like tin can move 5% on one smelter outage."
     },
     "5": {
      "kind": "table",
@@ -121,15 +125,15 @@
       ],
       [
        "Mercuria",
-       "Energy house building a metals book"
+       "Energy major with a large, growing copper and aluminium book"
       ],
       [
        "IXM",
        "Concentrate specialist owned by China's CMOC"
       ],
       [
-       "Concord, Traxys, Ocean Partners",
-       "Mid-size metals specialists"
+       "Concord, Traxys, Ocean Partners, Transamine, Gerald, MRI",
+       "Mid-size metals specialists, strong in concentrates"
       ]
      ],
      "body": "These are the names you will meet on tenders and as counterparties."
@@ -362,19 +366,19 @@
       },
       {
        "key": "B",
-       "text": "JERA, Kogas, Shell and TotalEnergies SE"
+       "text": "Aurubis, Boliden, Jiangxi Copper and Tongling"
       },
       {
        "key": "C",
-       "text": "Aramco Trading, Unipec and ADNOC"
+       "text": "Codelco, Freeport, BHP and Antofagasta"
       },
       {
        "key": "D",
-       "text": "ERCOT, PJM, EEX and EPEX SPOT"
+       "text": "LME Clear, SHFE, COMEX and SGX"
       }
      ],
      "answer": "A",
-     "why": "These are major base metals traders. The others are LNG buyers, oil NOC traders or power markets."
+     "why": "The others are smelters (your customers), miners (the sellers) or exchanges, not rival traders."
     },
     {
      "type": "tf",
@@ -431,8 +435,8 @@
    "title": "The metals value chain",
    "category": 14,
    "keyPoints": [
-    "The chain runs **mine, concentrate, smelter, refinery, refined metal, semis, fabricator**. Each step adds purity and value, and each hand-off is a contract where a trader can sit.",
-    "Not every metal follows copper's route. **Aluminium** goes bauxite to **alumina** to a power-hungry smelter, using about two tonnes of alumina per tonne of metal. **Nickel** splits into LME-grade **Class 1** and nickel pig iron for stainless steel.",
+    "The chain runs **mine, concentrator, concentrate, smelter, refinery, refined metal, fabricator (semis), end user**. Each step adds purity and value, and each hand-off is a contract where a trader can sit.",
+    "Not every metal follows copper's route. **Aluminium** goes bauxite to **alumina** to a power-hungry smelter, using about two tonnes of alumina per tonne of metal. **Nickel** splits into LME-grade **Class 1** (cathode, briquettes), **Class 2** (nickel pig iron and ferronickel for stainless steel) and **intermediates** (MHP, matte) that are turned into battery sulphate.",
     "The **concentrate desk** buys from mines, often through **offtake** deals backed by prepayments, then blends lots and sells to smelters. Its P&L lives in TC/RCs, assays, penalties and freight, not only the LME price.",
     "The **refined desk** buys cathode, ingot and slab from smelters and sells to fabricators who make **semis**: rod, wire, sheet, tube and extrusions. Its margin is the **premium** over LME for brand, location and timing.",
     "**Scrap** is a second supply stream. Recycled copper and aluminium feed smelters and fabricators directly, and when concentrate is scarce, smelters buy more scrap to stay busy.",
@@ -489,11 +493,11 @@
       ],
       [
        "Zinc",
-       "Coating for galvanised steel"
+       "SHG and jumbo ingot for galvanisers and die-casters"
       ],
       [
        "Nickel",
-       "Stainless steel, alloys, battery chemicals"
+       "Cathode and briquettes for stainless, alloy and plating plants"
       ]
      ],
      "body": "Fabricators want a specific brand and shape, delivered on time. That service is what the premium pays for."
@@ -514,7 +518,7 @@
    "questions": [
     {
      "type": "mc",
-     "prompt": "Which step turns copper concentrate into metal?",
+     "prompt": "Which step turns copper concentrate into blister or anode copper?",
      "options": [
       {
        "key": "A",
@@ -746,7 +750,7 @@
       },
       {
        "key": "D",
-       "text": "That owning it breaks UCP 600 rules"
+       "text": "That smelter TCs no longer matter to the desk"
       }
      ],
      "answer": "A",
@@ -809,10 +813,10 @@
    "keyPoints": [
     "A smelter pays for most, not all, of the metal. Copper terms often pay **96.5%** of the copper content with a **minimum deduction** of one unit (one percentage point), because some is lost in smelting.",
     "**TC** (dollars per dry tonne of concentrate) and **RC** (cents per payable pound) are the smelter's fee, deducted from value. The annual **benchmark** between a big miner and Chinese smelters fell from $21.25/t and 2.125¢/lb in 2025 to **zero** for 2026.",
-    "The **spot** market went lower still. With mines short of output and smelters in surplus, spot TCs turned **negative** in 2025, and Fastmarkets' index reached about **-$272/t** in October 2026. Term deals are moving to **index-linked** TC/RCs.",
+    "The **spot** market went lower still. With mines short of output and smelters in surplus, spot TCs turned **negative** in 2025. Fastmarkets' cif Asia index fell from -$69.70/t in January to **-$272.20/t** on 9 October 2026. Term deals are moving to **index-linked** TC/RCs.",
     "**Penalties** charge for impurities such as arsenic, bismuth and mercury above a free level, usually per dry tonne. High arsenic also shrinks the buyer pool: China bars copper concentrate above **0.5% arsenic**.",
     "Weights are taken **wet**; the moisture assay converts them to **dry metric tonnes (dmt)**, the basis for payment and TC. A one-point moisture error on 10,000 wet tonnes moves 100 dmt, about 25 t of copper.",
-    "Value is **payable metal × the LME QP average, minus TC, RC and penalties**, plus credits for gold and silver. The TA rebuilds this on every provisional and final invoice."
+    "Value is **payable metal × the LME QP average, minus TC, RC and penalties**, plus credits for gold and silver. The QP is often declared by one side (for example M+1 or M+3 after arrival), and that choice is an option the desk must hedge."
    ],
    "cards": {
     "0": {
@@ -844,7 +848,7 @@
     "2": {
      "kind": "case",
      "title": "Smelters pay the miner",
-     "body": "In October 2026 Antofagasta sold Centinela concentrate at a TC of about -$310/t and Los Pelambres tonnes for 2027 at about -$330/t. In mid-2026 it also agreed spot-indexed terms with some Chinese smelters.",
+     "body": "Reported on 16 October 2026: Antofagasta sold Centinela concentrate at a TC of about -$310/t and Los Pelambres tonnes for 2027 at about -$330/t. In mid-2026 it also agreed spot-indexed terms with some Chinese smelters.",
      "source": "Reuters via Kitco, October 2026; CRU, July 2026"
     },
     "3": {
@@ -866,6 +870,10 @@
       [
        "China rule",
        "No imports above 0.5% arsenic"
+      ],
+      [
+       "Assay exchange",
+       "Splitting limits and umpire apply to penalty elements too"
       ]
      ],
      "body": "Illustrative levels; each contract sets its own. Bad impurities cut value and limit who can buy."
@@ -911,6 +919,10 @@
       [
        "Net value",
        "$22,444,940"
+      ],
+      [
+       "Provisional invoice",
+       "Usually 90-95% of this value against documents; balance on final"
       ]
      ],
      "body": "Illustrative terms, no precious metal credits. In 2026 real TC/RCs were zero or negative, which raises the miner's net."
@@ -1075,7 +1087,7 @@
       },
       {
        "key": "C",
-       "text": "Ask the master to dry the cargo"
+       "text": "Use the load-port moisture, as it was lower"
       },
       {
        "key": "D",
@@ -1215,8 +1227,8 @@
     "The LME trades **prompt dates**: every business day out to three months, then every Wednesday to six months, then the **third Wednesday** of each month, up to 123 months. A hedge can match a physical pricing date exactly.",
     "**Cash** is the prompt two business days ahead; **3-month (3M)** is the rolling benchmark contract; **tom-next** rolls a position from tomorrow's prompt to the next day. Hedges often start as 3M and are later moved to the exact date.",
     "A **carry** buys one prompt and sells another in one trade. **Borrowing** buys near and sells far; **lending** sells near and buys far. Near cheaper than far is **contango**; near dearer is **backwardation**.",
-    "The **Ring**, the LME's open-outcry floor, sets the **official prices** in its second session around midday London. They price most physical contracts. **Closing prices**, set from electronic trading later in the day, are used for margin.",
-    "**LMEselect**, the electronic market, runs 01:00 to 19:00 London; the inter-office market runs around the clock. Trades clear through **LME Clear**, which calls margin daily, so hedge losses need cash before the physical deal pays."
+    "The **Ring**, the LME's open-outcry floor, sets the **official prices** in its second session around midday London; the cash seller's price (**cash settlement**) prices most physical contracts. **Closing prices**, set from electronic trading in the afternoon, value positions for margin.",
+    "**LMEselect**, the electronic market, runs 01:00 to 19:00 London; the inter-office market runs around the clock. Trades clear through **LME Clear**, which marks positions daily: losses on LME forwards are covered with collateral (**contingent variation margin**) and profit is realised at the prompt. Most houses hedge through a broker giving a margin **credit line**; once it is used up, hedge losses need cash before the physical deal pays."
    ],
    "cards": {
     "0": {
@@ -1243,7 +1255,7 @@
       ],
       [
        "Third Wednesday",
-       "Monthly prompt, used by most OTC hedges"
+       "Monthly prompt; the most liquid forward date, where most open interest sits"
       ]
      ],
      "body": "A trader saying 'cash-3s is 40 contango' means cash is $40/t below 3M."
@@ -1532,7 +1544,7 @@
      "options": [
       {
        "key": "A",
-       "text": "Cash for the variation margin call"
+       "text": "Cash or collateral for the margin call"
       },
       {
        "key": "B",
@@ -1548,7 +1560,7 @@
       }
      ],
      "answer": "A",
-     "why": "LME Clear calls margin on the hedge long before the physical gain turns into cash."
+     "why": "The broker's credit line may cover part of it, but a 20% move can blow through the line, and LME Clear wants collateral at once, long before the physical gain turns into cash."
     },
     {
      "type": "tf",
@@ -1606,10 +1618,10 @@
    "category": 14,
    "keyPoints": [
     "An **LME warrant** is a bearer document of title to one lot of metal in an LME-approved warehouse, held electronically. A short delivers warrants, and the **seller chooses** the brand and location, so buyers may get metal where they do not want it.",
-    "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** means less free metal, so traders watch it daily as a tightness signal.",
+    "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** usually means less free metal, but check who cancelled and why: one large holder moving metal off-warrant is not consumer demand. Read it with the LME's warrant and cash position reports.",
     "From 2010 to 2014, warehouses in **Detroit** (Goldman Sachs's Metro) and **Vlissingen** (Glencore's Pacorini) built queues of well over a year while earning rent. Users paid record premiums, and the LME later capped rent and linked load-in to load-out.",
     "Physical metal sells at **LME plus a premium** for location, form and duty status. Key benchmarks: **Rotterdam duty-paid** aluminium, the **US Midwest** premium, Japan's quarterly **MJP**, and China's copper **import (Yangshan) premium**.",
-    "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered.",
+    "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered. In copper, US **Section 232** tariffs (50% on semis from 1 August 2025, refined cathode exempt for now, a phased refined tariff flagged for 2027-28) drive the COMEX-LME spread and pull metal into the US.",
     "Hedging removes LME price risk, so the **physical trader's margin sits in the premium**: buy at one premium, sell at a higher one, net of freight, finance and storage. A TA tracks premiums as closely as the LME price."
    ],
    "cards": {
@@ -1753,11 +1765,11 @@
      "options": [
       {
        "key": "A",
-       "text": "Less free metal and a tighter market"
+       "text": "Possible tightness; check who cancelled"
       },
       {
        "key": "B",
-       "text": "A surplus of metal in warehouses"
+       "text": "A surplus of metal in the warehouses"
       },
       {
        "key": "C",
@@ -1765,11 +1777,11 @@
       },
       {
        "key": "D",
-       "text": "A drop in regional premiums"
+       "text": "A drop in regional premiums overall"
       }
      ],
      "answer": "A",
-     "why": "Cancelled metal is leaving, so less is available to deliver."
+     "why": "Cancelled metal is leaving the deliverable pool, but one holder moving metal can drive it."
     },
     {
      "type": "mc",
@@ -1994,7 +2006,7 @@
    "title": "Metals case studies",
    "category": 14,
    "keyPoints": [
-    "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled about $3.9bn of that day's trades; English courts later upheld the decision.",
+    "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled all trades done that morning (about $12bn by value according to the court proceedings); English courts upheld the decision (High Court 2023, Court of Appeal October 2024).",
     "**Qingdao, 2014**: Dezheng Resources used fake receipts to pledge the same aluminium and copper to several lenders. Banks faced over $3bn of exposure, and founder **Chen Jihong** was jailed for 23 years in 2018.",
     "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
     "**LME stones, 2023**: inspectors found bags of stones instead of nickel behind nine warrants (about 54 t) owned by JPMorgan at an Access World warehouse in Rotterdam. Even exchange-approved metal needs checking.",
@@ -2197,7 +2209,7 @@
       }
      ],
      "answer": "A",
-     "why": "Elliott and Jane Street lost in 2023 and again on appeal in 2024."
+     "why": "Elliott and Jane Street lost in the High Court in November 2023 and in the Court of Appeal in October 2024."
     },
     {
      "type": "scenario",
@@ -2299,7 +2311,7 @@
      "type": "tf",
      "prompt": "The LME cancelled nickel trades executed on 8 March 2022.",
      "answer": "True",
-     "why": "It cancelled the day's trades and suspended the market until 16 March."
+     "why": "It cancelled the trades done that morning, about $12bn by value per the court record, and suspended the market until 16 March."
     },
     {
      "type": "tf",
@@ -2329,7 +2341,7 @@
       "booking",
       "netting"
      ],
-     "why": "Double financing uses one stock as collateral for several loans."
+     "why": "Double financing uses one stock as collateral for several loans. Also called double pledging (lesson 12.4)."
     },
     {
      "type": "fill",
@@ -2342,6 +2354,401 @@
       "Codelco"
      ],
      "why": "Tsingshan, a big stainless and nickel producer, held a large short."
+    }
+   ]
+  },
+  {
+   "id": "14.7",
+   "title": "Hedging and pricing metals deals",
+   "category": 14,
+   "keyPoints": [
+    "Most physical metal prices on a **monthly average** of the LME cash settlement price. The hedge must average too: sell LME forwards for the QP month and buy back **1/n each pricing day**, or use **monthly average futures** or an **Asian swap**.",
+    "A **QP option** lets one side declare the pricing month, say M+1 or M+3 after arrival. The declaring side will pick the cheaper or dearer month for itself, so the other side is **short an option** and the desk must value and hedge it; **TAPOs** are the LME's average-price options.",
+    "In concentrates, hedge the **payable metal**, not the contained metal, and adjust when final assays and weights arrive. The **provisional invoice** pays 90 to 95% of provisional value; the final settles the rest after sampling, splitting limits and any **umpire**.",
+    "The LME polices squeezes. Holders of a **dominant position** in nearby warrants and cash must **lend** at capped spreads, daily **warrant and cash banding reports** show concentrations, and **15% daily price limits** apply on all metals since 2022.",
+    "Tariffs split prices. US **Section 232** put 50% on copper semis from 1 August 2025 but exempted cathode, so the **COMEX-LME arb** swung wildly; by November 2026 COMEX was about $85/t under LME. A TA watches the arb as closely as LME spreads."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "metals-avg-hedge",
+     "title": "Hedging an average price",
+     "body": "Sell the whole tonnage before the QP, then buy back an equal slice each pricing day. The hedge then averages exactly like the physical price."
+    },
+    "1": {
+     "kind": "example",
+     "title": "A QP option in a cathode sale",
+     "rows": [
+      [
+       "Terms",
+       "Buyer declares M+1 or M+3 after arrival"
+      ],
+      [
+       "Curve in contango",
+       "M+3 dearer, so buyer picks M+1"
+      ],
+      [
+       "Curve in backwardation",
+       "M+3 cheaper, so buyer picks M+3"
+      ],
+      [
+       "Seller's position",
+       "Short an option on the spread"
+      ]
+     ],
+     "body": "Illustrative. The trader hedges on the expected declaration and re-hedges when the buyer declares."
+    },
+    "2": {
+     "kind": "math",
+     "title": "Provisional and final payment",
+     "rows": [
+      [
+       "Provisional value (lesson 14.3)",
+       "$22,444,940"
+      ],
+      [
+       "Provisional payment at 90%",
+       "$20,200,446"
+      ],
+      [
+       "Final QP average $10,200, not $10,000",
+       "+ 2,275 t × $200 = + $455,000"
+      ],
+      [
+       "Final value",
+       "$22,899,940"
+      ],
+      [
+       "Balance paid on final",
+       "$2,699,494"
+      ]
+     ],
+     "body": "Illustrative. The QP gain on the physical is offset by the LME hedge on the 2,275 t of payable copper."
+    },
+    "3": {
+     "kind": "table",
+     "title": "LME rules against squeezes",
+     "rows": [
+      [
+       "Lending rules",
+       "Dominant holders must lend nearby metal at capped spreads"
+      ],
+      [
+       "Banding reports",
+       "Daily bands of warrant and cash holdings by size"
+      ],
+      [
+       "Daily price limits",
+       "15% on all metals, since 2022"
+      ],
+      [
+       "Position limits",
+       "Limits and accountability levels on big positions"
+      ]
+     ],
+     "body": "These rules were tightened after the 2022 nickel crisis. A TA checks the banding reports before a big roll."
+    },
+    "4": {
+     "kind": "case",
+     "title": "The copper tariff whipsaw",
+     "body": "Traders shipped record copper to the US in 2025 ahead of tariffs. When the 30 July 2025 proclamation exempted refined cathode, COMEX copper fell about 20% in a day and the arb collapsed. By November 2026 COMEX traded about $85/t below LME.",
+     "source": "S&P Global, November 2026; US proclamation, July 2025"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "A cathode sale prices on the June average of LME cash settlement. How is the hedge usually lifted?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buy back 1/n of the tonnage each June pricing day"
+      },
+      {
+       "key": "B",
+       "text": "Buy back all of it on the first of June"
+      },
+      {
+       "key": "C",
+       "text": "Buy back all of it on the third Wednesday"
+      },
+      {
+       "key": "D",
+       "text": "Leave it open until the final invoice"
+      }
+     ],
+     "answer": "A",
+     "why": "Lifting an equal slice each day makes the hedge average the same way as the physical price."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which LME contract lets you hedge a monthly average in one trade?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Monthly average futures"
+      },
+      {
+       "key": "B",
+       "text": "The 3M outright future"
+      },
+      {
+       "key": "C",
+       "text": "A tom-next carry"
+      },
+      {
+       "key": "D",
+       "text": "A cash-to-3M carry"
+      }
+     ],
+     "answer": "A",
+     "why": "Monthly average futures settle against the month's average, matching average-priced deals."
+    },
+    {
+     "type": "mc",
+     "prompt": "What is a TAPO?",
+     "options": [
+      {
+       "key": "A",
+       "text": "An LME option on a monthly average price"
+      },
+      {
+       "key": "B",
+       "text": "A penalty for arsenic in concentrate"
+      },
+      {
+       "key": "C",
+       "text": "A Japanese quarterly premium"
+      },
+      {
+       "key": "D",
+       "text": "A warrant held in a queue"
+      }
+     ],
+     "answer": "A",
+     "why": "Traded Average Price Options suit hedgers whose physical deals price on averages."
+    },
+    {
+     "type": "mc",
+     "prompt": "In a concentrate deal, what should the price hedge cover?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The payable metal"
+      },
+      {
+       "key": "B",
+       "text": "The contained metal"
+      },
+      {
+       "key": "C",
+       "text": "The wet weight"
+      },
+      {
+       "key": "D",
+       "text": "The TC amount"
+      }
+     ],
+     "answer": "A",
+     "why": "Only the payable metal earns the LME price, so that is the price exposure."
+    },
+    {
+     "type": "mc",
+     "prompt": "What share of provisional value does a provisional invoice usually pay?",
+     "options": [
+      {
+       "key": "A",
+       "text": "90 to 95%"
+      },
+      {
+       "key": "B",
+       "text": "50%"
+      },
+      {
+       "key": "C",
+       "text": "100%"
+      },
+      {
+       "key": "D",
+       "text": "10 to 20%"
+      }
+     ],
+     "answer": "A",
+     "why": "The balance waits for final weights, assays and the QP price."
+    },
+    {
+     "type": "mc",
+     "prompt": "Since 2022, what daily price limit applies to LME metals?",
+     "options": [
+      {
+       "key": "A",
+       "text": "15%"
+      },
+      {
+       "key": "B",
+       "text": "5%"
+      },
+      {
+       "key": "C",
+       "text": "50%"
+      },
+      {
+       "key": "D",
+       "text": "None"
+      }
+     ],
+     "answer": "A",
+     "why": "The LME introduced 15% daily limits on all metals after the nickel crisis."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your buyer can declare M+1 or M+3 after arrival. The curve is in steep backwardation. Which month do you expect them to pick?",
+     "options": [
+      {
+       "key": "A",
+       "text": "M+3, the cheaper later month"
+      },
+      {
+       "key": "B",
+       "text": "M+1, the dearer nearby month"
+      },
+      {
+       "key": "C",
+       "text": "Neither, they must take M+2"
+      },
+      {
+       "key": "D",
+       "text": "It makes no difference to price"
+      }
+     ],
+     "answer": "A",
+     "why": "In backwardation later months are cheaper, so a buyer declares the later QP."
+    },
+    {
+     "type": "scenario",
+     "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You hedged 2,275 t. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buy back 25 t of the LME hedge"
+      },
+      {
+       "key": "B",
+       "text": "Sell another 25 t on the LME"
+      },
+      {
+       "key": "C",
+       "text": "Keep the hedge, assays do not matter"
+      },
+      {
+       "key": "D",
+       "text": "Cancel the provisional invoice"
+      }
+     ],
+     "answer": "A",
+     "why": "You are now over-hedged by 25 t, so reduce the short."
+    },
+    {
+     "type": "scenario",
+     "prompt": "Banding reports show one holder with over 50% of nearby warrants and cash, and spreads are tightening. You must roll a short. What do you raise?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Squeeze risk and whether lending rules apply"
+      },
+      {
+       "key": "B",
+       "text": "Whether to add more shorts now"
+      },
+      {
+       "key": "C",
+       "text": "Whether TC/RCs will rise"
+      },
+      {
+       "key": "D",
+       "text": "Whether to change the warrant brand"
+      }
+     ],
+     "answer": "A",
+     "why": "A dominant holder can squeeze shorts; the LME's lending rules cap how far, but the roll can still be costly."
+    },
+    {
+     "type": "scenario",
+     "prompt": "COMEX copper trades well above LME before a tariff decision. Your trader wants to ship cathode to the US. What risk do you flag?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The arb can collapse if tariffs change"
+      },
+      {
+       "key": "B",
+       "text": "US freight rates may double overnight"
+      },
+      {
+       "key": "C",
+       "text": "LME warrants cannot be exported"
+      },
+      {
+       "key": "D",
+       "text": "COMEX copper is only cash-settled"
+      }
+     ],
+     "answer": "A",
+     "why": "In July 2025 exempting cathode wiped out the premium within a day."
+    },
+    {
+     "type": "tf",
+     "prompt": "A seller who lets the buyer declare the QP is short an option.",
+     "answer": "True",
+     "why": "The buyer chooses the month that suits them best, at the seller's expense."
+    },
+    {
+     "type": "tf",
+     "prompt": "Physical metal priced on a monthly average is best hedged with one 3rd-Wednesday prompt and no daily lifting.",
+     "answer": "False",
+     "why": "A single prompt leaves average-price risk; use daily lifting, monthly average futures or swaps."
+    },
+    {
+     "type": "tf",
+     "prompt": "Splitting limits and umpire rules can apply to penalty elements as well as payable metal.",
+     "answer": "True",
+     "why": "Contracts set exchange and umpire rules for each element that affects value."
+    },
+    {
+     "type": "tf",
+     "prompt": "The 2025 US Section 232 copper tariff put 50% on refined cathode from August 2025.",
+     "answer": "False",
+     "why": "The 50% applied to semis; refined cathode was exempted, with a phased tariff only flagged for later."
+    },
+    {
+     "type": "tf",
+     "prompt": "LME banding reports show how concentrated warrant and cash holdings are.",
+     "answer": "True",
+     "why": "They group holders into size bands, a key squeeze warning."
+    },
+    {
+     "type": "fill",
+     "prompt": "An OTC swap that settles against an average price is an ____ swap.",
+     "answer": "Asian",
+     "bank": [
+      "Asian",
+      "American",
+      "European",
+      "Bermudan"
+     ],
+     "why": "Asian options and swaps settle on an average, like most physical metal prices."
+    },
+    {
+     "type": "fill",
+     "prompt": "When assays differ by more than the splitting limit, an ____ lab decides.",
+     "answer": "umpire",
+     "bank": [
+      "umpire",
+      "LME",
+      "insurer",
+      "agent"
+     ],
+     "why": "The umpire's result, or a set rule around it, fixes the final assay."
     }
    ]
   }

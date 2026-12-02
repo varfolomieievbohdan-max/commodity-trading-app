@@ -118,7 +118,7 @@
     }
    ],
    "answer": "A",
-   "why": "Traders syndicate prepayments to banks, often with insurance, to keep risk off their own balance sheet."
+   "why": "Traders fund prepayments mostly through bank syndicates or risk participations, often with credit insurance, so most of the risk is off their own balance sheet."
   },
   {
    "type": "mc",
@@ -432,7 +432,7 @@
     }
    ],
    "answer": "A",
-   "why": "All trades under the master are valued and netted, so the firm faces one figure, not many claims."
+   "why": "All trades under the master are valued and netted, so the firm faces one figure and the insolvent side cannot cherry-pick."
   },
   {
    "type": "scenario",
@@ -488,7 +488,7 @@
    "options": [
     {
      "key": "A",
-     "text": "A one-off contract is needed, which takes time"
+     "text": "A spot SPA or an MSPA must be agreed first"
     },
     {
      "key": "B",
@@ -504,7 +504,7 @@
     }
    ],
    "answer": "A",
-   "why": "Without an MSPA the whole contract must be negotiated, which is why LNG desks keep MSPAs with many counterparties."
+   "why": "Without an MSPA the full terms must be agreed for this cargo, often on the seller's template, before the trade binds. That is why LNG desks keep MSPAs with many counterparties."
   },
   {
    "type": "scenario",
@@ -1350,7 +1350,7 @@
     }
    ],
    "answer": "A",
-   "why": "EU shipping and insurance can serve the cargo only at or below the EU cap."
+   "why": "Switzerland (SECO) mirrors the EU and UK cap of $44.10, and the Greek owner and IG club are EU/UK service providers, so an above-cap cargo cannot use them. Also check the seller: much Russian crude now comes from US-designated Rosneft or Lukoil entities."
   },
   {
    "type": "scenario",
@@ -2534,7 +2534,7 @@
     }
    ],
    "answer": "A",
-   "why": "Default values are set conservatively, so missing data usually costs the importer."
+   "why": "Default values carry a penalty mark-up, so missing data usually costs the importer more."
   },
   {
    "type": "scenario",
@@ -2607,6 +2607,296 @@
     "base metals"
    ],
    "why": "The conflict minerals."
+  }
+ ],
+ "11.7": [
+  {
+   "type": "mc",
+   "prompt": "From which production date does the LME refuse new Russian metal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "13 April 2024"
+    },
+    {
+     "key": "B",
+     "text": "24 February 2022"
+    },
+    {
+     "key": "C",
+     "text": "5 December 2022"
+    },
+    {
+     "key": "D",
+     "text": "1 January 2026"
+    }
+   ],
+   "answer": "A",
+   "why": "The LME acted after the US and UK sanctions of April 2024."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which metals did the April 2024 US and UK ban cover?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Aluminium, copper and nickel"
+    },
+    {
+     "key": "B",
+     "text": "Nickel, zinc and lead"
+    },
+    {
+     "key": "C",
+     "text": "Zinc, lead and tin"
+    },
+    {
+     "key": "D",
+     "text": "Aluminium, steel and cement"
+    }
+   ],
+   "answer": "A",
+   "why": "The ban covered new Russian aluminium, copper and nickel."
+  },
+  {
+   "type": "mc",
+   "prompt": "The EU's 16th package (February 2025) phased out imports of Russian:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primary aluminium"
+    },
+    {
+     "key": "B",
+     "text": "Copper cathode"
+    },
+    {
+     "key": "C",
+     "text": "Nickel briquettes"
+    },
+    {
+     "key": "D",
+     "text": "Zinc concentrate"
+    }
+   ],
+   "answer": "A",
+   "why": "Primary aluminium imports were phased out over about a year."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which papers prove where and when metal was produced?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mill and origin certificates"
+    },
+    {
+     "key": "B",
+     "text": "Packing list and weight note"
+    },
+    {
+     "key": "C",
+     "text": "Warehouse rent invoices"
+    },
+    {
+     "key": "D",
+     "text": "The ullage report"
+    }
+   ],
+   "answer": "A",
+   "why": "The mill certificate gives production details; the certificate of origin gives the country."
+  },
+  {
+   "type": "mc",
+   "prompt": "The UFLPA presumes goods linked to which region are made with forced labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xinjiang"
+    },
+    {
+     "key": "B",
+     "text": "Tibet"
+    },
+    {
+     "key": "C",
+     "text": "Inner Mongolia"
+    },
+    {
+     "key": "D",
+     "text": "Yunnan"
+    }
+   ],
+   "answer": "A",
+   "why": "The Uyghur Forced Labor Prevention Act targets the Xinjiang Uyghur Autonomous Region."
+  },
+  {
+   "type": "mc",
+   "prompt": "When does the EU Forced Labour Regulation apply?",
+   "options": [
+    {
+     "key": "A",
+     "text": "December 2027"
+    },
+    {
+     "key": "B",
+     "text": "January 2025"
+    },
+    {
+     "key": "C",
+     "text": "July 2026"
+    },
+    {
+     "key": "D",
+     "text": "It already applies"
+    }
+   ],
+   "answer": "A",
+   "why": "It was adopted in 2024 with a three-year lead time."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A seller offers Russian-brand aluminium ingot made in May 2024 for delivery in Rotterdam. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decline and refer it to compliance"
+    },
+    {
+     "key": "B",
+     "text": "Accept: the EU allows Russian metal"
+    },
+    {
+     "key": "C",
+     "text": "Accept if it goes on LME warrant"
+    },
+    {
+     "key": "D",
+     "text": "Accept at a deeper discount"
+    }
+   ],
+   "answer": "A",
+   "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A lot of copper cathode arrives without a mill certificate. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold it until origin is proven"
+    },
+    {
+     "key": "B",
+     "text": "Accept it, as the brand mark shows"
+    },
+    {
+     "key": "C",
+     "text": "Invoice it and chase later"
+    },
+    {
+     "key": "D",
+     "text": "Put it on LME warrant anyway"
+    }
+   ],
+   "answer": "A",
+   "why": "Without production date and origin you cannot clear sanctions, tariffs or LME rules."
+  },
+  {
+   "type": "scenario",
+   "prompt": "A US customer wants aluminium from a smelter with Xinjiang links. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Escalate: UFLPA may bar it"
+    },
+    {
+     "key": "B",
+     "text": "Ship it: only the tariff applies"
+    },
+    {
+     "key": "C",
+     "text": "Ship it: UFLPA covers only cotton"
+    },
+    {
+     "key": "D",
+     "text": "Ship it via Canada to save time"
+    }
+   ],
+   "answer": "A",
+   "why": "UFLPA covers all goods, and the importer must rebut the presumption with evidence."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are offered Russian aluminium made in 2023 and already on LME warrant. What do you check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sanctions rules and buyer acceptance"
+    },
+    {
+     "key": "B",
+     "text": "Nothing: LME warrants are clean"
+    },
+    {
+     "key": "C",
+     "text": "Nothing: it can never be traded"
+    },
+    {
+     "key": "D",
+     "text": "Whether it can be re-branded"
+    }
+   ],
+   "answer": "A",
+   "why": "Pre-April 2024 metal can still be delivered under conditions, but sanctions and buyers may restrict it."
+  },
+  {
+   "type": "tf",
+   "prompt": "Russian metal produced before 13 April 2024 can still be delivered on the LME, under conditions.",
+   "answer": "True",
+   "why": "The ban applies to metal made on or after that date."
+  },
+  {
+   "type": "tf",
+   "prompt": "The US charges a 200% tariff on Russian aluminium.",
+   "answer": "True",
+   "why": "It has applied since March 2023."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under the UFLPA, US customs must prove forced labour before goods are stopped.",
+   "answer": "False",
+   "why": "The law presumes it for Xinjiang-linked goods; the importer must prove otherwise."
+  },
+  {
+   "type": "tf",
+   "prompt": "A certificate of origin alone settles everything, so production date never matters.",
+   "answer": "False",
+   "why": "Production date decides whether Russian metal falls under the 2024 bans and LME rules."
+  },
+  {
+   "type": "fill",
+   "prompt": "The US law that presumes Xinjiang-linked goods use forced labour is the ____.",
+   "answer": "UFLPA",
+   "bank": [
+    "UFLPA",
+    "FCPA",
+    "REMIT",
+    "CBAM"
+   ],
+   "why": "The Uyghur Forced Labor Prevention Act, in force since June 2022."
+  },
+  {
+   "type": "fill",
+   "prompt": "The producer's ____ certificate shows a lot's analysis and production details.",
+   "answer": "mill",
+   "bank": [
+    "mill",
+    "insurance",
+    "ullage",
+    "quantity"
+   ],
+   "why": "Also called a certificate of analysis."
   }
  ]
 }

@@ -464,7 +464,7 @@
    "options": [
     {
      "key": "A",
-     "text": "The book loses on both legs"
+     "text": "Location basis moves against the book"
     },
     {
      "key": "B",
@@ -480,7 +480,7 @@
     }
    ],
    "answer": "A",
-   "why": "Cushing rising hurts the short futures; Houston weakening hurts the cargo. Location basis moved against you."
+   "why": "Long Houston and short Cushing means you are long the Houston-Cushing spread. Cushing firming while Houston weakens narrows that spread, so the book loses."
   },
   {
    "type": "scenario",
@@ -842,7 +842,7 @@
    "type": "tf",
    "prompt": "After a default, an LC beneficiary must wait for the buyer's insolvency process before claiming.",
    "answer": "False",
-   "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer."
+   "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer, unless the beneficiary itself is party to fraud."
   },
   {
    "type": "fill",
@@ -1278,7 +1278,7 @@
     }
    ],
    "answer": "A",
-   "why": "The LME said about $20bn of margin calls could have caused at least seven clearing member defaults."
+   "why": "The LME said about $20bn of margin calls risked multiple clearing member defaults."
   },
   {
    "type": "mc",
@@ -1374,7 +1374,7 @@
     }
    ],
    "answer": "A",
-   "why": "Less exchange exposure or margin-free OTC lines reduce the cash call; a missed call is a default."
+   "why": "Smaller exchange positions, or OTC lines with an unsecured threshold, reduce the cash call, but they use up credit limits. A missed call is a default."
   },
   {
    "type": "scenario",
@@ -1737,6 +1737,296 @@
     "basis"
    ],
    "why": "Stress tests catch what VaR misses: rare, very large moves."
+  }
+ ],
+ "12.7": [
+  {
+   "type": "mc",
+   "prompt": "What does a put option give its buyer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The right to sell at the strike"
+    },
+    {
+     "key": "B",
+     "text": "The duty to buy at the strike"
+    },
+    {
+     "key": "C",
+     "text": "The right to buy at the strike"
+    },
+    {
+     "key": "D",
+     "text": "The duty to sell at the strike"
+    }
+   ],
+   "answer": "A",
+   "why": "A put is a right, not an obligation, to sell. It gains as prices fall."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is the most an option buyer can lose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The premium paid"
+    },
+    {
+     "key": "B",
+     "text": "The strike price"
+    },
+    {
+     "key": "C",
+     "text": "The full cargo value"
+    },
+    {
+     "key": "D",
+     "text": "Unlimited amounts"
+    }
+   ],
+   "answer": "A",
+   "why": "The buyer can always let the option expire, so the loss stops at the premium."
+  },
+  {
+   "type": "mc",
+   "prompt": "A zero-cost collar for a producer means:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buying a put paid for by selling a call"
+    },
+    {
+     "key": "B",
+     "text": "Buying a call paid for by selling a put"
+    },
+    {
+     "key": "C",
+     "text": "Buying both a put and a call"
+    },
+    {
+     "key": "D",
+     "text": "Selling futures at no commission"
+    }
+   ],
+   "answer": "A",
+   "why": "The sold call's premium funds the put, so the producer gives up upside above the cap."
+  },
+  {
+   "type": "mc",
+   "prompt": "An option's delta measures:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Its value change for a $1 price move"
+    },
+    {
+     "key": "B",
+     "text": "Its premium as a share of the strike"
+    },
+    {
+     "key": "C",
+     "text": "The days left until expiry"
+    },
+    {
+     "key": "D",
+     "text": "The broker's margin on the option"
+    }
+   ],
+   "answer": "A",
+   "why": "Delta lets risk convert options into equivalent futures lots."
+  },
+  {
+   "type": "mc",
+   "prompt": "On the LME, unrealised P&L on open forwards is covered by:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Contingent variation margin"
+    },
+    {
+     "key": "B",
+     "text": "Daily cash settlement like ICE"
+    },
+    {
+     "key": "C",
+     "text": "The warehouse receipt"
+    },
+    {
+     "key": "D",
+     "text": "The TC/RC on concentrates"
+    }
+   ],
+   "answer": "A",
+   "why": "LME forwards settle at prompt, so losses before then are margined as contingent variation margin."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is a borrowing base facility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A loan secured on stock and receivables"
+    },
+    {
+     "key": "B",
+     "text": "An unsecured corporate bond"
+    },
+    {
+     "key": "C",
+     "text": "A clearing house default fund"
+    },
+    {
+     "key": "D",
+     "text": "A letter of credit for one cargo"
+    }
+   ],
+   "answer": "A",
+   "why": "The amount available rises and falls with eligible stock and receivables."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. The book holds 100 Brent puts with a delta of −0.3. How does risk show them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 30 lots short"
+    },
+    {
+     "key": "B",
+     "text": "About 100 lots short"
+    },
+    {
+     "key": "C",
+     "text": "About 30 lots long"
+    },
+    {
+     "key": "D",
+     "text": "Zero, options are not counted"
+    }
+   ],
+   "answer": "A",
+   "why": "100 × −0.3 = −30 lots. Puts gain when prices fall, like a short."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. A miner client wants a floor under next year's copper sales but cannot pay a premium. What structure fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A collar: buy puts, sell calls"
+    },
+    {
+     "key": "B",
+     "text": "Buy calls and sell puts"
+    },
+    {
+     "key": "C",
+     "text": "Buy puts and pay the premium"
+    },
+    {
+     "key": "D",
+     "text": "Buy copper futures"
+    }
+   ],
+   "answer": "A",
+   "why": "A collar can cost nothing upfront; the price is giving up gains above the call strike."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Nickel jumps 20% in a morning and the clearing broker says your credit line is 90% used. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the trader and treasury right away"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the close to see the final move"
+    },
+    {
+     "key": "C",
+     "text": "Open new positions before the line fills"
+    },
+    {
+     "key": "D",
+     "text": "Ask Ops to cancel open warrants"
+    }
+   ],
+   "answer": "A",
+   "why": "Once the line is full, the broker calls for cash, often the same day. Treasury needs time to fund it."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. Metal under a CMA is due to be released to a buyer, but the bank's release order has not come. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the bank's release order"
+    },
+    {
+     "key": "B",
+     "text": "Release it; the buyer has paid us"
+    },
+    {
+     "key": "C",
+     "text": "Release half now and half later"
+    },
+    {
+     "key": "D",
+     "text": "Ask the warehouse to skip the order"
+    }
+   ],
+   "answer": "A",
+   "why": "Under a CMA the goods are held to the bank's order. Releasing without it breaches the financing and the CMA."
+  },
+  {
+   "type": "tf",
+   "prompt": "Selling a call caps the producer's upside above the strike.",
+   "answer": "True",
+   "why": "The call buyer takes the gain above the strike, which is why a collar costs little."
+  },
+  {
+   "type": "tf",
+   "prompt": "An option's delta stays fixed until expiry.",
+   "answer": "False",
+   "why": "Delta changes with price, time and volatility, so delta-equivalent positions are recalculated daily."
+  },
+  {
+   "type": "tf",
+   "prompt": "An RCF is usually secured on specific cargoes.",
+   "answer": "False",
+   "why": "An RCF is usually unsecured. Cargo-by-cargo security belongs to borrowing base and transactional lines."
+  },
+  {
+   "type": "tf",
+   "prompt": "A collateral manager holds goods to the order of the financing bank.",
+   "answer": "True",
+   "why": "That control is the bank's security. If the manager is careless or complicit, it is worth little."
+  },
+  {
+   "type": "fill",
+   "prompt": "The price paid to buy an option is the ____.",
+   "answer": "premium",
+   "bank": [
+    "premium",
+    "strike",
+    "delta",
+    "margin"
+   ],
+   "why": "The premium is paid upfront and is the buyer's maximum loss."
+  },
+  {
+   "type": "fill",
+   "prompt": "In a metal ____ a bank buys stock and the trader buys it back later.",
+   "answer": "repo",
+   "bank": [
+    "repo",
+    "collar",
+    "swap",
+    "tender"
+   ],
+   "why": "A repo works like a secured loan: the price gap is the financing cost."
   }
  ]
 }

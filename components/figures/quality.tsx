@@ -47,12 +47,12 @@ function Imo2020() {
   return (
     <svg viewBox="0 0 300 120">
       <T x={150} y={14} fill={C}>IMO 2020: max 0.50% sulphur outside ECAs</T>
-      <Box x={8} y={30} w={88} h={36} label="VLSFO" sub="≤ 0.50% S" hi />
-      <Box x={106} y={30} w={88} h={36} label="HSFO + scrubber" sub="up to 3.5% S" />
-      <Box x={204} y={30} w={88} h={36} label="MGO / LNG" sub="≤ 0.10% in ECAs" />
-      <T x={52} y={84} size={8}>most ships burn it</T>
+      <Box x={4} y={30} w={84} h={36} label="VLSFO" sub="≤ 0.50% S" hi />
+      <Box x={94} y={30} w={112} h={36} label="HSFO + scrubber" sub="up to 3.5% S" />
+      <Box x={212} y={30} w={84} h={36} label="MGO / LNG" sub="≤ 0.10% in ECAs" />
+      <T x={46} y={84} size={8}>most ships burn it</T>
       <T x={150} y={84} size={8}>exhaust is cleaned</T>
-      <T x={248} y={84} size={8}>cleaner, dearer</T>
+      <T x={254} y={84} size={8}>cleaner, dearer</T>
       <T x={150} y={106} size={8} fill={R}>Without a scrubber, even carrying HSFO as fuel is banned</T>
     </svg>
   );
@@ -104,11 +104,11 @@ function ShipShore() {
     <svg viewBox="0 0 300 130">
       <T x={150} y={14} fill={C}>Load port: three numbers for one cargo</T>
       <Box x={10} y={26} w={84} h={34} label="Shore tanks" sub="1,000,000 bbl" hi />
-      <Box x={108} y={26} w={84} h={34} label="Ship's tanks" sub="997,000 bbl" />
+      <Box x={108} y={26} w={84} h={34} label="Ship − OBQ" sub="997,000 bbl" />
       <Box x={206} y={26} w={84} h={34} label="Ship ÷ VEF" sub="0.9975 → 999,500" />
       <Arrow x1={192} y1={43} x2={204} y2={43} />
       <T x={52} y={76} size={8}>goes on the B/L</T>
-      <T x={150} y={76} size={8}>raw ship figure</T>
+      <T x={150} y={76} size={8}>ship figure, OBQ out</T>
       <T x={248} y={76} size={8}>adjusted ship figure</T>
       <line x1={10} y1={88} x2={290} y2={88} stroke={D} strokeWidth="0.8" />
       <T x={150} y={104} size={8.5} fill={C}>Gap after VEF: 500 bbl (0.05%), within normal tolerance</T>
@@ -134,6 +134,24 @@ function Umpire() {
   );
 }
 
+
+/* Blending two fuel oils to land on 0.50% sulphur. */
+function Blend() {
+  return (
+    <svg viewBox="0 0 300 120">
+      <Box x={8} y={14} w={86} h={34} label="A: 0.30% S" sub="71,400 t, dearer" />
+      <Box x={8} y={66} w={86} h={34} label="B: 1.00% S" sub="28,600 t, cheaper" />
+      <Arrow x1={96} y1={31} x2={150} y2={52} />
+      <Arrow x1={96} y1={83} x2={150} y2={62} />
+      <Box x={152} y={40} w={92} h={34} label="Blend 0.50% S" sub="100,000 t, on spec" hi />
+      <T x={272} y={52} size={8} fill={C}>more B:</T>
+      <T x={272} y={63} size={8} fill={R}>off-spec</T>
+      <T x={198} y={94} size={8}>less B: giveaway</T>
+      <T x={198} y={112} size={8}>(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6% B</T>
+    </svg>
+  );
+}
+
 export const FIGURES_QUALITY: Record<string, () => React.ReactElement> = {
   'quality-crude-map': CrudeMap,
   'quality-imo-2020': Imo2020,
@@ -141,4 +159,5 @@ export const FIGURES_QUALITY: Record<string, () => React.ReactElement> = {
   'quality-lme-brand': LmeBrand,
   'quality-ship-shore': ShipShore,
   'quality-umpire': Umpire,
+  'quality-blend': Blend,
 };

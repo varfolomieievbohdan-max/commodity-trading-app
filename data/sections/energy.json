@@ -7,7 +7,7 @@
    "keyPoints": [
     "Crude is graded by **API gravity** (higher means lighter) and **sulphur** (sweet is low, sour is high). Light sweet crude yields more valuable products, so it usually prices above heavy sour crude.",
     "The **US**, **Saudi Arabia** and **Russia** pump the most crude; the US made a record 13.6 mb/d in 2025. **China** and **India** are the biggest importers, so their buying decides where many cargoes go.",
-    "Chokepoints matter. About **20 mb/d** passed the **Strait of Hormuz** before 2026. When the Iran war cut that flow, prices hit records and buyers scrambled for Atlantic barrels.",
+    "Chokepoints matter. About **20 mb/d** passed the **Strait of Hormuz** before 2026. When the Iran war cut that flow, physical crude prices hit records and buyers scrambled for Atlantic barrels.",
     "A refinery first boils crude in the **crude distillation unit (CDU)**. A **simple** (hydroskimming) plant stops there and sells lots of fuel oil; a **complex** plant adds **crackers and cokers** to turn residue into diesel and gasoline.",
     "Refiners buy crude for its **yield** at a price. Complex plants profit from cheap heavy sour crude, so the **light-heavy spread** and **crack spreads** (lesson 3.4) tell a TA which grades are wanted."
    ],
@@ -45,8 +45,8 @@
     "2": {
      "kind": "case",
      "title": "Hormuz, 2026",
-     "body": "The Iran war began on 28 February 2026. Hormuz oil flows fell from about 20 mb/d to an average 2.7 mb/d in March to May, IEA members agreed a record 400 mb stock release, and Dated Brent hit an all-time high of about $144/bbl in April.",
-     "source": "IEA, 2026"
+     "body": "The Iran war began on 28 February 2026 and Hormuz flows fell from about 20 mb/d to an average of 2.7 mb/d in March to May. Physical Dated Brent hit a record $144.42/bbl on 7 April. Front-month Brent futures peaked lower, settling at about $118 on 29 April and briefly touching $126 the next day, because the shortage was in prompt physical barrels. As Gulf flows recovered, Brent fell about 18% in November 2026 to the mid-$90s.",
+     "source": "IEA; S&P Global Platts; ICE, 2026"
     },
     "3": {
      "kind": "figure",
@@ -423,7 +423,7 @@
       ],
       [
        "LR2",
-       "About 80 to 110 kt; long-haul naphtha and jet"
+       "Cargoes of about 75 to 90 kt; long-haul naphtha and jet"
       ],
       [
        "Barge",
@@ -452,9 +452,9 @@
     },
     "5": {
      "kind": "number",
-     "value": "> 54.9 Mt",
-     "title": "Singapore bunker sales",
-     "body": "Singapore sold a record volume of marine fuel in 2025, beating 2024's 54.9 Mt. It is the world's largest bunkering port.",
+     "value": "56.77 Mt",
+     "title": "Singapore bunker sales, 2025",
+     "body": "A record, up 3.4% on 2024's 54.9 Mt. Singapore is the world's largest bunkering port.",
      "source": "MPA Singapore, 2026"
     }
    },
@@ -533,27 +533,27 @@
     },
     {
      "type": "mc",
-     "prompt": "Outside emission control areas, ships without scrubbers may burn fuel with sulphur of at most:",
+     "prompt": "Inside an emission control area (ECA), ships without scrubbers must burn fuel with sulphur of at most:",
      "options": [
       {
        "key": "A",
-       "text": "0.5%"
+       "text": "0.10%"
       },
       {
        "key": "B",
-       "text": "3.5%"
+       "text": "0.50%"
       },
       {
        "key": "C",
-       "text": "0.1%"
+       "text": "1.00%"
       },
       {
        "key": "D",
-       "text": "1.0%"
+       "text": "3.50%"
       }
      ],
      "answer": "A",
-     "why": "IMO 2020 cut the global cap from 3.5% to 0.5%. Inside ECAs the limit is 0.1%."
+     "why": "ECAs such as the North Sea, Baltic, North America and, since May 2025, the Mediterranean cap sulphur at 0.10%. Outside them the IMO 2020 global cap is 0.50%."
     },
     {
      "type": "mc",
@@ -759,7 +759,7 @@
     "Demand peaks in **winter**, so gas is **injected** into storage from about April to October and **withdrawn** in winter. The **summer-winter spread** pays storage owners and sets how hard Europe refills.",
     "After 2022 the EU required storage **90% full** by 1 November. Rules softened in 2025: hit 90% any time from **1 October to 1 December**, with deviations allowed in hard markets. In November 2026 storage was only about 70%.",
     "The US is **self-supplied** by shale, so Henry Hub is cheap and local hubs trade at a **basis** set by pipeline space. Europe **imports** most of its gas, so TTF must price high enough to pull LNG away from Asia.",
-    "In **2022** Russia cut pipeline flows and TTF hit about **€340/MWh**. Europe switched to **LNG**, added floating import terminals and cut demand. The EU now bans Russian LNG: short-term deals from 2026, long-term from 2027."
+    "In **2022** Russia cut flows and TTF hit about **€340/MWh**; Europe switched to **LNG**. The EU bans Russian LNG imports: short-term deals from 2026, long-term contracts from 1 January 2027. In July 2026 it let EU firms ship it to non-EU buyers for 12 months."
    ],
    "cards": {
     "0": {
@@ -798,8 +798,8 @@
        "€10.26/MMBtu"
       ],
       [
-       "× 1.10 $ per €",
-       "$11.28/MMBtu"
+       "× 1.17 $ per €",
+       "$12.00/MMBtu"
       ]
      ],
      "body": "Illustrative. Convert before comparing TTF with Henry Hub or JKM."
@@ -2260,7 +2260,7 @@
     "In the **Mediterranean**, Geneva desks trade **CPC Blend** (Kazakh crude loaded near Novorossiysk), **Azeri** from Ceyhan, Libyan grades and Iraq's **Kirkuk**. Outages and politics often move these differentials.",
     "**West Africa** (Nigeria's Bonny Light and Qua Iboe, Angolan grades) sells mostly light sweet crude priced off Dated Brent to Europe, India and China. Nigeria's 650 kb/d **Dangote** refinery is reshaping these flows.",
     "**Middle East** grades (Arab Light, Basrah, Murban, Oman) mostly go east on term at monthly **OSPs**. In 2026 the Hormuz crisis pushed Saudi exports through **Yanbu** on the Red Sea and UAE crude through **Fujairah**.",
-    "After the EU embargo (crude from **5 December 2022**) and the G7 **price cap**, Russian crude moved to **India, China and Turkey**, much of it on a **shadow fleet**. The EU cap fell to $47.60 in 2025 and **$44.10** in February 2026.",
+    "After the EU embargo (**December 2022**), Russian crude went to **India, China and Turkey**, often on a **shadow fleet**. The EU/UK **price cap** fell to $47.60 in 2025 and **$44.10** in 2026, frozen for a year in July 2026; the US cap stays at $60.",
     "For a TA, **sanctions compliance** is daily work: check origin, vessel, owner and price before a deal. The big Geneva houses stepped back from Russian crude after 2022, and US sanctions on **Rosneft and Lukoil** in October 2025 tightened that."
    ],
    "cards": {
@@ -2324,7 +2324,7 @@
       ],
       [
        "1 Feb 2026",
-       "EU cap $44.10/bbl, reviewed every six months"
+       "EU/UK cap $44.10/bbl; frozen for a year in July 2026. US cap still $60"
       ]
      ],
      "body": "Western shipping and insurance may carry Russian oil only if it is sold at or below the cap. Much of it now moves on a shadow fleet instead."
@@ -2479,7 +2479,7 @@
       }
      ],
      "answer": "A",
-     "why": "It is set 15% below the average Urals price and reviewed every six months."
+     "why": "Set in January 2026 at 15% below the average Urals price. In July 2026 the EU froze it at $44.10 for a year instead of raising it. The US still applies $60."
     },
     {
      "type": "scenario",
@@ -2555,19 +2555,19 @@
     },
     {
      "type": "scenario",
-     "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude going to Asia?",
+     "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude flows to Asia?",
      "options": [
       {
        "key": "A",
-       "text": "It falls, as Dubai-linked crude is cheaper"
+       "text": "They shrink, as Dubai-linked crude is cheaper"
       },
       {
        "key": "B",
-       "text": "It rises, as Brent is now cheaper"
+       "text": "They grow, as Brent-linked crude is cheaper"
       },
       {
        "key": "C",
-       "text": "It stops, as the EFS bans arbitrage"
+       "text": "They stop, as the EFS bans arbitrage"
       },
       {
        "key": "D",
@@ -2624,6 +2624,711 @@
       "Ceyhan"
      ],
      "why": "Fujairah, on the Gulf of Oman, is also a big storage and bunkering hub."
+    }
+   ]
+  },
+  {
+   "id": "13.8",
+   "title": "LNG contracts",
+   "category": 13,
+   "keyPoints": [
+    "A long-term **SPA** (sale and purchase agreement) runs 15 to 20 years or more and fixes an **annual contract quantity (ACQ)**, a price formula and delivery terms. Spot cargoes trade under a **master agreement (MSPA)** plus a short confirmation per deal.",
+    "Before each contract year, seller and buyer agree an **annual delivery programme (ADP)**: which cargoes, which dates, which ships. Ops lives by the ADP, because one moved slot ripples through ships, berths and storage tanks.",
+    "**Take-or-pay** means the buyer pays for contracted volume it fails to take, within agreed tolerances; it is what lets projects borrow. US offtakers can **cancel** a cargo with notice but still pay the fixed fee: in 2020 they cancelled more than 100.",
+    "**Destination clauses** used to tie cargoes to one market. EU and Japanese competition authorities pushed back, so newer deals allow **diversion**, often with **profit-sharing** on DES cargoes. US FOB cargoes can go anywhere.",
+    "Pricing builds on lesson 4.5: **oil-indexed** deals pay a **slope** times a lagged Brent average plus a constant; US deals pay about 115% of Henry Hub plus a fixed **liquefaction fee**. Which is cheaper depends on oil and gas prices."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "SPA vs MSPA",
+     "rows": [
+      [
+       "SPA",
+       "Long term; ACQ, ADP, take-or-pay, price formula"
+      ],
+      [
+       "MSPA",
+       "Framework for spot and short-term deals"
+      ],
+      [
+       "Confirmation",
+       "One cargo: date, volume, price, port"
+      ],
+      [
+       "Who uses MSPAs",
+       "Portfolio players, traders, utilities"
+      ]
+     ],
+     "body": "Signing MSPAs with many counterparties early lets a desk trade a spot cargo within hours, not weeks."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "energy-lng-adp",
+     "title": "From contract to cargo",
+     "body": "The SPA sets the yearly volume, the ADP turns it into slots, and each slot becomes a nominated cargo with a ship and dates."
+    },
+    "2": {
+     "kind": "case",
+     "title": "US cancellations, 2020",
+     "body": "When Covid crushed demand, buyers cancelled more than 100 US LNG cargoes for the summer of 2020. Terminals such as Cheniere's were protected because buyers still paid the fixed liquefaction fees.",
+     "source": "S&P Global Platts, 2020"
+    },
+    "3": {
+     "kind": "case",
+     "title": "Japan's 2017 ruling",
+     "body": "In June 2017 the Japan Fair Trade Commission said destination restrictions in FOB LNG contracts were likely to breach competition law, and that DES deals should allow diversion. Sellers have since moved to more flexible terms.",
+     "source": "JFTC, 2017"
+    },
+    "4": {
+     "kind": "math",
+     "title": "Oil-indexed vs US cargo",
+     "rows": [
+      [
+       "Oil-indexed: 12.5% × Brent $80 + $0.50",
+       "$10.50/MMBtu DES"
+      ],
+      [
+       "US: 115% × Henry Hub $3.50",
+       "$4.03/MMBtu"
+      ],
+      [
+       "+ liquefaction fee",
+       "$4.03 + $2.50 = $6.53 FOB"
+      ],
+      [
+       "+ shipping to Asia",
+       "$6.53 + $2.00 = $8.53 DES"
+      ]
+     ],
+     "body": "Illustrative. With these prices the US cargo lands about $2 cheaper. If Henry Hub doubled to $7, the US cargo would cost more."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What does the ACQ in an LNG SPA set?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The volume the buyer takes each year"
+      },
+      {
+       "key": "B",
+       "text": "The ship used for each cargo"
+      },
+      {
+       "key": "C",
+       "text": "The price slope against Brent"
+      },
+      {
+       "key": "D",
+       "text": "The buyer's credit limit"
+      }
+     ],
+     "answer": "A",
+     "why": "The annual contract quantity is the base volume; the ADP then schedules it."
+    },
+    {
+     "type": "mc",
+     "prompt": "A trader wants to buy one spot LNG cargo quickly. What is normally already in place?",
+     "options": [
+      {
+       "key": "A",
+       "text": "An MSPA with the seller"
+      },
+      {
+       "key": "B",
+       "text": "A 20-year SPA with the seller"
+      },
+      {
+       "key": "C",
+       "text": "An ADP for the next year"
+      },
+      {
+       "key": "D",
+       "text": "A tolling deal at the terminal"
+      }
+     ],
+     "answer": "A",
+     "why": "With an MSPA signed, each spot deal only needs a short confirmation."
+    },
+    {
+     "type": "mc",
+     "prompt": "What is the ADP?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The yearly schedule of cargo slots"
+      },
+      {
+       "key": "B",
+       "text": "The price formula in the SPA"
+      },
+      {
+       "key": "C",
+       "text": "The terminal's safety manual"
+      },
+      {
+       "key": "D",
+       "text": "The buyer's storage plan"
+      }
+     ],
+     "answer": "A",
+     "why": "It fixes dates, cargoes and ships for the contract year."
+    },
+    {
+     "type": "mc",
+     "prompt": "Under take-or-pay, a buyer that takes less than its contracted volume:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Still pays for the shortfall"
+      },
+      {
+       "key": "B",
+       "text": "Pays only for what it lifts"
+      },
+      {
+       "key": "C",
+       "text": "Must take double next year"
+      },
+      {
+       "key": "D",
+       "text": "Loses the whole contract"
+      }
+     ],
+     "answer": "A",
+     "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway."
+    },
+    {
+     "type": "mc",
+     "prompt": "An oil-indexed LNG price is usually written as:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Slope × Brent average + constant"
+      },
+      {
+       "key": "B",
+       "text": "Henry Hub × 115% + fee"
+      },
+      {
+       "key": "C",
+       "text": "TTF minus a fixed discount"
+      },
+      {
+       "key": "D",
+       "text": "JKM plus freight to Japan"
+      }
+     ],
+     "answer": "A",
+     "why": "Slopes apply to a lagged Brent average, so oil-indexed LNG reacts to oil with a delay."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the LNG operator. The buyer asks to move its March slot two weeks later. What do you check first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ship, berth and tank space for both dates"
+      },
+      {
+       "key": "B",
+       "text": "Whether the Brent slope still applies"
+      },
+      {
+       "key": "C",
+       "text": "The buyer's MSPA with other sellers"
+      },
+      {
+       "key": "D",
+       "text": "The JKM price on the old date"
+      }
+     ],
+     "answer": "A",
+     "why": "A moved ADP slot affects the ship schedule, loading berth and storage at both ends."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA in May 2020. A US offtaker cancels a July cargo. What does it still pay the terminal?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The fixed liquefaction fee"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, as it gave notice"
+      },
+      {
+       "key": "C",
+       "text": "The full Henry Hub value"
+      },
+      {
+       "key": "D",
+       "text": "Double the fee as a penalty"
+      }
+     ],
+     "answer": "A",
+     "why": "The fixed fee is owed whether or not the cargo lifts. It is why US projects could be financed."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are on a portfolio desk. JKM is far above TTF, and you hold a DES cargo bound for Europe under a flexible SPA. What do you ask the seller?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To divert it to Asia and share the profit"
+      },
+      {
+       "key": "B",
+       "text": "To cancel it under take-or-pay"
+      },
+      {
+       "key": "C",
+       "text": "To change the cargo to FOB at sea"
+      },
+      {
+       "key": "D",
+       "text": "To reprice it at Henry Hub"
+      }
+     ],
+     "answer": "A",
+     "why": "Many DES deals allow diversion with an agreed profit split."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. Brent is $80 and Henry Hub $3.50. With a 12.5% slope plus $0.50, and a US cargo at 115% HH + $2.50 + $2.00 freight, which is cheaper in Asia?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The US cargo, by about $2"
+      },
+      {
+       "key": "B",
+       "text": "The oil-indexed cargo, by about $2"
+      },
+      {
+       "key": "C",
+       "text": "They cost exactly the same"
+      },
+      {
+       "key": "D",
+       "text": "The US cargo, by about $6"
+      }
+     ],
+     "answer": "A",
+     "why": "Oil-indexed: $10.50. US: 4.03 + 2.50 + 2.00 = $8.53."
+    },
+    {
+     "type": "tf",
+     "prompt": "Take-or-pay protects the LNG project because buyers pay even if they do not lift.",
+     "answer": "True",
+     "why": "That steady income is what lenders finance."
+    },
+    {
+     "type": "tf",
+     "prompt": "US FOB LNG cargoes usually carry strict destination clauses.",
+     "answer": "False",
+     "why": "US offtake is mostly destination-free, which portfolio players value."
+    },
+    {
+     "type": "tf",
+     "prompt": "In 2020 buyers cancelled more than 100 US LNG cargoes but kept paying fixed fees.",
+     "answer": "True",
+     "why": "Cancellations cut US output that summer, but terminal revenue held up."
+    },
+    {
+     "type": "tf",
+     "prompt": "An MSPA commits both sides to deliver a fixed volume every year.",
+     "answer": "False",
+     "why": "An MSPA is only a framework; volume is set cargo by cargo in confirmations."
+    },
+    {
+     "type": "fill",
+     "prompt": "The yearly schedule of LNG cargo slots is the ____.",
+     "answer": "ADP",
+     "bank": [
+      "ADP",
+      "ACQ",
+      "MSPA",
+      "SPA"
+     ],
+     "why": "The ACQ sets the volume; the ADP spreads it across the year."
+    },
+    {
+     "type": "fill",
+     "prompt": "An oil-indexed LNG price is a ____ times Brent plus a constant.",
+     "answer": "slope",
+     "bank": [
+      "slope",
+      "crack",
+      "basis",
+      "spread"
+     ],
+     "why": "A 12.5% slope means $10 of LNG for every $80 of Brent, before the constant."
+    }
+   ]
+  },
+  {
+   "id": "13.9",
+   "title": "Asian crude pricing",
+   "category": 13,
+   "keyPoints": [
+    "Most Middle East crude sold to Asia prices off **Dubai/Oman**, not Brent. Platts assesses Dubai in its Singapore **Market on Close** window, which closes at 16:30, using trades in **partials** of 25,000 barrels.",
+    "When 20 partials between the same seller and buyer add up, they **converge** into a 500,000-barrel cargo. The seller then declares the grade: **Dubai, Oman, Upper Zakum, al-Shaheen or Murban**, so the cheapest grade sets the price.",
+    "Futures add a second price: **Oman** trades on the Gulf Mercantile Exchange (GME) and **Murban** on ICE Futures Abu Dhabi (IFAD). Murban futures, launched in 2021, set ADNOC's official selling price for Murban.",
+    "**Saudi Aramco** and other NOCs set monthly **OSPs** for Asia as a differential to the **Oman/Dubai average**. The announcement, early each month, resets Middle East crude values for the next loading month.",
+    "The **Brent-Dubai EFS** compares Brent futures with Dubai swaps. A **narrow** EFS makes Brent-linked crude (West Africa, North Sea, US) cheaper for Asia and opens the arb east; a **wide** EFS keeps Asia on Middle East grades."
+   ],
+   "cards": {
+    "0": {
+     "kind": "example",
+     "title": "A Dubai partials trade",
+     "rows": [
+      [
+       "Trader A sells",
+       "25 kb Dubai partial, February loading"
+      ],
+      [
+       "Trader B buys",
+       "Price set in the Singapore window"
+      ],
+      [
+       "Repeated 20 times",
+       "500 kb, the pair converge"
+      ],
+      [
+       "Seller declares",
+       "Upper Zakum cargo delivers"
+      ]
+     ],
+     "body": "Illustrative. Partials that do not converge by month-end settle in cash."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "energy-dubai-partials",
+     "title": "From partials to a cargo",
+     "body": "Twenty partials make a cargo, and the seller picks which grade to deliver from the basket. Sellers deliver the cheapest grade, so it sets the benchmark."
+    },
+    "2": {
+     "kind": "case",
+     "title": "Murban goes to futures",
+     "body": "ICE Futures Abu Dhabi launched Murban futures in March 2021, and ADNOC now sets Murban's official price from them. Murban is also a deliverable grade into Platts Dubai and Oman.",
+     "source": "ICE; ADNOC, 2021"
+    },
+    "3": {
+     "kind": "table",
+     "title": "How Asian crude is priced",
+     "rows": [
+      [
+       "Arab Light to Asia",
+       "Oman/Dubai average + Aramco OSP"
+      ],
+      [
+       "Basrah Medium to Asia",
+       "Oman/Dubai average + SOMO OSP"
+      ],
+      [
+       "Murban",
+       "IFAD Murban futures"
+      ],
+      [
+       "WAF crude to Asia",
+       "Dated Brent + differential"
+      ]
+     ],
+     "body": "Each month a TA compares OSPs, freight and the EFS to see which barrels are cheapest delivered to an Asian refinery."
+    },
+    "4": {
+     "kind": "math",
+     "title": "Is the arb east open?",
+     "rows": [
+      [
+       "Brent futures",
+       "$75.00"
+      ],
+      [
+       "Dubai swap",
+       "$72.00"
+      ],
+      [
+       "EFS",
+       "75.00 - 72.00 = $3.00"
+      ],
+      [
+       "If the EFS narrows to $1.00",
+       "WAF crude is $2.00 cheaper vs Dubai grades"
+      ]
+     ],
+     "body": "Illustrative. Add freight and quality, then compare delivered costs. A narrow EFS sends more Atlantic crude to Asia."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Most Middle East crude sold to Asia prices off:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dubai/Oman"
+      },
+      {
+       "key": "B",
+       "text": "Dated Brent"
+      },
+      {
+       "key": "C",
+       "text": "WTI Cushing"
+      },
+      {
+       "key": "D",
+       "text": "Henry Hub"
+      }
+     ],
+     "answer": "A",
+     "why": "Brent is the Atlantic benchmark; Dubai/Oman is the East of Suez one."
+    },
+    {
+     "type": "mc",
+     "prompt": "A Platts Dubai partial is a lot of:",
+     "options": [
+      {
+       "key": "A",
+       "text": "25,000 barrels"
+      },
+      {
+       "key": "B",
+       "text": "500,000 barrels"
+      },
+      {
+       "key": "C",
+       "text": "1,000 barrels"
+      },
+      {
+       "key": "D",
+       "text": "2 million barrels"
+      }
+     ],
+     "answer": "A",
+     "why": "20 partials make a 500,000-barrel cargo."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which grade is not deliverable into Platts Dubai?",
+     "options": [
+      {
+       "key": "A",
+       "text": "WTI Midland"
+      },
+      {
+       "key": "B",
+       "text": "Upper Zakum"
+      },
+      {
+       "key": "C",
+       "text": "al-Shaheen"
+      },
+      {
+       "key": "D",
+       "text": "Murban"
+      }
+     ],
+     "answer": "A",
+     "why": "The basket is Dubai, Oman, Upper Zakum, al-Shaheen and Murban. WTI Midland is in Dated Brent."
+    },
+    {
+     "type": "mc",
+     "prompt": "Where do Murban futures trade?",
+     "options": [
+      {
+       "key": "A",
+       "text": "ICE Futures Abu Dhabi"
+      },
+      {
+       "key": "B",
+       "text": "NYMEX in New York"
+      },
+      {
+       "key": "C",
+       "text": "The LME in London"
+      },
+      {
+       "key": "D",
+       "text": "SGX in Singapore"
+      }
+     ],
+     "answer": "A",
+     "why": "IFAD launched them in 2021; Oman futures trade on GME."
+    },
+    {
+     "type": "mc",
+     "prompt": "Saudi OSPs for Asia are set as a differential to:",
+     "options": [
+      {
+       "key": "A",
+       "text": "The Oman/Dubai average"
+      },
+      {
+       "key": "B",
+       "text": "ICE Brent futures"
+      },
+      {
+       "key": "C",
+       "text": "WTI at Cushing"
+      },
+      {
+       "key": "D",
+       "text": "The Platts JKM"
+      }
+     ],
+     "answer": "A",
+     "why": "Saudi sales to Europe and the US use other benchmarks."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. You and a counterparty have traded 20 Dubai partials. What happens next?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They converge and the seller declares a grade"
+      },
+      {
+       "key": "B",
+       "text": "They settle in cash immediately"
+      },
+      {
+       "key": "C",
+       "text": "Platts allocates a cargo by lottery"
+      },
+      {
+       "key": "D",
+       "text": "The buyer chooses the loading grade"
+      }
+     ],
+     "answer": "A",
+     "why": "Convergence turns paper partials into a real 500 kb cargo; the seller picks the grade."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are on a Geneva crude desk. Aramco raises its Arab Light OSP to Asia sharply. What do Asian refiners do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Look for cheaper Atlantic or other grades"
+      },
+      {
+       "key": "B",
+       "text": "Buy more Arab Light at once"
+      },
+      {
+       "key": "C",
+       "text": "Switch their benchmark to Henry Hub"
+      },
+      {
+       "key": "D",
+       "text": "Ignore it, since OSPs are fixed yearly"
+      }
+     ],
+     "answer": "A",
+     "why": "A higher OSP makes term Saudi barrels dearer, so spot alternatives look better."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The Brent-Dubai EFS narrows from $3 to $1. What does the trader expect?",
+     "options": [
+      {
+       "key": "A",
+       "text": "More West African crude heading to Asia"
+      },
+      {
+       "key": "B",
+       "text": "Less US crude heading to Asia"
+      },
+      {
+       "key": "C",
+       "text": "Asian refiners buying more Oman"
+      },
+      {
+       "key": "D",
+       "text": "No change, as the EFS is irrelevant"
+      }
+     ],
+     "answer": "A",
+     "why": "A narrow EFS makes Brent-linked barrels cheaper against Dubai-linked ones."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are on the desk at month-end. Some of your Dubai partials have not converged. What happens to them?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They settle in cash at the Platts price"
+      },
+      {
+       "key": "B",
+       "text": "They roll into next month free"
+      },
+      {
+       "key": "C",
+       "text": "They become Brent partials"
+      },
+      {
+       "key": "D",
+       "text": "They are cancelled with no value"
+      }
+     ],
+     "answer": "A",
+     "why": "Unconverged partials settle financially at the month-end assessment."
+    },
+    {
+     "type": "tf",
+     "prompt": "The seller of a converged Dubai cargo chooses which basket grade to deliver.",
+     "answer": "True",
+     "why": "So the cheapest deliverable grade tends to set the Dubai price."
+    },
+    {
+     "type": "tf",
+     "prompt": "Murban futures trade on NYMEX.",
+     "answer": "False",
+     "why": "They trade on ICE Futures Abu Dhabi."
+    },
+    {
+     "type": "tf",
+     "prompt": "A narrow Brent-Dubai EFS helps Atlantic Basin crude compete in Asia.",
+     "answer": "True",
+     "why": "Brent-linked crude becomes cheaper relative to Dubai-linked crude."
+    },
+    {
+     "type": "tf",
+     "prompt": "Saudi OSPs to Asia are fixed once a year.",
+     "answer": "False",
+     "why": "They are set monthly, usually early in the month."
+    },
+    {
+     "type": "fill",
+     "prompt": "Twenty Dubai partials between the same pair ____ into a full cargo.",
+     "answer": "converge",
+     "bank": [
+      "converge",
+      "expire",
+      "roll",
+      "net"
+     ],
+     "why": "Convergence is how the paper window becomes physical."
+    },
+    {
+     "type": "fill",
+     "prompt": "The monthly differential a NOC sets for its crude is the ____.",
+     "answer": "OSP",
+     "bank": [
+      "OSP",
+      "EFS",
+      "ADP",
+      "MOC"
+     ],
+     "why": "Official selling price, a differential to a benchmark such as Oman/Dubai."
     }
    ]
   }

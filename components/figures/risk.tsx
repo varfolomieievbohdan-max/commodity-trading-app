@@ -30,7 +30,7 @@ function BasisGap() {
       <Curve pts={[[20, 34], [80, 44], [140, 40], [200, 62], [270, 70]]} color={B} />
       <Curve pts={[[20, 42], [80, 52], [140, 50], [200, 78], [270, 94]]} color={C} dash />
       <line x1={270} y1={71} x2={270} y2={93} stroke={R} strokeWidth="1.6" />
-      <T x={264} y={86} size={8} fill={R} anchor="end">basis widens</T>
+      <T x={262} y={60} size={8} fill={R} anchor="end">basis widens</T>
       <T x={60} y={116} size={8} fill={B}>Futures hedge</T>
       <T x={150} y={116} size={8} fill={C}>Physical cargo</T>
       <T x={240} y={116} size={8} fill={R}>Basis = gap</T>
@@ -116,6 +116,26 @@ function VarDist() {
   );
 }
 
+function Collar() {
+  return (
+    <svg viewBox="0 0 300 124">
+      <T x={150} y={12} fill={C}>A producer's collar: floor and cap</T>
+      <line x1={20} y1={104} x2={286} y2={104} stroke={D} />
+      <line x1={20} y1={22} x2={20} y2={104} stroke={D} />
+      <Curve pts={[[24, 96], [276, 30]]} color={M} dash />
+      <Curve pts={[[24, 76], [100, 76], [200, 50], [276, 50]]} color={B} />
+      <line x1={100} y1={104} x2={100} y2={76} stroke={D} strokeDasharray="2 3" />
+      <line x1={200} y1={104} x2={200} y2={50} stroke={D} strokeDasharray="2 3" />
+      <T x={60} y={70} size={8} fill={B}>floor (put)</T>
+      <T x={238} y={63} size={8} fill={B}>cap (call sold)</T>
+      <T x={250} y={26} size={8} anchor="end">unhedged</T>
+      <T x={100} y={116} size={8}>put strike</T>
+      <T x={200} y={116} size={8}>call strike</T>
+      <T x={276} y={116} size={8} anchor="end">price</T>
+    </svg>
+  );
+}
+
 export const FIGURES_RISK: Record<string, () => React.ReactElement> = {
   'risk-hedge-life': HedgeLife,
   'risk-basis-gap': BasisGap,
@@ -123,4 +143,5 @@ export const FIGURES_RISK: Record<string, () => React.ReactElement> = {
   'risk-double-pledge': DoublePledge,
   'risk-margin-timing': MarginTiming,
   'risk-var-dist': VarDist,
+  'risk-collar': Collar,
 };

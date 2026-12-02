@@ -166,7 +166,7 @@
     }
    ],
    "answer": "A",
-   "why": "Even on FOB, the seller must deliver into the ship. Both sides need a plan for the lightering ships and who pays for them."
+   "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated."
   },
   {
    "type": "scenario",
@@ -577,6 +577,60 @@
     "despatch"
    ],
    "why": "Hire runs per day whether the ship is working or waiting."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under the EU ETS, which year's shipping emissions are the first to need 100% coverage by allowances?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2026 emissions"
+    },
+    {
+     "key": "B",
+     "text": "2024 emissions"
+    },
+    {
+     "key": "C",
+     "text": "2030 emissions"
+    },
+    {
+     "key": "D",
+     "text": "2028 emissions"
+    }
+   ],
+   "answer": "A",
+   "why": "The phase-in was 40% of 2024 emissions, 70% of 2025 and 100% from 2026."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your MR burns 40 t of fuel a day on a 25-day voyage, and bunkers cost $550/t. What bunker cost goes in the estimate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$550,000"
+    },
+    {
+     "key": "B",
+     "text": "$22,000"
+    },
+    {
+     "key": "C",
+     "text": "$1,000,000"
+    },
+    {
+     "key": "D",
+     "text": "$137,500"
+    }
+   ],
+   "answer": "A",
+   "why": "40 x 25 = 1,000 t; 1,000 x $550 = $550,000."
+  },
+  {
+   "type": "tf",
+   "prompt": "All emissions on a voyage from Rotterdam to New York fall under the EU ETS.",
+   "answer": "False",
+   "why": "Voyages between an EU and a non-EU port count 50%; voyages within the EU and time in EU ports count 100%."
   }
  ],
  "9.3": [
@@ -867,6 +921,60 @@
     "freight"
    ],
    "why": "Demurrage is liquidated damages for delay, at a daily rate set in the CP."
+  },
+  {
+   "type": "mc",
+   "prompt": "What does WIBON mean in a charter party?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether in berth or not"
+    },
+    {
+     "key": "B",
+     "text": "Wait in bay or offshore"
+    },
+    {
+     "key": "C",
+     "text": "When in berth, on notice"
+    },
+    {
+     "key": "D",
+     "text": "Weather in berth or not"
+    }
+   ],
+   "answer": "A",
+   "why": "WIBON lets the ship tender a valid NOR while waiting for a berth, so congestion counts as laytime."
+  },
+  {
+   "type": "scenario",
+   "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners claim demurrage for all of it. What do you argue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Time lost to slow pumping is the owner's"
+    },
+    {
+     "key": "B",
+     "text": "Demurrage is due in full, as agreed"
+    },
+    {
+     "key": "C",
+     "text": "The receivers must pay the extra time"
+    },
+    {
+     "key": "D",
+     "text": "Laytime never started, so nothing is due"
+    }
+   ],
+   "answer": "A",
+   "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under a berth charter without WIBON, time waiting at anchorage for a berth normally counts as laytime.",
+   "answer": "False",
+   "why": "Without WIBON or similar wording, a berth charter ship has not arrived until it reaches the berth, so the owner bears the wait."
   }
  ],
  "9.4": [
@@ -1186,27 +1294,27 @@
   },
   {
    "type": "mc",
-   "prompt": "About how much oil passed through Hormuz each day before the 2026 war?",
+   "prompt": "Which two pipelines let Gulf crude bypass Hormuz?",
    "options": [
     {
      "key": "A",
-     "text": "About 20 million barrels"
+     "text": "East-West to Yanbu, and Habshan-Fujairah"
     },
     {
      "key": "B",
-     "text": "About 5 million barrels"
+     "text": "SUMED and the CPC pipeline"
     },
     {
      "key": "C",
-     "text": "About 50 million barrels"
+     "text": "Kirkuk-Ceyhan and Druzhba lines"
     },
     {
      "key": "D",
-     "text": "About 2 million barrels"
+     "text": "Trans Mountain and Keystone lines"
     }
    ],
    "answer": "A",
-   "why": "About 20 mb/d, roughly a fifth of world oil use, plus about a fifth of world LNG trade."
+   "why": "Saudi Arabia's East-West line reaches Yanbu on the Red Sea and the UAE's line reaches Fujairah. Together they carried well under half the lost flow in 2026."
   },
   {
    "type": "mc",
@@ -1330,27 +1438,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "Iran threatens to close Hormuz. Which route could still move UAE crude out?",
+   "prompt": "In April 2026 you need Saudi crude for Asia while Hormuz is shut. Which loading port do you ask for?",
    "options": [
     {
      "key": "A",
-     "text": "The pipeline to Fujairah"
+     "text": "Yanbu, on the Red Sea"
     },
     {
      "key": "B",
-     "text": "The SUMED pipeline"
+     "text": "Ras Tanura, in the Gulf"
     },
     {
      "key": "C",
-     "text": "The Panama Canal"
+     "text": "Kharg Island, in the Gulf"
     },
     {
      "key": "D",
-     "text": "The Turkish Straits"
+     "text": "Juaymah, in the Gulf"
     }
    ],
    "answer": "A",
-   "why": "The Habshan-Fujairah line (ADCOP) reaches the Gulf of Oman, outside Hormuz. Saudi Arabia's East-West line reaches the Red Sea."
+   "why": "Yanbu is fed by the East-West pipeline, so it avoids Hormuz. Its exports rose above 5 mb/d in 2026."
   },
   {
    "type": "scenario",
@@ -1394,7 +1502,7 @@
     },
     {
      "key": "D",
-     "text": "Ports stop accepting NORs"
+     "text": "Canal dues rise worldwide"
     }
    ],
    "answer": "A",
@@ -1743,6 +1851,60 @@
     "loss"
    ],
    "why": "'Average' is an old word for loss; general means all parties share it."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under BIMCO's war risks clauses, who usually reimburses the additional war premium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The charterer"
+    },
+    {
+     "key": "B",
+     "text": "The shipowner"
+    },
+    {
+     "key": "C",
+     "text": "The cargo insurer"
+    },
+    {
+     "key": "D",
+     "text": "The P&I club"
+    }
+   ],
+   "answer": "A",
+   "why": "The charterer chooses where the ship goes, so it pays the extra cost of a risky area."
+  },
+  {
+   "type": "scenario",
+   "prompt": "In March 2026 the owner of your time-chartered VLCC refuses your order to load in the Gulf, citing the war clause. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Accept it and find another loading option"
+    },
+    {
+     "key": "B",
+     "text": "Put the ship off hire at once"
+    },
+    {
+     "key": "C",
+     "text": "Order the master to sail anyway"
+    },
+    {
+     "key": "D",
+     "text": "Claim the lost cargo from the P&I club"
+    }
+   ],
+   "answer": "A",
+   "why": "War clauses let the owner refuse a dangerous area, and following the clause is not a breach. The desk must re-plan supply."
+  },
+  {
+   "type": "tf",
+   "prompt": "Under a BIMCO sanctions clause, the owner must follow any order even if it exposes the ship to sanctions.",
+   "answer": "False",
+   "why": "The clause lets the owner refuse orders that would expose it to sanctions."
   }
  ]
 }

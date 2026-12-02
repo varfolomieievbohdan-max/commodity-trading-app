@@ -51,9 +51,9 @@ function LaytimeLine() {
       <line x1={50} y1={46} x2={50} y2={70} stroke={C} />
       <line x1={210} y1={46} x2={210} y2={70} stroke={C} />
       <line x1={286} y1={46} x2={286} y2={70} stroke={C} />
-      <T x={14} y={40} anchor="start" size={8} fill={C}>NOR</T>
-      <T x={50} y={34} size={8} fill={C}>Laytime</T>
-      <T x={50} y={43} size={8} fill={C}>starts</T>
+      <T x={10} y={40} anchor="start" size={8} fill={C}>NOR</T>
+      <T x={54} y={34} anchor="start" size={8} fill={C}>Laytime</T>
+      <T x={54} y={43} anchor="start" size={8} fill={C}>starts</T>
       <T x={210} y={34} size={8} fill={C}>Laytime</T>
       <T x={210} y={43} size={8} fill={C}>used up</T>
       <T x={286} y={40} anchor="end" size={8} fill={C}>Hoses off</T>
@@ -146,11 +146,11 @@ function InfoBarrier() {
       <T x={150} y={12} fill={C}>Information barrier</T>
       <Box x={8} y={26} w={110} h={34} label="Ops and assets" sub="outages, orders" />
       <Box x={182} y={26} w={110} h={34} label="Traders" hi />
-      <line x1={150} y1={20} x2={150} y2={70} stroke={R} strokeWidth="3" />
-      <T x={150} y={82} size={8} fill={R}>no inside information across</T>
+      <line x1={150} y1={20} x2={150} y2={66} stroke={R} strokeWidth="3" />
+      <T x={150} y={78} size={8} fill={R}>no inside information across</T>
       <Box x={95} y={88} w={110} h={26} label="Compliance" sub="monitors chats" />
-      <Arrow x1={60} y1={60} x2={110} y2={88} color={D} dash />
-      <Arrow x1={240} y1={60} x2={190} y2={88} color={D} dash />
+      <Arrow x1={40} y1={62} x2={92} y2={98} color={D} dash />
+      <Arrow x1={260} y1={62} x2={208} y2={98} color={D} dash />
     </svg>
   );
 }
@@ -178,6 +178,30 @@ function OecdSteps() {
   );
 }
 
+function MetalTimeline() {
+  const ev: [number, string, string, boolean][] = [
+    [40, 'Mar 2023', 'US 200% tariff', true],
+    [95, 'Apr 2024', 'US, UK ban; LME', false],
+    [150, 'Feb 2025', 'EU aluminium', true],
+    [205, 'Jun 2025', 'US 232 at 50%', false],
+    [255, 'Dec 2027', 'EU forced labour', true],
+  ];
+  return (
+    <svg viewBox="0 0 300 116">
+      <T x={150} y={12} fill={C}>Metal origin rules keep stacking</T>
+      <line x1={10} y1={62} x2={290} y2={62} stroke={D} strokeWidth="1.4" />
+      {ev.map(([x, d, l, up]) => (
+        <g key={d}>
+          <circle cx={x} cy={62} r={3} fill={x === 95 ? R : B} />
+          <T x={x} y={up ? 36 : 82} size={8} fill={C}>{d}</T>
+          <T x={x} y={up ? 47 : 93} size={8}>{l}</T>
+        </g>
+      ))}
+      <T x={150} y={110} size={8} fill={B}>Each depends on origin and production date</T>
+    </svg>
+  );
+}
+
 export const FIGURES_LEGAL: Record<string, () => React.ReactElement> = {
   'legal-prepay-flow': PrepayFlow,
   'legal-master-confirm': MasterConfirm,
@@ -188,4 +212,5 @@ export const FIGURES_LEGAL: Record<string, () => React.ReactElement> = {
   'legal-agent-flow': AgentFlow,
   'legal-info-barrier': InfoBarrier,
   'legal-oecd-steps': OecdSteps,
+  'legal-metal-timeline': MetalTimeline,
 };

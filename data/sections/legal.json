@@ -8,7 +8,7 @@
     "A **spot** deal is one cargo agreed now for delivery soon. A **term contract** covers regular cargoes over months or years, usually at a formula price. Term gives the producer a secure outlet and the trader a secure supply.",
     "An **offtake** agreement gives the trader the right to buy a producer's output, often for years. Many are backed by a **prepayment**: the trader advances cash, mostly borrowed from banks, and the producer repays in cargoes.",
     "Prepayments win supply from mines and **NOCs** that need cash, but the trader takes **producer risk**: if output stops, prices crash or the state defaults, repayment stops. Security, insurance and bank syndication limit the loss.",
-    "A **tolling agreement** pays a refinery or smelter a fee to process the trader's own feedstock. The trader keeps **title** throughout and sells the products, so it earns the processing margin without owning the plant.",
+    "A **tolling agreement** pays a refinery or smelter a fee to process the trader's own feedstock. The trader keeps **title** throughout and sells the products, so it earns the processing margin without owning the plant. In metals, traders toll concentrate or alumina through smelters and take back cathode or ingot.",
     "Term contracts carry **volume flexibility**, such as plus or minus 10% per lifting, and many are **evergreen**: they roll over each year unless one side gives notice by a set date. A missed notice date can lock the firm in for another year.",
     "For Ops, a term deal is a **monthly routine**: agree the **lifting programme**, nominate ships, narrow laycans and track volume against the annual quantity. Under-lifting or over-lifting can cost penalties or lost cargoes."
    ],
@@ -49,8 +49,8 @@
     "2": {
      "kind": "case",
      "title": "When the oil price fell",
-     "body": "In 2014 Glencore and partner banks lent Chad's state oil company more than $1bn, to be repaid in crude. When oil prices crashed, Chad could not keep up and the debt was restructured in 2015 and again in 2018. A prepayment is a loan to a producer, with all the risk that brings.",
-     "source": "Reuters, 2018"
+     "body": "In 2014 Glencore and partner banks lent Chad's state oil company more than $1bn, to be repaid in crude. When oil prices crashed, Chad could not keep up and the debt was restructured in 2015, in 2018 and again in 2022 under the G20 Common Framework. A prepayment is a loan to a producer, with all the risk that brings.",
+     "source": "Reuters, 2018 and 2022"
     },
     "3": {
      "kind": "math",
@@ -253,7 +253,7 @@
       }
      ],
      "answer": "A",
-     "why": "Traders syndicate prepayments to banks, often with insurance, to keep risk off their own balance sheet."
+     "why": "Traders fund prepayments mostly through bank syndicates or risk participations, often with credit insurance, so most of the risk is off their own balance sheet."
     },
     {
      "type": "mc",
@@ -432,9 +432,9 @@
    "keyPoints": [
     "A **master agreement** sets the legal terms once: credit, payment, netting, default and governing law. Each trade is then a short **confirmation** under it. Only price, volume and dates need agreeing, so trading is fast.",
     "US physical gas trades under the **NAESB Base Contract** (2006 version). Houston desks deal daily with many counterparties, so each pair signs one NAESB, tailored by **Special Provisions**, and each deal is a short **Transaction Confirmation**.",
-    "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** (master sale and purchase agreements) and agree each spot cargo in a confirmation notice.",
+    "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** and confirm each spot cargo. Physical metals have no industry master: deals use the recap and **house GTCs**.",
     "**ISDA** Master Agreements, usually the 2002 version, cover OTC derivatives such as swaps and options. A **Schedule** tailors it, and a **Credit Support Annex (CSA)** sets how collateral moves between the parties.",
-    "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade under the master and net them into **one amount**. Without a master, each trade is a separate claim.",
+    "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade and net them into **one amount**. Without a master, the firm depends on local insolvency law, and an administrator may **cherry-pick** the trades it wins.",
     "The **hierarchy**: the confirmation usually overrides the master for that trade. Ops and the back office check each confirmation against the booking, because the master's terms govern everything the confirmation leaves out."
    ],
    "cards": {
@@ -477,11 +477,7 @@
       ],
       [
        "European gas and power",
-       "EFET General Agreement"
-      ],
-      [
-       "UK power",
-       "GTMA, or EFET"
+       "EFET General Agreement (UK power also GTMA)"
       ],
       [
        "OTC swaps and options",
@@ -490,9 +486,13 @@
       [
        "LNG cargoes",
        "MSPA, then a confirmation"
+      ],
+      [
+       "Physical metals",
+       "Recap plus house GTCs (no industry master)"
       ]
      ],
-     "body": "Crude and products are different: deals use the recap plus a major's GT&Cs (lesson 7.2)."
+     "body": "Crude and products also use recap plus GT&Cs (lesson 7.2). LME hedges sit under a clearing broker's client agreement, metal repo or stock finance under a bespoke sale and repurchase agreement, and bank credit lines under LMA-style facility agreements."
     },
     "3": {
      "kind": "case",
@@ -521,11 +521,11 @@
        "+ $4.0m owed to us"
       ],
       [
-       "Without netting",
-       "We pay $4.0m and claim $8.0m in the insolvency"
+       "Without a master",
+       "Administrator may cherry-pick: keep the trades it wins, abandon the rest"
       ]
      ],
-     "body": "Illustrative. Netting stops a defaulter collecting what it is owed while not paying what it owes."
+     "body": "Illustrative. English insolvency set-off of mutual debts is mandatory, but it depends on local law; the master gives contractual close-out and certainty across jurisdictions."
     },
     "5": {
      "kind": "example",
@@ -694,7 +694,7 @@
       }
      ],
      "answer": "A",
-     "why": "All trades under the master are valued and netted, so the firm faces one figure, not many claims."
+     "why": "All trades under the master are valued and netted, so the firm faces one figure and the insolvent side cannot cherry-pick."
     },
     {
      "type": "scenario",
@@ -750,7 +750,7 @@
      "options": [
       {
        "key": "A",
-       "text": "A one-off contract is needed, which takes time"
+       "text": "A spot SPA or an MSPA must be agreed first"
       },
       {
        "key": "B",
@@ -766,7 +766,7 @@
       }
      ],
      "answer": "A",
-     "why": "Without an MSPA the whole contract must be negotiated, which is why LNG desks keep MSPAs with many counterparties."
+     "why": "Without an MSPA the full terms must be agreed for this cargo, often on the seller's template, before the trade binds. That is why LNG desks keep MSPAs with many counterparties."
     },
     {
      "type": "scenario",
@@ -936,7 +936,7 @@
        "$1.0m debit note to the buyer"
       ]
      ],
-     "body": "Illustrative. A lower final price would mean a credit note back to the buyer."
+     "body": "Illustrative. Cathode is often paid 100% provisionally; concentrates usually 90 to 95%. A lower final price would mean a credit note back to the buyer."
     },
     "4": {
      "kind": "number",
@@ -962,8 +962,8 @@
        "Bundles, bundle numbers and pieces"
       ],
       [
-       "Certificate of analysis",
-       "The producer confirms the brand meets spec"
+       "Certificate of origin / mill cert",
+       "Proves origin and production date for sanctions, LME delivery, tariffs and CBAM"
       ]
      ],
      "body": "For concentrates, payment uses dry tonnes and the agreed assay, so these papers set the invoice."
@@ -1283,8 +1283,8 @@
      "kind": "number",
      "value": "25%",
      "title": "Where ownership counts",
-     "body": "EU anti-money laundering rules treat anyone holding more than 25% of a company as a beneficial owner. Many trading houses go lower for high-risk countries.",
-     "source": "EU AML Regulation, 2024"
+     "body": "The EU AML Regulation (2024, applying from July 2027) treats anyone holding 25% or more of a company as a beneficial owner; current UK and older EU rules say more than 25%. Many trading houses go lower, often 10%, for high-risk countries.",
+     "source": "EU Regulation 2024/1624"
     },
     "2": {
      "kind": "table",
@@ -1670,10 +1670,10 @@
    "title": "Sanctions regimes",
    "category": 11,
    "keyPoints": [
-    "Sanctions restrict dealings with countries, companies, people and ships. Traders face four main regimes: the US (**OFAC**), the **EU**, the UK (**OFSI**, part of HM Treasury) and Switzerland (**SECO**). A deal must comply with every regime that reaches it.",
+    "Sanctions restrict dealings with countries, companies, people and ships. Traders face four main regimes: the US (**OFAC**), the **EU**, the UK (**OFSI** for financial sanctions, **OTSI** for trade sanctions) and Switzerland (**SECO**). A deal must comply with every regime that reaches it.",
     "A **blocking** sanction (the US **SDN** list, EU and UK asset freezes) bans almost all dealings. **Sectoral** sanctions ban only certain activities, such as new debt or specific products. Read which type applies before saying no or yes.",
-    "The **50% rule**: a company owned 50% or more, in total, by blocked persons is blocked too, even if not listed. The EU and UK use similar ownership and control tests. So screen the owners, not just the name.",
-    "The **Russian oil price cap** lets Western shipping, insurance and finance serve Russian oil only if it was bought at or below the cap. The EU and UK crude cap is **$44.10** a barrel (the EU froze it in July 2026); the US cap is still **$60**.",
+    "The **50% rule**: under US rules a company owned 50% or more, in total, by blocked persons is blocked too. The EU and UK use **more than 50%** plus a separate **control** test, and add up stakes differently. Screen owners under every regime.",
+    "The **Russian oil price cap** lets Western shipping, insurance and finance serve Russian oil only if it was bought at or below the cap. The EU and UK crude cap is **$44.10** a barrel (the EU froze it for a year in its 21st package, July 2026); the US cap is still **$60**.",
     "Service providers prove compliance through **attestation tiers**: tier 1 (traders, refiners) hold price records, tier 2 (banks, brokers) get them or an attestation, tier 3 (insurers, shipowners) rely on attestations. A false attestation is a serious breach.",
     "**Iran** stays under near-total US sanctions, which also hit foreign buyers, ships and Chinese refiners, and UN sanctions returned in 2025. **Venezuela** eased in 2026 through US **general licences**, but PdVSA stays blocked. Always check the current licence."
    ],
@@ -1692,7 +1692,7 @@
       ],
       [
        "UK",
-       "OFSI (HM Treasury) for financial sanctions"
+       "OFSI (HM Treasury): asset freezes, oil price cap; OTSI: trade sanctions"
       ],
       [
        "Switzerland",
@@ -1958,7 +1958,7 @@
       }
      ],
      "answer": "A",
-     "why": "EU shipping and insurance can serve the cargo only at or below the EU cap."
+     "why": "Switzerland (SECO) mirrors the EU and UK cap of $44.10, and the Greek owner and IG club are EU/UK service providers, so an above-cap cargo cannot use them. Also check the seller: much Russian crude now comes from US-designated Rosneft or Lukoil entities."
     },
     {
      "type": "scenario",
@@ -2137,7 +2137,7 @@
     "4": {
      "kind": "case",
      "title": "Eagle S and the Baltic cables",
-     "body": "On 25 December 2024 the tanker Eagle S, flagged in the Cook Islands and carrying Russian oil products, was suspected of dragging its anchor across the Estlink 2 power cable and telecom cables. Finland detained it, and the EU later listed the ship.",
+     "body": "On 25 December 2024 the tanker Eagle S, flagged in the Cook Islands and carrying Russian oil products, was suspected of dragging its anchor across the Estlink 2 power cable and telecom cables. Finland detained it. The EU listed the ship in May 2025, and a Finnish court dismissed the criminal case in October 2025 for lack of jurisdiction.",
      "source": "Finnish authorities; Council of the EU, 2025"
     },
     "5": {
@@ -2465,7 +2465,7 @@
    "category": 11,
    "keyPoints": [
     "Bribery means offering or paying anything of value to win business improperly. The US **FCPA** (1977) targets bribes to foreign officials; the **UK Bribery Act 2010** also covers private bribes and makes a firm liable for **failing to prevent** bribery.",
-    "Every big trading house has paid. **Glencore** admitted in 2022 to bribes across Africa and Latin America, paying over $1.1bn to US authorities (including market manipulation) and about **£281m** in the UK. Most bribes went through **agents**.",
+    "Every big trading house has paid. **Glencore** admitted in 2022 to bribes across Africa and Latin America, paying about $1.1bn in the US (including market manipulation), about **£281m** in the UK, and a Swiss penalty in 2024 over the DRC. Most bribes went through **agents**.",
     "**Vitol** paid $135m in 2020 over bribes in Ecuador, Mexico and Brazil. **Gunvor** (now Centalion) was convicted in Switzerland in 2019 over Congo and Côte d'Ivoire, and paid over **$661m** in 2024 over Ecuador.",
     "**Trafigura** pleaded guilty in the US in 2024 over bribes in Brazil, paying about $127m. In January 2025 a Swiss court convicted it over bribes in Angola: a **CHF 3m** fine and about **$145m** in compensation. Trafigura appealed.",
     "For a new joiner: no **gifts or hospitality** above policy limits without approval, never **facilitation payments** (small 'speed-up' payments to officials), and know every **agent** and intermediary in your deals.",
@@ -2847,7 +2847,7 @@
     "**Market abuse** covers **insider dealing** (trading on non-public, price-moving information) and **manipulation** (false signals or prices). In the EU, **REMIT** covers wholesale gas and power, and **MAR** covers financial instruments such as futures.",
     "In the US, the **CFTC** polices futures and swaps, including **spoofing** (placing orders you intend to cancel), and **FERC** polices physical gas and power. Physical deals can manipulate a benchmark too, including a PRA assessment.",
     "REMIT makes firms **publish inside information**, such as a plant outage, promptly, and **report trades** to **ACER**, the EU energy regulator. REMIT II (2024) widened its reach and strengthened penalties.",
-    "**Position limits** cap how many contracts one firm can hold, mainly near expiry. US federal limits cover 25 core contracts, including NYMEX WTI, Henry Hub and COMEX copper; the EU sets limits on key commodity derivatives.",
+    "**Position limits** cap how many contracts one firm can hold, mainly near expiry. US federal limits cover 25 core contracts, including WTI, Henry Hub and COMEX copper. In the UK, the **LME** itself sets and polices limits on its contracts.",
     "Use only **recorded** channels: desk phones and approved chat. Never WhatsApp or a personal phone for business. Regulators have fined firms billions for **off-channel** messages, and chats are the first thing investigators read.",
     "**Information barriers** keep inside information, from assets, terminals or client orders, away from traders who could misuse it. Ops often sees such data first: share it only on a need-to-know basis."
    ],
@@ -2861,8 +2861,12 @@
        "Wholesale gas and power; ACER and national regulators"
       ],
       [
-       "MAR (EU, UK)",
+       "MAR (EU)",
        "Financial instruments such as futures"
+      ],
+      [
+       "UK MAR, FCA",
+       "Includes LME metals contracts"
       ],
       [
        "CFTC (US)",
@@ -3317,7 +3321,7 @@
     "5": {
      "kind": "case",
      "title": "CBAM goes live",
-     "body": "From 1 January 2026, EU importers of aluminium, steel, cement and other covered goods must account for the embedded emissions of what they import, with certificates bought from 2027 for 2026 imports. Importers bringing in less than 50 tonnes a year are exempt.",
+     "body": "From 1 January 2026, EU importers of aluminium, steel, cement and other covered goods must account for the embedded emissions of what they import, with certificates bought from 2027 for 2026 imports. Importers bringing in less than 50 tonnes a year are exempt. For aluminium, CBAM counts only direct emissions for now, not the power used, and default values include a mark-up that rises each year from 2026.",
      "source": "European Commission; EU Regulation 2025/2083"
     }
    },
@@ -3536,7 +3540,7 @@
       }
      ],
      "answer": "A",
-     "why": "Default values are set conservatively, so missing data usually costs the importer."
+     "why": "Default values carry a penalty mark-up, so missing data usually costs the importer more."
     },
     {
      "type": "scenario",
@@ -3609,6 +3613,396 @@
       "base metals"
      ],
      "why": "The conflict minerals."
+    }
+   ]
+  },
+  {
+   "id": "11.7",
+   "title": "Metals sanctions and origin",
+   "category": 11,
+   "keyPoints": [
+    "Metals have their own Russia rules. In April 2024 the US and UK banned imports of new Russian **aluminium, copper and nickel**, and the LME stopped accepting metal from Russian producers made on or after **13 April 2024**.",
+    "The EU's **16th package** (February 2025) phased out imports of Russian **primary aluminium** over a year. The US already charged a **200% tariff** on Russian aluminium from March 2023. Each regime covers metal differently, so check them all.",
+    "So **origin and production date** are checked on every lot. The **certificate of origin**, the producer's **mill certificate** and LMEpassport records show where and when metal was made. Missing papers can block delivery or payment.",
+    "Origin also drives cost: US **Section 232** tariffs on aluminium and copper products and the EU's **CBAM** depend on where and how metal was made. A wrong origin document means a wrong duty bill, or goods held at customs.",
+    "**Forced labour** laws now reach metals. The US **UFLPA** (2022) presumes goods linked to **Xinjiang** are made with forced labour and bars them, and the EU Forced Labour Regulation applies from **December 2027**. Trace the smelter, not just the trader."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "legal-metal-timeline",
+     "title": "Russian metal and origin rules",
+     "body": "Measures have stacked up since 2023, and each depends on knowing where and when the metal was produced."
+    },
+    "1": {
+     "kind": "table",
+     "title": "Russian metal measures",
+     "rows": [
+      [
+       "US, March 2023",
+       "200% tariff on Russian aluminium"
+      ],
+      [
+       "US and UK, April 2024",
+       "Import ban on new aluminium, copper, nickel"
+      ],
+      [
+       "LME, April 2024",
+       "No Russian metal made from 13 April 2024"
+      ],
+      [
+       "EU, February 2025",
+       "Primary aluminium imports phased out over a year"
+      ]
+     ],
+     "body": "Older Russian metal already on warrant can still be delivered on the LME under conditions, but many buyers refuse it."
+    },
+    "2": {
+     "kind": "example",
+     "title": "Checking a lot of aluminium",
+     "rows": [
+      [
+       "Brand",
+       "Listed brand, smelter known"
+      ],
+      [
+       "Mill certificate",
+       "Production date and analysis"
+      ],
+      [
+       "Certificate of origin",
+       "Country of smelting"
+      ],
+      [
+       "Check against",
+       "US, UK, EU rules and the buyer's market"
+      ],
+      [
+       "If anything is missing",
+       "Hold the lot and escalate"
+      ]
+     ],
+     "body": "Illustrative. Ops collects these before the lot is sold on or financed."
+    },
+    "3": {
+     "kind": "number",
+     "value": "50%",
+     "title": "US Section 232 tariff on aluminium",
+     "body": "In June 2025 the US doubled its Section 232 tariff on aluminium imports to 50%, and from August 2025 applied 50% to semi-finished copper products. Origin and content documents decide what is owed.",
+     "source": "The White House, 2025"
+    },
+    "4": {
+     "kind": "table",
+     "title": "Forced labour rules",
+     "rows": [
+      [
+       "US UFLPA (2022)",
+       "Xinjiang-linked goods presumed barred; importer must rebut"
+      ],
+      [
+       "EU Forced Labour Regulation",
+       "Bans products made with forced labour from December 2027"
+      ],
+      [
+       "What to trace",
+       "Smelter location, inputs and power source"
+      ],
+      [
+       "Who asks",
+       "US customs, EU buyers, banks"
+      ]
+     ],
+     "body": "The burden is on the importer to prove the supply chain is clean, so traders need the documents."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "From which production date does the LME refuse new Russian metal?",
+     "options": [
+      {
+       "key": "A",
+       "text": "13 April 2024"
+      },
+      {
+       "key": "B",
+       "text": "24 February 2022"
+      },
+      {
+       "key": "C",
+       "text": "5 December 2022"
+      },
+      {
+       "key": "D",
+       "text": "1 January 2026"
+      }
+     ],
+     "answer": "A",
+     "why": "The LME acted after the US and UK sanctions of April 2024."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which metals did the April 2024 US and UK ban cover?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aluminium, copper and nickel"
+      },
+      {
+       "key": "B",
+       "text": "Nickel, zinc and lead"
+      },
+      {
+       "key": "C",
+       "text": "Zinc, lead and tin"
+      },
+      {
+       "key": "D",
+       "text": "Aluminium, steel and cement"
+      }
+     ],
+     "answer": "A",
+     "why": "The ban covered new Russian aluminium, copper and nickel."
+    },
+    {
+     "type": "mc",
+     "prompt": "The EU's 16th package (February 2025) phased out imports of Russian:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Primary aluminium"
+      },
+      {
+       "key": "B",
+       "text": "Copper cathode"
+      },
+      {
+       "key": "C",
+       "text": "Nickel briquettes"
+      },
+      {
+       "key": "D",
+       "text": "Zinc concentrate"
+      }
+     ],
+     "answer": "A",
+     "why": "Primary aluminium imports were phased out over about a year."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which papers prove where and when metal was produced?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Mill and origin certificates"
+      },
+      {
+       "key": "B",
+       "text": "Packing list and weight note"
+      },
+      {
+       "key": "C",
+       "text": "Warehouse rent invoices"
+      },
+      {
+       "key": "D",
+       "text": "The ullage report"
+      }
+     ],
+     "answer": "A",
+     "why": "The mill certificate gives production details; the certificate of origin gives the country."
+    },
+    {
+     "type": "mc",
+     "prompt": "The UFLPA presumes goods linked to which region are made with forced labour?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Xinjiang"
+      },
+      {
+       "key": "B",
+       "text": "Tibet"
+      },
+      {
+       "key": "C",
+       "text": "Inner Mongolia"
+      },
+      {
+       "key": "D",
+       "text": "Yunnan"
+      }
+     ],
+     "answer": "A",
+     "why": "The Uyghur Forced Labor Prevention Act targets the Xinjiang Uyghur Autonomous Region."
+    },
+    {
+     "type": "mc",
+     "prompt": "When does the EU Forced Labour Regulation apply?",
+     "options": [
+      {
+       "key": "A",
+       "text": "December 2027"
+      },
+      {
+       "key": "B",
+       "text": "January 2025"
+      },
+      {
+       "key": "C",
+       "text": "July 2026"
+      },
+      {
+       "key": "D",
+       "text": "It already applies"
+      }
+     ],
+     "answer": "A",
+     "why": "It was adopted in 2024 with a three-year lead time."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A seller offers Russian-brand aluminium ingot made in May 2024 for delivery in Rotterdam. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Decline and refer it to compliance"
+      },
+      {
+       "key": "B",
+       "text": "Accept: the EU allows Russian metal"
+      },
+      {
+       "key": "C",
+       "text": "Accept if it goes on LME warrant"
+      },
+      {
+       "key": "D",
+       "text": "Accept at a deeper discount"
+      }
+     ],
+     "answer": "A",
+     "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A lot of copper cathode arrives without a mill certificate. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hold it until origin is proven"
+      },
+      {
+       "key": "B",
+       "text": "Accept it, as the brand mark shows"
+      },
+      {
+       "key": "C",
+       "text": "Invoice it and chase later"
+      },
+      {
+       "key": "D",
+       "text": "Put it on LME warrant anyway"
+      }
+     ],
+     "answer": "A",
+     "why": "Without production date and origin you cannot clear sanctions, tariffs or LME rules."
+    },
+    {
+     "type": "scenario",
+     "prompt": "A US customer wants aluminium from a smelter with Xinjiang links. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Escalate: UFLPA may bar it"
+      },
+      {
+       "key": "B",
+       "text": "Ship it: only the tariff applies"
+      },
+      {
+       "key": "C",
+       "text": "Ship it: UFLPA covers only cotton"
+      },
+      {
+       "key": "D",
+       "text": "Ship it via Canada to save time"
+      }
+     ],
+     "answer": "A",
+     "why": "UFLPA covers all goods, and the importer must rebut the presumption with evidence."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are offered Russian aluminium made in 2023 and already on LME warrant. What do you check first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Sanctions rules and buyer acceptance"
+      },
+      {
+       "key": "B",
+       "text": "Nothing: LME warrants are clean"
+      },
+      {
+       "key": "C",
+       "text": "Nothing: it can never be traded"
+      },
+      {
+       "key": "D",
+       "text": "Whether it can be re-branded"
+      }
+     ],
+     "answer": "A",
+     "why": "Pre-April 2024 metal can still be delivered under conditions, but sanctions and buyers may restrict it."
+    },
+    {
+     "type": "tf",
+     "prompt": "Russian metal produced before 13 April 2024 can still be delivered on the LME, under conditions.",
+     "answer": "True",
+     "why": "The ban applies to metal made on or after that date."
+    },
+    {
+     "type": "tf",
+     "prompt": "The US charges a 200% tariff on Russian aluminium.",
+     "answer": "True",
+     "why": "It has applied since March 2023."
+    },
+    {
+     "type": "tf",
+     "prompt": "Under the UFLPA, US customs must prove forced labour before goods are stopped.",
+     "answer": "False",
+     "why": "The law presumes it for Xinjiang-linked goods; the importer must prove otherwise."
+    },
+    {
+     "type": "tf",
+     "prompt": "A certificate of origin alone settles everything, so production date never matters.",
+     "answer": "False",
+     "why": "Production date decides whether Russian metal falls under the 2024 bans and LME rules."
+    },
+    {
+     "type": "fill",
+     "prompt": "The US law that presumes Xinjiang-linked goods use forced labour is the ____.",
+     "answer": "UFLPA",
+     "bank": [
+      "UFLPA",
+      "FCPA",
+      "REMIT",
+      "CBAM"
+     ],
+     "why": "The Uyghur Forced Labor Prevention Act, in force since June 2022."
+    },
+    {
+     "type": "fill",
+     "prompt": "The producer's ____ certificate shows a lot's analysis and production details.",
+     "answer": "mill",
+     "bank": [
+      "mill",
+      "insurance",
+      "ullage",
+      "quantity"
+     ],
+     "why": "Also called a certificate of analysis."
     }
    ]
   }

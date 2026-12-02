@@ -8,7 +8,7 @@
     "**Price exposure** opens when one side of a deal has a fixed price and the other does not yet, and closes when the other side fixes. A fixed-price buy is exposed from the deal date; a floating one opens day by day as it prices.",
     "Desks hedge flat price with **futures** (exchange-traded, margined daily) or **swaps** (OTC, settled against an average). Swaps suit deals priced on a month of Platts quotes, because the hedge uses the same average.",
     "Hedges are counted in **lots**: ICE Brent and NYMEX WTI are 1,000 barrels, ICE gasoil 100 tonnes, LME copper 25 tonnes. Convert the cargo to the contract's unit first, using a **conversion factor** such as about 7.45 bbl per tonne of gasoil.",
-    "The **hedge ratio** is hedge volume divided by exposure. Desks usually aim for 100% of the priced volume, then adjust when the final **B/L quantity** is known, since tolerance can move a cargo 5% either way.",
+    "The **hedge ratio** is hedge volume divided by exposure. Desks usually aim for 100% of the priced volume, then adjust when the final **B/L quantity** is known, since operational tolerance (typically ±5% for oil cargoes, up to ±10% for concentrates) can move the final quantity.",
     "**Over-hedging** leaves paper with no cargo behind it; **under-hedging** leaves part of the cargo open. Either one is an unplanned price bet, so the TA checks the net position by month every day."
    ],
    "cards": {
@@ -464,7 +464,7 @@
     "4": {
      "kind": "case",
      "title": "Metallgesellschaft, 1993",
-     "body": "MG's US arm sold fixed-price oil products for up to 10 years and hedged with near-month futures rolled each month. When the curve flipped into contango, rolls and margin calls drained cash, and closing out cost about $1.5bn.",
+     "body": "MG's US arm sold fixed-price oil products for up to 10 years and hedged with near-month futures rolled each month. When prices fell and the curve flipped into contango, rolls and margin calls drained cash; the parent closed out at a loss of about $1.3bn, even though the long-dated sales were in the money.",
      "source": "Penn State EBF 301 case study"
     }
    },
@@ -643,7 +643,7 @@
      "options": [
       {
        "key": "A",
-       "text": "The book loses on both legs"
+       "text": "Location basis moves against the book"
       },
       {
        "key": "B",
@@ -659,7 +659,7 @@
       }
      ],
      "answer": "A",
-     "why": "Cushing rising hurts the short futures; Houston weakening hurts the cargo. Location basis moved against you."
+     "why": "Long Houston and short Cushing means you are long the Houston-Cushing spread. Cushing firming while Houston weakens narrows that spread, so the book loses."
     },
     {
      "type": "scenario",
@@ -861,7 +861,7 @@
     "4": {
      "kind": "case",
      "title": "Hin Leong, 2020",
-     "body": "Singapore's Hin Leong sought court protection in April 2020 owing about $3.85bn to 23 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
+     "body": "Singapore's Hin Leong sought court protection in April 2020 owing more than $3.5bn to more than 20 banks, after its founder told lenders of about $800m in hidden futures losses. Founder OK Lim was jailed in 2024 for cheating and forgery; on appeal in 2026 the term was cut to 13.5 years.",
      "source": "Reuters, 2020; Singapore Police Force, 2024; Singapore High Court, 2026"
     }
    },
@@ -1128,7 +1128,7 @@
      "type": "tf",
      "prompt": "After a default, an LC beneficiary must wait for the buyer's insolvency process before claiming.",
      "answer": "False",
-     "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer."
+     "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer, unless the beneficiary itself is party to fraud."
     },
     {
      "type": "fill",
@@ -1164,7 +1164,7 @@
     "**Operational risk** is loss from failed processes, people or systems. Common desk errors: a **wrong nomination**, a **missed time bar**, a **booking error** in the ETRM, or a **document error** that makes an LC discrepant.",
     "Simple controls catch most errors: **four-eyes checks**, same-day **confirmations**, daily **reconciliations** of the ETRM against brokers and invoices, and a deadline timeline per deal. Most losses follow a skipped check.",
     "**Fraud** in commodities reuses a few tricks: **fake or double-pledged warehouse receipts**, cargo that is not what the papers say, and **circular trades** with no real goods. Qingdao in 2014 is the textbook case.",
-    "Big recent cases: Hin Leong (2020) hid losses and sold pledged oil; Trafigura's supposed nickel containers held low-value material (2023); and misconduct in Trafigura's Mongolian fuel business cost about $1.1bn (2024).",
+    "Big recent cases: Hin Leong (2020) hid losses and sold pledged oil; Trafigura's supposed nickel containers held low-value material (2023); and employee misconduct in Trafigura's Mongolian fuel business led to a loss of about $1.1bn (2024).",
     "Controls against fraud: **KYC** on every counterparty, independent **inspection** and sampling, **collateral managers** and warehouse audits, checking receipts with the issuer, and asking why a deal looks **too good**. Escalate red flags."
    ],
    "cards": {
@@ -1234,7 +1234,7 @@
       ],
       [
        "Hin Leong, 2020",
-       "About $3.85bn owed to 23 banks; founder jailed"
+       "More than $3.5bn owed to more than 20 banks; founder jailed"
       ],
       [
        "Trafigura nickel, 2023",
@@ -1242,7 +1242,7 @@
       ],
       [
        "Trafigura Mongolia, 2024",
-       "Misconduct in a fuel business; about $1.1bn hit"
+       "Employee misconduct in a fuel prepay and supply business; about $1.1bn loss disclosed"
       ]
      ],
      "body": "Large, respected firms were caught. Fraud targets gaps in checking, not weak firms."
@@ -1624,8 +1624,8 @@
     "4": {
      "kind": "case",
      "title": "LME nickel, March 2022",
-     "body": "On 8 March 2022 nickel passed $100,000/t in a short squeeze. The LME cancelled about $12bn of trades, saying record margin calls of about $20bn could push at least seven clearing members into default. The High Court backed the LME in 2023.",
-     "source": "Reuters via Mining.com, 2023"
+     "body": "On 8 March 2022 nickel passed $100,000/t in a short squeeze. The LME cancelled that morning's trades (about $12bn by value according to the court proceedings), saying margin calls of nearly $20bn could have caused a 'death spiral' of clearing member defaults. The High Court backed the LME in 2023 and the Court of Appeal in 2024.",
+     "source": "Reuters via Mining.com, 2023; Elliott v LME [2024] EWCA Civ 1168"
     },
     "5": {
      "kind": "table",
@@ -1642,6 +1642,10 @@
       [
        "Borrowing base",
        "Loans against stock and receivables"
+      ],
+      [
+       "Broker credit line",
+       "LME clearing broker covers margin up to a limit; used up fast in a squeeze"
       ],
       [
        "Headroom",
@@ -1770,7 +1774,7 @@
       }
      ],
      "answer": "A",
-     "why": "The LME said about $20bn of margin calls could have caused at least seven clearing member defaults."
+     "why": "The LME said about $20bn of margin calls risked multiple clearing member defaults."
     },
     {
      "type": "mc",
@@ -1866,7 +1870,7 @@
       }
      ],
      "answer": "A",
-     "why": "Less exchange exposure or margin-free OTC lines reduce the cash call; a missed call is a default."
+     "why": "Smaller exchange positions, or OTC lines with an unsecured threshold, reduce the cash call, but they use up credit limits. A missed call is a default."
     },
     {
      "type": "scenario",
@@ -2026,9 +2030,9 @@
     },
     "3": {
      "kind": "number",
-     "value": "≈ 1%",
+     "value": "0.5 to 1%",
      "title": "Red Sea war-risk cover, 2024",
-     "body": "After Houthi attacks on ships began, war-risk cover for one Red Sea transit rose from a small fraction of a percent to around 1% of a ship's value in early 2024. Many tankers went round the Cape instead, adding days and freight.",
+     "body": "After Houthi attacks on ships began, war-risk cover for one Red Sea transit rose from about 0.05% to between 0.5% and 1% of a ship's value in early 2024, highest for US-, UK- or Israel-linked ships. Many tankers went round the Cape instead, adding days and freight.",
      "source": "Reuters; Lloyd's List, 2024"
     },
     "4": {
@@ -2353,6 +2357,419 @@
       "basis"
      ],
      "why": "Stress tests catch what VaR misses: rare, very large moves."
+    }
+   ]
+  },
+  {
+   "id": "12.7",
+   "title": "Options and trade finance basics",
+   "category": 12,
+   "keyPoints": [
+    "A **put** gives the right to sell at a strike price; a **call** the right to buy. The buyer pays a **premium** and can lose no more than that. A put sets a **floor** under a long cargo or a producer's output.",
+    "A **collar** buys a put and sells a call, often at zero net premium: the floor is paid for by giving up gains above the cap. Miners and producers use collars in **hedging programmes** for future output.",
+    "**Delta** is how much an option's value moves for a $1 move in the underlying. Risk shows options as **delta-equivalent lots**, so 100 puts with a delta of −0.4 count as about 40 lots short.",
+    "LME forwards settle on their prompt date, so unrealised gains and losses are covered by **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
+    "Houses fund themselves with a **revolving credit facility** (RCF), usually unsecured and on Loan Market Association (LMA) terms, and a **borrowing base**: loans secured on stock and receivables at an agreed **advance rate**, reported to the banks every month or more often.",
+    "In a **metal repo** a bank buys stock and the trader buys it back later at a higher price. A **collateral manager agreement** (CMA) has an independent firm hold the goods to the bank's order. Qingdao showed both fail if no one checks the metal."
+   ],
+   "cards": {
+    "0": {
+     "kind": "math",
+     "title": "A put as a floor",
+     "rows": [
+      [
+       "Position",
+       "Long 1,000 t copper stock"
+      ],
+      [
+       "Hedge",
+       "Buy 40 LME puts, strike $9,000, premium $200/t"
+      ],
+      [
+       "Copper falls to $8,000",
+       "Stock −$1,000/t; put pays +$1,000/t"
+      ],
+      [
+       "Net",
+       "Floor at $9,000 − $200 = $8,800/t"
+      ],
+      [
+       "Copper rises",
+       "Keep the upside, minus the $200 premium"
+      ]
+     ],
+     "body": "Illustrative prices. 40 lots × 25 t = 1,000 t. The premium is the cost of keeping the upside."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "risk-collar",
+     "title": "How a collar shapes revenue",
+     "body": "Below the put strike revenue is floored; above the call strike it is capped. In between the producer gets the market price."
+    },
+    "2": {
+     "kind": "math",
+     "title": "Options in delta terms",
+     "rows": [
+      [
+       "Options",
+       "Bought 100 Brent puts"
+      ],
+      [
+       "Delta",
+       "−0.4 each"
+      ],
+      [
+       "Delta-equivalent",
+       "100 × −0.4 = −40 lots"
+      ],
+      [
+       "Hedge effect",
+       "Like being short 40 futures for small moves"
+      ]
+     ],
+     "body": "Illustrative. Delta changes as prices move, so the equivalent position must be recalculated daily."
+    },
+    "3": {
+     "kind": "table",
+     "title": "LME margin in practice",
+     "rows": [
+      [
+       "Initial margin",
+       "Posted against each open position"
+      ],
+      [
+       "Contingent variation margin",
+       "Covers unrealised P&L on forwards until prompt"
+      ],
+      [
+       "Broker credit line",
+       "Broker funds margin for the client up to a limit"
+      ],
+      [
+       "Over the line",
+       "Client must post cash, often the same day"
+      ]
+     ],
+     "body": "In a spike like nickel's in March 2022, a line can be used up within hours, so houses watch broker headroom daily."
+    },
+    "4": {
+     "kind": "table",
+     "title": "Two ways a house borrows",
+     "rows": [
+      [
+       "RCF",
+       "Committed, usually unsecured; covenants on net worth and leverage"
+      ],
+      [
+       "Borrowing base",
+       "Secured on stock and receivables"
+      ],
+      [
+       "Advance rate",
+       "Share of eligible collateral the bank lends against"
+      ],
+      [
+       "Reporting",
+       "Regular borrowing base certificate to the agent bank"
+      ]
+     ],
+     "body": "The TA and Ops feed the borrowing base: a cargo not booked or a receivable overdue may not count as eligible."
+    },
+    "5": {
+     "kind": "case",
+     "title": "Mercuria v Citi, 2015",
+     "body": "Citi had bought metal at Qingdao from Mercuria under repos, to be bought back later. After the 2014 fraud came to light, the London High Court ruled in 2015 that endorsed warehouse receipts were not good delivery of the metal. The two sides settled in 2016.",
+     "source": "GTR, 2015 and 2018; [2015] EWHC 1481 (Comm)"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What does a put option give its buyer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The right to sell at the strike"
+      },
+      {
+       "key": "B",
+       "text": "The duty to buy at the strike"
+      },
+      {
+       "key": "C",
+       "text": "The right to buy at the strike"
+      },
+      {
+       "key": "D",
+       "text": "The duty to sell at the strike"
+      }
+     ],
+     "answer": "A",
+     "why": "A put is a right, not an obligation, to sell. It gains as prices fall."
+    },
+    {
+     "type": "mc",
+     "prompt": "What is the most an option buyer can lose?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The premium paid"
+      },
+      {
+       "key": "B",
+       "text": "The strike price"
+      },
+      {
+       "key": "C",
+       "text": "The full cargo value"
+      },
+      {
+       "key": "D",
+       "text": "Unlimited amounts"
+      }
+     ],
+     "answer": "A",
+     "why": "The buyer can always let the option expire, so the loss stops at the premium."
+    },
+    {
+     "type": "mc",
+     "prompt": "A zero-cost collar for a producer means:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buying a put paid for by selling a call"
+      },
+      {
+       "key": "B",
+       "text": "Buying a call paid for by selling a put"
+      },
+      {
+       "key": "C",
+       "text": "Buying both a put and a call"
+      },
+      {
+       "key": "D",
+       "text": "Selling futures at no commission"
+      }
+     ],
+     "answer": "A",
+     "why": "The sold call's premium funds the put, so the producer gives up upside above the cap."
+    },
+    {
+     "type": "mc",
+     "prompt": "An option's delta measures:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Its value change for a $1 price move"
+      },
+      {
+       "key": "B",
+       "text": "Its premium as a share of the strike"
+      },
+      {
+       "key": "C",
+       "text": "The days left until expiry"
+      },
+      {
+       "key": "D",
+       "text": "The broker's margin on the option"
+      }
+     ],
+     "answer": "A",
+     "why": "Delta lets risk convert options into equivalent futures lots."
+    },
+    {
+     "type": "mc",
+     "prompt": "On the LME, unrealised P&L on open forwards is covered by:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Contingent variation margin"
+      },
+      {
+       "key": "B",
+       "text": "Daily cash settlement like ICE"
+      },
+      {
+       "key": "C",
+       "text": "The warehouse receipt"
+      },
+      {
+       "key": "D",
+       "text": "The TC/RC on concentrates"
+      }
+     ],
+     "answer": "A",
+     "why": "LME forwards settle at prompt, so losses before then are margined as contingent variation margin."
+    },
+    {
+     "type": "mc",
+     "prompt": "What is a borrowing base facility?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A loan secured on stock and receivables"
+      },
+      {
+       "key": "B",
+       "text": "An unsecured corporate bond"
+      },
+      {
+       "key": "C",
+       "text": "A clearing house default fund"
+      },
+      {
+       "key": "D",
+       "text": "A letter of credit for one cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "The amount available rises and falls with eligible stock and receivables."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. The book holds 100 Brent puts with a delta of −0.3. How does risk show them?",
+     "options": [
+      {
+       "key": "A",
+       "text": "About 30 lots short"
+      },
+      {
+       "key": "B",
+       "text": "About 100 lots short"
+      },
+      {
+       "key": "C",
+       "text": "About 30 lots long"
+      },
+      {
+       "key": "D",
+       "text": "Zero, options are not counted"
+      }
+     ],
+     "answer": "A",
+     "why": "100 × −0.3 = −30 lots. Puts gain when prices fall, like a short."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. A miner client wants a floor under next year's copper sales but cannot pay a premium. What structure fits?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A collar: buy puts, sell calls"
+      },
+      {
+       "key": "B",
+       "text": "Buy calls and sell puts"
+      },
+      {
+       "key": "C",
+       "text": "Buy puts and pay the premium"
+      },
+      {
+       "key": "D",
+       "text": "Buy copper futures"
+      }
+     ],
+     "answer": "A",
+     "why": "A collar can cost nothing upfront; the price is giving up gains above the call strike."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the TA. Nickel jumps 20% in a morning and the clearing broker says your credit line is 90% used. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tell the trader and treasury right away"
+      },
+      {
+       "key": "B",
+       "text": "Wait for the close to see the final move"
+      },
+      {
+       "key": "C",
+       "text": "Open new positions before the line fills"
+      },
+      {
+       "key": "D",
+       "text": "Ask Ops to cancel open warrants"
+      }
+     ],
+     "answer": "A",
+     "why": "Once the line is full, the broker calls for cash, often the same day. Treasury needs time to fund it."
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the operator. Metal under a CMA is due to be released to a buyer, but the bank's release order has not come. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Wait for the bank's release order"
+      },
+      {
+       "key": "B",
+       "text": "Release it; the buyer has paid us"
+      },
+      {
+       "key": "C",
+       "text": "Release half now and half later"
+      },
+      {
+       "key": "D",
+       "text": "Ask the warehouse to skip the order"
+      }
+     ],
+     "answer": "A",
+     "why": "Under a CMA the goods are held to the bank's order. Releasing without it breaches the financing and the CMA."
+    },
+    {
+     "type": "tf",
+     "prompt": "Selling a call caps the producer's upside above the strike.",
+     "answer": "True",
+     "why": "The call buyer takes the gain above the strike, which is why a collar costs little."
+    },
+    {
+     "type": "tf",
+     "prompt": "An option's delta stays fixed until expiry.",
+     "answer": "False",
+     "why": "Delta changes with price, time and volatility, so delta-equivalent positions are recalculated daily."
+    },
+    {
+     "type": "tf",
+     "prompt": "An RCF is usually secured on specific cargoes.",
+     "answer": "False",
+     "why": "An RCF is usually unsecured. Cargo-by-cargo security belongs to borrowing base and transactional lines."
+    },
+    {
+     "type": "tf",
+     "prompt": "A collateral manager holds goods to the order of the financing bank.",
+     "answer": "True",
+     "why": "That control is the bank's security. If the manager is careless or complicit, it is worth little."
+    },
+    {
+     "type": "fill",
+     "prompt": "The price paid to buy an option is the ____.",
+     "answer": "premium",
+     "bank": [
+      "premium",
+      "strike",
+      "delta",
+      "margin"
+     ],
+     "why": "The premium is paid upfront and is the buyer's maximum loss."
+    },
+    {
+     "type": "fill",
+     "prompt": "In a metal ____ a bank buys stock and the trader buys it back later.",
+     "answer": "repo",
+     "bank": [
+      "repo",
+      "collar",
+      "swap",
+      "tender"
+     ],
+     "why": "A repo works like a secured loan: the price gap is the financing cost."
     }
    ]
   }

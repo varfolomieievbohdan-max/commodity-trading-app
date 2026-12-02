@@ -85,10 +85,10 @@
     "answer": "form",
     "rank": "intern",
     "bank": [
-     "space",
      "form",
+     "time",
      "value",
-     "time"
+     "space"
     ],
     "point": 1
    },
@@ -723,9 +723,9 @@
     "rank": "intern",
     "bank": [
      "60 to 70",
-     "95 to 99",
      "20 to 30",
-     "1 to 2"
+     "1 to 2",
+     "95 to 99"
     ],
     "point": 3
    },
@@ -1404,9 +1404,9 @@
     "answer": "Cushing",
     "rank": "intern",
     "bank": [
-     "St. James",
      "Houston",
      "Midland",
+     "St. James",
      "Cushing"
     ],
     "point": 2
@@ -2094,10 +2094,10 @@
     "answer": "scheduler",
     "rank": "intern",
     "bank": [
+     "controller",
      "dispatcher",
      "planner",
-     "scheduler",
-     "controller"
+     "scheduler"
     ],
     "point": 2
    },
@@ -2118,10 +2118,10 @@
     "answer": "middle",
     "rank": "intern",
     "bank": [
+     "risk",
      "front",
-     "back",
      "middle",
-     "risk"
+     "back"
     ],
     "point": 5
    },
@@ -2711,7 +2711,7 @@
   "keyPoints": [
    "The **ETRM** (Endur, Allegro, RightAngle, or in-house) holds every deal, position and P&L.",
    "**Excel**, and more and more Python, runs reports and arb sheets.",
-   "**Bloomberg, LSEG Eikon and ICE Chat** carry prices and deal talk. Chats are recorded.",
+   "**Bloomberg, LSEG Workspace (formerly Eikon) and ICE Chat** carry prices and deal talk. Chats are recorded.",
    "**Platts and Argus** screens show assessments and news.",
    "**Kpler, Vortexa and AIS** track ships. **Q88, SIRE and RightShip** are used to vet vessels."
   ],
@@ -3121,10 +3121,10 @@
     "answer": "marked",
     "rank": "intern",
     "bank": [
-     "settled",
-     "priced",
      "marked",
-     "booked"
+     "booked",
+     "priced",
+     "settled"
     ],
     "point": 2
    },
@@ -3463,9 +3463,9 @@
     "rank": "intern",
     "bank": [
      "long",
-     "flat",
      "short",
-     "open"
+     "open",
+     "flat"
     ],
     "point": 0
    },
@@ -3802,9 +3802,9 @@
     "answer": "0.20",
     "rank": "intern",
     "bank": [
-     "0.50",
-     "0.20",
      "1.00",
+     "0.20",
+     "0.50",
      "0.40"
     ],
     "point": 0
@@ -4096,10 +4096,10 @@
     "answer": "1,000",
     "rank": "intern",
     "bank": [
-     "100",
      "10,000",
-     "1,000",
-     "5,000"
+     "100",
+     "5,000",
+     "1,000"
     ],
     "point": 1
    },
@@ -4536,10 +4536,10 @@
     "answer": "time",
     "rank": "intern",
     "bank": [
-     "quality",
-     "location",
+     "time",
      "crack",
-     "time"
+     "location",
+     "quality"
     ],
     "point": 3
    },
@@ -4791,10 +4791,10 @@
     "answer": "explain",
     "rank": "intern",
     "bank": [
-     "statement",
-     "explain",
+     "summary",
      "forecast",
-     "summary"
+     "explain",
+     "statement"
     ],
     "point": 3
    },
@@ -5077,8 +5077,8 @@
     "answer": "950,000 and 1,050,000",
     "rank": "intern",
     "bank": [
-     "900,000 and 1,100,000",
      "950,000 and 1,000,000",
+     "900,000 and 1,100,000",
      "995,000 and 1,005,000",
      "950,000 and 1,050,000"
     ],
@@ -6495,8 +6495,8 @@
     "answer": "QP",
     "rank": "intern",
     "bank": [
-     "prompt",
      "QP",
+     "prompt",
      "laycan",
      "tenor"
     ],
@@ -7453,8 +7453,8 @@
     "bank": [
      "insurance",
      "demurrage",
-     "margin",
-     "duty"
+     "duty",
+     "margin"
     ],
     "point": 4
    },
@@ -7529,10 +7529,10 @@
     "answer": "roll",
     "rank": "intern",
     "bank": [
+     "premium",
      "freight",
-     "roll",
      "crack",
-     "premium"
+     "roll"
     ],
     "point": 1
    },
@@ -8160,8 +8160,8 @@
     "answer": "marks",
     "rank": "ta",
     "bank": [
-     "bids",
      "marks",
+     "bids",
      "offers",
      "quotes"
     ],
@@ -9873,10 +9873,10 @@
     "answer": "timeline",
     "rank": "ops",
     "bank": [
-     "ledger",
-     "recap",
+     "ticket",
      "timeline",
-     "ticket"
+     "ledger",
+     "recap"
     ],
     "point": 3
    },
@@ -9888,10 +9888,10 @@
     "answer": "declared",
     "rank": "ops",
     "bank": [
-     "chartered",
      "declared",
+     "nominated",
      "invoiced",
-     "nominated"
+     "chartered"
     ],
     "point": 4
    },
@@ -10215,8 +10215,8 @@
     "bank": [
      "nomination",
      "fixing",
-     "narrowing",
-     "extension"
+     "extension",
+     "narrowing"
     ],
     "point": 1
    },
@@ -10824,10 +10824,10 @@
     "answer": "facts",
     "rank": "ops",
     "bank": [
-     "facts",
      "readiness",
+     "account",
      "loading",
-     "account"
+     "facts"
     ],
     "point": 3
    },
@@ -10939,9 +10939,9 @@
     "rank": "ops",
     "bank": [
      "gap",
+     "index",
      "factor",
-     "margin",
-     "index"
+     "margin"
     ],
     "point": 6
    },
@@ -11150,10 +11150,10 @@
     "answer": "queue",
     "rank": "ops",
     "bank": [
-     "window",
-     "ledger",
      "list",
-     "queue"
+     "queue",
+     "ledger",
+     "window"
     ],
     "point": 1
    },
@@ -11550,9 +11550,9 @@
     "answer": "e-Tag",
     "rank": "ops",
     "bank": [
+     "ID",
      "ticket",
      "code",
-     "ID",
      "e-Tag"
     ],
     "point": 7
@@ -11592,10 +11592,10 @@
     "answer": "Central",
     "rank": "ops",
     "bank": [
-     "Pacific",
-     "Mountain",
      "Central",
-     "Eastern"
+     "Eastern",
+     "Pacific",
+     "Mountain"
     ],
     "point": 9
    },
@@ -11872,10 +11872,10 @@
     "answer": "actual",
     "rank": "ops",
     "bank": [
-     "actual",
      "estimated",
      "nominated",
-     "scheduled"
+     "scheduled",
+     "actual"
     ],
     "point": 7
    },
@@ -13432,7 +13432,7 @@
    "A **spot** deal is one cargo agreed now for delivery soon. A **term contract** covers regular cargoes over months or years, usually at a formula price. Term gives the producer a secure outlet and the trader a secure supply.",
    "An **offtake** agreement gives the trader the right to buy a producer's output, often for years. Many are backed by a **prepayment**: the trader advances cash, mostly borrowed from banks, and the producer repays in cargoes.",
    "Prepayments win supply from mines and **NOCs** that need cash, but the trader takes **producer risk**: if output stops, prices crash or the state defaults, repayment stops. Security, insurance and bank syndication limit the loss.",
-   "A **tolling agreement** pays a refinery or smelter a fee to process the trader's own feedstock. The trader keeps **title** throughout and sells the products, so it earns the processing margin without owning the plant.",
+   "A **tolling agreement** pays a refinery or smelter a fee to process the trader's own feedstock. The trader keeps **title** throughout and sells the products, so it earns the processing margin without owning the plant. In metals, traders toll concentrate or alumina through smelters and take back cathode or ingot.",
    "Term contracts carry **volume flexibility**, such as plus or minus 10% per lifting, and many are **evergreen**: they roll over each year unless one side gives notice by a set date. A missed notice date can lock the firm in for another year.",
    "For Ops, a term deal is a **monthly routine**: agree the **lifting programme**, nominate ships, narrow laycans and track volume against the annual quantity. Under-lifting or over-lifting can cost penalties or lost cargoes."
   ],
@@ -13568,7 +13568,7 @@
      }
     ],
     "answer": "D",
-    "why": "Traders syndicate prepayments to banks, often with insurance, to keep risk off their own balance sheet.",
+    "why": "Traders fund prepayments mostly through bank syndicates or risk participations, often with credit insurance, so most of the risk is off their own balance sheet.",
     "id": "7.3-q5",
     "rank": "senior",
     "point": 2
@@ -13783,9 +13783,9 @@
   "keyPoints": [
    "A **master agreement** sets the legal terms once: credit, payment, netting, default and governing law. Each trade is then a short **confirmation** under it. Only price, volume and dates need agreeing, so trading is fast.",
    "US physical gas trades under the **NAESB Base Contract** (2006 version). Houston desks deal daily with many counterparties, so each pair signs one NAESB, tailored by **Special Provisions**, and each deal is a short **Transaction Confirmation**.",
-   "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** (master sale and purchase agreements) and agree each spot cargo in a confirmation notice.",
+   "In Europe, physical gas and power trade under **EFET** General Agreements, tailored by an **Election Sheet**. LNG traders sign **MSPAs** and confirm each spot cargo. Physical metals have no industry master: deals use the recap and **house GTCs**.",
    "**ISDA** Master Agreements, usually the 2002 version, cover OTC derivatives such as swaps and options. A **Schedule** tailors it, and a **Credit Support Annex (CSA)** sets how collateral moves between the parties.",
-   "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade under the master and net them into **one amount**. Without a master, each trade is a separate claim.",
+   "Masters matter most when a counterparty fails: **close-out netting** lets the firm end every open trade and net them into **one amount**. Without a master, the firm depends on local insolvency law, and an administrator may **cherry-pick** the trades it wins.",
    "The **hierarchy**: the confirmation usually overrides the master for that trade. Ops and the back office check each confirmation against the booking, because the master's terms govern everything the confirmation leaves out."
   ],
   "rank": "senior",
@@ -13947,7 +13947,7 @@
      }
     ],
     "answer": "B",
-    "why": "All trades under the master are valued and netted, so the firm faces one figure, not many claims.",
+    "why": "All trades under the master are valued and netted, so the firm faces one figure and the insolvent side cannot cherry-pick.",
     "id": "7.4-q6",
     "rank": "senior",
     "point": 4
@@ -14012,7 +14012,7 @@
     "options": [
      {
       "key": "A",
-      "text": "A one-off contract is needed, which takes time"
+      "text": "A spot SPA or an MSPA must be agreed first"
      },
      {
       "key": "B",
@@ -14028,7 +14028,7 @@
      }
     ],
     "answer": "A",
-    "why": "Without an MSPA the whole contract must be negotiated, which is why LNG desks keep MSPAs with many counterparties.",
+    "why": "Without an MSPA the full terms must be agreed for this cargo, often on the seller's template, before the trade binds. That is why LNG desks keep MSPAs with many counterparties.",
     "id": "7.4-q9",
     "rank": "senior",
     "point": 2
@@ -15569,9 +15569,9 @@
   "keyPoints": [
    "Ships are sized by **deadweight (dwt)**, the weight they can carry. Crude tankers come in three main classes: **VLCC** (about 2 million barrels), **Suezmax** (about 1 million) and **Aframax** (about 600,000 to 750,000). The class tells you the cargo size.",
    "Clean products move on **LR2** (cargoes of about 75,000 to 90,000 tonnes), **LR1** (about 55,000 to 65,000 tonnes) and **MR** tankers (about 35,000 to 40,000 tonnes). The MR is the workhorse of gasoline and diesel trade.",
-   "Gas carriers are sized in **cubic metres (cbm)**. A standard **LNG carrier** holds about 170,000 to 180,000 cbm, roughly 3.5 trillion Btu; a **VLGC** carries about 44,000 tonnes of LPG. Gas deals are written around these cargo sizes.",
+   "Gas carriers are sized in **cubic metres (cbm)**. A standard **LNG carrier** holds about 170,000 to 180,000 cbm, roughly 3.7 to 4 million MMBtu of energy; a **VLGC** carries about 44,000 tonnes of LPG.",
    "Metals ride on **dry bulk** ships, from Capesize (about 180,000 dwt) down to Supramax and **Handysize**, which carry most concentrate parcels. Refined metal, such as copper cathode, mostly moves in **containers** or as break bulk.",
-   "Bigger ships mean cheaper freight per barrel, but **draft** (depth below the waterline), length and beam decide which ports and canals a ship can use. A full VLCC cannot load at most US Gulf docks or transit Suez fully laden."
+   "Bigger ships mean cheaper freight per barrel, but **draft** (depth below the waterline), length and beam decide where a ship can go. A full VLCC cannot load at most US Gulf docks (the deal sets who pays for reverse lightering) or transit Suez laden."
   ],
   "rank": "senior",
   "questions": [
@@ -15759,7 +15759,7 @@
      }
     ],
     "answer": "D",
-    "why": "Even on FOB, the seller must deliver into the ship. Both sides need a plan for the lightering ships and who pays for them.",
+    "why": "The dock can only part-load a VLCC, so the rest must be topped up offshore by reverse lightering. On FOB the buyer usually arranges and pays for it, but the deal must say so: raise it before the ship is nominated.",
     "id": "9.1-q7",
     "rank": "senior",
     "point": 4
@@ -15922,7 +15922,8 @@
    "A **contract of affreightment (COA)** commits an owner to carry a set volume over a period, on ships it chooses. COAs and time charters lock in freight for regular flows; spot voyage charters suit one-off cargoes.",
    "Ships are fixed through **shipbrokers**. A deal agreed **on subjects** (such as vetting or management approval) is not binding until the subjects are lifted and the ship is **fully fixed**. The broker then sends a recap.",
    "Tanker freight is quoted in **Worldscale**: a percentage of a published flat rate in $/tonne for each route, so WS 100 equals the flat rate. Freight can also be a **lump sum**. Owners compare earnings as **TCE**, in $/day.",
-   "In the arb sheet, freight is turned into $/barrel, $/tonne or $/MMBtu and taken off the destination price. A move of a few Worldscale points can open or shut an arb, so traders may hedge with **forward freight agreements (FFAs)**."
+   "In the arb sheet, freight is turned into $/barrel, $/tonne or $/MMBtu and taken off the destination price. A move of a few Worldscale points can open or shut an arb, so traders may hedge with **forward freight agreements (FFAs)**.",
+   "A **voyage estimate** adds up bunkers (tonnes a day x days x price), port costs, canal dues and, on EU voyages, **EU ETS** allowances: 100% of 2026 emissions must be covered. The CP's **ETS clause** says who pays."
   ],
   "rank": "senior",
   "questions": [
@@ -16167,7 +16168,7 @@
     "why": "($3.0m - $1.0m) / 40 days = $50,000 a day.",
     "id": "9.2-q9",
     "rank": "senior",
-    "point": 0
+    "point": 5
    },
    {
     "type": "scenario",
@@ -16261,6 +16262,69 @@
     "id": "9.2-q16",
     "rank": "senior",
     "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Under the EU ETS, which year's shipping emissions are the first to need 100% coverage by allowances?",
+    "options": [
+     {
+      "key": "A",
+      "text": "2024 emissions"
+     },
+     {
+      "key": "B",
+      "text": "2026 emissions"
+     },
+     {
+      "key": "C",
+      "text": "2028 emissions"
+     },
+     {
+      "key": "D",
+      "text": "2030 emissions"
+     }
+    ],
+    "answer": "B",
+    "why": "The phase-in was 40% of 2024 emissions, 70% of 2025 and 100% from 2026.",
+    "id": "9.2-q17",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your MR burns 40 t of fuel a day on a 25-day voyage, and bunkers cost $550/t. What bunker cost goes in the estimate?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$1,000,000"
+     },
+     {
+      "key": "B",
+      "text": "$137,500"
+     },
+     {
+      "key": "C",
+      "text": "$22,000"
+     },
+     {
+      "key": "D",
+      "text": "$550,000"
+     }
+    ],
+    "answer": "D",
+    "why": "40 x 25 = 1,000 t; 1,000 x $550 = $550,000.",
+    "id": "9.2-q18",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "tf",
+    "prompt": "All emissions on a voyage from Rotterdam to New York fall under the EU ETS.",
+    "answer": "False",
+    "why": "Voyages between an EU and a non-EU port count 50%; voyages within the EU and time in EU ports count 100%.",
+    "id": "9.2-q19",
+    "rank": "senior",
+    "point": 5
    }
   ]
  },
@@ -16273,7 +16337,8 @@
    "**Laycan** is the window to present the ship: miss the cancelling date and the charterer may cancel. After a valid **NOR**, **laytime** runs, often 72 hours in total for loading and discharge on Asbatankvoy.",
    "When laytime runs out, the charterer pays **demurrage** per day, pro rata. Asbatankvoy halves the rate for some delays, such as storms or strikes. Most tanker CPs pay no **despatch**.",
    "Orders must stay within the CP: named ports, ranges and routes. Leaving the agreed route without right is **deviation**; it can put the owner in breach and threaten insurance. Ops agrees any change with the owner in writing.",
-   "The CP and the sale contract must fit together. If you pay the owner demurrage but your buyer's contract has shorter laytime, a lower rate or a shorter **time bar**, you lose the difference. Aim for **back-to-back** terms."
+   "The CP and the sale contract must fit together. If your buyer's contract has shorter laytime, a lower rate or a shorter **time bar** (CPs often allow 90 days for a documented claim), you lose the difference. Aim for **back-to-back** terms.",
+   "**NOR** wording decides who pays for waiting. Under a **berth charter** the ship only arrives at the berth, unless the CP says **WIBON** (whether in berth or not) or the berth must be reachable on arrival. Asbatankvoy lets NOR count from the usual anchorage."
   ],
   "rank": "senior",
   "questions": [
@@ -16437,7 +16502,7 @@
     "why": "Wording like 'demurrage as per charter party' passes the CP terms to the buyer.",
     "id": "9.3-q6",
     "rank": "senior",
-    "point": 4
+    "point": 0
    },
    {
     "type": "scenario",
@@ -16554,7 +16619,7 @@
     "why": "'Once on demurrage, always on demurrage': exceptions only interrupt laytime unless the CP says otherwise.",
     "id": "9.3-q11",
     "rank": "senior",
-    "point": 1
+    "point": 5
    },
    {
     "type": "tf",
@@ -16611,7 +16676,70 @@
     "why": "Demurrage is liquidated damages for delay, at a daily rate set in the CP.",
     "id": "9.3-q16",
     "rank": "senior",
-    "point": 4
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "What does WIBON mean in a charter party?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Whether in berth or not"
+     },
+     {
+      "key": "B",
+      "text": "Weather in berth or not"
+     },
+     {
+      "key": "C",
+      "text": "When in berth, on notice"
+     },
+     {
+      "key": "D",
+      "text": "Wait in bay or offshore"
+     }
+    ],
+    "answer": "A",
+    "why": "WIBON lets the ship tender a valid NOR while waiting for a berth, so congestion counts as laytime.",
+    "id": "9.3-q17",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "scenario",
+    "prompt": "Discharge took 40 hours. Pumping logs show the ship kept well under 100 psi at the manifold, and the shore set no limit. Owners claim demurrage for all of it. What do you argue?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Time lost to slow pumping is the owner's"
+     },
+     {
+      "key": "B",
+      "text": "Demurrage is due in full, as agreed"
+     },
+     {
+      "key": "C",
+      "text": "Laytime never started, so nothing is due"
+     },
+     {
+      "key": "D",
+      "text": "The receivers must pay the extra time"
+     }
+    ],
+    "answer": "A",
+    "why": "Under the pumping warranty, extra time caused by the ship's own poor pumping is deducted from laytime and demurrage.",
+    "id": "9.3-q18",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "tf",
+    "prompt": "Under a berth charter without WIBON, time waiting at anchorage for a berth normally counts as laytime.",
+    "answer": "False",
+    "why": "Without WIBON or similar wording, a berth charter ship has not arrived until it reaches the berth, so the owner bears the wait.",
+    "id": "9.3-q19",
+    "rank": "senior",
+    "point": 5
    }
   ]
  },
@@ -16975,7 +17103,7 @@
    "The Red Sea route runs through **Bab el-Mandeb** and the **Suez Canal**, with the SUMED pipeline. Houthi attacks from late 2023 halved oil flows there in 2024, sending ships round the **Cape of Good Hope**.",
    "The **Panama Canal** links the US Gulf with Asia and the Pacific coast; the **Turkish Straits** carry Black Sea and Caspian oil. Panama's locks need fresh water, and drought in 2023 cut transits.",
    "Longer routes raise **tonne-miles**: each voyage ties up a ship for more days, so fewer ships are free and **freight rates** jump. The arb must absorb the extra freight, insurance and days of financing.",
-   "In 2026 **Hormuz** became a war zone. After US and Israeli strikes on Iran began on 28 February, traffic collapsed and Brent passed $100. The **IEA** released a record 400 million barrels, and flows were still well below normal in late 2026."
+   "In 2026 **Hormuz** became a war zone. After strikes on Iran began on 28 February, flows fell to about 2.7 mb/d in March to May, and the **IEA** released a record 400 million barrels. By November, Gulf flows were back to about 75-85% of normal."
   ],
   "rank": "senior",
   "questions": [
@@ -17008,30 +17136,30 @@
    },
    {
     "type": "mc",
-    "prompt": "About how much oil passed through Hormuz each day before the 2026 war?",
+    "prompt": "Which two pipelines let Gulf crude bypass Hormuz?",
     "options": [
      {
       "key": "A",
-      "text": "About 2 million barrels"
+      "text": "Trans Mountain and Keystone lines"
      },
      {
       "key": "B",
-      "text": "About 5 million barrels"
+      "text": "SUMED and the CPC pipeline"
      },
      {
       "key": "C",
-      "text": "About 20 million barrels"
+      "text": "East-West to Yanbu, and Habshan-Fujairah"
      },
      {
       "key": "D",
-      "text": "About 50 million barrels"
+      "text": "Kirkuk-Ceyhan and Druzhba lines"
      }
     ],
     "answer": "C",
-    "why": "About 20 mb/d, roughly a fifth of world oil use, plus about a fifth of world LNG trade.",
+    "why": "Saudi Arabia's East-West line reaches Yanbu on the Red Sea and the UAE's line reaches Fujairah. Together they carried well under half the lost flow in 2026.",
     "id": "9.5-q2",
     "rank": "senior",
-    "point": 4
+    "point": 1
    },
    {
     "type": "mc",
@@ -17170,27 +17298,27 @@
    },
    {
     "type": "scenario",
-    "prompt": "Iran threatens to close Hormuz. Which route could still move UAE crude out?",
+    "prompt": "In April 2026 you need Saudi crude for Asia while Hormuz is shut. Which loading port do you ask for?",
     "options": [
      {
       "key": "A",
-      "text": "The Panama Canal"
+      "text": "Kharg Island, in the Gulf"
      },
      {
       "key": "B",
-      "text": "The SUMED pipeline"
+      "text": "Ras Tanura, in the Gulf"
      },
      {
       "key": "C",
-      "text": "The pipeline to Fujairah"
+      "text": "Yanbu, on the Red Sea"
      },
      {
       "key": "D",
-      "text": "The Turkish Straits"
+      "text": "Juaymah, in the Gulf"
      }
     ],
     "answer": "C",
-    "why": "The Habshan-Fujairah line (ADCOP) reaches the Gulf of Oman, outside Hormuz. Saudi Arabia's East-West line reaches the Red Sea.",
+    "why": "Yanbu is fed by the East-West pipeline, so it avoids Hormuz. Its exports rose above 5 mb/d in 2026.",
     "id": "9.5-q8",
     "rank": "senior",
     "point": 1
@@ -17232,7 +17360,7 @@
      },
      {
       "key": "B",
-      "text": "Ports stop accepting NORs"
+      "text": "Canal dues rise worldwide"
      },
      {
       "key": "C",
@@ -17265,7 +17393,7 @@
     "why": "Qatar has no route around Hormuz, so its LNG exports depend on the strait.",
     "id": "9.5-q12",
     "rank": "senior",
-    "point": 2
+    "point": 4
    },
    {
     "type": "tf",
@@ -17335,7 +17463,8 @@
    "Owners buy **hull and machinery (H&M)** cover for damage to the ship, and join a **P&I club** for liability to others: pollution, crew, wreck removal and cargo claims. The 12 clubs of the **International Group** cover about 90% of ocean-going tonnage.",
    "War, strikes and terrorism are excluded from normal cover and bought as **war risk** insurance. Ships entering **listed areas**, set by the Joint War Committee in London, pay an **additional premium** per voyage, usually passed to the charterer.",
    "**General average** is an old sea rule: when the master sacrifices cargo or spends money to save the voyage, ship and cargo share the cost in proportion to value. Cargo is released only once its owner posts **GA security**.",
-   "Who insures the cargo follows the delivery term: under **FOB** and **CFR** the buyer insures; under **CIF** the seller insures for the buyer. Ops checks the certificate matches the sale contract and any **LC**."
+   "Who insures the cargo follows the delivery term: under **FOB** and **CFR** the buyer insures; under **CIF** the seller insures for the buyer. Ops checks the certificate matches the sale contract and any **LC**.",
+   "Charter parties carry **war risks clauses** (BIMCO CONWARTIME and VOYWAR, updated in 2025) and **sanctions clauses**. Owners may refuse orders into dangerous areas or sanctioned trades, and charterers pay the extra war premium and crew war bonus."
   ],
   "rank": "senior",
   "questions": [
@@ -17634,7 +17763,7 @@
     "why": "War and strikes are excluded and must be bought separately.",
     "id": "9.6-q13",
     "rank": "senior",
-    "point": 2
+    "point": 0
    },
    {
     "type": "tf",
@@ -17674,6 +17803,69 @@
     "id": "9.6-q16",
     "rank": "senior",
     "point": 3
+   },
+   {
+    "type": "mc",
+    "prompt": "Under BIMCO's war risks clauses, who usually reimburses the additional war premium?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The charterer"
+     },
+     {
+      "key": "B",
+      "text": "The cargo insurer"
+     },
+     {
+      "key": "C",
+      "text": "The shipowner"
+     },
+     {
+      "key": "D",
+      "text": "The P&I club"
+     }
+    ],
+    "answer": "A",
+    "why": "The charterer chooses where the ship goes, so it pays the extra cost of a risky area.",
+    "id": "9.6-q17",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "scenario",
+    "prompt": "In March 2026 the owner of your time-chartered VLCC refuses your order to load in the Gulf, citing the war clause. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Order the master to sail anyway"
+     },
+     {
+      "key": "B",
+      "text": "Claim the lost cargo from the P&I club"
+     },
+     {
+      "key": "C",
+      "text": "Accept it and find another loading option"
+     },
+     {
+      "key": "D",
+      "text": "Put the ship off hire at once"
+     }
+    ],
+    "answer": "C",
+    "why": "War clauses let the owner refuse a dangerous area, and following the clause is not a breach. The desk must re-plan supply.",
+    "id": "9.6-q18",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "tf",
+    "prompt": "Under a BIMCO sanctions clause, the owner must follow any order even if it exposes the ship to sanctions.",
+    "answer": "False",
+    "why": "The clause lets the owner refuse orders that would expose it to sanctions.",
+    "id": "9.6-q19",
+    "rank": "senior",
+    "point": 5
    }
   ]
  },
@@ -19084,15 +19276,14 @@
  },
  {
   "id": "10.5",
-  "title": "Inspection, losses and blending",
+  "title": "Inspection, sampling and losses",
   "category": 10,
   "keyPoints": [
    "**Independent inspectors** measure and sample cargo for both sides: SGS, Saybolt, Intertek and Bureau Veritas in oil, Alex Stewart in metals and concentrates. The contract names who appoints them, who pays (often split 50/50) and which result is **final**.",
-   "Samples are sealed and split, with **retained samples** kept for disputes. For concentrates, each side assays its own sample; if results differ by more than the **splitting limit**, a sealed sample goes to an **umpire** lab whose result decides.",
-   "At loading, the ship's figure is adjusted by its **VEF** and compared with shore. If the gap is larger than normal tolerance, the inspector or master issues a **letter of protest** before sailing, which protects a later claim.",
-   "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge, from evaporation, clingage, water and measurement. Contracts set an allowance; only losses beyond it can be claimed.",
-   "**Blending** is a big value source: mixing cheaper components to just meet a spec, such as low and high sulphur fuel oil to make 0.50%. Every unit of quality above the spec is **giveaway** the buyer does not pay for.",
-   "Blending has **limits**. Fuel rules in the EU, US and elsewhere restrict what can be added, the Netherlands polices fuel blended for West Africa, and one bad component can contaminate a whole tank."
+   "How a sample is taken decides what it proves. An **automatic line sample** at the manifold collects small amounts in step with the flow; tank samples are drawn at set levels; a **first-foot** sample checks the first cargo in a ship's tanks for contamination. Sealed **retained samples** are kept for disputes.",
+   "For concentrates, each side assays its own sample; if results differ by more than the **splitting limit**, a sealed sample goes to an **umpire** lab. The contract then says how the final figure is set: often the umpire's figure if it falls between the two, otherwise the party figure closest to it.",
+   "At loading, the ship's figure, less its **OBQ** (on-board quantity before loading), is adjusted by its **VEF** and compared with shore. At discharge the **ROB** (remaining on board) is measured. If the gap is outside normal tolerance, a **letter of protest** is issued.",
+   "**In-transit loss** is the gap between the B/L quantity and the **outturn** at discharge. Both are compared on a net basis: **free water** under the oil and **BS&W** (sediment and water in suspension) are deducted. Only losses beyond the contract allowance can be claimed."
   ],
   "rank": "senior",
   "questions": [
@@ -19125,7 +19316,7 @@
    },
    {
     "type": "mc",
-    "prompt": "What is an umpire in a concentrate sale?",
+    "prompt": "In a concentrate sale, the umpire is:",
     "options": [
      {
       "key": "A",
@@ -19137,7 +19328,7 @@
      },
      {
       "key": "C",
-      "text": "A lab whose assay settles a disputed result"
+      "text": "A third lab whose assay helps set the final figure"
      },
      {
       "key": "D",
@@ -19145,122 +19336,122 @@
      }
     ],
     "answer": "C",
-    "why": "When the two assays differ beyond the splitting limit, the umpire's result decides.",
+    "why": "The umpire is used when the two parties' assays differ by more than the splitting limit. The contract sets how its result is applied.",
     "id": "10.5-q2",
     "rank": "senior",
-    "point": 1
+    "point": 2
    },
    {
     "type": "mc",
-    "prompt": "Why do inspectors keep retained samples?",
+    "prompt": "OBQ means:",
     "options": [
      {
       "key": "A",
-      "text": "To send to the price agency"
+      "text": "The ship's average ship-to-shore ratio"
      },
      {
       "key": "B",
-      "text": "To blend into the next cargo"
+      "text": "Oil left on board after discharge"
      },
      {
       "key": "C",
-      "text": "To use as the vessel's fuel"
+      "text": "Cargo lost to evaporation on the voyage"
      },
      {
       "key": "D",
-      "text": "To settle any later quality dispute"
+      "text": "Oil and water on board before loading"
      }
     ],
     "answer": "D",
-    "why": "Sealed samples let both sides retest the cargo as it was at loading.",
+    "why": "OBQ is measured before loading and taken out of the ship's figure. Oil left after discharge is ROB.",
     "id": "10.5-q3",
-    "rank": "senior",
-    "point": 0
-   },
-   {
-    "type": "mc",
-    "prompt": "In-transit loss is the gap between:",
-    "options": [
-     {
-      "key": "A",
-      "text": "The B/L quantity and the outturn"
-     },
-     {
-      "key": "B",
-      "text": "The ship figure and the VEF"
-     },
-     {
-      "key": "C",
-      "text": "The laycan and the arrival date"
-     },
-     {
-      "key": "D",
-      "text": "The shore figure and the invoice"
-     }
-    ],
-    "answer": "A",
-    "why": "It is what goes missing between loading and discharge.",
-    "id": "10.5-q4",
     "rank": "senior",
     "point": 3
    },
    {
     "type": "mc",
-    "prompt": "In blending, giveaway means:",
+    "prompt": "An automatic line sampler at the manifold takes small grabs:",
     "options": [
      {
       "key": "A",
-      "text": "A discount for an off-spec delivery"
+      "text": "In step with the flow through the transfer"
      },
      {
       "key": "B",
-      "text": "Cargo lost through evaporation on a voyage"
+      "text": "Only from the first foot of the shore tank"
      },
      {
       "key": "C",
-      "text": "Free storage given by the terminal"
+      "text": "Once the cargo has been fully discharged"
      },
      {
       "key": "D",
-      "text": "Quality above spec the buyer does not pay for"
+      "text": "Only from the top of each ship's tank"
+     }
+    ],
+    "answer": "A",
+    "why": "Flow-proportional sampling gives one sample that represents the whole parcel.",
+    "id": "10.5-q4",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Free water in a tank is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Water used to wash the tanks before loading"
+     },
+     {
+      "key": "B",
+      "text": "Water held in suspension within the oil"
+     },
+     {
+      "key": "C",
+      "text": "Ballast water in the ship's segregated tanks"
+     },
+     {
+      "key": "D",
+      "text": "Water lying as a separate layer under the oil"
      }
     ],
     "answer": "D",
-    "why": "A good blender lands just inside every limit.",
+    "why": "Free water is gauged separately. Suspended water is part of BS&W, found by lab test.",
     "id": "10.5-q5",
     "rank": "senior",
     "point": 4
    },
    {
     "type": "mc",
-    "prompt": "Which of these is a real limit on blending?",
+    "prompt": "Crude is usually invoiced on net standard volume, which:",
     "options": [
      {
       "key": "A",
-      "text": "Blending is only allowed at sea"
+      "text": "Adds the ship's OBQ to the shore quantity"
      },
      {
       "key": "B",
-      "text": "Fuel rules restrict what can be added"
+      "text": "Excludes water and sediment, corrected to 60°F"
      },
      {
       "key": "C",
-      "text": "Only refineries may blend products"
+      "text": "Uses the ship's figure before the VEF"
      },
      {
       "key": "D",
-      "text": "Blended cargo cannot be insured"
+      "text": "Includes free water and sediment at tank temperature"
      }
     ],
     "answer": "B",
-    "why": "Rules in the EU, US and many importing countries limit components and final quality.",
+    "why": "Buyers pay only for dry oil at a standard temperature.",
     "id": "10.5-q6",
     "rank": "senior",
-    "point": 5
+    "point": 4
    },
    {
     "type": "scenario",
-    "prompt": "You are the operator. At loading, the ship's figure after VEF is 0.6% below shore. What do you do?",
+    "prompt": "You are the operator. At loading, the ship's figure after OBQ and VEF is 0.6% below shore. What do you do?",
     "options": [
      {
       "key": "A",
@@ -19283,11 +19474,11 @@
     "why": "A protest records the gap at the time and protects a later quantity claim.",
     "id": "10.5-q7",
     "rank": "senior",
-    "point": 2
+    "point": 3
    },
    {
     "type": "scenario",
-    "prompt": "You are the operator. The outturn is 0.3% below the B/L and the contract allows 0.5%. What do you tell the trader?",
+    "prompt": "You are the operator. The net outturn is 0.3% below the B/L and the contract allows 0.5%. What do you tell the trader?",
     "options": [
      {
       "key": "A",
@@ -19310,68 +19501,95 @@
     "why": "Only the part above the allowance can be claimed.",
     "id": "10.5-q8",
     "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. Seller's assay is Cu 28.10%, buyer's 27.85%, the splitting limit 0.20%, and the umpire finds 27.95%. The contract uses the umpire figure if it falls between the two. What is the final figure?",
+    "options": [
+     {
+      "key": "A",
+      "text": "27.85%, the buyer's figure"
+     },
+     {
+      "key": "B",
+      "text": "27.95%, the umpire's figure"
+     },
+     {
+      "key": "C",
+      "text": "28.10%, the seller's figure"
+     },
+     {
+      "key": "D",
+      "text": "27.975%, the mean of both parties"
+     }
+    ],
+    "answer": "B",
+    "why": "The 0.25% gap is above the limit, so the umpire is used, and 27.95% lies between the two results.",
+    "id": "10.5-q9",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the operator. After discharge the surveyor finds 800 bbl of pumpable oil remaining on board. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ignore it, since ROB never counts as cargo"
+     },
+     {
+      "key": "B",
+      "text": "Protest and press the ship to pump it ashore"
+     },
+     {
+      "key": "C",
+      "text": "Add it to the B/L quantity as extra cargo"
+     },
+     {
+      "key": "D",
+      "text": "Deduct it from the ship's VEF calculation"
+     }
+    ],
+    "answer": "B",
+    "why": "Pumpable ROB is cargo the receiver has paid for. Protest at once to keep the claim against the owner.",
+    "id": "10.5-q10",
+    "rank": "senior",
     "point": 3
    },
    {
     "type": "scenario",
-    "prompt": "You are the TA. Seller's assay is Cu 28.10%, buyer's is 27.85%, and the splitting limit is 0.20%. What happens next?",
+    "prompt": "You are the operator. A ship that last carried diesel is loading jet fuel. What does the first-foot sample check?",
     "options": [
      {
       "key": "A",
-      "text": "The seller's figure is final"
+      "text": "That the first cargo in the tanks is clean"
      },
      {
       "key": "B",
-      "text": "The umpire sample goes to the umpire lab"
+      "text": "That the shore tank has no free water"
      },
      {
       "key": "C",
-      "text": "The figures are averaged at 27.975%"
+      "text": "That the B/L matches the shore figure"
      },
      {
       "key": "D",
-      "text": "The buyer's figure is final"
+      "text": "That the ship's VEF is still valid"
      }
     ],
-    "answer": "B",
-    "why": "The gap of 0.25% is above the limit, so neither figure stands and the umpire decides.",
-    "id": "10.5-q9",
+    "answer": "A",
+    "why": "Loading stops after the first foot so a lab can confirm the tanks have not contaminated the jet.",
+    "id": "10.5-q11",
     "rank": "senior",
     "point": 1
-   },
-   {
-    "type": "scenario",
-    "prompt": "You are the TA. A blend can use a cheap component that meets the spec but is known to cause engine problems. What do you advise?",
-    "options": [
-     {
-      "key": "A",
-      "text": "Use it, as the spec is all that counts"
-     },
-     {
-      "key": "B",
-      "text": "Do not use it, the claim risk is too high"
-     },
-     {
-      "key": "C",
-      "text": "Use it but hide it from the inspector"
-     },
-     {
-      "key": "D",
-      "text": "Use it if the price gain beats the fee"
-     }
-    ],
-    "answer": "B",
-    "why": "The Singapore case shows that one bad component can damage hundreds of ships and a firm's licence.",
-    "id": "10.5-q10",
-    "rank": "senior",
-    "point": 4
    },
    {
     "type": "tf",
     "prompt": "The contract decides which inspection result is final and binding.",
     "answer": "True",
     "why": "Often it is the load port result. Always read the inspection clause.",
-    "id": "10.5-q11",
+    "id": "10.5-q12",
     "rank": "senior",
     "point": 0
    },
@@ -19379,28 +19597,28 @@
     "type": "tf",
     "prompt": "Any difference between ship and shore figures is a loss the seller must pay for.",
     "answer": "False",
-    "why": "Ship figures are first adjusted by the VEF, and small gaps are normal measurement tolerance.",
-    "id": "10.5-q12",
-    "rank": "senior",
-    "point": 2
-   },
-   {
-    "type": "tf",
-    "prompt": "Blending a cargo to land exactly on spec is a normal source of trading profit.",
-    "answer": "True",
-    "why": "Traders earn by mixing cheaper components while still meeting every limit.",
+    "why": "The ship's figure is first corrected for OBQ and VEF, and small gaps are normal measurement tolerance.",
     "id": "10.5-q13",
     "rank": "senior",
-    "point": 4
+    "point": 3
    },
    {
     "type": "tf",
-    "prompt": "Once a cargo is outside the EU, any fuel can legally be blended for export.",
-    "answer": "False",
-    "why": "The Netherlands has a policy rule for fuel exported to West Africa, and importers set their own standards too.",
+    "prompt": "ROB is measured after discharge.",
+    "answer": "True",
+    "why": "Remaining on board shows whether the ship delivered all the cargo it could.",
     "id": "10.5-q14",
     "rank": "senior",
-    "point": 5
+    "point": 3
+   },
+   {
+    "type": "tf",
+    "prompt": "Free water found in the ship's tanks is paid for as cargo.",
+    "answer": "False",
+    "why": "Free water and BS&W are deducted to reach the net quantity the buyer pays for.",
+    "id": "10.5-q15",
+    "rank": "senior",
+    "point": 4
    },
    {
     "type": "fill",
@@ -19412,14 +19630,14 @@
      "heel",
      "freight"
     ],
-    "why": "Comparing outturn with the B/L figure shows the in-transit loss.",
-    "id": "10.5-q15",
+    "why": "Comparing the net outturn with the B/L figure shows the in-transit loss.",
+    "id": "10.5-q16",
     "rank": "senior",
-    "point": 3
+    "point": 4
    },
    {
     "type": "fill",
-    "prompt": "If two assays differ by more than the splitting limit, an ____ lab decides.",
+    "prompt": "If two assays differ by more than the splitting limit, an ____ lab is used.",
     "answer": "umpire",
     "bank": [
      "umpire",
@@ -19427,10 +19645,361 @@
      "owner",
      "issuing"
     ],
-    "why": "The umpire's result is final for the disputed element.",
-    "id": "10.5-q16",
+    "why": "The contract then sets how the umpire's result fixes the final figure.",
+    "id": "10.5-q17",
+    "rank": "senior",
+    "point": 2
+   }
+  ]
+ },
+ {
+  "id": "10.6",
+  "title": "Blending, bunkers and biofuels",
+  "category": 10,
+  "keyPoints": [
+   "**Blending** is a big value source: mixing cheaper components to just meet a spec, such as low and high sulphur fuel oil to make 0.50%. Every unit of quality above the spec is **giveaway** the buyer does not pay for.",
+   "Blending has **limits**. Fuel rules in the EU, US and elsewhere restrict what can be added, importers such as ECOWAS countries cap diesel sulphur at 50 ppm, and one bad component can contaminate a whole tank.",
+   "Bunkers are sold to **ISO 8217**, the marine fuel standard. The 2024 edition adds tables for bio-blends, allows up to 100% **FAME** in new distillate grades and caps organic chlorides. The contract must name the edition.",
+   "Bunker disputes turn on samples. The supplier gives a **bunker delivery note (BDN)**, kept on board for three years, and a sealed **MARPOL sample**, kept for at least 12 months. Commercial samples drawn at the same time decide quality claims.",
+   "**Biofuel blends** such as **B24** or **B30** (24 or 30% biodiesel in fuel oil) cut a ship's emissions under EU rules. FAME is less stable than fossil fuel, so long storage, cold weather and water raise the risk of sludge, waxing and microbial growth."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "In blending, giveaway means:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cargo lost through evaporation on a voyage"
+     },
+     {
+      "key": "B",
+      "text": "Free storage given by the terminal"
+     },
+     {
+      "key": "C",
+      "text": "A discount for an off-spec delivery"
+     },
+     {
+      "key": "D",
+      "text": "Quality above spec the buyer does not pay for"
+     }
+    ],
+    "answer": "D",
+    "why": "A good blender lands just inside every limit.",
+    "id": "10.6-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Which of these is a real limit on blending?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fuel rules restrict what can be added"
+     },
+     {
+      "key": "B",
+      "text": "Blended cargo cannot be insured"
+     },
+     {
+      "key": "C",
+      "text": "Only refineries may blend products"
+     },
+     {
+      "key": "D",
+      "text": "Blending is only allowed at sea"
+     }
+    ],
+    "answer": "A",
+    "why": "Rules in the EU, US and many importing countries limit components and final quality.",
+    "id": "10.6-q2",
     "rank": "senior",
     "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "ISO 8217 is the standard for:",
+    "options": [
+     {
+      "key": "A",
+      "text": "LNG cargo measurement"
+     },
+     {
+      "key": "B",
+      "text": "European road diesel"
+     },
+     {
+      "key": "C",
+      "text": "International jet fuel"
+     },
+     {
+      "key": "D",
+      "text": "Marine fuels sold as bunkers"
+     }
+    ],
+    "answer": "D",
+    "why": "EN 590 is road diesel; DEF STAN 91-091 and ASTM D1655 cover jet.",
+    "id": "10.6-q3",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "The 2024 edition of ISO 8217 allows:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Distillate grades with up to 100% FAME"
+     },
+     {
+      "key": "B",
+      "text": "Sulphur up to 1% outside ECAs"
+     },
+     {
+      "key": "C",
+      "text": "Residual fuel with no viscosity limits"
+     },
+     {
+      "key": "D",
+      "text": "Bunkers with no stability testing"
+     }
+    ],
+    "answer": "A",
+    "why": "New DF grades can be pure FAME; bio-residual blends got their own table.",
+    "id": "10.6-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "B24 marine fuel is:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fuel oil with 0.24% sulphur"
+     },
+     {
+      "key": "B",
+      "text": "24% biodiesel blended into fuel oil"
+     },
+     {
+      "key": "C",
+      "text": "A grade with a viscosity of 24 cSt"
+     },
+     {
+      "key": "D",
+      "text": "Fuel approved for 24 months' storage"
+     }
+    ],
+    "answer": "B",
+    "why": "The number is the share of biodiesel in the blend.",
+    "id": "10.6-q5",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "mc",
+    "prompt": "How long must the sealed MARPOL bunker sample be kept on board?",
+    "options": [
+     {
+      "key": "A",
+      "text": "At least 30 days"
+     },
+     {
+      "key": "B",
+      "text": "At least 12 months"
+     },
+     {
+      "key": "C",
+      "text": "At least 3 years"
+     },
+     {
+      "key": "D",
+      "text": "Until the next bunkering"
+     }
+    ],
+    "answer": "B",
+    "why": "The BDN is kept for three years; the MARPOL sample for at least 12 months.",
+    "id": "10.6-q6",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. A blend could use a cheap component that meets the spec but is known to cause engine problems. What do you advise?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Use it, as the spec is all that counts"
+     },
+     {
+      "key": "B",
+      "text": "Use it but hide it from the inspector"
+     },
+     {
+      "key": "C",
+      "text": "Do not use it, the claim risk is too high"
+     },
+     {
+      "key": "D",
+      "text": "Use it if the price gain beats the fee"
+     }
+    ],
+    "answer": "C",
+    "why": "The Singapore case shows that one bad component can damage hundreds of ships and a firm's licence.",
+    "id": "10.6-q7",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. Component A is 0.30% sulphur, B is 1.00%, and the target is 0.50%. What is the most B the blend can take?",
+    "options": [
+     {
+      "key": "A",
+      "text": "About 29%"
+     },
+     {
+      "key": "B",
+      "text": "About 20%"
+     },
+     {
+      "key": "C",
+      "text": "About 50%"
+     },
+     {
+      "key": "D",
+      "text": "About 71%"
+     }
+    ],
+    "answer": "A",
+    "why": "(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6%. 71% is the share of A.",
+    "id": "10.6-q8",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the operator. A ship reports engine trouble after bunkering and the owner claims the fuel was off-spec. What evidence decides it?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tests on the samples sealed at delivery"
+     },
+     {
+      "key": "B",
+      "text": "The price paid against the market"
+     },
+     {
+      "key": "C",
+      "text": "A sample drawn from the engine weeks later"
+     },
+     {
+      "key": "D",
+      "text": "The supplier's general sales brochure"
+     }
+    ],
+    "answer": "A",
+    "why": "Samples drawn and sealed at the time of delivery show what the supplier actually delivered.",
+    "id": "10.6-q9",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the operator. A B30 cargo will be stored for months and then shipped to a cold port. What do you check?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Oxidation stability and cold flow"
+     },
+     {
+      "key": "B",
+      "text": "Freezing point to Jet A-1 limits"
+     },
+     {
+      "key": "C",
+      "text": "Wobbe index and GCV"
+     },
+     {
+      "key": "D",
+      "text": "Octane and vapour pressure"
+     }
+    ],
+    "answer": "A",
+    "why": "FAME degrades in storage and can wax in the cold, so these are the key risks.",
+    "id": "10.6-q10",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "Blending a cargo to land exactly on spec is a normal source of trading profit.",
+    "answer": "True",
+    "why": "Traders earn by mixing cheaper components while still meeting every limit.",
+    "id": "10.6-q11",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "Once a cargo leaves the EU, any fuel can legally be blended for export.",
+    "answer": "False",
+    "why": "Importing countries set their own specs (ECOWAS caps diesel and gasoline sulphur at 50 ppm), and Dutch inspectors check fuel blended in ARA for export.",
+    "id": "10.6-q12",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "ISO 8217:2024 limits organic chlorides in marine fuel.",
+    "answer": "True",
+    "why": "It caps them at 50 ppm and requires fuel to be free of inorganic acids.",
+    "id": "10.6-q13",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "FAME is more stable in long storage than fossil fuel.",
+    "answer": "False",
+    "why": "Biodiesel oxidises and attracts water more easily, so storage time matters.",
+    "id": "10.6-q14",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "fill",
+    "prompt": "Quality above the spec that the buyer does not pay for is ____.",
+    "answer": "giveaway",
+    "bank": [
+     "giveaway",
+     "premium",
+     "outturn",
+     "contango"
+    ],
+    "why": "Minimising giveaway is the point of blending.",
+    "id": "10.6-q15",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "fill",
+    "prompt": "The supplier's document recording a bunker delivery is the bunker delivery ____.",
+    "answer": "note",
+    "bank": [
+     "note",
+     "receipt",
+     "order",
+     "warrant"
+    ],
+    "why": "The BDN is kept on board for three years.",
+    "id": "10.6-q16",
+    "rank": "senior",
+    "point": 3
    }
   ]
  },
@@ -19791,10 +20360,10 @@
   "title": "Sanctions regimes",
   "category": 11,
   "keyPoints": [
-   "Sanctions restrict dealings with countries, companies, people and ships. Traders face four main regimes: the US (**OFAC**), the **EU**, the UK (**OFSI**, part of HM Treasury) and Switzerland (**SECO**). A deal must comply with every regime that reaches it.",
+   "Sanctions restrict dealings with countries, companies, people and ships. Traders face four main regimes: the US (**OFAC**), the **EU**, the UK (**OFSI** for financial sanctions, **OTSI** for trade sanctions) and Switzerland (**SECO**). A deal must comply with every regime that reaches it.",
    "A **blocking** sanction (the US **SDN** list, EU and UK asset freezes) bans almost all dealings. **Sectoral** sanctions ban only certain activities, such as new debt or specific products. Read which type applies before saying no or yes.",
-   "The **50% rule**: a company owned 50% or more, in total, by blocked persons is blocked too, even if not listed. The EU and UK use similar ownership and control tests. So screen the owners, not just the name.",
-   "The **Russian oil price cap** lets Western shipping, insurance and finance serve Russian oil only if it was bought at or below the cap. The EU and UK crude cap is **$44.10** a barrel (the EU froze it in July 2026); the US cap is still **$60**.",
+   "The **50% rule**: under US rules a company owned 50% or more, in total, by blocked persons is blocked too. The EU and UK use **more than 50%** plus a separate **control** test, and add up stakes differently. Screen owners under every regime.",
+   "The **Russian oil price cap** lets Western shipping, insurance and finance serve Russian oil only if it was bought at or below the cap. The EU and UK crude cap is **$44.10** a barrel (the EU froze it for a year in its 21st package, July 2026); the US cap is still **$60**.",
    "Service providers prove compliance through **attestation tiers**: tier 1 (traders, refiners) hold price records, tier 2 (banks, brokers) get them or an attestation, tier 3 (insurers, shipowners) rely on attestations. A false attestation is a serious breach.",
    "**Iran** stays under near-total US sanctions, which also hit foreign buyers, ships and Chinese refiners, and UN sanctions returned in 2025. **Venezuela** eased in 2026 through US **general licences**, but PdVSA stays blocked. Always check the current licence."
   ],
@@ -20011,7 +20580,7 @@
      }
     ],
     "answer": "D",
-    "why": "EU shipping and insurance can serve the cargo only at or below the EU cap.",
+    "why": "Switzerland (SECO) mirrors the EU and UK cap of $44.10, and the Greek owner and IG club are EU/UK service providers, so an above-cap cargo cannot use them. Also check the seller: much Russian crude now comes from US-designated Rosneft or Lukoil entities.",
     "id": "11.2-q8",
     "rank": "senior",
     "point": 3
@@ -20496,7 +21065,7 @@
   "category": 11,
   "keyPoints": [
    "Bribery means offering or paying anything of value to win business improperly. The US **FCPA** (1977) targets bribes to foreign officials; the **UK Bribery Act 2010** also covers private bribes and makes a firm liable for **failing to prevent** bribery.",
-   "Every big trading house has paid. **Glencore** admitted in 2022 to bribes across Africa and Latin America, paying over $1.1bn to US authorities (including market manipulation) and about **£281m** in the UK. Most bribes went through **agents**.",
+   "Every big trading house has paid. **Glencore** admitted in 2022 to bribes across Africa and Latin America, paying about $1.1bn in the US (including market manipulation), about **£281m** in the UK, and a Swiss penalty in 2024 over the DRC. Most bribes went through **agents**.",
    "**Vitol** paid $135m in 2020 over bribes in Ecuador, Mexico and Brazil. **Gunvor** (now Centalion) was convicted in Switzerland in 2019 over Congo and Côte d'Ivoire, and paid over **$661m** in 2024 over Ecuador.",
    "**Trafigura** pleaded guilty in the US in 2024 over bribes in Brazil, paying about $127m. In January 2025 a Swiss court convicted it over bribes in Angola: a **CHF 3m** fine and about **$145m** in compensation. Trafigura appealed.",
    "For a new joiner: no **gifts or hospitality** above policy limits without approval, never **facilitation payments** (small 'speed-up' payments to officials), and know every **agent** and intermediary in your deals.",
@@ -20850,7 +21419,7 @@
    "**Market abuse** covers **insider dealing** (trading on non-public, price-moving information) and **manipulation** (false signals or prices). In the EU, **REMIT** covers wholesale gas and power, and **MAR** covers financial instruments such as futures.",
    "In the US, the **CFTC** polices futures and swaps, including **spoofing** (placing orders you intend to cancel), and **FERC** polices physical gas and power. Physical deals can manipulate a benchmark too, including a PRA assessment.",
    "REMIT makes firms **publish inside information**, such as a plant outage, promptly, and **report trades** to **ACER**, the EU energy regulator. REMIT II (2024) widened its reach and strengthened penalties.",
-   "**Position limits** cap how many contracts one firm can hold, mainly near expiry. US federal limits cover 25 core contracts, including NYMEX WTI, Henry Hub and COMEX copper; the EU sets limits on key commodity derivatives.",
+   "**Position limits** cap how many contracts one firm can hold, mainly near expiry. US federal limits cover 25 core contracts, including WTI, Henry Hub and COMEX copper. In the UK, the **LME** itself sets and polices limits on its contracts.",
    "Use only **recorded** channels: desk phones and approved chat. Never WhatsApp or a personal phone for business. Regulators have fined firms billions for **off-channel** messages, and chats are the first thing investigators read.",
    "**Information barriers** keep inside information, from assets, terminals or client orders, away from traders who could misuse it. Ops often sees such data first: share it only on a need-to-know basis."
   ],
@@ -21446,7 +22015,7 @@
      }
     ],
     "answer": "A",
-    "why": "Default values are set conservatively, so missing data usually costs the importer.",
+    "why": "Default values carry a penalty mark-up, so missing data usually costs the importer more.",
     "id": "11.6-q9",
     "rank": "senior",
     "point": 5
@@ -21547,6 +22116,357 @@
   ]
  },
  {
+  "id": "11.7",
+  "title": "Metals sanctions and origin",
+  "category": 11,
+  "keyPoints": [
+   "Metals have their own Russia rules. In April 2024 the US and UK banned imports of new Russian **aluminium, copper and nickel**, and the LME stopped accepting metal from Russian producers made on or after **13 April 2024**.",
+   "The EU's **16th package** (February 2025) phased out imports of Russian **primary aluminium** over a year. The US already charged a **200% tariff** on Russian aluminium from March 2023. Each regime covers metal differently, so check them all.",
+   "So **origin and production date** are checked on every lot. The **certificate of origin**, the producer's **mill certificate** and LMEpassport records show where and when metal was made. Missing papers can block delivery or payment.",
+   "Origin also drives cost: US **Section 232** tariffs on aluminium and copper products and the EU's **CBAM** depend on where and how metal was made. A wrong origin document means a wrong duty bill, or goods held at customs.",
+   "**Forced labour** laws now reach metals. The US **UFLPA** (2022) presumes goods linked to **Xinjiang** are made with forced labour and bars them, and the EU Forced Labour Regulation applies from **December 2027**. Trace the smelter, not just the trader."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "From which production date does the LME refuse new Russian metal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 April 2024"
+     },
+     {
+      "key": "B",
+      "text": "5 December 2022"
+     },
+     {
+      "key": "C",
+      "text": "24 February 2022"
+     },
+     {
+      "key": "D",
+      "text": "1 January 2026"
+     }
+    ],
+    "answer": "A",
+    "why": "The LME acted after the US and UK sanctions of April 2024.",
+    "id": "11.7-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Which metals did the April 2024 US and UK ban cover?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aluminium, copper and nickel"
+     },
+     {
+      "key": "B",
+      "text": "Zinc, lead and tin"
+     },
+     {
+      "key": "C",
+      "text": "Aluminium, steel and cement"
+     },
+     {
+      "key": "D",
+      "text": "Nickel, zinc and lead"
+     }
+    ],
+    "answer": "A",
+    "why": "The ban covered new Russian aluminium, copper and nickel.",
+    "id": "11.7-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "The EU's 16th package (February 2025) phased out imports of Russian:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zinc concentrate"
+     },
+     {
+      "key": "B",
+      "text": "Nickel briquettes"
+     },
+     {
+      "key": "C",
+      "text": "Primary aluminium"
+     },
+     {
+      "key": "D",
+      "text": "Copper cathode"
+     }
+    ],
+    "answer": "C",
+    "why": "Primary aluminium imports were phased out over about a year.",
+    "id": "11.7-q3",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Which papers prove where and when metal was produced?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mill and origin certificates"
+     },
+     {
+      "key": "B",
+      "text": "Packing list and weight note"
+     },
+     {
+      "key": "C",
+      "text": "Warehouse rent invoices"
+     },
+     {
+      "key": "D",
+      "text": "The ullage report"
+     }
+    ],
+    "answer": "A",
+    "why": "The mill certificate gives production details; the certificate of origin gives the country.",
+    "id": "11.7-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "The UFLPA presumes goods linked to which region are made with forced labour?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tibet"
+     },
+     {
+      "key": "B",
+      "text": "Yunnan"
+     },
+     {
+      "key": "C",
+      "text": "Xinjiang"
+     },
+     {
+      "key": "D",
+      "text": "Inner Mongolia"
+     }
+    ],
+    "answer": "C",
+    "why": "The Uyghur Forced Labor Prevention Act targets the Xinjiang Uyghur Autonomous Region.",
+    "id": "11.7-q5",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "mc",
+    "prompt": "When does the EU Forced Labour Regulation apply?",
+    "options": [
+     {
+      "key": "A",
+      "text": "December 2027"
+     },
+     {
+      "key": "B",
+      "text": "It already applies"
+     },
+     {
+      "key": "C",
+      "text": "January 2025"
+     },
+     {
+      "key": "D",
+      "text": "July 2026"
+     }
+    ],
+    "answer": "A",
+    "why": "It was adopted in 2024 with a three-year lead time.",
+    "id": "11.7-q6",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "A seller offers Russian-brand aluminium ingot made in May 2024 for delivery in Rotterdam. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Accept: the EU allows Russian metal"
+     },
+     {
+      "key": "B",
+      "text": "Accept at a deeper discount"
+     },
+     {
+      "key": "C",
+      "text": "Decline and refer it to compliance"
+     },
+     {
+      "key": "D",
+      "text": "Accept if it goes on LME warrant"
+     }
+    ],
+    "answer": "C",
+    "why": "Metal made after 13 April 2024 cannot go on warrant, and EU imports of Russian primary aluminium are being phased out.",
+    "id": "11.7-q7",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "scenario",
+    "prompt": "A lot of copper cathode arrives without a mill certificate. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Put it on LME warrant anyway"
+     },
+     {
+      "key": "B",
+      "text": "Accept it, as the brand mark shows"
+     },
+     {
+      "key": "C",
+      "text": "Invoice it and chase later"
+     },
+     {
+      "key": "D",
+      "text": "Hold it until origin is proven"
+     }
+    ],
+    "answer": "D",
+    "why": "Without production date and origin you cannot clear sanctions, tariffs or LME rules.",
+    "id": "11.7-q8",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "A US customer wants aluminium from a smelter with Xinjiang links. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ship it: UFLPA covers only cotton"
+     },
+     {
+      "key": "B",
+      "text": "Escalate: UFLPA may bar it"
+     },
+     {
+      "key": "C",
+      "text": "Ship it via Canada to save time"
+     },
+     {
+      "key": "D",
+      "text": "Ship it: only the tariff applies"
+     }
+    ],
+    "answer": "B",
+    "why": "UFLPA covers all goods, and the importer must rebut the presumption with evidence.",
+    "id": "11.7-q9",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are offered Russian aluminium made in 2023 and already on LME warrant. What do you check first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Whether it can be re-branded"
+     },
+     {
+      "key": "B",
+      "text": "Nothing: it can never be traded"
+     },
+     {
+      "key": "C",
+      "text": "Sanctions rules and buyer acceptance"
+     },
+     {
+      "key": "D",
+      "text": "Nothing: LME warrants are clean"
+     }
+    ],
+    "answer": "C",
+    "why": "Pre-April 2024 metal can still be delivered under conditions, but sanctions and buyers may restrict it.",
+    "id": "11.7-q10",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Russian metal produced before 13 April 2024 can still be delivered on the LME, under conditions.",
+    "answer": "True",
+    "why": "The ban applies to metal made on or after that date.",
+    "id": "11.7-q11",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "The US charges a 200% tariff on Russian aluminium.",
+    "answer": "True",
+    "why": "It has applied since March 2023.",
+    "id": "11.7-q12",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Under the UFLPA, US customs must prove forced labour before goods are stopped.",
+    "answer": "False",
+    "why": "The law presumes it for Xinjiang-linked goods; the importer must prove otherwise.",
+    "id": "11.7-q13",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "A certificate of origin alone settles everything, so production date never matters.",
+    "answer": "False",
+    "why": "Production date decides whether Russian metal falls under the 2024 bans and LME rules.",
+    "id": "11.7-q14",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "fill",
+    "prompt": "The US law that presumes Xinjiang-linked goods use forced labour is the ____.",
+    "answer": "UFLPA",
+    "bank": [
+     "UFLPA",
+     "FCPA",
+     "REMIT",
+     "CBAM"
+    ],
+    "why": "The Uyghur Forced Labor Prevention Act, in force since June 2022.",
+    "id": "11.7-q15",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "fill",
+    "prompt": "The producer's ____ certificate shows a lot's analysis and production details.",
+    "answer": "mill",
+    "bank": [
+     "mill",
+     "insurance",
+     "ullage",
+     "quantity"
+    ],
+    "why": "Also called a certificate of analysis.",
+    "id": "11.7-q16",
+    "rank": "senior",
+    "point": 2
+   }
+  ]
+ },
+ {
   "id": "12.1",
   "title": "Price risk and hedging",
   "category": 12,
@@ -21554,7 +22474,7 @@
    "**Price exposure** opens when one side of a deal has a fixed price and the other does not yet, and closes when the other side fixes. A fixed-price buy is exposed from the deal date; a floating one opens day by day as it prices.",
    "Desks hedge flat price with **futures** (exchange-traded, margined daily) or **swaps** (OTC, settled against an average). Swaps suit deals priced on a month of Platts quotes, because the hedge uses the same average.",
    "Hedges are counted in **lots**: ICE Brent and NYMEX WTI are 1,000 barrels, ICE gasoil 100 tonnes, LME copper 25 tonnes. Convert the cargo to the contract's unit first, using a **conversion factor** such as about 7.45 bbl per tonne of gasoil.",
-   "The **hedge ratio** is hedge volume divided by exposure. Desks usually aim for 100% of the priced volume, then adjust when the final **B/L quantity** is known, since tolerance can move a cargo 5% either way.",
+   "The **hedge ratio** is hedge volume divided by exposure. Desks usually aim for 100% of the priced volume, then adjust when the final **B/L quantity** is known, since operational tolerance (typically ±5% for oil cargoes, up to ±10% for concentrates) can move the final quantity.",
    "**Over-hedging** leaves paper with no cargo behind it; **under-hedging** leaves part of the cargo open. Either one is an unplanned price bet, so the TA checks the net position by month every day."
   ],
   "rank": "senior",
@@ -21800,7 +22720,7 @@
     "why": "The cargo is 27,000 bbl bigger than the hedge, so 27 more lots are needed to be flat.",
     "id": "12.1-q9",
     "rank": "senior",
-    "point": 3
+    "point": 4
    },
    {
     "type": "scenario",
@@ -22113,7 +23033,7 @@
      },
      {
       "key": "C",
-      "text": "The book loses on both legs"
+      "text": "Location basis moves against the book"
      },
      {
       "key": "D",
@@ -22121,7 +23041,7 @@
      }
     ],
     "answer": "C",
-    "why": "Cushing rising hurts the short futures; Houston weakening hurts the cargo. Location basis moved against you.",
+    "why": "Long Houston and short Cushing means you are long the Houston-Cushing spread. Cushing firming while Houston weakens narrows that spread, so the book loses.",
     "id": "12.2-q8",
     "rank": "senior",
     "point": 1
@@ -22562,7 +23482,7 @@
     "type": "tf",
     "prompt": "After a default, an LC beneficiary must wait for the buyer's insolvency process before claiming.",
     "answer": "False",
-    "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer.",
+    "why": "The bank's promise is separate from the buyer. Compliant documents get paid whatever happens to the buyer, unless the beneficiary itself is party to fraud.",
     "id": "12.3-q14",
     "rank": "senior",
     "point": 1
@@ -22607,7 +23527,7 @@
    "**Operational risk** is loss from failed processes, people or systems. Common desk errors: a **wrong nomination**, a **missed time bar**, a **booking error** in the ETRM, or a **document error** that makes an LC discrepant.",
    "Simple controls catch most errors: **four-eyes checks**, same-day **confirmations**, daily **reconciliations** of the ETRM against brokers and invoices, and a deadline timeline per deal. Most losses follow a skipped check.",
    "**Fraud** in commodities reuses a few tricks: **fake or double-pledged warehouse receipts**, cargo that is not what the papers say, and **circular trades** with no real goods. Qingdao in 2014 is the textbook case.",
-   "Big recent cases: Hin Leong (2020) hid losses and sold pledged oil; Trafigura's supposed nickel containers held low-value material (2023); and misconduct in Trafigura's Mongolian fuel business cost about $1.1bn (2024).",
+   "Big recent cases: Hin Leong (2020) hid losses and sold pledged oil; Trafigura's supposed nickel containers held low-value material (2023); and employee misconduct in Trafigura's Mongolian fuel business led to a loss of about $1.1bn (2024).",
    "Controls against fraud: **KYC** on every counterparty, independent **inspection** and sampling, **collateral managers** and warehouse audits, checking receipts with the issuer, and asking why a deal looks **too good**. Escalate red flags."
   ],
   "rank": "senior",
@@ -23094,7 +24014,7 @@
      }
     ],
     "answer": "D",
-    "why": "The LME said about $20bn of margin calls could have caused at least seven clearing member defaults.",
+    "why": "The LME said about $20bn of margin calls risked multiple clearing member defaults.",
     "id": "12.5-q5",
     "rank": "senior",
     "point": 4
@@ -23202,7 +24122,7 @@
      }
     ],
     "answer": "C",
-    "why": "Less exchange exposure or margin-free OTC lines reduce the cash call; a missed call is a default.",
+    "why": "Smaller exchange positions, or OTC lines with an unsecured threshold, reduce the cash call, but they use up credit limits. A missed call is a default.",
     "id": "12.5-q9",
     "rank": "senior",
     "point": 5
@@ -23655,13 +24575,365 @@
   ]
  },
  {
+  "id": "12.7",
+  "title": "Options and trade finance basics",
+  "category": 12,
+  "keyPoints": [
+   "A **put** gives the right to sell at a strike price; a **call** the right to buy. The buyer pays a **premium** and can lose no more than that. A put sets a **floor** under a long cargo or a producer's output.",
+   "A **collar** buys a put and sells a call, often at zero net premium: the floor is paid for by giving up gains above the cap. Miners and producers use collars in **hedging programmes** for future output.",
+   "**Delta** is how much an option's value moves for a $1 move in the underlying. Risk shows options as **delta-equivalent lots**, so 100 puts with a delta of −0.4 count as about 40 lots short.",
+   "LME forwards settle on their prompt date, so unrealised gains and losses are covered by **contingent variation margin**. Physical clients rarely pay it directly: their **clearing broker** gives a **credit line**, which a fast move can use up.",
+   "Houses fund themselves with a **revolving credit facility** (RCF), usually unsecured and on Loan Market Association (LMA) terms, and a **borrowing base**: loans secured on stock and receivables at an agreed **advance rate**, reported to the banks every month or more often.",
+   "In a **metal repo** a bank buys stock and the trader buys it back later at a higher price. A **collateral manager agreement** (CMA) has an independent firm hold the goods to the bank's order. Qingdao showed both fail if no one checks the metal."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "What does a put option give its buyer?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The duty to sell at the strike"
+     },
+     {
+      "key": "B",
+      "text": "The duty to buy at the strike"
+     },
+     {
+      "key": "C",
+      "text": "The right to sell at the strike"
+     },
+     {
+      "key": "D",
+      "text": "The right to buy at the strike"
+     }
+    ],
+    "answer": "C",
+    "why": "A put is a right, not an obligation, to sell. It gains as prices fall.",
+    "id": "12.7-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "What is the most an option buyer can lose?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The full cargo value"
+     },
+     {
+      "key": "B",
+      "text": "Unlimited amounts"
+     },
+     {
+      "key": "C",
+      "text": "The premium paid"
+     },
+     {
+      "key": "D",
+      "text": "The strike price"
+     }
+    ],
+    "answer": "C",
+    "why": "The buyer can always let the option expire, so the loss stops at the premium.",
+    "id": "12.7-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "A zero-cost collar for a producer means:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Buying a call paid for by selling a put"
+     },
+     {
+      "key": "B",
+      "text": "Buying a put paid for by selling a call"
+     },
+     {
+      "key": "C",
+      "text": "Buying both a put and a call"
+     },
+     {
+      "key": "D",
+      "text": "Selling futures at no commission"
+     }
+    ],
+    "answer": "B",
+    "why": "The sold call's premium funds the put, so the producer gives up upside above the cap.",
+    "id": "12.7-q3",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "An option's delta measures:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The broker's margin on the option"
+     },
+     {
+      "key": "B",
+      "text": "Its value change for a $1 price move"
+     },
+     {
+      "key": "C",
+      "text": "Its premium as a share of the strike"
+     },
+     {
+      "key": "D",
+      "text": "The days left until expiry"
+     }
+    ],
+    "answer": "B",
+    "why": "Delta lets risk convert options into equivalent futures lots.",
+    "id": "12.7-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "On the LME, unrealised P&L on open forwards is covered by:",
+    "options": [
+     {
+      "key": "A",
+      "text": "The warehouse receipt"
+     },
+     {
+      "key": "B",
+      "text": "The TC/RC on concentrates"
+     },
+     {
+      "key": "C",
+      "text": "Daily cash settlement like ICE"
+     },
+     {
+      "key": "D",
+      "text": "Contingent variation margin"
+     }
+    ],
+    "answer": "D",
+    "why": "LME forwards settle at prompt, so losses before then are margined as contingent variation margin.",
+    "id": "12.7-q5",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "mc",
+    "prompt": "What is a borrowing base facility?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A clearing house default fund"
+     },
+     {
+      "key": "B",
+      "text": "An unsecured corporate bond"
+     },
+     {
+      "key": "C",
+      "text": "A loan secured on stock and receivables"
+     },
+     {
+      "key": "D",
+      "text": "A letter of credit for one cargo"
+     }
+    ],
+    "answer": "C",
+    "why": "The amount available rises and falls with eligible stock and receivables.",
+    "id": "12.7-q6",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. The book holds 100 Brent puts with a delta of −0.3. How does risk show them?",
+    "options": [
+     {
+      "key": "A",
+      "text": "About 30 lots short"
+     },
+     {
+      "key": "B",
+      "text": "About 100 lots short"
+     },
+     {
+      "key": "C",
+      "text": "Zero, options are not counted"
+     },
+     {
+      "key": "D",
+      "text": "About 30 lots long"
+     }
+    ],
+    "answer": "A",
+    "why": "100 × −0.3 = −30 lots. Puts gain when prices fall, like a short.",
+    "id": "12.7-q7",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. A miner client wants a floor under next year's copper sales but cannot pay a premium. What structure fits?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Buy puts and pay the premium"
+     },
+     {
+      "key": "B",
+      "text": "A collar: buy puts, sell calls"
+     },
+     {
+      "key": "C",
+      "text": "Buy copper futures"
+     },
+     {
+      "key": "D",
+      "text": "Buy calls and sell puts"
+     }
+    ],
+    "answer": "B",
+    "why": "A collar can cost nothing upfront; the price is giving up gains above the call strike.",
+    "id": "12.7-q8",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. Nickel jumps 20% in a morning and the clearing broker says your credit line is 90% used. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ask Ops to cancel open warrants"
+     },
+     {
+      "key": "B",
+      "text": "Open new positions before the line fills"
+     },
+     {
+      "key": "C",
+      "text": "Tell the trader and treasury right away"
+     },
+     {
+      "key": "D",
+      "text": "Wait for the close to see the final move"
+     }
+    ],
+    "answer": "C",
+    "why": "Once the line is full, the broker calls for cash, often the same day. Treasury needs time to fund it.",
+    "id": "12.7-q9",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the operator. Metal under a CMA is due to be released to a buyer, but the bank's release order has not come. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Release half now and half later"
+     },
+     {
+      "key": "B",
+      "text": "Release it; the buyer has paid us"
+     },
+     {
+      "key": "C",
+      "text": "Ask the warehouse to skip the order"
+     },
+     {
+      "key": "D",
+      "text": "Wait for the bank's release order"
+     }
+    ],
+    "answer": "D",
+    "why": "Under a CMA the goods are held to the bank's order. Releasing without it breaches the financing and the CMA.",
+    "id": "12.7-q10",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "tf",
+    "prompt": "Selling a call caps the producer's upside above the strike.",
+    "answer": "True",
+    "why": "The call buyer takes the gain above the strike, which is why a collar costs little.",
+    "id": "12.7-q11",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "An option's delta stays fixed until expiry.",
+    "answer": "False",
+    "why": "Delta changes with price, time and volatility, so delta-equivalent positions are recalculated daily.",
+    "id": "12.7-q12",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "An RCF is usually secured on specific cargoes.",
+    "answer": "False",
+    "why": "An RCF is usually unsecured. Cargo-by-cargo security belongs to borrowing base and transactional lines.",
+    "id": "12.7-q13",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "A collateral manager holds goods to the order of the financing bank.",
+    "answer": "True",
+    "why": "That control is the bank's security. If the manager is careless or complicit, it is worth little.",
+    "id": "12.7-q14",
+    "rank": "senior",
+    "point": 5
+   },
+   {
+    "type": "fill",
+    "prompt": "The price paid to buy an option is the ____.",
+    "answer": "premium",
+    "bank": [
+     "premium",
+     "strike",
+     "delta",
+     "margin"
+    ],
+    "why": "The premium is paid upfront and is the buyer's maximum loss.",
+    "id": "12.7-q15",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "fill",
+    "prompt": "In a metal ____ a bank buys stock and the trader buys it back later.",
+    "answer": "repo",
+    "bank": [
+     "repo",
+     "collar",
+     "swap",
+     "tender"
+    ],
+    "why": "A repo works like a secured loan: the price gap is the financing cost.",
+    "id": "12.7-q16",
+    "rank": "senior",
+    "point": 5
+   }
+  ]
+ },
+ {
   "id": "13.1",
   "title": "Crude oil",
   "category": 13,
   "keyPoints": [
    "Crude is graded by **API gravity** (higher means lighter) and **sulphur** (sweet is low, sour is high). Light sweet crude yields more valuable products, so it usually prices above heavy sour crude.",
    "The **US**, **Saudi Arabia** and **Russia** pump the most crude; the US made a record 13.6 mb/d in 2025. **China** and **India** are the biggest importers, so their buying decides where many cargoes go.",
-   "Chokepoints matter. About **20 mb/d** passed the **Strait of Hormuz** before 2026. When the Iran war cut that flow, prices hit records and buyers scrambled for Atlantic barrels.",
+   "Chokepoints matter. About **20 mb/d** passed the **Strait of Hormuz** before 2026. When the Iran war cut that flow, physical crude prices hit records and buyers scrambled for Atlantic barrels.",
    "A refinery first boils crude in the **crude distillation unit (CDU)**. A **simple** (hydroskimming) plant stops there and sells lots of fuel oil; a **complex** plant adds **crackers and cokers** to turn residue into diesel and gasoline.",
    "Refiners buy crude for its **yield** at a price. Complex plants profit from cheap heavy sour crude, so the **light-heavy spread** and **crack spreads** (lesson 3.4) tell a TA which grades are wanted."
   ],
@@ -24102,27 +25374,27 @@
    },
    {
     "type": "mc",
-    "prompt": "Outside emission control areas, ships without scrubbers may burn fuel with sulphur of at most:",
+    "prompt": "Inside an emission control area (ECA), ships without scrubbers must burn fuel with sulphur of at most:",
     "options": [
      {
       "key": "A",
-      "text": "1.0%"
+      "text": "3.50%"
      },
      {
       "key": "B",
-      "text": "3.5%"
+      "text": "0.50%"
      },
      {
       "key": "C",
-      "text": "0.1%"
+      "text": "1.00%"
      },
      {
       "key": "D",
-      "text": "0.5%"
+      "text": "0.10%"
      }
     ],
     "answer": "D",
-    "why": "IMO 2020 cut the global cap from 3.5% to 0.5%. Inside ECAs the limit is 0.1%.",
+    "why": "ECAs such as the North Sea, Baltic, North America and, since May 2025, the Mediterranean cap sulphur at 0.10%. Outside them the IMO 2020 global cap is 0.50%.",
     "id": "13.2-q4",
     "rank": "senior",
     "point": 5
@@ -24367,7 +25639,7 @@
    "Demand peaks in **winter**, so gas is **injected** into storage from about April to October and **withdrawn** in winter. The **summer-winter spread** pays storage owners and sets how hard Europe refills.",
    "After 2022 the EU required storage **90% full** by 1 November. Rules softened in 2025: hit 90% any time from **1 October to 1 December**, with deviations allowed in hard markets. In November 2026 storage was only about 70%.",
    "The US is **self-supplied** by shale, so Henry Hub is cheap and local hubs trade at a **basis** set by pipeline space. Europe **imports** most of its gas, so TTF must price high enough to pull LNG away from Asia.",
-   "In **2022** Russia cut pipeline flows and TTF hit about **€340/MWh**. Europe switched to **LNG**, added floating import terminals and cut demand. The EU now bans Russian LNG: short-term deals from 2026, long-term from 2027."
+   "In **2022** Russia cut flows and TTF hit about **€340/MWh**; Europe switched to **LNG**. The EU bans Russian LNG imports: short-term deals from 2026, long-term contracts from 1 January 2027. In July 2026 it let EU firms ship it to non-EU buyers for 12 months."
   ],
   "rank": "senior",
   "questions": [
@@ -25774,7 +27046,7 @@
    "In the **Mediterranean**, Geneva desks trade **CPC Blend** (Kazakh crude loaded near Novorossiysk), **Azeri** from Ceyhan, Libyan grades and Iraq's **Kirkuk**. Outages and politics often move these differentials.",
    "**West Africa** (Nigeria's Bonny Light and Qua Iboe, Angolan grades) sells mostly light sweet crude priced off Dated Brent to Europe, India and China. Nigeria's 650 kb/d **Dangote** refinery is reshaping these flows.",
    "**Middle East** grades (Arab Light, Basrah, Murban, Oman) mostly go east on term at monthly **OSPs**. In 2026 the Hormuz crisis pushed Saudi exports through **Yanbu** on the Red Sea and UAE crude through **Fujairah**.",
-   "After the EU embargo (crude from **5 December 2022**) and the G7 **price cap**, Russian crude moved to **India, China and Turkey**, much of it on a **shadow fleet**. The EU cap fell to $47.60 in 2025 and **$44.10** in February 2026.",
+   "After the EU embargo (**December 2022**), Russian crude went to **India, China and Turkey**, often on a **shadow fleet**. The EU/UK **price cap** fell to $47.60 in 2025 and **$44.10** in 2026, frozen for a year in July 2026; the US cap stays at $60.",
    "For a TA, **sanctions compliance** is daily work: check origin, vessel, owner and price before a deal. The big Geneva houses stepped back from Russian crude after 2022, and US sanctions on **Rosneft and Lukoil** in October 2025 tightened that."
   ],
   "rank": "senior",
@@ -25936,7 +27208,7 @@
      }
     ],
     "answer": "A",
-    "why": "It is set 15% below the average Urals price and reviewed every six months.",
+    "why": "Set in January 2026 at 15% below the average Urals price. In July 2026 the EU froze it at $44.10 for a year instead of raising it. The US still applies $60.",
     "id": "13.7-q6",
     "rank": "senior",
     "point": 4
@@ -26024,15 +27296,15 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude going to Asia?",
+    "prompt": "You are the TA. The Brent-Dubai EFS widens sharply. What happens to Atlantic crude flows to Asia?",
     "options": [
      {
       "key": "A",
-      "text": "It stops, as the EFS bans arbitrage"
+      "text": "They stop, as the EFS bans arbitrage"
      },
      {
       "key": "B",
-      "text": "It falls, as Dubai-linked crude is cheaper"
+      "text": "They shrink, as Dubai-linked crude is cheaper"
      },
      {
       "key": "C",
@@ -26040,7 +27312,7 @@
      },
      {
       "key": "D",
-      "text": "It rises, as Brent is now cheaper"
+      "text": "They grow, as Brent-linked crude is cheaper"
      }
     ],
     "answer": "B",
@@ -26065,7 +27337,7 @@
     "why": "They stepped back; much of the trade moved to less known traders and a shadow fleet.",
     "id": "13.7-q12",
     "rank": "senior",
-    "point": 4
+    "point": 5
    },
    {
     "type": "tf",
@@ -26118,6 +27390,654 @@
   ]
  },
  {
+  "id": "13.8",
+  "title": "LNG contracts",
+  "category": 13,
+  "keyPoints": [
+   "A long-term **SPA** (sale and purchase agreement) runs 15 to 20 years or more and fixes an **annual contract quantity (ACQ)**, a price formula and delivery terms. Spot cargoes trade under a **master agreement (MSPA)** plus a short confirmation per deal.",
+   "Before each contract year, seller and buyer agree an **annual delivery programme (ADP)**: which cargoes, which dates, which ships. Ops lives by the ADP, because one moved slot ripples through ships, berths and storage tanks.",
+   "**Take-or-pay** means the buyer pays for contracted volume it fails to take, within agreed tolerances; it is what lets projects borrow. US offtakers can **cancel** a cargo with notice but still pay the fixed fee: in 2020 they cancelled more than 100.",
+   "**Destination clauses** used to tie cargoes to one market. EU and Japanese competition authorities pushed back, so newer deals allow **diversion**, often with **profit-sharing** on DES cargoes. US FOB cargoes can go anywhere.",
+   "Pricing builds on lesson 4.5: **oil-indexed** deals pay a **slope** times a lagged Brent average plus a constant; US deals pay about 115% of Henry Hub plus a fixed **liquefaction fee**. Which is cheaper depends on oil and gas prices."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "What does the ACQ in an LNG SPA set?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The price slope against Brent"
+     },
+     {
+      "key": "B",
+      "text": "The volume the buyer takes each year"
+     },
+     {
+      "key": "C",
+      "text": "The ship used for each cargo"
+     },
+     {
+      "key": "D",
+      "text": "The buyer's credit limit"
+     }
+    ],
+    "answer": "B",
+    "why": "The annual contract quantity is the base volume; the ADP then schedules it.",
+    "id": "13.8-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "A trader wants to buy one spot LNG cargo quickly. What is normally already in place?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A tolling deal at the terminal"
+     },
+     {
+      "key": "B",
+      "text": "An ADP for the next year"
+     },
+     {
+      "key": "C",
+      "text": "An MSPA with the seller"
+     },
+     {
+      "key": "D",
+      "text": "A 20-year SPA with the seller"
+     }
+    ],
+    "answer": "C",
+    "why": "With an MSPA signed, each spot deal only needs a short confirmation.",
+    "id": "13.8-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "What is the ADP?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The yearly schedule of cargo slots"
+     },
+     {
+      "key": "B",
+      "text": "The price formula in the SPA"
+     },
+     {
+      "key": "C",
+      "text": "The buyer's storage plan"
+     },
+     {
+      "key": "D",
+      "text": "The terminal's safety manual"
+     }
+    ],
+    "answer": "A",
+    "why": "It fixes dates, cargoes and ships for the contract year.",
+    "id": "13.8-q3",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Under take-or-pay, a buyer that takes less than its contracted volume:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pays only for what it lifts"
+     },
+     {
+      "key": "B",
+      "text": "Still pays for the shortfall"
+     },
+     {
+      "key": "C",
+      "text": "Loses the whole contract"
+     },
+     {
+      "key": "D",
+      "text": "Must take double next year"
+     }
+    ],
+    "answer": "B",
+    "why": "Within the agreed tolerance it can reduce volume; beyond that it pays anyway.",
+    "id": "13.8-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "An oil-indexed LNG price is usually written as:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Slope × Brent average + constant"
+     },
+     {
+      "key": "B",
+      "text": "JKM plus freight to Japan"
+     },
+     {
+      "key": "C",
+      "text": "Henry Hub × 115% + fee"
+     },
+     {
+      "key": "D",
+      "text": "TTF minus a fixed discount"
+     }
+    ],
+    "answer": "A",
+    "why": "Slopes apply to a lagged Brent average, so oil-indexed LNG reacts to oil with a delay.",
+    "id": "13.8-q5",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the LNG operator. The buyer asks to move its March slot two weeks later. What do you check first?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The buyer's MSPA with other sellers"
+     },
+     {
+      "key": "B",
+      "text": "Ship, berth and tank space for both dates"
+     },
+     {
+      "key": "C",
+      "text": "Whether the Brent slope still applies"
+     },
+     {
+      "key": "D",
+      "text": "The JKM price on the old date"
+     }
+    ],
+    "answer": "B",
+    "why": "A moved ADP slot affects the ship schedule, loading berth and storage at both ends.",
+    "id": "13.8-q6",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA in May 2020. A US offtaker cancels a July cargo. What does it still pay the terminal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The fixed liquefaction fee"
+     },
+     {
+      "key": "B",
+      "text": "The full Henry Hub value"
+     },
+     {
+      "key": "C",
+      "text": "Double the fee as a penalty"
+     },
+     {
+      "key": "D",
+      "text": "Nothing, as it gave notice"
+     }
+    ],
+    "answer": "A",
+    "why": "The fixed fee is owed whether or not the cargo lifts. It is why US projects could be financed.",
+    "id": "13.8-q7",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are on a portfolio desk. JKM is far above TTF, and you hold a DES cargo bound for Europe under a flexible SPA. What do you ask the seller?",
+    "options": [
+     {
+      "key": "A",
+      "text": "To change the cargo to FOB at sea"
+     },
+     {
+      "key": "B",
+      "text": "To divert it to Asia and share the profit"
+     },
+     {
+      "key": "C",
+      "text": "To cancel it under take-or-pay"
+     },
+     {
+      "key": "D",
+      "text": "To reprice it at Henry Hub"
+     }
+    ],
+    "answer": "B",
+    "why": "Many DES deals allow diversion with an agreed profit split.",
+    "id": "13.8-q8",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. Brent is $80 and Henry Hub $3.50. With a 12.5% slope plus $0.50, and a US cargo at 115% HH + $2.50 + $2.00 freight, which is cheaper in Asia?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The US cargo, by about $2"
+     },
+     {
+      "key": "B",
+      "text": "The US cargo, by about $6"
+     },
+     {
+      "key": "C",
+      "text": "The oil-indexed cargo, by about $2"
+     },
+     {
+      "key": "D",
+      "text": "They cost exactly the same"
+     }
+    ],
+    "answer": "A",
+    "why": "Oil-indexed: $10.50. US: 4.03 + 2.50 + 2.00 = $8.53.",
+    "id": "13.8-q9",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "Take-or-pay protects the LNG project because buyers pay even if they do not lift.",
+    "answer": "True",
+    "why": "That steady income is what lenders finance.",
+    "id": "13.8-q10",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "US FOB LNG cargoes usually carry strict destination clauses.",
+    "answer": "False",
+    "why": "US offtake is mostly destination-free, which portfolio players value.",
+    "id": "13.8-q11",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "tf",
+    "prompt": "In 2020 buyers cancelled more than 100 US LNG cargoes but kept paying fixed fees.",
+    "answer": "True",
+    "why": "Cancellations cut US output that summer, but terminal revenue held up.",
+    "id": "13.8-q12",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "An MSPA commits both sides to deliver a fixed volume every year.",
+    "answer": "False",
+    "why": "An MSPA is only a framework; volume is set cargo by cargo in confirmations.",
+    "id": "13.8-q13",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "fill",
+    "prompt": "The yearly schedule of LNG cargo slots is the ____.",
+    "answer": "ADP",
+    "bank": [
+     "ADP",
+     "ACQ",
+     "MSPA",
+     "SPA"
+    ],
+    "why": "The ACQ sets the volume; the ADP spreads it across the year.",
+    "id": "13.8-q14",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "fill",
+    "prompt": "An oil-indexed LNG price is a ____ times Brent plus a constant.",
+    "answer": "slope",
+    "bank": [
+     "slope",
+     "crack",
+     "basis",
+     "spread"
+    ],
+    "why": "A 12.5% slope means $10 of LNG for every $80 of Brent, before the constant.",
+    "id": "13.8-q15",
+    "rank": "senior",
+    "point": 4
+   }
+  ]
+ },
+ {
+  "id": "13.9",
+  "title": "Asian crude pricing",
+  "category": 13,
+  "keyPoints": [
+   "Most Middle East crude sold to Asia prices off **Dubai/Oman**, not Brent. Platts assesses Dubai in its Singapore **Market on Close** window, which closes at 16:30, using trades in **partials** of 25,000 barrels.",
+   "When 20 partials between the same seller and buyer add up, they **converge** into a 500,000-barrel cargo. The seller then declares the grade: **Dubai, Oman, Upper Zakum, al-Shaheen or Murban**, so the cheapest grade sets the price.",
+   "Futures add a second price: **Oman** trades on the Gulf Mercantile Exchange (GME) and **Murban** on ICE Futures Abu Dhabi (IFAD). Murban futures, launched in 2021, set ADNOC's official selling price for Murban.",
+   "**Saudi Aramco** and other NOCs set monthly **OSPs** for Asia as a differential to the **Oman/Dubai average**. The announcement, early each month, resets Middle East crude values for the next loading month.",
+   "The **Brent-Dubai EFS** compares Brent futures with Dubai swaps. A **narrow** EFS makes Brent-linked crude (West Africa, North Sea, US) cheaper for Asia and opens the arb east; a **wide** EFS keeps Asia on Middle East grades."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "Most Middle East crude sold to Asia prices off:",
+    "options": [
+     {
+      "key": "A",
+      "text": "WTI Cushing"
+     },
+     {
+      "key": "B",
+      "text": "Henry Hub"
+     },
+     {
+      "key": "C",
+      "text": "Dated Brent"
+     },
+     {
+      "key": "D",
+      "text": "Dubai/Oman"
+     }
+    ],
+    "answer": "D",
+    "why": "Brent is the Atlantic benchmark; Dubai/Oman is the East of Suez one.",
+    "id": "13.9-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "A Platts Dubai partial is a lot of:",
+    "options": [
+     {
+      "key": "A",
+      "text": "25,000 barrels"
+     },
+     {
+      "key": "B",
+      "text": "1,000 barrels"
+     },
+     {
+      "key": "C",
+      "text": "2 million barrels"
+     },
+     {
+      "key": "D",
+      "text": "500,000 barrels"
+     }
+    ],
+    "answer": "A",
+    "why": "20 partials make a 500,000-barrel cargo.",
+    "id": "13.9-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Which grade is not deliverable into Platts Dubai?",
+    "options": [
+     {
+      "key": "A",
+      "text": "al-Shaheen"
+     },
+     {
+      "key": "B",
+      "text": "WTI Midland"
+     },
+     {
+      "key": "C",
+      "text": "Murban"
+     },
+     {
+      "key": "D",
+      "text": "Upper Zakum"
+     }
+    ],
+    "answer": "B",
+    "why": "The basket is Dubai, Oman, Upper Zakum, al-Shaheen and Murban. WTI Midland is in Dated Brent.",
+    "id": "13.9-q3",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Where do Murban futures trade?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ICE Futures Abu Dhabi"
+     },
+     {
+      "key": "B",
+      "text": "NYMEX in New York"
+     },
+     {
+      "key": "C",
+      "text": "SGX in Singapore"
+     },
+     {
+      "key": "D",
+      "text": "The LME in London"
+     }
+    ],
+    "answer": "A",
+    "why": "IFAD launched them in 2021; Oman futures trade on GME.",
+    "id": "13.9-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "Saudi OSPs for Asia are set as a differential to:",
+    "options": [
+     {
+      "key": "A",
+      "text": "ICE Brent futures"
+     },
+     {
+      "key": "B",
+      "text": "WTI at Cushing"
+     },
+     {
+      "key": "C",
+      "text": "The Platts JKM"
+     },
+     {
+      "key": "D",
+      "text": "The Oman/Dubai average"
+     }
+    ],
+    "answer": "D",
+    "why": "Saudi sales to Europe and the US use other benchmarks.",
+    "id": "13.9-q5",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. You and a counterparty have traded 20 Dubai partials. What happens next?",
+    "options": [
+     {
+      "key": "A",
+      "text": "They settle in cash immediately"
+     },
+     {
+      "key": "B",
+      "text": "The buyer chooses the loading grade"
+     },
+     {
+      "key": "C",
+      "text": "Platts allocates a cargo by lottery"
+     },
+     {
+      "key": "D",
+      "text": "They converge and the seller declares a grade"
+     }
+    ],
+    "answer": "D",
+    "why": "Convergence turns paper partials into a real 500 kb cargo; the seller picks the grade.",
+    "id": "13.9-q6",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are on a Geneva crude desk. Aramco raises its Arab Light OSP to Asia sharply. What do Asian refiners do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Buy more Arab Light at once"
+     },
+     {
+      "key": "B",
+      "text": "Ignore it, since OSPs are fixed yearly"
+     },
+     {
+      "key": "C",
+      "text": "Switch their benchmark to Henry Hub"
+     },
+     {
+      "key": "D",
+      "text": "Look for cheaper Atlantic or other grades"
+     }
+    ],
+    "answer": "D",
+    "why": "A higher OSP makes term Saudi barrels dearer, so spot alternatives look better.",
+    "id": "13.9-q7",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are the TA. The Brent-Dubai EFS narrows from $3 to $1. What does the trader expect?",
+    "options": [
+     {
+      "key": "A",
+      "text": "No change, as the EFS is irrelevant"
+     },
+     {
+      "key": "B",
+      "text": "More West African crude heading to Asia"
+     },
+     {
+      "key": "C",
+      "text": "Asian refiners buying more Oman"
+     },
+     {
+      "key": "D",
+      "text": "Less US crude heading to Asia"
+     }
+    ],
+    "answer": "B",
+    "why": "A narrow EFS makes Brent-linked barrels cheaper against Dubai-linked ones.",
+    "id": "13.9-q8",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "scenario",
+    "prompt": "You are on the desk at month-end. Some of your Dubai partials have not converged. What happens to them?",
+    "options": [
+     {
+      "key": "A",
+      "text": "They become Brent partials"
+     },
+     {
+      "key": "B",
+      "text": "They roll into next month free"
+     },
+     {
+      "key": "C",
+      "text": "They are cancelled with no value"
+     },
+     {
+      "key": "D",
+      "text": "They settle in cash at the Platts price"
+     }
+    ],
+    "answer": "D",
+    "why": "Unconverged partials settle financially at the month-end assessment.",
+    "id": "13.9-q9",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "The seller of a converged Dubai cargo chooses which basket grade to deliver.",
+    "answer": "True",
+    "why": "So the cheapest deliverable grade tends to set the Dubai price.",
+    "id": "13.9-q10",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Murban futures trade on NYMEX.",
+    "answer": "False",
+    "why": "They trade on ICE Futures Abu Dhabi.",
+    "id": "13.9-q11",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "A narrow Brent-Dubai EFS helps Atlantic Basin crude compete in Asia.",
+    "answer": "True",
+    "why": "Brent-linked crude becomes cheaper relative to Dubai-linked crude.",
+    "id": "13.9-q12",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "Saudi OSPs to Asia are fixed once a year.",
+    "answer": "False",
+    "why": "They are set monthly, usually early in the month.",
+    "id": "13.9-q13",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "fill",
+    "prompt": "Twenty Dubai partials between the same pair ____ into a full cargo.",
+    "answer": "converge",
+    "bank": [
+     "converge",
+     "expire",
+     "roll",
+     "net"
+    ],
+    "why": "Convergence is how the paper window becomes physical.",
+    "id": "13.9-q14",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "fill",
+    "prompt": "The monthly differential a NOC sets for its crude is the ____.",
+    "answer": "OSP",
+    "bank": [
+     "OSP",
+     "EFS",
+     "ADP",
+     "MOC"
+    ],
+    "why": "Official selling price, a differential to a benchmark such as Oman/Dubai.",
+    "id": "13.9-q15",
+    "rank": "senior",
+    "point": 3
+   }
+  ]
+ },
+ {
   "id": "14.1",
   "title": "Base metals overview",
   "category": 14,
@@ -26126,8 +28046,8 @@
    "Each metal has a main job. **Copper** carries electricity, **aluminium** is light, **zinc** galvanises steel, **lead** goes into car batteries, **tin** into solder and tinplate, and **nickel** mostly into stainless steel, with a growing slice for EV batteries.",
    "**China** is the centre of gravity. It makes about 61% of the world's primary aluminium and 48% of its refined copper, and uses about 58% of refined copper, so Chinese demand and policy set the tone on every metals desk.",
    "Mine supply is concentrated. **Chile**, the **DRC** and Peru lead copper mining, and **Indonesia** mines about two-thirds of the world's nickel. A strike, export ban or quota change in one country can move the whole market.",
-   "**Copper** is the biggest market by value: about 29 Mt refined in 2025, worth roughly $350bn at 2026 prices. **Aluminium** is the biggest by tonnage, about 74 Mt. Tin is tiny, so it swings hardest.",
-   "Physical flows run through producer-traders such as **Glencore** and independents such as **Trafigura**, **Mercuria** and **IXM**, plus Concord, Traxys and Ocean Partners. Their edge is logistics, finance and blending, not guessing the price."
+   "**Copper** is the biggest market by value: about 29 Mt refined in 2025, worth roughly $400bn at late-2026 prices. **Aluminium** is the biggest by tonnage, about 74 Mt. Tin is tiny, so it swings hardest.",
+   "Physical flows run through producer-traders such as **Glencore** and independents such as **Trafigura**, **Mercuria** and **IXM**, plus specialists such as Concord, Traxys and Ocean Partners. Their edge is logistics, finance and blending, not guessing the price."
   ],
   "rank": "senior",
   "questions": [
@@ -26384,19 +28304,19 @@
      },
      {
       "key": "B",
-      "text": "Aramco Trading, Unipec and ADNOC"
+      "text": "Codelco, Freeport, BHP and Antofagasta"
      },
      {
       "key": "C",
-      "text": "ERCOT, PJM, EEX and EPEX SPOT"
+      "text": "LME Clear, SHFE, COMEX and SGX"
      },
      {
       "key": "D",
-      "text": "JERA, Kogas, Shell and TotalEnergies SE"
+      "text": "Aurubis, Boliden, Jiangxi Copper and Tongling"
      }
     ],
     "answer": "A",
-    "why": "These are major base metals traders. The others are LNG buyers, oil NOC traders or power markets.",
+    "why": "The others are smelters (your customers), miners (the sellers) or exchanges, not rival traders.",
     "id": "14.1-q10",
     "rank": "senior",
     "point": 5
@@ -26474,8 +28394,8 @@
   "title": "The metals value chain",
   "category": 14,
   "keyPoints": [
-   "The chain runs **mine, concentrate, smelter, refinery, refined metal, semis, fabricator**. Each step adds purity and value, and each hand-off is a contract where a trader can sit.",
-   "Not every metal follows copper's route. **Aluminium** goes bauxite to **alumina** to a power-hungry smelter, using about two tonnes of alumina per tonne of metal. **Nickel** splits into LME-grade **Class 1** and nickel pig iron for stainless steel.",
+   "The chain runs **mine, concentrator, concentrate, smelter, refinery, refined metal, fabricator (semis), end user**. Each step adds purity and value, and each hand-off is a contract where a trader can sit.",
+   "Not every metal follows copper's route. **Aluminium** goes bauxite to **alumina** to a power-hungry smelter, using about two tonnes of alumina per tonne of metal. **Nickel** splits into LME-grade **Class 1** (cathode, briquettes), **Class 2** (nickel pig iron and ferronickel for stainless steel) and **intermediates** (MHP, matte) that are turned into battery sulphate.",
    "The **concentrate desk** buys from mines, often through **offtake** deals backed by prepayments, then blends lots and sells to smelters. Its P&L lives in TC/RCs, assays, penalties and freight, not only the LME price.",
    "The **refined desk** buys cathode, ingot and slab from smelters and sells to fabricators who make **semis**: rod, wire, sheet, tube and extrusions. Its margin is the **premium** over LME for brand, location and timing.",
    "**Scrap** is a second supply stream. Recycled copper and aluminium feed smelters and fabricators directly, and when concentrate is scarce, smelters buy more scrap to stay busy.",
@@ -26485,7 +28405,7 @@
   "questions": [
    {
     "type": "mc",
-    "prompt": "Which step turns copper concentrate into metal?",
+    "prompt": "Which step turns copper concentrate into blister or anode copper?",
     "options": [
      {
       "key": "A",
@@ -26736,7 +28656,7 @@
      },
      {
       "key": "B",
-      "text": "That owning it breaks UCP 600 rules"
+      "text": "That smelter TCs no longer matter to the desk"
      },
      {
       "key": "C",
@@ -26828,10 +28748,10 @@
   "keyPoints": [
    "A smelter pays for most, not all, of the metal. Copper terms often pay **96.5%** of the copper content with a **minimum deduction** of one unit (one percentage point), because some is lost in smelting.",
    "**TC** (dollars per dry tonne of concentrate) and **RC** (cents per payable pound) are the smelter's fee, deducted from value. The annual **benchmark** between a big miner and Chinese smelters fell from $21.25/t and 2.125¢/lb in 2025 to **zero** for 2026.",
-   "The **spot** market went lower still. With mines short of output and smelters in surplus, spot TCs turned **negative** in 2025, and Fastmarkets' index reached about **-$272/t** in October 2026. Term deals are moving to **index-linked** TC/RCs.",
+   "The **spot** market went lower still. With mines short of output and smelters in surplus, spot TCs turned **negative** in 2025. Fastmarkets' cif Asia index fell from -$69.70/t in January to **-$272.20/t** on 9 October 2026. Term deals are moving to **index-linked** TC/RCs.",
    "**Penalties** charge for impurities such as arsenic, bismuth and mercury above a free level, usually per dry tonne. High arsenic also shrinks the buyer pool: China bars copper concentrate above **0.5% arsenic**.",
    "Weights are taken **wet**; the moisture assay converts them to **dry metric tonnes (dmt)**, the basis for payment and TC. A one-point moisture error on 10,000 wet tonnes moves 100 dmt, about 25 t of copper.",
-   "Value is **payable metal × the LME QP average, minus TC, RC and penalties**, plus credits for gold and silver. The TA rebuilds this on every provisional and final invoice."
+   "Value is **payable metal × the LME QP average, minus TC, RC and penalties**, plus credits for gold and silver. The QP is often declared by one side (for example M+1 or M+3 after arrival), and that choice is an option the desk must hedge."
   ],
   "rank": "senior",
   "questions": [
@@ -26995,7 +28915,7 @@
     "why": "Gold and silver earn credits. Arsenic is harmful and costly to handle.",
     "id": "14.3-q6",
     "rank": "senior",
-    "point": 5
+    "point": 3
    },
    {
     "type": "scenario",
@@ -27011,7 +28931,7 @@
      },
      {
       "key": "C",
-      "text": "Ask the master to dry the cargo"
+      "text": "Use the load-port moisture, as it was lower"
      },
      {
       "key": "D",
@@ -27103,7 +29023,7 @@
     "why": "The final invoice uses final assays, weights and the QP price; the difference is settled by note.",
     "id": "14.3-q10",
     "rank": "senior",
-    "point": 5
+    "point": 4
    },
    {
     "type": "tf",
@@ -27181,8 +29101,8 @@
    "The LME trades **prompt dates**: every business day out to three months, then every Wednesday to six months, then the **third Wednesday** of each month, up to 123 months. A hedge can match a physical pricing date exactly.",
    "**Cash** is the prompt two business days ahead; **3-month (3M)** is the rolling benchmark contract; **tom-next** rolls a position from tomorrow's prompt to the next day. Hedges often start as 3M and are later moved to the exact date.",
    "A **carry** buys one prompt and sells another in one trade. **Borrowing** buys near and sells far; **lending** sells near and buys far. Near cheaper than far is **contango**; near dearer is **backwardation**.",
-   "The **Ring**, the LME's open-outcry floor, sets the **official prices** in its second session around midday London. They price most physical contracts. **Closing prices**, set from electronic trading later in the day, are used for margin.",
-   "**LMEselect**, the electronic market, runs 01:00 to 19:00 London; the inter-office market runs around the clock. Trades clear through **LME Clear**, which calls margin daily, so hedge losses need cash before the physical deal pays."
+   "The **Ring**, the LME's open-outcry floor, sets the **official prices** in its second session around midday London; the cash seller's price (**cash settlement**) prices most physical contracts. **Closing prices**, set from electronic trading in the afternoon, value positions for margin.",
+   "**LMEselect**, the electronic market, runs 01:00 to 19:00 London; the inter-office market runs around the clock. Trades clear through **LME Clear**, which marks positions daily: losses on LME forwards are covered with collateral (**contingent variation margin**) and profit is realised at the prompt. Most houses hedge through a broker giving a margin **credit line**; once it is used up, hedge losses need cash before the physical deal pays."
   ],
   "rank": "senior",
   "questions": [
@@ -27439,7 +29359,7 @@
      },
      {
       "key": "B",
-      "text": "Cash for the variation margin call"
+      "text": "Cash or collateral for the margin call"
      },
      {
       "key": "C",
@@ -27451,7 +29371,7 @@
      }
     ],
     "answer": "B",
-    "why": "LME Clear calls margin on the hedge long before the physical gain turns into cash.",
+    "why": "The broker's credit line may cover part of it, but a 20% move can blow through the line, and LME Clear wants collateral at once, long before the physical gain turns into cash.",
     "id": "14.4-q10",
     "rank": "senior",
     "point": 4
@@ -27530,10 +29450,10 @@
   "category": 14,
   "keyPoints": [
    "An **LME warrant** is a bearer document of title to one lot of metal in an LME-approved warehouse, held electronically. A short delivers warrants, and the **seller chooses** the brand and location, so buyers may get metal where they do not want it.",
-   "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** means less free metal, so traders watch it daily as a tightness signal.",
+   "**Cancelling** a warrant flags metal for removal; it leaves **live** stock and joins the load-out queue. A rising share of **cancelled warrants** usually means less free metal, but check who cancelled and why: one large holder moving metal off-warrant is not consumer demand. Read it with the LME's warrant and cash position reports.",
    "From 2010 to 2014, warehouses in **Detroit** (Goldman Sachs's Metro) and **Vlissingen** (Glencore's Pacorini) built queues of well over a year while earning rent. Users paid record premiums, and the LME later capped rent and linked load-in to load-out.",
    "Physical metal sells at **LME plus a premium** for location, form and duty status. Key benchmarks: **Rotterdam duty-paid** aluminium, the **US Midwest** premium, Japan's quarterly **MJP**, and China's copper **import (Yangshan) premium**.",
-   "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered.",
+   "Premiums move with **tariffs**, freight and local shortages. US 50% aluminium tariffs pushed the Midwest premium above $1/lb in 2026, while Japan's Q4 2026 premium fell to $255/t as Middle East supply recovered. In copper, US **Section 232** tariffs (50% on semis from 1 August 2025, refined cathode exempt for now, a phased refined tariff flagged for 2027-28) drive the COMEX-LME spread and pull metal into the US.",
    "Hedging removes LME price risk, so the **physical trader's margin sits in the premium**: buy at one premium, sell at a higher one, net of freight, finance and storage. A TA tracks premiums as closely as the LME price."
   ],
   "rank": "senior",
@@ -27598,7 +29518,7 @@
     "options": [
      {
       "key": "A",
-      "text": "A surplus of metal in warehouses"
+      "text": "A surplus of metal in the warehouses"
      },
      {
       "key": "B",
@@ -27606,15 +29526,15 @@
      },
      {
       "key": "C",
-      "text": "A drop in regional premiums"
+      "text": "A drop in regional premiums overall"
      },
      {
       "key": "D",
-      "text": "Less free metal and a tighter market"
+      "text": "Possible tightness; check who cancelled"
      }
     ],
     "answer": "D",
-    "why": "Cancelled metal is leaving, so less is available to deliver.",
+    "why": "Cancelled metal is leaving the deliverable pool, but one holder moving metal can drive it.",
     "id": "14.5-q3",
     "rank": "senior",
     "point": 1
@@ -27881,7 +29801,7 @@
   "title": "Metals case studies",
   "category": 14,
   "keyPoints": [
-   "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled about $3.9bn of that day's trades; English courts later upheld the decision.",
+   "**LME nickel, 2022**: a squeeze on **Tsingshan**'s huge short sent 3M nickel above $100,000/t on 8 March. The LME halted trading for eight days and cancelled all trades done that morning (about $12bn by value according to the court proceedings); English courts upheld the decision (High Court 2023, Court of Appeal October 2024).",
    "**Qingdao, 2014**: Dezheng Resources used fake receipts to pledge the same aluminium and copper to several lenders. Banks faced over $3bn of exposure, and founder **Chen Jihong** was jailed for 23 years in 2018.",
    "**Trafigura, 2023**: containers bought as nickel from companies linked to **Prateek Gupta** held cheaper material. Trafigura booked about $577m; in January 2026 the High Court found fraud and Trafigura can pursue about $500m.",
    "**LME stones, 2023**: inspectors found bags of stones instead of nickel behind nine warrants (about 54 t) owned by JPMorgan at an Access World warehouse in Rotterdam. Even exchange-approved metal needs checking.",
@@ -28046,7 +29966,7 @@
      }
     ],
     "answer": "C",
-    "why": "Elliott and Jane Street lost in 2023 and again on appeal in 2024.",
+    "why": "Elliott and Jane Street lost in the High Court in November 2023 and in the Court of Appeal in October 2024.",
     "id": "14.6-q6",
     "rank": "senior",
     "point": 0
@@ -28163,7 +30083,7 @@
     "type": "tf",
     "prompt": "The LME cancelled nickel trades executed on 8 March 2022.",
     "answer": "True",
-    "why": "It cancelled the day's trades and suspended the market until 16 March.",
+    "why": "It cancelled the trades done that morning, about $12bn by value per the court record, and suspended the market until 16 March.",
     "id": "14.6-q11",
     "rank": "senior",
     "point": 0
@@ -28205,7 +30125,7 @@
      "booking",
      "netting"
     ],
-    "why": "Double financing uses one stock as collateral for several loans.",
+    "why": "Double financing uses one stock as collateral for several loans. Also called double pledging (lesson 12.4).",
     "id": "14.6-q15",
     "rank": "senior",
     "point": 1
@@ -28224,6 +30144,366 @@
     "id": "14.6-q16",
     "rank": "senior",
     "point": 0
+   }
+  ]
+ },
+ {
+  "id": "14.7",
+  "title": "Hedging and pricing metals deals",
+  "category": 14,
+  "keyPoints": [
+   "Most physical metal prices on a **monthly average** of the LME cash settlement price. The hedge must average too: sell LME forwards for the QP month and buy back **1/n each pricing day**, or use **monthly average futures** or an **Asian swap**.",
+   "A **QP option** lets one side declare the pricing month, say M+1 or M+3 after arrival. The declaring side will pick the cheaper or dearer month for itself, so the other side is **short an option** and the desk must value and hedge it; **TAPOs** are the LME's average-price options.",
+   "In concentrates, hedge the **payable metal**, not the contained metal, and adjust when final assays and weights arrive. The **provisional invoice** pays 90 to 95% of provisional value; the final settles the rest after sampling, splitting limits and any **umpire**.",
+   "The LME polices squeezes. Holders of a **dominant position** in nearby warrants and cash must **lend** at capped spreads, daily **warrant and cash banding reports** show concentrations, and **15% daily price limits** apply on all metals since 2022.",
+   "Tariffs split prices. US **Section 232** put 50% on copper semis from 1 August 2025 but exempted cathode, so the **COMEX-LME arb** swung wildly; by November 2026 COMEX was about $85/t under LME. A TA watches the arb as closely as LME spreads."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "A cathode sale prices on the June average of LME cash settlement. How is the hedge usually lifted?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Buy back all of it on the first of June"
+     },
+     {
+      "key": "B",
+      "text": "Leave it open until the final invoice"
+     },
+     {
+      "key": "C",
+      "text": "Buy back 1/n of the tonnage each June pricing day"
+     },
+     {
+      "key": "D",
+      "text": "Buy back all of it on the third Wednesday"
+     }
+    ],
+    "answer": "C",
+    "why": "Lifting an equal slice each day makes the hedge average the same way as the physical price.",
+    "id": "14.7-q1",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "Which LME contract lets you hedge a monthly average in one trade?",
+    "options": [
+     {
+      "key": "A",
+      "text": "A tom-next carry"
+     },
+     {
+      "key": "B",
+      "text": "The 3M outright future"
+     },
+     {
+      "key": "C",
+      "text": "Monthly average futures"
+     },
+     {
+      "key": "D",
+      "text": "A cash-to-3M carry"
+     }
+    ],
+    "answer": "C",
+    "why": "Monthly average futures settle against the month's average, matching average-priced deals.",
+    "id": "14.7-q2",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "What is a TAPO?",
+    "options": [
+     {
+      "key": "A",
+      "text": "An LME option on a monthly average price"
+     },
+     {
+      "key": "B",
+      "text": "A penalty for arsenic in concentrate"
+     },
+     {
+      "key": "C",
+      "text": "A warrant held in a queue"
+     },
+     {
+      "key": "D",
+      "text": "A Japanese quarterly premium"
+     }
+    ],
+    "answer": "A",
+    "why": "Traded Average Price Options suit hedgers whose physical deals price on averages.",
+    "id": "14.7-q3",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "mc",
+    "prompt": "In a concentrate deal, what should the price hedge cover?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The TC amount"
+     },
+     {
+      "key": "B",
+      "text": "The contained metal"
+     },
+     {
+      "key": "C",
+      "text": "The wet weight"
+     },
+     {
+      "key": "D",
+      "text": "The payable metal"
+     }
+    ],
+    "answer": "D",
+    "why": "Only the payable metal earns the LME price, so that is the price exposure.",
+    "id": "14.7-q4",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "What share of provisional value does a provisional invoice usually pay?",
+    "options": [
+     {
+      "key": "A",
+      "text": "90 to 95%"
+     },
+     {
+      "key": "B",
+      "text": "100%"
+     },
+     {
+      "key": "C",
+      "text": "10 to 20%"
+     },
+     {
+      "key": "D",
+      "text": "50%"
+     }
+    ],
+    "answer": "A",
+    "why": "The balance waits for final weights, assays and the QP price.",
+    "id": "14.7-q5",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "mc",
+    "prompt": "Since 2022, what daily price limit applies to LME metals?",
+    "options": [
+     {
+      "key": "A",
+      "text": "50%"
+     },
+     {
+      "key": "B",
+      "text": "None"
+     },
+     {
+      "key": "C",
+      "text": "15%"
+     },
+     {
+      "key": "D",
+      "text": "5%"
+     }
+    ],
+    "answer": "C",
+    "why": "The LME introduced 15% daily limits on all metals after the nickel crisis.",
+    "id": "14.7-q6",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your buyer can declare M+1 or M+3 after arrival. The curve is in steep backwardation. Which month do you expect them to pick?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Neither, they must take M+2"
+     },
+     {
+      "key": "B",
+      "text": "It makes no difference to price"
+     },
+     {
+      "key": "C",
+      "text": "M+3, the cheaper later month"
+     },
+     {
+      "key": "D",
+      "text": "M+1, the dearer nearby month"
+     }
+    ],
+    "answer": "C",
+    "why": "In backwardation later months are cheaper, so a buyer declares the later QP.",
+    "id": "14.7-q7",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "scenario",
+    "prompt": "The final assay lowers payable copper from 2,275 t to 2,250 t. You hedged 2,275 t. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cancel the provisional invoice"
+     },
+     {
+      "key": "B",
+      "text": "Buy back 25 t of the LME hedge"
+     },
+     {
+      "key": "C",
+      "text": "Keep the hedge, assays do not matter"
+     },
+     {
+      "key": "D",
+      "text": "Sell another 25 t on the LME"
+     }
+    ],
+    "answer": "B",
+    "why": "You are now over-hedged by 25 t, so reduce the short.",
+    "id": "14.7-q8",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "scenario",
+    "prompt": "Banding reports show one holder with over 50% of nearby warrants and cash, and spreads are tightening. You must roll a short. What do you raise?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Whether TC/RCs will rise"
+     },
+     {
+      "key": "B",
+      "text": "Squeeze risk and whether lending rules apply"
+     },
+     {
+      "key": "C",
+      "text": "Whether to change the warrant brand"
+     },
+     {
+      "key": "D",
+      "text": "Whether to add more shorts now"
+     }
+    ],
+    "answer": "B",
+    "why": "A dominant holder can squeeze shorts; the LME's lending rules cap how far, but the roll can still be costly.",
+    "id": "14.7-q9",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "scenario",
+    "prompt": "COMEX copper trades well above LME before a tariff decision. Your trader wants to ship cathode to the US. What risk do you flag?",
+    "options": [
+     {
+      "key": "A",
+      "text": "US freight rates may double overnight"
+     },
+     {
+      "key": "B",
+      "text": "The arb can collapse if tariffs change"
+     },
+     {
+      "key": "C",
+      "text": "LME warrants cannot be exported"
+     },
+     {
+      "key": "D",
+      "text": "COMEX copper is only cash-settled"
+     }
+    ],
+    "answer": "B",
+    "why": "In July 2025 exempting cathode wiped out the premium within a day.",
+    "id": "14.7-q10",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "A seller who lets the buyer declare the QP is short an option.",
+    "answer": "True",
+    "why": "The buyer chooses the month that suits them best, at the seller's expense.",
+    "id": "14.7-q11",
+    "rank": "senior",
+    "point": 1
+   },
+   {
+    "type": "tf",
+    "prompt": "Physical metal priced on a monthly average is best hedged with one 3rd-Wednesday prompt and no daily lifting.",
+    "answer": "False",
+    "why": "A single prompt leaves average-price risk; use daily lifting, monthly average futures or swaps.",
+    "id": "14.7-q12",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "tf",
+    "prompt": "Splitting limits and umpire rules can apply to penalty elements as well as payable metal.",
+    "answer": "True",
+    "why": "Contracts set exchange and umpire rules for each element that affects value.",
+    "id": "14.7-q13",
+    "rank": "senior",
+    "point": 2
+   },
+   {
+    "type": "tf",
+    "prompt": "The 2025 US Section 232 copper tariff put 50% on refined cathode from August 2025.",
+    "answer": "False",
+    "why": "The 50% applied to semis; refined cathode was exempted, with a phased tariff only flagged for later.",
+    "id": "14.7-q14",
+    "rank": "senior",
+    "point": 4
+   },
+   {
+    "type": "tf",
+    "prompt": "LME banding reports show how concentrated warrant and cash holdings are.",
+    "answer": "True",
+    "why": "They group holders into size bands, a key squeeze warning.",
+    "id": "14.7-q15",
+    "rank": "senior",
+    "point": 3
+   },
+   {
+    "type": "fill",
+    "prompt": "An OTC swap that settles against an average price is an ____ swap.",
+    "answer": "Asian",
+    "bank": [
+     "Asian",
+     "American",
+     "European",
+     "Bermudan"
+    ],
+    "why": "Asian options and swaps settle on an average, like most physical metal prices.",
+    "id": "14.7-q16",
+    "rank": "senior",
+    "point": 0
+   },
+   {
+    "type": "fill",
+    "prompt": "When assays differ by more than the splitting limit, an ____ lab decides.",
+    "answer": "umpire",
+    "bank": [
+     "umpire",
+     "LME",
+     "insurer",
+     "agent"
+    ],
+    "why": "The umpire's result, or a set rule around it, fixes the final assay.",
+    "id": "14.7-q17",
+    "rank": "senior",
+    "point": 2
    }
   ]
  },
@@ -29287,40 +31567,67 @@
   "category": 15,
   "keyPoints": [
    "**Chokepoints** are narrow sea lanes that carry huge flows. **Hormuz** carried about 20 mb/d of oil before 2026; the Red Sea, Suez, the Turkish Straits and Malacca matter too. A threat moves freight and insurance first.",
-   "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent Brent to a 2026 high of about $112 and triggered a record 400 mb IEA stock release.",
+   "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent physical Dated Brent to a record $144 in April and triggered a record 400 mb IEA stock release.",
    "**Sanctions** on Russia, Iran and Venezuela reroute flows rather than remove them. They create discounts, shadow fleets and screening work for Compliance and Ops on every deal.",
    "**Strikes, accidents and weather** also cut supply. US Gulf hurricanes shut offshore output and refineries; mine accidents and drone attacks on refineries hit metals and products.",
    "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials usually move more than flat price.",
-   "A **risk premium** fades if barrels keep flowing. Prices fall back fast when the feared outage does not happen, so the TA tracks real flows, not headlines."
+   "Know the **price history**: each big shock moved flat price, spreads, physical diffs and freight differently. A **risk premium** fades if barrels keep flowing, and **COT managed-money** data shows how crowded a move is."
   ],
   "rank": "senior",
   "questions": [
    {
     "type": "mc",
-    "prompt": "Roughly how much oil passed through Hormuz each day before 2026?",
+    "prompt": "In April 2026 physical Dated Brent traded far above Brent futures. What did that show?",
     "options": [
      {
       "key": "A",
-      "text": "About 2 mb/d"
+      "text": "Futures traders expected a fast recovery in prices"
      },
      {
       "key": "B",
-      "text": "About 8 mb/d"
+      "text": "Freight had fallen"
      },
      {
       "key": "C",
-      "text": "About 50 mb/d"
+      "text": "The PRA had made an error"
      },
      {
       "key": "D",
-      "text": "About 20 mb/d"
+      "text": "Prompt physical barrels were scarcest"
      }
     ],
     "answer": "D",
-    "why": "About a fifth of world oil consumption went through the strait.",
+    "why": "The shortage was in cargoes available now, so the physical price rose far above paper: $144 against about $110-118.",
     "id": "15.4-q1",
     "rank": "senior",
-    "point": 0
+    "point": 1
+   },
+   {
+    "type": "mc",
+    "prompt": "Which data shows how crowded a speculative position in Brent is?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The EIA weekly stocks report"
+     },
+     {
+      "key": "B",
+      "text": "The Baker Hughes rig count"
+     },
+     {
+      "key": "C",
+      "text": "The OPEC monthly oil report"
+     },
+     {
+      "key": "D",
+      "text": "Commitments of Traders reports"
+     }
+    ],
+    "answer": "D",
+    "why": "CFTC and ICE COT data split open interest by trader type, including managed money.",
+    "id": "15.4-q2",
+    "rank": "senior",
+    "point": 5
    },
    {
     "type": "mc",
@@ -29328,11 +31635,11 @@
     "options": [
      {
       "key": "A",
-      "text": "13 June 2025"
+      "text": "1 May 2026"
      },
      {
       "key": "B",
-      "text": "1 May 2026"
+      "text": "13 June 2025"
      },
      {
       "key": "C",
@@ -29345,7 +31652,7 @@
     ],
     "answer": "D",
     "why": "June 2025 was the earlier 12-day war; 1 May 2026 is when the UAE left OPEC.",
-    "id": "15.4-q2",
+    "id": "15.4-q3",
     "rank": "senior",
     "point": 1
    },
@@ -29355,24 +31662,24 @@
     "options": [
      {
       "key": "A",
-      "text": "172 million barrels"
+      "text": "400 million barrels"
      },
      {
       "key": "B",
-      "text": "60 million barrels"
-     },
-     {
-      "key": "C",
       "text": "1 billion barrels"
      },
      {
+      "key": "C",
+      "text": "60 million barrels"
+     },
+     {
       "key": "D",
-      "text": "400 million barrels"
+      "text": "172 million barrels"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "why": "It was the largest ever. 172 mb was the US share.",
-    "id": "15.4-q3",
+    "id": "15.4-q4",
     "rank": "senior",
     "point": 1
    },
@@ -29382,7 +31689,7 @@
     "options": [
      {
       "key": "A",
-      "text": "East-West line to Yanbu"
+      "text": "Druzhba"
      },
      {
       "key": "B",
@@ -29390,16 +31697,16 @@
      },
      {
       "key": "C",
-      "text": "Habshan to Fujairah"
+      "text": "East-West line to Yanbu"
      },
      {
       "key": "D",
-      "text": "Druzhba"
+      "text": "Habshan to Fujairah"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "why": "Habshan-Fujairah is the UAE's bypass; Kirkuk-Ceyhan carries Iraqi crude to Türkiye.",
-    "id": "15.4-q4",
+    "id": "15.4-q5",
     "rank": "senior",
     "point": 0
    },
@@ -29409,7 +31716,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Lower freight rates"
+      "text": "Reroute them at a discount"
      },
      {
       "key": "B",
@@ -29417,16 +31724,16 @@
      },
      {
       "key": "C",
-      "text": "Reroute them at a discount"
+      "text": "Stop them completely and for good"
      },
      {
       "key": "D",
-      "text": "Stop them completely and for good"
+      "text": "Lower freight rates"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "why": "Sanctioned barrels find new buyers, often via shadow fleets, at wider discounts.",
-    "id": "15.4-q5",
+    "id": "15.4-q6",
     "rank": "senior",
     "point": 2
    },
@@ -29436,24 +31743,24 @@
     "options": [
      {
       "key": "A",
-      "text": "Gulf of Mexico hurricanes"
-     },
-     {
-      "key": "B",
       "text": "Red Sea typhoons"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Monsoon rains in Rotterdam"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Alpine snowfall"
+     },
+     {
+      "key": "D",
+      "text": "Gulf of Mexico hurricanes"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "why": "Atlantic hurricanes shut offshore platforms, refineries and export docks.",
-    "id": "15.4-q6",
+    "id": "15.4-q7",
     "rank": "senior",
     "point": 3
    },
@@ -29463,24 +31770,24 @@
     "options": [
      {
       "key": "A",
-      "text": "Buy Brent futures for the book"
-     },
-     {
-      "key": "B",
       "text": "Cancel all open contracts"
      },
      {
+      "key": "B",
+      "text": "Buy Brent futures for the book"
+     },
+     {
       "key": "C",
-      "text": "Wait for the evening news"
+      "text": "Check our ships in the area"
      },
      {
       "key": "D",
-      "text": "Check our ships in the area"
+      "text": "Wait for the evening news"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "why": "Safety and exposure come first: where are our vessels and cargoes?",
-    "id": "15.4-q7",
+    "id": "15.4-q8",
     "rank": "senior",
     "point": 4
    },
@@ -29490,11 +31797,11 @@
     "options": [
      {
       "key": "A",
-      "text": "LME aluminium warehouse stocks"
+      "text": "Chinese import quotas"
      },
      {
       "key": "B",
-      "text": "Chinese import quotas"
+      "text": "Saudi official prices"
      },
      {
       "key": "C",
@@ -29502,12 +31809,12 @@
      },
      {
       "key": "D",
-      "text": "Saudi official prices"
+      "text": "LME aluminium warehouse stocks"
      }
     ],
     "answer": "C",
     "why": "Closures cut products supply and delay loadings; cracks and Gulf Coast differentials move.",
-    "id": "15.4-q8",
+    "id": "15.4-q9",
     "rank": "senior",
     "point": 3
    },
@@ -29534,7 +31841,7 @@
     ],
     "answer": "C",
     "why": "Whether FM applies depends on the clause wording and notice rules.",
-    "id": "15.4-q9",
+    "id": "15.4-q10",
     "rank": "senior",
     "point": 4
    },
@@ -29544,7 +31851,7 @@
     "options": [
      {
       "key": "A",
-      "text": "OPEC+ to cut output"
+      "text": "Prices to rise further"
      },
      {
       "key": "B",
@@ -29556,12 +31863,12 @@
      },
      {
       "key": "D",
-      "text": "Prices to rise further"
+      "text": "OPEC+ to cut output"
      }
     ],
     "answer": "C",
     "why": "If barrels keep moving, the premium built on fear tends to come out.",
-    "id": "15.4-q10",
+    "id": "15.4-q11",
     "rank": "senior",
     "point": 5
    },
@@ -29570,7 +31877,7 @@
     "prompt": "A chokepoint threat often moves freight and insurance before it moves supply.",
     "answer": "True",
     "why": "Owners demand more, insurers raise war-risk premiums, and some ships wait.",
-    "id": "15.4-q11",
+    "id": "15.4-q12",
     "rank": "senior",
     "point": 0
    },
@@ -29579,7 +31886,7 @@
     "prompt": "Sanctions on a producer always remove its barrels from the world market.",
     "answer": "False",
     "why": "They usually reroute barrels to buyers willing to take them at a discount.",
-    "id": "15.4-q12",
+    "id": "15.4-q13",
     "rank": "senior",
     "point": 2
    },
@@ -29588,7 +31895,7 @@
     "prompt": "On a disruption day, prompt spreads often move more than flat price.",
     "answer": "True",
     "why": "The shortage is immediate, so the prompt tightens most.",
-    "id": "15.4-q13",
+    "id": "15.4-q14",
     "rank": "senior",
     "point": 4
    },
@@ -29597,7 +31904,7 @@
     "prompt": "Gulf spare capacity can always replace a Hormuz outage.",
     "answer": "False",
     "why": "Most of it sits behind the strait and needs the same route.",
-    "id": "15.4-q14",
+    "id": "15.4-q15",
     "rank": "senior",
     "point": 0
    },
@@ -29612,7 +31919,7 @@
      "free"
     ],
     "why": "Force majeure clauses set what counts and how to give notice.",
-    "id": "15.4-q15",
+    "id": "15.4-q16",
     "rank": "senior",
     "point": 4
    },
@@ -29627,7 +31934,7 @@
      "Malacca"
     ],
     "why": "Houthi attacks there since late 2023 pushed many ships round the Cape.",
-    "id": "15.4-q16",
+    "id": "15.4-q17",
     "rank": "senior",
     "point": 0
    }
@@ -29900,19 +32207,19 @@
      },
      {
       "key": "B",
-      "text": "Long West Coast gasoline imports"
+      "text": "Long West Coast gasoline cracks"
      },
      {
       "key": "C",
-      "text": "Short Asian LNG"
+      "text": "Long US Gulf natural gas"
      },
      {
       "key": "D",
-      "text": "Long US Gulf crude"
+      "text": "Short Asian gasoline cracks"
      }
     ],
     "answer": "B",
-    "why": "Less local refining means more imports; Asian and Gulf Coast refiners can supply it.",
+    "why": "Less local refining tightens California gasoline. Imports from Asia and the Gulf Coast must be pulled in, so local cracks firm.",
     "id": "15.5-q10",
     "rank": "senior",
     "point": 2
@@ -29991,8 +32298,8 @@
   "category": 16,
   "keyPoints": [
    "**Vitol** was founded in Rotterdam in 1966 and is owned by about 600 of its staff. It is the largest independent energy trader: about 8 mb/d of crude and products and $343bn of turnover in 2025.",
-   "Vitol also owns **assets**: about 1.2 mb/d of refining, more than 10,000 service stations, upstream output and power plants. Profit fell to about $4.2bn in 2025 from about $8bn, then rebounded in 2026.",
-   "**Mercuria** was founded in Geneva in 2004 by **Marco Dunand and Daniel Jaeggi** and is partner-owned. Turnover is about $130bn; it earned $1.43bn in 2025 and is pushing into **metals, LNG and shipping**.",
+   "Vitol also owns **assets**: about 1.2 mb/d of refining, more than 10,000 service stations, upstream output and power plants. Profit fell to about $4.2bn in 2025 (company filings) from about $8bn; war volatility in 2026 is expected to lift it again.",
+   "**Mercuria** was founded in Geneva in 2004 by **Marco Dunand and Daniel Jaeggi** and is partner-owned. Its financial year now ends in September, and it is pushing into **metals, LNG and shipping**.",
    "Mercuria grows by deals: it bought JPMorgan's physical commodities business in 2014, set up an Indian venture with Tata, and lends to producers through prepayments. It now keeps profits to build equity.",
    "Both are trader-led and lean, with big Geneva, London, Houston and Singapore desks. They hire graduates into analyst and operator roles. Vitol settled US bribery charges in 2020, so Compliance is central."
   ],
@@ -30239,34 +32546,34 @@
     "why": "Dislocations create price gaps that a physical network can capture.",
     "id": "16.1-q9",
     "rank": "senior",
-    "point": 2
+    "point": 1
    },
    {
     "type": "scenario",
-    "prompt": "A recruiter says Vitol's early-careers route in London is called Commercial Analyst. What does that tell you?",
+    "prompt": "An interviewer asks why houses like Vitol earn more when time spreads are steep. What do you say?",
     "options": [
      {
       "key": "A",
-      "text": "Vitol has no graduate route"
+      "text": "Exchanges cut margin requirements"
      },
      {
       "key": "B",
-      "text": "Apply to the analyst stream"
+      "text": "Storage and logistics capture the spread"
      },
      {
       "key": "C",
-      "text": "Vitol only hires traders"
+      "text": "Steep spreads cut freight costs"
      },
      {
       "key": "D",
-      "text": "Apply only via Geneva"
+      "text": "Flat price always rises with them"
      }
     ],
     "answer": "B",
-    "why": "Read each firm's own programme names and apply to the right stream.",
+    "why": "With tanks and ships a house can store in contango or release stock into backwardation, earning the spread.",
     "id": "16.1-q10",
     "rank": "senior",
-    "point": 4
+    "point": 0
    },
    {
     "type": "tf",
@@ -30341,7 +32648,7 @@
   "title": "Trafigura and Glencore",
   "category": 16,
   "keyPoints": [
-   "**Trafigura** was founded in 1993 by Claude Dauphin and partners and is owned by its employees. Its year ends on 30 September; in FY2025 it earned $2.7bn on about 7.6 mb/d of oil and gas.",
+   "**Trafigura** was founded in 1993 by Claude Dauphin and partners and is owned by its employees. Its year ends on 30 September; in FY2025 it earned $2.7bn on about 7.6 mb/d of oil and petroleum products.",
    "In the six months to March 2026 Trafigura made a **record $4.1bn** as war disrupted flows. It owns **Nyrstar** smelters and terminals and is led by **Richard Holtum**.",
    "Trafigura has had costly failures: a Mongolia fraud of about $1.1bn, a nickel fraud, and a **2025 Swiss bribery conviction** over Angola. The lesson for new staff: controls and documents matter.",
    "**Glencore** began in 1974 as Marc Rich + Co. It is a **listed miner with a marketing arm**, based in Baar, Switzerland, with its oil desk in London. Rio Tinto merger talks ended in February 2026.",
@@ -31203,7 +33510,7 @@
      },
      {
       "key": "C",
-      "text": "They hire only people with PhDs"
+      "text": "They only hire from Swiss universities"
      },
      {
       "key": "D",
@@ -31307,11 +33614,11 @@
      },
      {
       "key": "B",
-      "text": "Less compliance"
+      "text": "Higher starting pay than the majors"
      },
      {
       "key": "C",
-      "text": "No need to learn Excel"
+      "text": "A shorter working week"
      },
      {
       "key": "D",

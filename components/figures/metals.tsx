@@ -126,14 +126,34 @@ function Nickel2022() {
       <Curve pts={[[160, y(48)], [185, y(101)]]} color={R} />
       <Curve pts={[[185, y(101)], [200, y(80)]]} color={R} dash />
       <line x1={200} y1={y(0)} x2={200} y2={y(105)} stroke={B} strokeWidth="1" strokeDasharray="3 3" />
-      <T x={204} y={y(90)} anchor="start" fill={B} size={8}>8 Mar: trading</T>
-      <T x={204} y={y(80)} anchor="start" fill={B} size={8}>halted, trades</T>
-      <T x={204} y={y(70)} anchor="start" fill={B} size={8}>cancelled</T>
-      <T x={176} y={y(95)} anchor="end" fill={R} size={8}>above $100k</T>
+      <T x={210} y={y(72)} anchor="start" fill={B} size={8}>8 Mar: trading</T>
+      <T x={210} y={y(62)} anchor="start" fill={B} size={8}>halted, trades</T>
+      <T x={210} y={y(52)} anchor="start" fill={B} size={8}>cancelled</T>
+      <T x={170} y={y(98)} anchor="end" fill={R} size={8}>above $100k</T>
       <T x={156} y={y(56)} anchor="end" size={8}>7 Mar ~$48k</T>
       <T x={40} y={y(-11)} anchor="start" size={8}>late Feb</T>
       <T x={160} y={y(-11)} size={8}>7 Mar</T>
       <T x={290} y={y(-11)} anchor="end" size={8}>reopened 16 Mar</T>
+    </svg>
+  );
+}
+
+function AvgHedge() {
+  const days = Array.from({ length: 20 }, (_, i) => i);
+  return (
+    <svg viewBox="0 0 300 125">
+      <T x={150} y={12} fill={C} size={9}>Short hedge left open through the QP month</T>
+      <line x1={36} y1={95} x2={292} y2={95} stroke={D} strokeWidth="1" />
+      {days.map((i) => {
+        const h = ((20 - i) / 20) * 64;
+        return <rect key={i} x={50 + i * 12} y={95 - h} width={8} height={h} fill={i === 0 ? B : C} opacity={i === 0 ? 1 : 0.7} />;
+      })}
+      <T x={34} y={34} anchor="end" size={8}>100%</T>
+      <T x={34} y={95} anchor="end" size={8}>0</T>
+      <T x={54} y={26} anchor="start" fill={B} size={8}>Sold before the QP</T>
+      <T x={290} y={50} anchor="end" size={8}>Buy back 1/20 each day</T>
+      <T x={170} y={108} size={8}>Pricing days 1 to 20</T>
+      <T x={150} y={121} size={8}>Hedge averages like the physical price</T>
     </svg>
   );
 }
@@ -147,4 +167,5 @@ export const FIGURES_METALS: Record<string, () => React.ReactElement> = {
   'metals-prompt-dates': PromptDates,
   'metals-warrant-queue': WarrantQueue,
   'metals-nickel-2022': Nickel2022,
+  'metals-avg-hedge': AvgHedge,
 };

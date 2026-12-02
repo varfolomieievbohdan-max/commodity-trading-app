@@ -1186,11 +1186,11 @@
   },
   {
    "type": "mc",
-   "prompt": "What is an umpire in a concentrate sale?",
+   "prompt": "In a concentrate sale, the umpire is:",
    "options": [
     {
      "key": "A",
-     "text": "A lab whose assay settles a disputed result"
+     "text": "A third lab whose assay helps set the final figure"
     },
     {
      "key": "B",
@@ -1206,56 +1206,274 @@
     }
    ],
    "answer": "A",
-   "why": "When the two assays differ beyond the splitting limit, the umpire's result decides."
+   "why": "The umpire is used when the two parties' assays differ by more than the splitting limit. The contract sets how its result is applied."
   },
   {
    "type": "mc",
-   "prompt": "Why do inspectors keep retained samples?",
+   "prompt": "OBQ means:",
    "options": [
     {
      "key": "A",
-     "text": "To settle any later quality dispute"
+     "text": "Oil and water on board before loading"
     },
     {
      "key": "B",
-     "text": "To blend into the next cargo"
+     "text": "Oil left on board after discharge"
     },
     {
      "key": "C",
-     "text": "To send to the price agency"
+     "text": "The ship's average ship-to-shore ratio"
     },
     {
      "key": "D",
-     "text": "To use as the vessel's fuel"
+     "text": "Cargo lost to evaporation on the voyage"
     }
    ],
    "answer": "A",
-   "why": "Sealed samples let both sides retest the cargo as it was at loading."
+   "why": "OBQ is measured before loading and taken out of the ship's figure. Oil left after discharge is ROB."
   },
   {
    "type": "mc",
-   "prompt": "In-transit loss is the gap between:",
+   "prompt": "An automatic line sampler at the manifold takes small grabs:",
    "options": [
     {
      "key": "A",
-     "text": "The B/L quantity and the outturn"
+     "text": "In step with the flow through the transfer"
     },
     {
      "key": "B",
-     "text": "The ship figure and the VEF"
+     "text": "Only from the first foot of the shore tank"
     },
     {
      "key": "C",
-     "text": "The shore figure and the invoice"
+     "text": "Only from the top of each ship's tank"
     },
     {
      "key": "D",
-     "text": "The laycan and the arrival date"
+     "text": "Once the cargo has been fully discharged"
     }
    ],
    "answer": "A",
-   "why": "It is what goes missing between loading and discharge."
+   "why": "Flow-proportional sampling gives one sample that represents the whole parcel."
   },
+  {
+   "type": "mc",
+   "prompt": "Free water in a tank is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Water lying as a separate layer under the oil"
+    },
+    {
+     "key": "B",
+     "text": "Water held in suspension within the oil"
+    },
+    {
+     "key": "C",
+     "text": "Water used to wash the tanks before loading"
+    },
+    {
+     "key": "D",
+     "text": "Ballast water in the ship's segregated tanks"
+    }
+   ],
+   "answer": "A",
+   "why": "Free water is gauged separately. Suspended water is part of BS&W, found by lab test."
+  },
+  {
+   "type": "mc",
+   "prompt": "Crude is usually invoiced on net standard volume, which:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excludes water and sediment, corrected to 60°F"
+    },
+    {
+     "key": "B",
+     "text": "Includes free water and sediment at tank temperature"
+    },
+    {
+     "key": "C",
+     "text": "Adds the ship's OBQ to the shore quantity"
+    },
+    {
+     "key": "D",
+     "text": "Uses the ship's figure before the VEF"
+    }
+   ],
+   "answer": "A",
+   "why": "Buyers pay only for dry oil at a standard temperature."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. At loading, the ship's figure after OBQ and VEF is 0.6% below shore. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have a letter of protest issued before sailing"
+    },
+    {
+     "key": "B",
+     "text": "Accept it and fix it at discharge"
+    },
+    {
+     "key": "C",
+     "text": "Change the B/L to show the ship's lower figure"
+    },
+    {
+     "key": "D",
+     "text": "Ask the master to re-measure at sea"
+    }
+   ],
+   "answer": "A",
+   "why": "A protest records the gap at the time and protects a later quantity claim."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. The net outturn is 0.3% below the B/L and the contract allows 0.5%. What do you tell the trader?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No claim, the loss is inside the allowance"
+    },
+    {
+     "key": "B",
+     "text": "Claim the full 0.3% from the seller"
+    },
+    {
+     "key": "C",
+     "text": "Claim the full 0.5% allowance as the contract figure"
+    },
+    {
+     "key": "D",
+     "text": "Claim against the ship's P&I club"
+    }
+   ],
+   "answer": "A",
+   "why": "Only the part above the allowance can be claimed."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the TA. Seller's assay is Cu 28.10%, buyer's 27.85%, the splitting limit 0.20%, and the umpire finds 27.95%. The contract uses the umpire figure if it falls between the two. What is the final figure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "27.95%, the umpire's figure"
+    },
+    {
+     "key": "B",
+     "text": "28.10%, the seller's figure"
+    },
+    {
+     "key": "C",
+     "text": "27.85%, the buyer's figure"
+    },
+    {
+     "key": "D",
+     "text": "27.975%, the mean of both parties"
+    }
+   ],
+   "answer": "A",
+   "why": "The 0.25% gap is above the limit, so the umpire is used, and 27.95% lies between the two results."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. After discharge the surveyor finds 800 bbl of pumpable oil remaining on board. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Protest and press the ship to pump it ashore"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, since ROB never counts as cargo"
+    },
+    {
+     "key": "C",
+     "text": "Add it to the B/L quantity as extra cargo"
+    },
+    {
+     "key": "D",
+     "text": "Deduct it from the ship's VEF calculation"
+    }
+   ],
+   "answer": "A",
+   "why": "Pumpable ROB is cargo the receiver has paid for. Protest at once to keep the claim against the owner."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A ship that last carried diesel is loading jet fuel. What does the first-foot sample check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That the first cargo in the tanks is clean"
+    },
+    {
+     "key": "B",
+     "text": "That the shore tank has no free water"
+    },
+    {
+     "key": "C",
+     "text": "That the ship's VEF is still valid"
+    },
+    {
+     "key": "D",
+     "text": "That the B/L matches the shore figure"
+    }
+   ],
+   "answer": "A",
+   "why": "Loading stops after the first foot so a lab can confirm the tanks have not contaminated the jet."
+  },
+  {
+   "type": "tf",
+   "prompt": "The contract decides which inspection result is final and binding.",
+   "answer": "True",
+   "why": "Often it is the load port result. Always read the inspection clause."
+  },
+  {
+   "type": "tf",
+   "prompt": "Any difference between ship and shore figures is a loss the seller must pay for.",
+   "answer": "False",
+   "why": "The ship's figure is first corrected for OBQ and VEF, and small gaps are normal measurement tolerance."
+  },
+  {
+   "type": "tf",
+   "prompt": "ROB is measured after discharge.",
+   "answer": "True",
+   "why": "Remaining on board shows whether the ship delivered all the cargo it could."
+  },
+  {
+   "type": "tf",
+   "prompt": "Free water found in the ship's tanks is paid for as cargo.",
+   "answer": "False",
+   "why": "Free water and BS&W are deducted to reach the net quantity the buyer pays for."
+  },
+  {
+   "type": "fill",
+   "prompt": "The quantity measured at the discharge port is the ____.",
+   "answer": "outturn",
+   "bank": [
+    "outturn",
+    "laycan",
+    "heel",
+    "freight"
+   ],
+   "why": "Comparing the net outturn with the B/L figure shows the in-transit loss."
+  },
+  {
+   "type": "fill",
+   "prompt": "If two assays differ by more than the splitting limit, an ____ lab is used.",
+   "answer": "umpire",
+   "bank": [
+    "umpire",
+    "agent",
+    "owner",
+    "issuing"
+   ],
+   "why": "The contract then sets how the umpire's result fixes the final figure."
+  }
+ ],
+ "10.6": [
   {
    "type": "mc",
    "prompt": "In blending, giveaway means:",
@@ -1305,80 +1523,104 @@
    "why": "Rules in the EU, US and many importing countries limit components and final quality."
   },
   {
-   "type": "scenario",
-   "prompt": "You are the operator. At loading, the ship's figure after VEF is 0.6% below shore. What do you do?",
+   "type": "mc",
+   "prompt": "ISO 8217 is the standard for:",
    "options": [
     {
      "key": "A",
-     "text": "Have a letter of protest issued before sailing"
+     "text": "Marine fuels sold as bunkers"
     },
     {
      "key": "B",
-     "text": "Accept it and fix it at discharge"
+     "text": "European road diesel"
     },
     {
      "key": "C",
-     "text": "Change the B/L to show the ship's lower figure"
+     "text": "International jet fuel"
     },
     {
      "key": "D",
-     "text": "Ask the master to re-measure at sea"
+     "text": "LNG cargo measurement"
     }
    ],
    "answer": "A",
-   "why": "A protest records the gap at the time and protects a later quantity claim."
+   "why": "EN 590 is road diesel; DEF STAN 91-091 and ASTM D1655 cover jet."
   },
   {
-   "type": "scenario",
-   "prompt": "You are the operator. The outturn is 0.3% below the B/L and the contract allows 0.5%. What do you tell the trader?",
+   "type": "mc",
+   "prompt": "The 2024 edition of ISO 8217 allows:",
    "options": [
     {
      "key": "A",
-     "text": "No claim, the loss is inside the allowance"
+     "text": "Distillate grades with up to 100% FAME"
     },
     {
      "key": "B",
-     "text": "Claim the full 0.3% from the seller"
+     "text": "Residual fuel with no viscosity limits"
     },
     {
      "key": "C",
-     "text": "Claim the full 0.5% allowance as the contract figure"
+     "text": "Bunkers with no stability testing"
     },
     {
      "key": "D",
-     "text": "Claim against the ship's P&I club"
+     "text": "Sulphur up to 1% outside ECAs"
     }
    ],
    "answer": "A",
-   "why": "Only the part above the allowance can be claimed."
+   "why": "New DF grades can be pure FAME; bio-residual blends got their own table."
   },
   {
-   "type": "scenario",
-   "prompt": "You are the TA. Seller's assay is Cu 28.10%, buyer's is 27.85%, and the splitting limit is 0.20%. What happens next?",
+   "type": "mc",
+   "prompt": "B24 marine fuel is:",
    "options": [
     {
      "key": "A",
-     "text": "The umpire sample goes to the umpire lab"
+     "text": "24% biodiesel blended into fuel oil"
     },
     {
      "key": "B",
-     "text": "The figures are averaged at 27.975%"
+     "text": "Fuel oil with 0.24% sulphur"
     },
     {
      "key": "C",
-     "text": "The seller's figure is final"
+     "text": "A grade with a viscosity of 24 cSt"
     },
     {
      "key": "D",
-     "text": "The buyer's figure is final"
+     "text": "Fuel approved for 24 months' storage"
     }
    ],
    "answer": "A",
-   "why": "The gap of 0.25% is above the limit, so neither figure stands and the umpire decides."
+   "why": "The number is the share of biodiesel in the blend."
+  },
+  {
+   "type": "mc",
+   "prompt": "How long must the sealed MARPOL bunker sample be kept on board?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At least 12 months"
+    },
+    {
+     "key": "B",
+     "text": "At least 30 days"
+    },
+    {
+     "key": "C",
+     "text": "At least 3 years"
+    },
+    {
+     "key": "D",
+     "text": "Until the next bunkering"
+    }
+   ],
+   "answer": "A",
+   "why": "The BDN is kept for three years; the MARPOL sample for at least 12 months."
   },
   {
    "type": "scenario",
-   "prompt": "You are the TA. A blend can use a cheap component that meets the spec but is known to cause engine problems. What do you advise?",
+   "prompt": "You are the TA. A blend could use a cheap component that meets the spec but is known to cause engine problems. What do you advise?",
    "options": [
     {
      "key": "A",
@@ -1401,16 +1643,76 @@
    "why": "The Singapore case shows that one bad component can damage hundreds of ships and a firm's licence."
   },
   {
-   "type": "tf",
-   "prompt": "The contract decides which inspection result is final and binding.",
-   "answer": "True",
-   "why": "Often it is the load port result. Always read the inspection clause."
+   "type": "scenario",
+   "prompt": "You are the TA. Component A is 0.30% sulphur, B is 1.00%, and the target is 0.50%. What is the most B the blend can take?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 29%"
+    },
+    {
+     "key": "B",
+     "text": "About 50%"
+    },
+    {
+     "key": "C",
+     "text": "About 20%"
+    },
+    {
+     "key": "D",
+     "text": "About 71%"
+    }
+   ],
+   "answer": "A",
+   "why": "(0.50 − 0.30) ÷ (1.00 − 0.30) = 28.6%. 71% is the share of A."
   },
   {
-   "type": "tf",
-   "prompt": "Any difference between ship and shore figures is a loss the seller must pay for.",
-   "answer": "False",
-   "why": "Ship figures are first adjusted by the VEF, and small gaps are normal measurement tolerance."
+   "type": "scenario",
+   "prompt": "You are the operator. A ship reports engine trouble after bunkering and the owner claims the fuel was off-spec. What evidence decides it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tests on the samples sealed at delivery"
+    },
+    {
+     "key": "B",
+     "text": "A sample drawn from the engine weeks later"
+    },
+    {
+     "key": "C",
+     "text": "The price paid against the market"
+    },
+    {
+     "key": "D",
+     "text": "The supplier's general sales brochure"
+    }
+   ],
+   "answer": "A",
+   "why": "Samples drawn and sealed at the time of delivery show what the supplier actually delivered."
+  },
+  {
+   "type": "scenario",
+   "prompt": "You are the operator. A B30 cargo will be stored for months and then shipped to a cold port. What do you check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oxidation stability and cold flow"
+    },
+    {
+     "key": "B",
+     "text": "Octane and vapour pressure"
+    },
+    {
+     "key": "C",
+     "text": "Wobbe index and GCV"
+    },
+    {
+     "key": "D",
+     "text": "Freezing point to Jet A-1 limits"
+    }
+   ],
+   "answer": "A",
+   "why": "FAME degrades in storage and can wax in the cold, so these are the key risks."
   },
   {
    "type": "tf",
@@ -1420,33 +1722,45 @@
   },
   {
    "type": "tf",
-   "prompt": "Once a cargo is outside the EU, any fuel can legally be blended for export.",
+   "prompt": "Once a cargo leaves the EU, any fuel can legally be blended for export.",
    "answer": "False",
-   "why": "The Netherlands has a policy rule for fuel exported to West Africa, and importers set their own standards too."
+   "why": "Importing countries set their own specs (ECOWAS caps diesel and gasoline sulphur at 50 ppm), and Dutch inspectors check fuel blended in ARA for export."
+  },
+  {
+   "type": "tf",
+   "prompt": "ISO 8217:2024 limits organic chlorides in marine fuel.",
+   "answer": "True",
+   "why": "It caps them at 50 ppm and requires fuel to be free of inorganic acids."
+  },
+  {
+   "type": "tf",
+   "prompt": "FAME is more stable in long storage than fossil fuel.",
+   "answer": "False",
+   "why": "Biodiesel oxidises and attracts water more easily, so storage time matters."
   },
   {
    "type": "fill",
-   "prompt": "The quantity measured at the discharge port is the ____.",
-   "answer": "outturn",
+   "prompt": "Quality above the spec that the buyer does not pay for is ____.",
+   "answer": "giveaway",
    "bank": [
+    "giveaway",
+    "premium",
     "outturn",
-    "laycan",
-    "heel",
-    "freight"
+    "contango"
    ],
-   "why": "Comparing outturn with the B/L figure shows the in-transit loss."
+   "why": "Minimising giveaway is the point of blending."
   },
   {
    "type": "fill",
-   "prompt": "If two assays differ by more than the splitting limit, an ____ lab decides.",
-   "answer": "umpire",
+   "prompt": "The supplier's document recording a bunker delivery is the bunker delivery ____.",
+   "answer": "note",
    "bank": [
-    "umpire",
-    "agent",
-    "owner",
-    "issuing"
+    "note",
+    "receipt",
+    "order",
+    "warrant"
    ],
-   "why": "The umpire's result is final for the disputed element."
+   "why": "The BDN is kept on board for three years."
   }
  ]
 }

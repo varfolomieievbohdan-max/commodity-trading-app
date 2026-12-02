@@ -118,26 +118,30 @@ function ShipMetalStorage() {
 
 /* 9.5: schematic of the main oil chokepoints, flows in million b/d (EIA, 1H 2025). */
 function ShipChokepoints() {
-  const dot = (x: number, y: number, c = B) => <circle cx={x} cy={y} r={3} fill={c} />;
+  const rows: [string, number, string][] = [
+    ['Malacca', 23.2, 'Asia-bound'],
+    ['Hormuz', 20.9, 'Gulf exit'],
+    ['Cape of Good Hope', 9.1, 'the long way'],
+    ['Suez + SUMED', 4.9, 'to Europe'],
+    ['Bab el-Mandeb', 4.2, 'Red Sea'],
+    ['Turkish Straits', 3.7, 'Black Sea'],
+  ];
   return (
-    <svg viewBox="0 0 300 140">
-      <Curve pts={[[188, 58], [150, 78], [118, 88], [100, 50], [40, 28]]} color={C} />
-      <Curve pts={[[188, 58], [235, 92], [282, 46]]} color={C} />
-      <Curve pts={[[118, 88], [92, 126], [30, 120], [22, 40]]} color={M} dash />
-      {dot(188, 58)}
-      {dot(118, 88)}
-      {dot(100, 50)}
-      {dot(235, 92)}
-      {dot(98, 22)}
-      <T x={40} y={20} fill={C} size={8}>Europe</T>
-      <T x={296} y={38} anchor="end" fill={C} size={8}>East Asia</T>
-      <T x={204} y={50} anchor="start" fill={B} size={8}>Hormuz 20.9</T>
-      <T x={296} y={106} anchor="end" fill={B} size={8}>Malacca 23.2</T>
-      <T x={108} y={50} anchor="start" fill={B} size={8}>Suez+SUMED 4.9</T>
-      <T x={128} y={98} anchor="start" fill={B} size={8}>Bab el-Mandeb 4.2</T>
-      <T x={106} y={20} anchor="start" fill={B} size={8}>Turkish Straits 3.7</T>
-      <T x={58} y={112} fill={M} size={8}>Cape 9.1</T>
-      <T x={208} y={128} size={8}>Oil, million b/d, 1H 2025 (EIA)</T>
+    <svg viewBox="0 0 300 158">
+      <T x={150} y={12} fill={C}>Oil through each chokepoint, million b/d</T>
+      {rows.map(([n, v, sub], i) => {
+        const y = 24 + i * 19;
+        const hi = n === 'Hormuz' || n === 'Bab el-Mandeb';
+        return (
+          <g key={n}>
+            <T x={104} y={y + 10} anchor="end" size={8.5} fill={C}>{n}</T>
+            <rect x={110} y={y + 2} width={v * 6.6} height={10} fill={hi ? '#2A1512' : '#1C1A12'} stroke={hi ? R : B} strokeWidth="1" />
+            <T x={114 + v * 6.6} y={y + 10} anchor="start" size={8} fill={hi ? R : B}>{`${v}`}</T>
+            <T x={104} y={y + 18} anchor="end" size={6.5}>{sub}</T>
+          </g>
+        );
+      })}
+      <T x={150} y={154} size={7.5}>1H 2025, EIA. Red: closed or at risk in the 2026 war</T>
     </svg>
   );
 }

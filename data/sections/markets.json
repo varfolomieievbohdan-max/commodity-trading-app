@@ -51,8 +51,8 @@
     "3": {
      "kind": "case",
      "title": "Surplus shows up in Dated first",
-     "body": "In early November 2026 Brent fell about 16% in a week as Gulf flows recovered and analysts saw a renewed surplus of about 1.4 mb/d. Physical Dated Brent fell below nearby futures, the classic sign of a looser prompt market.",
-     "source": "Reuters, November 2026"
+     "body": "In November 2026 Brent fell about 18% as Gulf flows recovered to about 75-85% of pre-war levels and the IEA saw a Q4 surplus of about 1.7 mb/d. Physical Dated Brent weakened against nearby futures, the classic sign of a looser prompt market.",
+     "source": "IEA Oil Market Report and Reuters, November 2026"
     },
     "4": {
      "kind": "math",
@@ -429,7 +429,7 @@
      "kind": "case",
      "title": "Spare capacity in the wrong place",
      "body": "After the US-Israeli war on Iran began on 28 February 2026, Hormuz was effectively closed to about 20 mb/d of oil. Gulf spare capacity could not reach the market; only pipelines to Yanbu and Fujairah bypassed the strait.",
-     "source": "IMF and Al Majalla, 2026"
+     "source": "IEA Oil Market Report, 2026"
     },
     "4": {
      "kind": "number",
@@ -1132,11 +1132,11 @@
    "category": 15,
    "keyPoints": [
     "**Chokepoints** are narrow sea lanes that carry huge flows. **Hormuz** carried about 20 mb/d of oil before 2026; the Red Sea, Suez, the Turkish Straits and Malacca matter too. A threat moves freight and insurance first.",
-    "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent Brent to a 2026 high of about $112 and triggered a record 400 mb IEA stock release.",
+    "**War** can remove supply overnight. The US-Israeli war on Iran from 28 February 2026 effectively closed Hormuz, sent physical Dated Brent to a record $144 in April and triggered a record 400 mb IEA stock release.",
     "**Sanctions** on Russia, Iran and Venezuela reroute flows rather than remove them. They create discounts, shadow fleets and screening work for Compliance and Ops on every deal.",
     "**Strikes, accidents and weather** also cut supply. US Gulf hurricanes shut offshore output and refineries; mine accidents and drone attacks on refineries hit metals and products.",
     "On the day, the desk checks **exposure** first: positions, ships near the area, contract clauses such as **force majeure**, and freight. Prompt spreads and differentials usually move more than flat price.",
-    "A **risk premium** fades if barrels keep flowing. Prices fall back fast when the feared outage does not happen, so the TA tracks real flows, not headlines."
+    "Know the **price history**: each big shock moved flat price, spreads, physical diffs and freight differently. A **risk premium** fades if barrels keep flowing, and **COT managed-money** data shows how crowded a move is."
    ],
    "cards": {
     "0": {
@@ -1148,8 +1148,8 @@
     "1": {
      "kind": "case",
      "title": "The 2026 Hormuz shock",
-     "body": "Strikes on Iran began on 28 February 2026. Brent jumped up to 13% to $86 on 2 March and peaked at $112.19 on 20 March. On 11 March IEA members agreed a record 400 mb stock release, and QatarEnergy later declared force majeure on some LNG contracts.",
-     "source": "IEA, Al Jazeera, Fortune, 2026"
+     "body": "The Iran war began on 28 February 2026 and Hormuz flows fell from about 20 mb/d to an average of 2.7 mb/d in March to May. Physical Dated Brent hit a record $144.42/bbl on 7 April. Front-month Brent futures peaked lower, settling at about $118 on 29 April and briefly touching $126 the next day, because the shortage was in prompt physical barrels. As Gulf flows recovered, Brent fell about 18% in November 2026 to the mid-$90s.",
+     "source": "IEA, S&P Global Platts and Reuters, 2026"
     },
     "2": {
      "kind": "case",
@@ -1192,36 +1192,81 @@
      "body": "Illustrative. Facts first, opinions later."
     },
     "5": {
-     "kind": "case",
-     "title": "The premium that faded",
-     "body": "When Israel struck Iran in June 2025, Brent jumped sharply. Oil kept flowing through Hormuz, and after the ceasefire on 24 June prices fell back below their pre-war level within days.",
-     "source": "Reuters, June 2025"
+     "kind": "table",
+     "title": "Past shocks and what moved",
+     "rows": [
+      [
+       "2008",
+       "Brent near $147 in July, below $40 by December; deep contango"
+      ],
+      [
+       "2014-16",
+       "OPEC chose market share; Brent from about $115 to under $30; floating storage"
+      ],
+      [
+       "2020",
+       "Covid: May WTI settled at -$37.63 on 20 April; super contango, freight spike"
+      ],
+      [
+       "2022",
+       "Russia invades Ukraine; Brent near $139 intraday; record diesel cracks, steep backwardation"
+      ],
+      [
+       "2026",
+       "Hormuz: Dated Brent $144.42, futures about $118; physical far above paper"
+      ]
+     ],
+     "body": "Each shock showed up in a different place: flat price, time spreads, physical diffs or freight. CFTC and ICE Commitments of Traders data show managed-money positioning: a crowded long falls hardest when the fear fades, as in June 2025."
     }
    },
    "questions": [
     {
      "type": "mc",
-     "prompt": "Roughly how much oil passed through Hormuz each day before 2026?",
+     "prompt": "In April 2026 physical Dated Brent traded far above Brent futures. What did that show?",
      "options": [
       {
        "key": "A",
-       "text": "About 20 mb/d"
+       "text": "Prompt physical barrels were scarcest"
       },
       {
        "key": "B",
-       "text": "About 2 mb/d"
+       "text": "Futures traders expected a fast recovery in prices"
       },
       {
        "key": "C",
-       "text": "About 50 mb/d"
+       "text": "The PRA had made an error"
       },
       {
        "key": "D",
-       "text": "About 8 mb/d"
+       "text": "Freight had fallen"
       }
      ],
      "answer": "A",
-     "why": "About a fifth of world oil consumption went through the strait."
+     "why": "The shortage was in cargoes available now, so the physical price rose far above paper: $144 against about $110-118."
+    },
+    {
+     "type": "mc",
+     "prompt": "Which data shows how crowded a speculative position in Brent is?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Commitments of Traders reports"
+      },
+      {
+       "key": "B",
+       "text": "The EIA weekly stocks report"
+      },
+      {
+       "key": "C",
+       "text": "The OPEC monthly oil report"
+      },
+      {
+       "key": "D",
+       "text": "The Baker Hughes rig count"
+      }
+     ],
+     "answer": "A",
+     "why": "CFTC and ICE COT data split open interest by trader type, including managed money."
     },
     {
      "type": "mc",
@@ -1822,7 +1867,7 @@
      "options": [
       {
        "key": "A",
-       "text": "Long West Coast gasoline imports"
+       "text": "Long West Coast gasoline cracks"
       },
       {
        "key": "B",
@@ -1830,15 +1875,15 @@
       },
       {
        "key": "C",
-       "text": "Long US Gulf crude"
+       "text": "Short Asian gasoline cracks"
       },
       {
        "key": "D",
-       "text": "Short Asian LNG"
+       "text": "Long US Gulf natural gas"
       }
      ],
      "answer": "A",
-     "why": "Less local refining means more imports; Asian and Gulf Coast refiners can supply it."
+     "why": "Less local refining tightens California gasoline. Imports from Asia and the Gulf Coast must be pulled in, so local cracks firm."
     },
     {
      "type": "tf",
@@ -1896,8 +1941,8 @@
    "category": 16,
    "keyPoints": [
     "**Vitol** was founded in Rotterdam in 1966 and is owned by about 600 of its staff. It is the largest independent energy trader: about 8 mb/d of crude and products and $343bn of turnover in 2025.",
-    "Vitol also owns **assets**: about 1.2 mb/d of refining, more than 10,000 service stations, upstream output and power plants. Profit fell to about $4.2bn in 2025 from about $8bn, then rebounded in 2026.",
-    "**Mercuria** was founded in Geneva in 2004 by **Marco Dunand and Daniel Jaeggi** and is partner-owned. Turnover is about $130bn; it earned $1.43bn in 2025 and is pushing into **metals, LNG and shipping**.",
+    "Vitol also owns **assets**: about 1.2 mb/d of refining, more than 10,000 service stations, upstream output and power plants. Profit fell to about $4.2bn in 2025 (company filings) from about $8bn; war volatility in 2026 is expected to lift it again.",
+    "**Mercuria** was founded in Geneva in 2004 by **Marco Dunand and Daniel Jaeggi** and is partner-owned. Its financial year now ends in September, and it is pushing into **metals, LNG and shipping**.",
     "Mercuria grows by deals: it bought JPMorgan's physical commodities business in 2014, set up an Indian venture with Tata, and lends to producers through prepayments. It now keeps profits to build equity.",
     "Both are trader-led and lean, with big Geneva, London, Houston and Singapore desks. They hire graduates into analyst and operator roles. Vitol settled US bribery charges in 2020, so Compliance is central."
    ],
@@ -1940,18 +1985,18 @@
      "kind": "figure",
      "figure": "markets-vitol-mercuria",
      "title": "Profit after the boom",
-     "body": "Both houses earned less in 2025 than in the 2022 to 2024 boom years. War volatility in 2026 lifted profits again."
+     "body": "Calendar years, rounded. Both houses earned less in 2025 than in the 2022 to 2024 boom years. Vitol figures come from filings and press reports."
     },
     "3": {
      "kind": "case",
      "title": "Mercuria in 2026",
-     "body": "Mercuria reported profit of about $1.1bn for the six months to March 2026, up 88%. Equity rose to about $7.1bn, and it lent $1.2bn to help finance the buyout of a Kazakh copper miner.",
+     "body": "Mercuria reported profit of about $1.1bn for October 2025 to March 2026, up 88%. Equity rose to about $7.1bn, and it lent $1.2bn to help finance the buyout of a Kazakh copper miner.",
      "source": "Bloomberg via Mining.com, 2026"
     },
     "4": {
      "kind": "case",
      "title": "Vitol's 2020 settlement",
-     "body": "In December 2020 Vitol agreed to pay about $135m to US authorities over bribery in Brazil, Ecuador and Mexico. A former Vitol trader was convicted in a related US trial in 2024.",
+     "body": "In December 2020 Vitol agreed to pay about $164m to the US DOJ and CFTC over bribery in Brazil, Ecuador and Mexico. A former Vitol trader was convicted in a related US trial in 2024.",
      "source": "US DOJ and CFTC, 2020"
     }
    },
@@ -2174,27 +2219,27 @@
     },
     {
      "type": "scenario",
-     "prompt": "A recruiter says Vitol's early-careers route in London is called Commercial Analyst. What does that tell you?",
+     "prompt": "An interviewer asks why houses like Vitol earn more when time spreads are steep. What do you say?",
      "options": [
       {
        "key": "A",
-       "text": "Apply to the analyst stream"
+       "text": "Storage and logistics capture the spread"
       },
       {
        "key": "B",
-       "text": "Vitol only hires traders"
+       "text": "Steep spreads cut freight costs"
       },
       {
        "key": "C",
-       "text": "Vitol has no graduate route"
+       "text": "Exchanges cut margin requirements"
       },
       {
        "key": "D",
-       "text": "Apply only via Geneva"
+       "text": "Flat price always rises with them"
       }
      ],
      "answer": "A",
-     "why": "Read each firm's own programme names and apply to the right stream."
+     "why": "With tanks and ships a house can store in contango or release stock into backwardation, earning the spread."
     },
     {
      "type": "tf",
@@ -2251,7 +2296,7 @@
    "title": "Trafigura and Glencore",
    "category": 16,
    "keyPoints": [
-    "**Trafigura** was founded in 1993 by Claude Dauphin and partners and is owned by its employees. Its year ends on 30 September; in FY2025 it earned $2.7bn on about 7.6 mb/d of oil and gas.",
+    "**Trafigura** was founded in 1993 by Claude Dauphin and partners and is owned by its employees. Its year ends on 30 September; in FY2025 it earned $2.7bn on about 7.6 mb/d of oil and petroleum products.",
     "In the six months to March 2026 Trafigura made a **record $4.1bn** as war disrupted flows. It owns **Nyrstar** smelters and terminals and is led by **Richard Holtum**.",
     "Trafigura has had costly failures: a Mongolia fraud of about $1.1bn, a nickel fraud, and a **2025 Swiss bribery conviction** over Angola. The lesson for new staff: controls and documents matter.",
     "**Glencore** began in 1974 as Marc Rich + Co. It is a **listed miner with a marketing arm**, based in Baar, Switzerland, with its oil desk in London. Rio Tinto merger talks ended in February 2026.",
@@ -2272,7 +2317,7 @@
        "About $240bn"
       ],
       [
-       "Oil and gas",
+       "Oil and products",
        "About 7.6 mb/d"
       ],
       [
@@ -2289,7 +2334,7 @@
     "1": {
      "kind": "case",
      "title": "A record half year",
-     "body": "Trafigura earned $4.1bn net in October 2025 to March 2026, more than its whole 2025 year, and traded 8.7 mb/d of oil and gas. It credited the cost and complexity of delivering supply, not high prices.",
+     "body": "Trafigura earned $4.1bn net in October 2025 to March 2026, more than its whole 2025 year, and traded 8.7 mb/d of oil, products and gas (on a broader basis than its annual figure). It credited the cost and complexity of delivering supply, not high prices.",
      "source": "Reuters, June 2026"
     },
     "2": {
@@ -3246,7 +3291,7 @@
       },
       {
        "key": "C",
-       "text": "They hire only people with PhDs"
+       "text": "They only hire from Swiss universities"
       },
       {
        "key": "D",
@@ -3342,11 +3387,11 @@
       },
       {
        "key": "C",
-       "text": "Less compliance"
+       "text": "Higher starting pay than the majors"
       },
       {
        "key": "D",
-       "text": "No need to learn Excel"
+       "text": "A shorter working week"
       }
      ],
      "answer": "A",

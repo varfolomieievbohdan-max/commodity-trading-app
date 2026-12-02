@@ -872,27 +872,51 @@
  "15.4": [
   {
    "type": "mc",
-   "prompt": "Roughly how much oil passed through Hormuz each day before 2026?",
+   "prompt": "In April 2026 physical Dated Brent traded far above Brent futures. What did that show?",
    "options": [
     {
      "key": "A",
-     "text": "About 20 mb/d"
+     "text": "Prompt physical barrels were scarcest"
     },
     {
      "key": "B",
-     "text": "About 2 mb/d"
+     "text": "Futures traders expected a fast recovery in prices"
     },
     {
      "key": "C",
-     "text": "About 50 mb/d"
+     "text": "The PRA had made an error"
     },
     {
      "key": "D",
-     "text": "About 8 mb/d"
+     "text": "Freight had fallen"
     }
    ],
    "answer": "A",
-   "why": "About a fifth of world oil consumption went through the strait."
+   "why": "The shortage was in cargoes available now, so the physical price rose far above paper: $144 against about $110-118."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which data shows how crowded a speculative position in Brent is?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Commitments of Traders reports"
+    },
+    {
+     "key": "B",
+     "text": "The EIA weekly stocks report"
+    },
+    {
+     "key": "C",
+     "text": "The OPEC monthly oil report"
+    },
+    {
+     "key": "D",
+     "text": "The Baker Hughes rig count"
+    }
+   ],
+   "answer": "A",
+   "why": "CFTC and ICE COT data split open interest by trader type, including managed money."
   },
   {
    "type": "mc",
@@ -1382,7 +1406,7 @@
    "options": [
     {
      "key": "A",
-     "text": "Long West Coast gasoline imports"
+     "text": "Long West Coast gasoline cracks"
     },
     {
      "key": "B",
@@ -1390,15 +1414,15 @@
     },
     {
      "key": "C",
-     "text": "Long US Gulf crude"
+     "text": "Short Asian gasoline cracks"
     },
     {
      "key": "D",
-     "text": "Short Asian LNG"
+     "text": "Long US Gulf natural gas"
     }
    ],
    "answer": "A",
-   "why": "Less local refining means more imports; Asian and Gulf Coast refiners can supply it."
+   "why": "Less local refining tightens California gasoline. Imports from Asia and the Gulf Coast must be pulled in, so local cracks firm."
   },
   {
    "type": "tf",
@@ -1668,27 +1692,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "A recruiter says Vitol's early-careers route in London is called Commercial Analyst. What does that tell you?",
+   "prompt": "An interviewer asks why houses like Vitol earn more when time spreads are steep. What do you say?",
    "options": [
     {
      "key": "A",
-     "text": "Apply to the analyst stream"
+     "text": "Storage and logistics capture the spread"
     },
     {
      "key": "B",
-     "text": "Vitol only hires traders"
+     "text": "Steep spreads cut freight costs"
     },
     {
      "key": "C",
-     "text": "Vitol has no graduate route"
+     "text": "Exchanges cut margin requirements"
     },
     {
      "key": "D",
-     "text": "Apply only via Geneva"
+     "text": "Flat price always rises with them"
     }
    ],
    "answer": "A",
-   "why": "Read each firm's own programme names and apply to the right stream."
+   "why": "With tanks and ships a house can store in contango or release stock into backwardation, earning the spread."
   },
   {
    "type": "tf",
@@ -2454,7 +2478,7 @@
     },
     {
      "key": "C",
-     "text": "They hire only people with PhDs"
+     "text": "They only hire from Swiss universities"
     },
     {
      "key": "D",
@@ -2550,11 +2574,11 @@
     },
     {
      "key": "C",
-     "text": "Less compliance"
+     "text": "Higher starting pay than the majors"
     },
     {
      "key": "D",
-     "text": "No need to learn Excel"
+     "text": "A shorter working week"
     }
    ],
    "answer": "A",
