@@ -94,8 +94,8 @@ function WarrantQueue() {
       <T x={143} y={36} size={8} fill={R}>queue: 300 days</T>
       <Arrow x1={190} y1={50} x2={224} y2={50} />
       <Box x={228} y={32} w={64} h={36} label="Buyer" sub="gets metal" />
-      <T x={150} y={88} fill={B}>Rent $0.50/t/day × 300 = $150/t</T>
-      <T x={150} y={102} size={8}>Free metal elsewhere at +$40/t is cheaper</T>
+      <T x={150} y={88} fill={B}>Finance $10,000 × 4% × 300/365 ≈ $330/t</T>
+      <T x={150} y={102} size={8}>plus rent to the cap; free metal at +$40/t is cheaper</T>
     </svg>
   );
 }

@@ -722,10 +722,10 @@
     "answer": "20 to 30",
     "rank": "intern",
     "bank": [
-     "95 to 99",
      "20 to 30",
      "1 to 2",
-     "60 to 70"
+     "60 to 70",
+     "95 to 99"
     ],
     "point": 3
    },
@@ -3462,10 +3462,10 @@
     "answer": "flat",
     "rank": "intern",
     "bank": [
-     "long",
-     "flat",
      "open",
-     "short"
+     "short",
+     "long",
+     "flat"
     ],
     "point": 0
    },
@@ -3802,10 +3802,10 @@
     "answer": "0.20",
     "rank": "intern",
     "bank": [
-     "1.00",
+     "0.50",
      "0.40",
      "0.20",
-     "0.50"
+     "1.00"
     ],
     "point": 0
    },
@@ -4097,9 +4097,9 @@
     "rank": "intern",
     "bank": [
      "10,000",
+     "100",
      "5,000",
-     "1,000",
-     "100"
+     "1,000"
     ],
     "point": 1
    },
@@ -4537,9 +4537,9 @@
     "rank": "intern",
     "bank": [
      "crack",
-     "time",
+     "location",
      "quality",
-     "location"
+     "time"
     ],
     "point": 3
    },
@@ -4791,10 +4791,10 @@
     "answer": "explain",
     "rank": "intern",
     "bank": [
-     "statement",
-     "forecast",
      "summary",
-     "explain"
+     "forecast",
+     "explain",
+     "statement"
     ],
     "point": 3
    },
@@ -6495,10 +6495,10 @@
     "answer": "QP",
     "rank": "intern",
     "bank": [
-     "tenor",
      "prompt",
-     "laycan",
-     "QP"
+     "tenor",
+     "QP",
+     "laycan"
     ],
     "point": 3
    },
@@ -8160,10 +8160,10 @@
     "answer": "marks",
     "rank": "ta",
     "bank": [
-     "quotes",
+     "bids",
      "marks",
-     "offers",
-     "bids"
+     "quotes",
+     "offers"
     ],
     "point": 4
    },
@@ -9873,8 +9873,8 @@
     "answer": "timeline",
     "rank": "ops",
     "bank": [
-     "timeline",
      "ticket",
+     "timeline",
      "ledger",
      "recap"
     ],
@@ -9888,8 +9888,8 @@
     "answer": "declared",
     "rank": "ops",
     "bank": [
-     "invoiced",
      "nominated",
+     "invoiced",
      "chartered",
      "declared"
     ],
@@ -10213,10 +10213,10 @@
     "answer": "narrowing",
     "rank": "ops",
     "bank": [
+     "nomination",
      "narrowing",
      "extension",
-     "fixing",
-     "nomination"
+     "fixing"
     ],
     "point": 1
    },
@@ -10824,10 +10824,10 @@
     "answer": "facts",
     "rank": "ops",
     "bank": [
-     "facts",
      "account",
+     "loading",
      "readiness",
-     "loading"
+     "facts"
     ],
     "point": 3
    },
@@ -10938,8 +10938,8 @@
     "answer": "factor",
     "rank": "ops",
     "bank": [
-     "factor",
      "gap",
+     "factor",
      "index",
      "margin"
     ],
@@ -11173,10 +11173,10 @@
     "answer": "queue",
     "rank": "ops",
     "bank": [
-     "list",
-     "queue",
      "ledger",
-     "window"
+     "list",
+     "window",
+     "queue"
     ],
     "point": 1
    },
@@ -11573,9 +11573,9 @@
     "answer": "e-Tag",
     "rank": "ops",
     "bank": [
-     "code",
-     "ticket",
      "ID",
+     "ticket",
+     "code",
      "e-Tag"
     ],
     "point": 7
@@ -11616,9 +11616,9 @@
     "rank": "ops",
     "point": 5,
     "bank": [
-     "Pacific",
      "Mountain",
      "Eastern",
+     "Pacific",
      "Central"
     ]
    },
@@ -11872,10 +11872,10 @@
     "answer": "B/L",
     "rank": "ops",
     "bank": [
-     "NOR",
-     "B/L",
+     "invoice",
      "laycan",
-     "invoice"
+     "B/L",
+     "NOR"
     ],
     "point": 2
    },
@@ -11941,9 +11941,9 @@
     "answer": "actual",
     "rank": "ops",
     "bank": [
+     "actual",
      "scheduled",
      "nominated",
-     "actual",
      "estimated"
     ],
     "point": 7
@@ -33829,8 +33829,8 @@
   "keyPoints": [
    "**Daily P&L** is today's value of the whole book minus yesterday's. Every open deal, hedge and stock is revalued at the close, so a trader sees gains and losses each night, long before any cargo is paid.",
    "**Realised** P&L comes from deals that have fully priced and closed. **Unrealised** P&L is the mark-to-market on what is still open, and it can reverse tomorrow. A good year that is mostly unrealised is not yet banked.",
-   "Open deals are marked on the **forward curve**: each deal at the price for the month it prices or delivers. **Marks** come from exchange settlements or PRA assessments and are checked by risk, never set by the trader alone.",
-   "Stock in tanks and warehouses is marked too, at the benchmark plus a **location and quality differential**. Trading houses usually carry stock at **fair value less costs to sell**, so a wrong differential can hide a loss.",
+   "Open deals are marked on the **forward curve**, each at the price for the month it prices or delivers. **Marks** come from settlements or PRA assessments; for illiquid diffs the trader may propose one, but **product control** tests every mark (IPV).",
+   "Stock is marked too, at the benchmark plus a **location and quality differential**. Under IFRS, **broker-traders** may carry stock at **fair value less costs to sell**, so a wrong diff can hide a loss. US GAAP firms mostly use lower of cost and net realisable value.",
    "The book adds up: physical MTM, **paper (hedge) MTM**, stock revaluation, realised deals and costs. On a hedged book physical and paper should largely cancel, so a big net move means something is unhedged or mislinked."
   ],
   "rank": "senior",
@@ -33998,7 +33998,7 @@
     "type": "tf",
     "prompt": "The trader sets the end-of-day marks for the book, because the trader knows the market best.",
     "answer": "False",
-    "why": "Marks come from settlements or PRA assessments and are checked by risk. A trader marking their own book is a conflict of interest.",
+    "why": "Marks come from settlements or PRA assessments and are verified by product control. A trader marking their own book unchecked is a conflict of interest.",
     "point": 2,
     "id": "17.1-q8",
     "rank": "junior"
@@ -34032,7 +34032,7 @@
    },
    {
     "type": "mc",
-    "prompt": "Trading houses usually carry commodity stock in the book at:",
+    "prompt": "Under the IFRS broker-trader rule, a trading house may carry commodity stock at:",
     "options": [
      {
       "key": "A",
@@ -34040,7 +34040,7 @@
      },
      {
       "key": "B",
-      "text": "The lower of cost or budget price"
+      "text": "The price they paid, until sold"
      },
      {
       "key": "C",
@@ -34048,13 +34048,13 @@
      },
      {
       "key": "D",
-      "text": "The price they paid, until sold"
+      "text": "The lower of cost or budget price"
      }
     ],
     "answer": "C",
     "why": "Broker-traders may carry stock at fair value less costs to sell, so stock P&L moves every night.",
     "point": 3,
-    "id": "17.1-q10",
+    "id": "17.1-q17",
     "rank": "junior"
    },
    {
@@ -34180,7 +34180,7 @@
   "keyPoints": [
    "A **P&L explain** (or attribution) splits the day's result into buckets: **flat price**, **spreads and basis**, the **roll** of hedges, freight, FX and costs. It shows which risk made or lost money, not just the total.",
    "Each bucket is **position times move**. Net long 200,000 bbl and a $1.50 rise is +$300,000. A spread position gains or loses with the spread, so the TA needs both outright and spread positions by month.",
-   "Split **new deals** from the **old book**. New deals show **day-one P&L**: the deal price against the mark on the trade date. Old book P&L is the market moving yesterday's positions. A large day-one gain is checked, as the mark may be wrong.",
+   "Split **new deals** from the **old book**, which is market moves on yesterday's positions. New deals show **day-one P&L**: deal price against the trade-date mark. A large day-one gain is checked, and if the mark is unobservable, product control may hold it in a **reserve**.",
    "Freight, FX and costs move P&L too. Rising freight hurts an unfixed CFR sale, a weaker euro cuts the dollar value of a euro sale, and new demurrage or survey invoices book as costs. Each gets its own line.",
    "**Unexplained P&L** is what is left after every bucket. Small amounts are rounding; a large or repeated residual is a **red flag** for a booking error, a wrong mark, a missing deal or hidden trades, and is chased the same day."
   ],
@@ -34341,7 +34341,7 @@
      },
      {
       "key": "C",
-      "text": "Losses on deals older than a year"
+      "text": "Losses on deals booked more than a year ago"
      },
      {
       "key": "D",
@@ -34360,7 +34360,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Report it as profit to the trader"
+      "text": "Report it to the trader as a good profit"
      },
      {
       "key": "B",
@@ -34450,7 +34450,7 @@
     "options": [
      {
       "key": "A",
-      "text": "A sign of hidden trades"
+      "text": "A sign of hidden trades somewhere in the book"
      },
      {
       "key": "B",
@@ -34884,7 +34884,7 @@
    "Financing is often the largest item: price × interest rate × time. At $70/bbl and 6% a year, one month costs about **$0.35/bbl**. It rises with the price and the rate, so dear oil is dearer to store.",
    "The **cash and carry** trade buys prompt, stores, and sells the later month forward at once. With both legs fixed the margin is the spread minus full carry; what stays at risk is costs, tank losses and the buyer.",
    "In **backwardation** the later month is cheaper, so stock costs carry and is worth less later. Traders run stocks down to **operating levels**, sell prompt, and buy forward if they need cover later.",
-   "The trade corrects itself. As traders store, prompt buying lifts the near month and tank and ship rates rise, until contango and full carry meet. In 2020 tanker rates jumped until **floating storage** barely paid."
+   "The trade corrects itself: storage buying lifts the prompt and raises tank and ship rates until spread and carry meet. Both move fast. In 2020 **floating storage** was marginal at end-March and paid well by mid-April, so the date of the numbers matters."
   ],
   "rank": "senior",
   "questions": [
@@ -34902,7 +34902,7 @@
      },
      {
       "key": "C",
-      "text": "Financing, margin calls and brokerage"
+      "text": "Financing, margin calls, brokerage and fees"
      },
      {
       "key": "D",
@@ -35231,7 +35231,7 @@
   "title": "Limits and how risk watches you",
   "category": 17,
   "keyPoints": [
-   "**VaR** is the loss the book should beat on most days: a one-day 95% VaR of $1m means about 1 day in 20 loses more. It grows with **position size** and **volatility**, so the same book uses more VaR in a crisis.",
+   "**VaR** is the loss the book should beat on most days: a one-day 95% VaR of $1m means about 1 day in 20 loses more. It grows with **position size** and **volatility** and misses fat tails, so risk adds **stress limits** for days like April 2020.",
    "Each trader has a **mandate**: products, tenors and limits. **Position limits** cap net barrels or tonnes, **tenor limits** cap how far out you trade, **stop-loss limits** cap losses per month or year, and **VaR limits** cap risk.",
    "Risk reports **limit usage** every day. Near the limit comes a warning. A **breach** must be reported at once, then cut back or covered by a temporary increase that risk approves. Hiding a breach can cost you your job.",
    "A **stop-loss** forces you to cut a losing position, not add to it. Doubling up to win a loss back is how small losses become large ones, so risk acts on the number, not on your view.",
@@ -35526,29 +35526,29 @@
    },
    {
     "type": "mc",
-    "prompt": "In January 2019 Sinopec disclosed a trading loss at Unipec of about:",
+    "prompt": "Unipec's 2018 loss grew as oil fell for months. Which control is designed to stop that?",
     "options": [
      {
       "key": "A",
-      "text": "$687 million"
+      "text": "Independent risk monitoring and stop-losses"
      },
      {
       "key": "B",
-      "text": "$320 million"
+      "text": "More syndicated bank funding for margin calls"
      },
      {
       "key": "C",
-      "text": "$68.7 million"
+      "text": "A higher VaR limit so the desk can hold on"
      },
      {
       "key": "D",
-      "text": "$6.9 billion"
+      "text": "Monthly marks instead of daily, to cut noise"
      }
     ],
     "answer": "A",
-    "why": "4.65bn yuan, about $687m, from losses as oil fell in late 2018.",
+    "why": "Risk acts on the numbers, not the view, before a falling market turns a loss into $687m.",
     "point": 4,
-    "id": "17.5-q14",
+    "id": "17.5-q17",
     "rank": "junior"
    },
    {
@@ -35566,9 +35566,9 @@
     "answer": "independently",
     "bank": [
      "independently",
-     "occasionally",
-     "voluntarily",
-     "privately"
+     "jointly",
+     "informally",
+     "retrospectively"
     ],
     "why": "Independent risk control does not rely on the trader's own account of the book.",
     "point": 4,
@@ -35586,7 +35586,7 @@
    "**Quantity and quality losses** eat margin quietly. Buying on B/L figures and selling on **outturn** leaves the trader with transit losses: 0.3% of a 1 mb cargo at $70 is $210,000. Off-spec product sells at a discount.",
    "**Pricing period** mistakes: a hedge in the wrong month or on the wrong days, or a B/L date that moves the pricing window. The cargo then prices on different quotes from its hedge, leaving **basis** nobody chose.",
    "**Lot rounding** and **slippage** leak small sums on every deal. Futures trade in whole lots, so 25,350 t of gasoil leaves 50 t open, and hedging away from the price in the deal sheet costs cents a barrel on every lot.",
-   "**Finance and FX** costs run with time. A late payment is funded at the firm's cost of money: 10 days on a $70m cargo at 6% costs about $115,000. Costs in euros or local currency move with the exchange rate.",
+   "**Finance and FX** costs run with time. Treasury charges the desk a daily **funding charge** on stock and receivables, so 10 days' late payment on a $70m cargo at 6% costs about $115,000. Euro or local costs move with FX.",
    "To protect the margin, put every cost in the **deal economics** before trading, match terms **back to back**, fix freight and FX when the deal is done, and run a **post-deal review** of plan against actual."
   ],
   "rank": "senior",
@@ -35957,6 +35957,357 @@
   ]
  },
  {
+  "id": "17.7",
+  "title": "Product control and month-end",
+  "category": 17,
+  "keyPoints": [
+   "**Product control** (part of the middle office) owns the official P&L. Through **independent price verification (IPV)** it tests every mark against settlements, PRAs and broker quotes, and moves marks that sit outside tolerance.",
+   "Where no quote exists, product control holds **valuation reserves**: bid-offer, liquidity and model reserves that cut reported P&L. Under IFRS a **day-one gain** that rests on unobservable inputs is deferred until the market confirms it.",
+   "At **month-end** desk P&L and product control P&L are reconciled and **signed off** by the trader, head of desk and product control by a fixed deadline. An error found after sign-off is booked in the next month and explained.",
+   "Each book has a yearly **P&L budget** agreed with management and tracked month by month. A trader is judged on net P&L against budget, the risk used to make it and how steady it is, not on one good trade.",
+   "Treasury charges each book a **funding charge** on stock and receivables, and many houses add a **capital charge** for the risk capital a book uses. Results are judged after these charges, so idle stock and slow cash cost the trader."
+  ],
+  "rank": "senior",
+  "questions": [
+   {
+    "type": "mc",
+    "prompt": "Who owns the official P&L of a trading desk?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The credit team"
+     },
+     {
+      "key": "B",
+      "text": "Product control"
+     },
+     {
+      "key": "C",
+      "text": "The clearing broker"
+     },
+     {
+      "key": "D",
+      "text": "The trader"
+     }
+    ],
+    "answer": "B",
+    "why": "Product control verifies marks and produces the P&L that goes to management and the accounts.",
+    "point": 0,
+    "id": "17.7-q1",
+    "rank": "junior"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your mark on an illiquid fuel oil diff is +$2.00. Product control's broker quotes average +$1.40, outside tolerance. What happens?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Your mark stands, as you know the market best"
+     },
+     {
+      "key": "B",
+      "text": "The quotes are ignored until month-end close"
+     },
+     {
+      "key": "C",
+      "text": "The deal is cancelled with the counterparty"
+     },
+     {
+      "key": "D",
+      "text": "The mark is moved and the P&L adjusted"
+     }
+    ],
+    "answer": "D",
+    "why": "IPV exists to override marks that the market does not support. You can argue with evidence, not with a view.",
+    "point": 0,
+    "id": "17.7-q2",
+    "rank": "junior"
+   },
+   {
+    "type": "tf",
+    "prompt": "In the BMO case, the broker quotes used to check the trader's marks were in fact the trader's own numbers.",
+    "answer": "True",
+    "why": "The broker passed on the trader's marks as independent quotes, so the check checked nothing.",
+    "point": 0,
+    "id": "17.7-q3",
+    "rank": "junior"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Desk P&L is +$1.0m. Product control takes a $50,000 bid-offer reserve and defers $200,000 of day-one gain. What P&L is reported?",
+    "options": [
+     {
+      "key": "A",
+      "text": "+$750,000"
+     },
+     {
+      "key": "B",
+      "text": "+$1,000,000"
+     },
+     {
+      "key": "C",
+      "text": "+$1,250,000"
+     },
+     {
+      "key": "D",
+      "text": "+$950,000"
+     }
+    ],
+    "answer": "A",
+    "why": "$1,000,000 − $50,000 − $200,000 = $750,000.",
+    "point": 1,
+    "id": "17.7-q4",
+    "rank": "junior"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why is a day-one gain on a diff with no quotes deferred?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The mark rests on unobservable inputs"
+     },
+     {
+      "key": "B",
+      "text": "The trader's bonus year has already closed"
+     },
+     {
+      "key": "C",
+      "text": "Exchanges do not allow same-day profits"
+     },
+     {
+      "key": "D",
+      "text": "The counterparty has not yet paid for it"
+     }
+    ],
+    "answer": "A",
+    "why": "Accounting rules let a day-one gain count only when the market can confirm it.",
+    "point": 1,
+    "id": "17.7-q5",
+    "rank": "junior"
+   },
+   {
+    "type": "tf",
+    "prompt": "A valuation reserve is a cash payment to the counterparty.",
+    "answer": "False",
+    "why": "A reserve is an accounting deduction from reported P&L. No cash moves.",
+    "point": 1,
+    "id": "17.7-q6",
+    "rank": "junior"
+   },
+   {
+    "type": "fill",
+    "prompt": "A deduction from P&L for the cost of exiting at the bid rather than mid is a bid-offer ____.",
+    "answer": "reserve",
+    "bank": [
+     "reserve",
+     "margin",
+     "premium",
+     "spread"
+    ],
+    "why": "Bid-offer reserves cover the cost of closing a position at a realistic price.",
+    "point": 1,
+    "id": "17.7-q7",
+    "rank": "junior"
+   },
+   {
+    "type": "mc",
+    "prompt": "Who signs off the month-end P&L?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Only the trader, by the last working day"
+     },
+     {
+      "key": "B",
+      "text": "The external auditors, every single month"
+     },
+     {
+      "key": "C",
+      "text": "The clearing house, with the margin call"
+     },
+     {
+      "key": "D",
+      "text": "Trader, head of desk and product control"
+     }
+    ],
+    "answer": "D",
+    "why": "Three signatures make the desk own the number and product control stand behind it.",
+    "point": 2,
+    "id": "17.7-q8",
+    "rank": "junior"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Two days after month-end sign-off you find a deal booked at the wrong price, worth −$80,000. What do you do?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Report it; it is fixed in the next month"
+     },
+     {
+      "key": "B",
+      "text": "Offset it with a kinder mark elsewhere"
+     },
+     {
+      "key": "C",
+      "text": "Leave it, as the month is already signed"
+     },
+     {
+      "key": "D",
+      "text": "Ask Ops to change the invoice quietly"
+     }
+    ],
+    "answer": "A",
+    "why": "Errors are never hidden. It is booked next month with an explanation.",
+    "point": 2,
+    "id": "17.7-q9",
+    "rank": "junior"
+   },
+   {
+    "type": "tf",
+    "prompt": "A gap between desk P&L and product control P&L at month-end needs no explanation if it is small.",
+    "answer": "False",
+    "why": "Every break is explained before sign-off. Small breaks can hide a booking error that grows.",
+    "point": 2,
+    "id": "17.7-q10",
+    "rank": "junior"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your book's budget is $12m a year. At end-June your net P&L is $4.5m. How are you tracking?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ahead of plan by $1.5m"
+     },
+     {
+      "key": "B",
+      "text": "75% of plan, $1.5m behind"
+     },
+     {
+      "key": "C",
+      "text": "37.5% of plan, which is on track"
+     },
+     {
+      "key": "D",
+      "text": "$7.5m behind the half-year plan"
+     }
+    ],
+    "answer": "B",
+    "why": "Pro rata to June the plan is $6m. $4.5m is 75% of that, $1.5m short.",
+    "point": 3,
+    "id": "17.7-q11",
+    "rank": "junior"
+   },
+   {
+    "type": "mc",
+    "prompt": "A junior trader is mainly judged on:",
+    "options": [
+     {
+      "key": "A",
+      "text": "Volume traded compared with other desks"
+     },
+     {
+      "key": "B",
+      "text": "The number of deals booked each month"
+     },
+     {
+      "key": "C",
+      "text": "Net P&L against budget and risk used"
+     },
+     {
+      "key": "D",
+      "text": "Gross P&L on the single best trade"
+     }
+    ],
+    "answer": "C",
+    "why": "Management wants steady net P&L for the risk taken, not one lucky trade.",
+    "point": 3,
+    "id": "17.7-q12",
+    "rank": "junior"
+   },
+   {
+    "type": "mc",
+    "prompt": "Why does a late payment show up in the trader's own P&L?",
+    "options": [
+     {
+      "key": "A",
+      "text": "The counterparty pays a lower price"
+     },
+     {
+      "key": "B",
+      "text": "The exchange raises initial margin"
+     },
+     {
+      "key": "C",
+      "text": "Treasury charges the book for funding"
+     },
+     {
+      "key": "D",
+      "text": "The bank fines the trader directly"
+     }
+    ],
+    "answer": "C",
+    "why": "Money tied up in receivables is funded by treasury, which charges the book every day.",
+    "point": 4,
+    "id": "17.7-q13",
+    "rank": "junior"
+   },
+   {
+    "type": "scenario",
+    "prompt": "Your book made $1.0m gross. It held $50m of stock all month at a 6% a year funding charge and pays a $50,000 capital charge. What is net P&L?",
+    "options": [
+     {
+      "key": "A",
+      "text": "$700,000"
+     },
+     {
+      "key": "B",
+      "text": "$400,000"
+     },
+     {
+      "key": "C",
+      "text": "$750,000"
+     },
+     {
+      "key": "D",
+      "text": "$950,000"
+     }
+    ],
+    "answer": "A",
+    "why": "Funding $50m × 0.5% = $250,000. $1.0m − $250,000 − $50,000 = $700,000.",
+    "point": 4,
+    "id": "17.7-q14",
+    "rank": "junior"
+   },
+   {
+    "type": "tf",
+    "prompt": "Holding stock the trader does not need costs P&L even if prices do not move.",
+    "answer": "True",
+    "why": "The funding charge runs every day the stock sits in the book.",
+    "point": 4,
+    "id": "17.7-q15",
+    "rank": "junior"
+   },
+   {
+    "type": "fill",
+    "prompt": "Treasury's internal charge on a book's stock and receivables is the ____ charge.",
+    "answer": "funding",
+    "bank": [
+     "funding",
+     "capital",
+     "demurrage",
+     "clearing"
+    ],
+    "why": "The funding charge prices the money tied up; the capital charge prices the risk.",
+    "point": 4,
+    "id": "17.7-q16",
+    "rank": "junior"
+   }
+  ]
+ },
+ {
   "id": "18.1",
   "title": "Trading time spreads",
   "category": 18,
@@ -35964,7 +36315,7 @@
    "A **calendar spread** buys one month and sells another of the same contract, such as long December and short February Brent. Flat price mostly cancels, so the trader bets on the **curve's shape**, where tightness shows first.",
    "Spreads follow **stocks**. Contango cannot stay wider than **full carry** (storage, financing, losses) for long, because traders would buy prompt and store. Backwardation has no cap: nobody can borrow barrels from the future.",
    "An **outright** moves with flat price; a spread moves only when the gap between months changes. Spreads need less margin and use less **VaR**, so a junior book often trades a tightness view as a spread, not an outright.",
-   "**Roll risk**: a futures position kept past expiry must be rolled into the next month, and the roll is itself a spread trade. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
+   "Choose **when** to roll: rolling early or late is itself a **spread trade** the junior owns. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
    "Near expiry the front spread is set by **delivery**: who can make or take the physical oil at the delivery point. With no storage or cargo behind a position, **get out before expiry**, as April 2020 showed in WTI."
   ],
   "rank": "senior",
@@ -36046,7 +36397,7 @@
      },
      {
       "key": "C",
-      "text": "Producers stop selling in forward months"
+      "text": "Producers stop selling their output forward"
      },
      {
       "key": "D",
@@ -36086,7 +36437,7 @@
      },
      {
       "key": "D",
-      "text": "Sell M1, buy M2 to lock $1.40"
+      "text": "Sell M1 and buy M2 to lock the full $1.40"
      }
     ],
     "answer": "A",
@@ -36152,7 +36503,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Long a later month, short the front"
+      "text": "Long a later month, short the front month"
      },
      {
       "key": "B",
@@ -36202,11 +36553,11 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are short 200 January Brent lots as a hedge for stored crude. You roll: buy January at $81.20 and sell February at $80.00. What does the roll cost the hedge?",
+    "prompt": "You are short 200 January Brent lots as a hedge for stored crude. You roll: buy January at $81.20 and sell February at $80.00. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
     "options": [
      {
       "key": "A",
-      "text": "Nothing, as the two legs offset"
+      "text": "$24,000"
      },
      {
       "key": "B",
@@ -36218,13 +36569,13 @@
      },
      {
       "key": "D",
-      "text": "$24,000"
+      "text": "$120,000, half the spread"
      }
     ],
     "answer": "B",
     "why": "The new short sits $1.20 lower: $1.20 × 200,000 bbl = $240,000 given up if prices stay where they are.",
     "point": 3,
-    "id": "18.1-q12",
+    "id": "18.1-q17",
     "rank": "junior"
    },
    {
@@ -36315,7 +36666,7 @@
    "The **arb sum**: origin price + freight + insurance and losses + port, inspection and finance costs gives the **delivered cost**. The arb is open when the destination price beats it by more than the desk's **hurdle** for the risk.",
    "**Freight** is usually the swing input. It is quoted in **Worldscale** or as a lumpsum and must be turned into $/t or $/bbl. A freight spike can shut an arb while both product prices stand still.",
    "The two ends usually price at different times and on different benchmarks, so an arb carries **timing risk**. The trader **hedges both legs** once the cargo is fixed, so the margin on the sheet is the margin earned.",
-   "**Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises. Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window.",
+   "Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window. **Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises.",
    "For crude such as **WTI to Asia**, a **VLCC** spreads one lumpsum over 2 million barrels, so freight per barrel is low. Most US Gulf ports cannot fully load one, so cargoes are topped up offshore by **reverse lightering**."
   ],
   "rank": "senior",
@@ -36456,7 +36807,7 @@
      },
      {
       "key": "B",
-      "text": "Because the LC requires a hedge"
+      "text": "Because the buyer's LC always requires one"
      },
      {
       "key": "C",
@@ -36495,7 +36846,7 @@
      }
     ],
     "answer": "B",
-    "why": "You are long from the purchase fix until the sale fix, so sell futures then and lift them on the sale pricing days.",
+    "why": "You are long from the purchase fix until the sale fix. Many desks sell NYMEX ULSD at loading and switch into ICE gasoil, then lift the gasoil on the sale pricing days.",
     "point": 2,
     "id": "18.2-q8",
     "rank": "junior"
@@ -36543,12 +36894,30 @@
     "rank": "junior"
    },
    {
-    "type": "tf",
-    "prompt": "In October 2026 Kpler said freight, not the diesel price, had shut the US Gulf to Europe diesel arb.",
-    "answer": "True",
-    "why": "TC14 rose from about WS250 to over WS400, and the arb closed by about $1/bbl.",
+    "type": "mc",
+    "prompt": "In October 2026 TC14 freight jumped from about WS250 to over WS400 while diesel prices barely moved. What happened to the US Gulf to Europe diesel arb?",
+    "options": [
+     {
+      "key": "A",
+      "text": "It shut, as the US Gulf price rose"
+     },
+     {
+      "key": "B",
+      "text": "It shut, as freight ate the margin"
+     },
+     {
+      "key": "C",
+      "text": "Nothing, as the buyer pays the freight"
+     },
+     {
+      "key": "D",
+      "text": "It widened, as Europe paid more for diesel"
+     }
+    ],
+    "answer": "B",
+    "why": "With prices steady, higher freight comes straight off the margin. Kpler put the arb about $1/bbl closed, with a reopening level near WS330.",
     "point": 3,
-    "id": "18.2-q11",
+    "id": "18.2-q17",
     "rank": "junior"
    },
    {
@@ -36841,29 +37210,29 @@
    },
    {
     "type": "mc",
-    "prompt": "In September 2026 Platts' ARA diesel crack hit a record of about:",
+    "prompt": "Diesel cracks hit a record while gasoline cracks are average. Which crude will refiners bid up most?",
     "options": [
      {
       "key": "A",
-      "text": "$150/bbl"
+      "text": "Light grades rich in gasoline and naphtha"
      },
      {
       "key": "B",
-      "text": "$98/bbl"
+      "text": "Grades rich in middle distillates"
      },
      {
       "key": "C",
-      "text": "$45/bbl"
+      "text": "Heavy grades rich in fuel oil"
      },
      {
       "key": "D",
-      "text": "$28/bbl"
+      "text": "Whichever grade is cheapest per barrel"
      }
     ],
     "answer": "B",
-    "why": "It reached $98/bbl on 1 September 2026, more than double the June average of $44.75.",
+    "why": "A record diesel crack makes every extra barrel of diesel valuable, so distillate-rich grades are bid up, as in Europe in 2026.",
     "point": 2,
-    "id": "18.3-q9",
+    "id": "18.3-q17",
     "rank": "junior"
    },
    {
@@ -37014,39 +37383,39 @@
   "title": "Blending for value",
   "category": 18,
   "keyPoints": [
-   "**Blending** buys cheap components and sells the mix as a finished grade. Sulphur blends **linearly by mass**, so a weighted average sets the recipe. Octane, viscosity and flash point do not, so desks use **blending indices** and lab tests.",
+   "**Blending** buys cheap components and sells the mix as a finished grade. Sulphur blends **linearly by mass**, so a weighted average sets the recipe. Octane, viscosity and **stability** do not: mixed fuel oils can drop sediment, so test every blend.",
    "**Giveaway** is quality above spec that the buyer does not pay for. Blending closer to the limit captures value, but keep a **safety margin**, because test results vary between labs and an off-spec cargo costs far more.",
    "**Blend margin** is the finished price minus the **weighted cost** of components, minus tank rent, mixing, inspection and losses. Margins are a few dollars a tonne, so every cost line decides whether a blend is worth doing.",
    "Gasoline blending trades **octane** against **vapour pressure (RVP)**. Cheap **butane** adds octane but raises RVP, so winter grades, which allow higher RVP, take more butane than summer ones. Seasons change component values.",
-   "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** now cap sulphur, benzene and manganese. Check the law, not just the buyer's spec."
+   "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** (Netherlands from 2022, Belgium from 2024) now cap sulphur, benzene and manganese."
   ],
   "rank": "senior",
   "questions": [
    {
     "type": "mc",
-    "prompt": "You blend 80% of a 0.30% sulphur fuel with 20% of a 1.30% sulphur fuel. What is the blend's sulphur?",
+    "prompt": "You blend 80% by mass of a 0.30% sulphur fuel with 20% by mass of a 1.30% sulphur fuel. What is the blend's sulphur?",
     "options": [
      {
       "key": "A",
-      "text": "0.80%"
+      "text": "0.60%"
      },
      {
       "key": "B",
-      "text": "0.50%"
-     },
-     {
-      "key": "C",
       "text": "0.45%"
      },
      {
+      "key": "C",
+      "text": "0.50%"
+     },
+     {
       "key": "D",
-      "text": "0.60%"
+      "text": "0.80%"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "why": "Sulphur blends by mass: 0.8 × 0.30 + 0.2 × 1.30 = 0.24 + 0.26 = 0.50%.",
     "point": 0,
-    "id": "18.4-q1",
+    "id": "18.4-q17",
     "rank": "junior"
    },
    {
@@ -37083,6 +37452,15 @@
     "why": "Viscosity does not blend linearly, so a simple average can be well off. Check before the cargo loads.",
     "point": 0,
     "id": "18.4-q3",
+    "rank": "junior"
+   },
+   {
+    "type": "tf",
+    "prompt": "Two fuel oils that are each on spec will always make an on-spec blend.",
+    "answer": "False",
+    "why": "Stability does not blend: paraffinic low sulphur resid mixed with asphaltenic HSFO can drop sediment. Test total sediment before loading.",
+    "point": 0,
+    "id": "18.4-q18",
     "rank": "junior"
    },
    {
@@ -37344,18 +37722,18 @@
      }
     ],
     "answer": "A",
-    "why": "Dutch and Belgian rules now cap these in exported road fuels. Meeting a contract spec does not make a blend legal.",
+    "why": "Dutch and Belgian rules now cap these in road fuels exported to low and middle income countries. Meeting a contract spec does not make a blend legal.",
     "point": 4,
     "id": "18.4-q15",
     "rank": "junior"
    },
    {
     "type": "tf",
-    "prompt": "Since April 2023 a Dutch rule limits sulphur, benzene and manganese in road fuels exported outside the EU.",
+    "prompt": "Since August 2022 a Dutch policy rule has limited sulphur, benzene and manganese in road fuels exported to low and middle income countries outside Europe.",
     "answer": "True",
-    "why": "The ILT policy rule took effect in April 2023, and Belgium adopted similar rules in September 2024.",
+    "why": "The ILT policy rule entered into force on 15 August 2022. Belgium adopted similar rules in September 2024.",
     "point": 4,
-    "id": "18.4-q16",
+    "id": "18.4-q19",
     "rank": "junior"
    }
   ]
@@ -37365,10 +37743,10 @@
   "title": "Metals premiums and LME spreads",
   "category": 18,
   "keyPoints": [
-   "A physical metal price is **LME plus a premium**. The LME leg is hedged, so the trader's margin is the **premium spread**: buy at one premium, sell at a higher one, net of freight, finance and storage. Premiums are hard to hedge.",
+   "A physical metal price is **LME plus a premium**. With LME hedged, the risk is the **premium**. A few, such as US Midwest and Rotterdam duty-paid aluminium, have thin **futures**; most premium risk is managed by matching buys and sells.",
    "The **cash-3M spread** prices holding metal. In contango a stockholder can **cash-and-carry**: buy cash, sell 3M and earn the contango if it beats rent plus financing. In backwardation a warrant holder earns by **lending**: selling cash, buying 3M.",
-   "A short with no metal must deliver or roll daily through **tom-next**. If one holder controls most warrants, the spread can **squeeze** far beyond carry. LME rules make dominant holders **lend** at capped spreads.",
-   "Warrants are not all equal. The seller picks which warrant to deliver, so buyers often get metal in the worst place. Metal in a long **load-out queue** keeps paying **rent** until it leaves, so it is worth less than free metal.",
+   "A short with no metal must deliver at its prompt or roll through **tom-next**, so a holder of most warrants can **squeeze** it. Since October 2021, holders of 80% or more must **lend** at up to 0.25% of cash; tom-next backwardation is capped at 0.5%.",
+   "Value a warrant as LME cash minus the cost of getting the metal out and to where you need it. Metal in a long **load-out queue** is locked up for months: the owner **finances** it throughout and pays **rent** until the LME's **rent cap** applies.",
    "In concentrates the **TC/RC** is a trading margin: buy from the mine at one TC, sell to a smelter at a lower one. Margin = **TC bought minus TC sold**, plus blending and freight gains. It still works when TCs are negative."
   ],
   "rank": "senior",
@@ -37379,7 +37757,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Rebates from LME warehouses"
+      "text": "Rebates paid by LME warehouses on stock"
      },
      {
       "key": "B",
@@ -37564,7 +37942,7 @@
    },
    {
     "type": "fill",
-    "prompt": "In a squeeze, LME rules make a dominant warrant holder ____ metal at a capped spread.",
+    "prompt": "Since October 2021, LME rules make a holder of 80% or more of copper warrants ____ metal at no more than 0.25% of cash.",
     "answer": "lend",
     "bank": [
      "lend",
@@ -37572,41 +37950,41 @@
      "export",
      "insure"
     ],
-    "why": "Lending rules cap how much a dominant holder can charge to roll shorts.",
+    "why": "Lending rules cap what a dominant holder can charge shorts who need to roll.",
     "point": 2,
-    "id": "18.5-q10",
+    "id": "18.5-q17",
     "rank": "junior"
    },
    {
     "type": "mc",
-    "prompt": "Why does a buyer of LME cash often get metal it does not want?",
+    "prompt": "A warrant is in a shed with a 6-month load-out queue. The metal is worth $10,000/t, you fund at 4% a year, and rent until the cap applies is $20/t. What does the wait cost you?",
     "options": [
      {
       "key": "A",
-      "text": "The LME allocates by lottery"
+      "text": "$20/t"
      },
      {
       "key": "B",
-      "text": "Buyers must take the oldest metal"
+      "text": "$420/t"
      },
      {
       "key": "C",
-      "text": "Warehouses pick the brand"
+      "text": "$200/t"
      },
      {
       "key": "D",
-      "text": "The seller picks the warrant"
+      "text": "$220/t"
      }
     ],
     "answer": "D",
-    "why": "The short delivers its least valuable warrant: the worst brand or location for the buyer.",
+    "why": "Financing is 10,000 × 4% × 0.5 = $200/t, plus $20/t rent. Knock that off the warrant's value against free metal.",
     "point": 3,
-    "id": "18.5-q11",
+    "id": "18.5-q18",
     "rank": "junior"
    },
    {
     "type": "scenario",
-    "prompt": "A warrant sits in a shed with a 300-day load-out queue at $0.50/t/day rent. Free metal elsewhere costs LME plus $40/t. Which is cheaper?",
+    "prompt": "A warrant sits in a shed with a 300-day load-out queue. Your metal is worth $10,000/t and you fund at 4% a year. Free metal elsewhere costs LME plus $40/t. Which is cheaper?",
     "options": [
      {
       "key": "A",
@@ -37614,11 +37992,11 @@
      },
      {
       "key": "B",
-      "text": "The warrant, rent stops on cancel"
+      "text": "Either, they cost the same"
      },
      {
       "key": "C",
-      "text": "Either, they cost the same"
+      "text": "The warrant, the rent cap stops costs"
      },
      {
       "key": "D",
@@ -37626,14 +38004,14 @@
      }
     ],
     "answer": "A",
-    "why": "Rent of $0.50 × 300 = $150/t, plus the wait, is far more than a $40/t premium.",
+    "why": "Ten months of financing alone is about $330/t (10,000 × 4% × 300/365), far more than a $40/t premium, and you wait for the metal.",
     "point": 3,
-    "id": "18.5-q12",
+    "id": "18.5-q19",
     "rank": "junior"
    },
    {
     "type": "fill",
-    "prompt": "While metal waits in the load-out ____, its owner keeps paying rent.",
+    "prompt": "Metal waiting in a long load-out ____ is worth less than free metal, because it cannot be used for months.",
     "answer": "queue",
     "bank": [
      "queue",
@@ -37641,9 +38019,9 @@
      "contango",
      "prompt"
     ],
-    "why": "Rent runs until the metal leaves, which is why long queues cut a warrant's value.",
+    "why": "The metal is financed but unusable until it leaves the shed, so long queues cut a warrant's value.",
     "point": 3,
-    "id": "18.5-q13",
+    "id": "18.5-q20",
     "rank": "junior"
    },
    {
@@ -37956,12 +38334,30 @@
     "rank": "junior"
    },
    {
-    "type": "tf",
-    "prompt": "Under an LME short delivery, the buyer chooses the brand and location.",
-    "answer": "False",
-    "why": "The seller chooses which warrant to deliver, so buyers face a quality and location option against them.",
+    "type": "scenario",
+    "prompt": "You are long LME cash aluminium and need the metal in Rotterdam. The seller may deliver Rotterdam warrants, or Port Klang warrants that cost you $90/t in freight plus $60/t in queue financing. How do you value the delivery?",
+    "options": [
+     {
+      "key": "A",
+      "text": "As Rotterdam, where you need it"
+     },
+     {
+      "key": "B",
+      "text": "As Port Klang, $90/t worse"
+     },
+     {
+      "key": "C",
+      "text": "As Port Klang, $150/t worse"
+     },
+     {
+      "key": "D",
+      "text": "As the average of the two sheds"
+     }
+    ],
+    "answer": "C",
+    "why": "The seller chooses, so expect the warrant worst for you: 90 + 60 = $150/t below Rotterdam metal.",
     "point": 3,
-    "id": "18.6-q12",
+    "id": "18.6-q17",
     "rank": "junior"
    },
    {
@@ -38419,7 +38815,7 @@
   "category": 19,
   "keyPoints": [
    "In a **prepayment** the trader pays a producer cash now and is repaid in **cargoes** over months or years. The real prize is the **offtake**: the right to market those barrels or tonnes, which earns a trading margin on every cargo.",
-   "Traders rarely fund big prepays alone. They keep a slice and **syndicate** the rest to banks as **pre-export finance**. Glencore and Vitol arranged a bank loan to fund Rosneft's 2013 prepayment of up to $10bn.",
+   "Traders rarely carry big prepays alone. They **syndicate** most of the funding to banks as **pre-export finance**, and may sell **risk participations** or buy **credit insurance** on their own slice. Glencore and Vitol arranged a bank loan for Rosneft's 2013 prepay of up to $10bn.",
    "Security makes the loan bankable: the offtake contract and its **receivables are assigned** to lenders, buyers pay into a **collection account** the lenders control, and a **cover ratio** requires the cargoes still due to be worth well above the debt.",
    "The trader earns twice: **interest** on its own slice, usually a margin over SOFR, and the **marketing margin** on every cargo. On a big offtake the marketing margin can be worth more than the interest.",
    "Repayment needs production, prices and the state to hold up. When **Kurdistan's** pipeline exports stopped in March 2023, so did the cargoes repaying traders; exports restarted only in September 2025. **Chad's** oil-backed loan was restructured twice after prices fell."
@@ -38472,7 +38868,7 @@
      },
      {
       "key": "B",
-      "text": "You lose the offtake, the deal's main prize"
+      "text": "You lose the offtake, the main prize"
      },
      {
       "key": "C",
@@ -38535,7 +38931,7 @@
      },
      {
       "key": "B",
-      "text": "Hedge the $350m with futures"
+      "text": "Sell futures on the other $350m of value"
      },
      {
       "key": "C",
@@ -38568,6 +38964,15 @@
     "rank": "junior"
    },
    {
+    "type": "tf",
+    "prompt": "A trader can pass part of the default risk on its own prepay slice to banks or insurers.",
+    "answer": "True",
+    "why": "Selling risk participations to banks or buying credit insurance means a default costs the trader only the share it keeps.",
+    "point": 1,
+    "id": "19.2-q17",
+    "rank": "junior"
+   },
+   {
     "type": "mc",
     "prompt": "Why do lenders want buyers to pay into a collection account?",
     "options": [
@@ -38581,7 +38986,7 @@
      },
      {
       "key": "C",
-      "text": "It earns a higher interest rate"
+      "text": "It pays a higher rate on the cash balance"
      },
      {
       "key": "D",
@@ -38632,29 +39037,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "Your house keeps $40m of a prepay at 5% over SOFR and markets 10 mb a year at $0.40/bbl. What does it earn each year from each part?",
+    "prompt": "Your house keeps $40m of a prepay at SOFR plus 5% and markets 10 mb a year at $0.40/bbl. Above its own funding cost, what does it earn each year from each part?",
     "options": [
      {
       "key": "A",
-      "text": "$2m interest, $4m marketing"
+      "text": "$2m interest margin, $0.4m marketing"
      },
      {
       "key": "B",
-      "text": "$4m interest, $2m marketing"
+      "text": "$4m interest margin, $2m marketing"
      },
      {
       "key": "C",
-      "text": "$20m interest, $4m marketing"
+      "text": "$2m interest margin, $4m marketing"
      },
      {
       "key": "D",
-      "text": "$2m interest, $0.4m marketing"
+      "text": "$20m interest margin, $4m marketing"
      }
     ],
-    "answer": "A",
-    "why": "5% of $40m is $2m. 10 mb at $0.40 is $4m. Marketing earns twice the interest.",
+    "answer": "C",
+    "why": "The 5% margin on $40m is $2m above funding cost. 10 mb at $0.40 is $4m. Marketing earns twice the interest margin.",
     "point": 3,
-    "id": "19.2-q11",
+    "id": "19.2-q18",
     "rank": "junior"
    },
    {
@@ -38705,11 +39110,11 @@
     "options": [
      {
       "key": "A",
-      "text": "Traders cancelled their offtakes"
+      "text": "Traders cancelled their offtake contracts"
      },
      {
       "key": "B",
-      "text": "Pipeline exports to Ceyhan were halted"
+      "text": "Pipeline exports to Ceyhan stopped"
      },
      {
       "key": "C",
@@ -39122,7 +39527,7 @@
   "category": 19,
   "keyPoints": [
    "A **storage lease** rents tank space for a term at a fixed fee, paid whether the tank is full or empty. It works like an **option on the curve**: in contango you fill and sell forward; in backwardation you sublet or leave it empty.",
-   "A carry trade pays when the contango beats storage, **financing**, insurance and losses. Financing scales with price, so cheap oil is cheap to carry. In April 2020 the WTI contango was so steep it paid even for **floating storage**.",
+   "A carry trade pays when the contango beats storage, **financing**, insurance and losses. Financing scales with price, so cheap oil is cheap to carry. By mid-April 2020 the contango had widened so far that even **floating storage** paid well, though two weeks earlier it had barely covered the ship.",
    "In **inventory financing** a bank lends against stock or buys it under a **repo**. It advances only part of the value, the **haircut** being funded by the trader, and wants the stock hedged. It frees cash, not price risk.",
    "In a **supply and offtake** (intermediation) deal, a bank or trader owns the crude in a refinery's tanks and buys its products. The refiner frees **working capital**; the intermediary earns fees but depends on the refiner's operations and credit.",
    "Hedged stock still carries risk: the **counterparty** (refiner, terminal or buyer) can fail, stock can be **pledged twice** or missing, and the short hedge pays **margin** when prices rise while the barrels cannot be sold early."
@@ -39248,11 +39653,11 @@
    },
    {
     "type": "tf",
-    "prompt": "In April 2020 the WTI contango was steep enough to pay for floating storage on tankers.",
+    "prompt": "In April 2020 the crude contango was steep enough to pay for floating storage on tankers.",
     "answer": "True",
-    "why": "A $14.96 first-to-sixth month spread beat roughly $8/bbl for six months on a VLCC.",
+    "why": "A $14.96 first-to-sixth month WTI spread beat roughly $8/bbl for six months on a VLCC, once ship rates had fallen.",
     "point": 1,
-    "id": "19.4-q6",
+    "id": "19.4-q17",
     "rank": "junior"
    },
    {

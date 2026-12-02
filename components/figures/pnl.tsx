@@ -172,6 +172,23 @@ function MarginLeaks() {
   );
 }
 
+function MonthEnd() {
+  return (
+    <svg viewBox="0 0 300 112">
+      <T x={150} y={12} fill={C}>From desk P&amp;L to official P&amp;L</T>
+      <Box x={8} y={26} w={62} h={32} label="Marks" sub="desk P&L" />
+      <Box x={84} y={26} w={62} h={32} label="IPV" sub="test marks" />
+      <Box x={160} y={26} w={62} h={32} label="Reserves" sub="cut P&L" />
+      <Box x={236} y={26} w={56} h={32} label="Sign-off" sub="3 people" hi />
+      <Arrow x1={71} y1={42} x2={83} y2={42} />
+      <Arrow x1={147} y1={42} x2={159} y2={42} />
+      <Arrow x1={223} y1={42} x2={235} y2={42} />
+      <T x={150} y={80} size={9} fill={C}>Official = desk P&amp;L − IPV moves − reserves</T>
+      <T x={150} y={100} size={8} fill={R}>Error after sign-off: booked next month and explained</T>
+    </svg>
+  );
+}
+
 export const FIGURES_PNL: Record<string, () => React.ReactElement> = {
   'pnl-book-build': BookBuild,
   'pnl-explain-waterfall': ExplainWaterfall,
@@ -179,4 +196,5 @@ export const FIGURES_PNL: Record<string, () => React.ReactElement> = {
   'pnl-carry': Carry,
   'pnl-limit-usage': LimitUsage,
   'pnl-margin-leaks': MarginLeaks,
+  'pnl-month-end': MonthEnd,
 };

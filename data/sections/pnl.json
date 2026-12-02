@@ -7,8 +7,8 @@
    "keyPoints": [
     "**Daily P&L** is today's value of the whole book minus yesterday's. Every open deal, hedge and stock is revalued at the close, so a trader sees gains and losses each night, long before any cargo is paid.",
     "**Realised** P&L comes from deals that have fully priced and closed. **Unrealised** P&L is the mark-to-market on what is still open, and it can reverse tomorrow. A good year that is mostly unrealised is not yet banked.",
-    "Open deals are marked on the **forward curve**: each deal at the price for the month it prices or delivers. **Marks** come from exchange settlements or PRA assessments and are checked by risk, never set by the trader alone.",
-    "Stock in tanks and warehouses is marked too, at the benchmark plus a **location and quality differential**. Trading houses usually carry stock at **fair value less costs to sell**, so a wrong differential can hide a loss.",
+    "Open deals are marked on the **forward curve**, each at the price for the month it prices or delivers. **Marks** come from settlements or PRA assessments; for illiquid diffs the trader may propose one, but **product control** tests every mark (IPV).",
+    "Stock is marked too, at the benchmark plus a **location and quality differential**. Under IFRS, **broker-traders** may carry stock at **fair value less costs to sell**, so a wrong diff can hide a loss. US GAAP firms mostly use lower of cost and net realisable value.",
     "The book adds up: physical MTM, **paper (hedge) MTM**, stock revaluation, realised deals and costs. On a hedged book physical and paper should largely cancel, so a big net move means something is unhedged or mislinked."
    ],
    "cards": {
@@ -49,7 +49,7 @@
      "kind": "case",
      "title": "A negative mark",
      "body": "On 20 April 2020 the expiring May NYMEX WTI contract settled at −$37.63/bbl, while June settled at $20.43. The settlement is the official mark, so any book still long May WTI was valued at a negative price that night. Near expiry, one tenor can move very differently from the next.",
-     "source": "S&P Global Platts, April 2020"
+     "source": "CME Group (NYMEX) settlement data, April 2020"
     },
     "3": {
      "kind": "example",
@@ -72,7 +72,7 @@
        "50,000 × $15 = $750,000"
       ]
      ],
-     "body": "Illustrative. If the true diff were −$25, the gain would be $250,000, not $750,000. The differential matters as much as the futures price."
+     "body": "Illustrative. If the true diff were −$25, the mark would be $675 and the stock would show a $250,000 loss, not a $750,000 gain. The differential matters as much as the futures price."
     },
     "4": {
      "kind": "math",
@@ -99,7 +99,7 @@
        "+$50,000"
       ]
      ],
-     "body": "Illustrative. The two big numbers nearly cancel, as they should. What is left is basis, stock and costs."
+     "body": "Illustrative. The two big numbers nearly cancel, as they should. Stock gained because its location diff firmed even as flat price fell. What is left is basis, stock and costs."
     }
    },
    "questions": [
@@ -252,7 +252,7 @@
      "type": "tf",
      "prompt": "The trader sets the end-of-day marks for the book, because the trader knows the market best.",
      "answer": "False",
-     "why": "Marks come from settlements or PRA assessments and are checked by risk. A trader marking their own book is a conflict of interest.",
+     "why": "Marks come from settlements or PRA assessments and are verified by product control. A trader marking their own book unchecked is a conflict of interest.",
      "point": 2
     },
     {
@@ -282,7 +282,7 @@
     },
     {
      "type": "mc",
-     "prompt": "Trading houses usually carry commodity stock in the book at:",
+     "prompt": "Under the IFRS broker-trader rule, a trading house may carry commodity stock at:",
      "options": [
       {
        "key": "A",
@@ -416,7 +416,7 @@
    "keyPoints": [
     "A **P&L explain** (or attribution) splits the day's result into buckets: **flat price**, **spreads and basis**, the **roll** of hedges, freight, FX and costs. It shows which risk made or lost money, not just the total.",
     "Each bucket is **position times move**. Net long 200,000 bbl and a $1.50 rise is +$300,000. A spread position gains or loses with the spread, so the TA needs both outright and spread positions by month.",
-    "Split **new deals** from the **old book**. New deals show **day-one P&L**: the deal price against the mark on the trade date. Old book P&L is the market moving yesterday's positions. A large day-one gain is checked, as the mark may be wrong.",
+    "Split **new deals** from the **old book**, which is market moves on yesterday's positions. New deals show **day-one P&L**: deal price against the trade-date mark. A large day-one gain is checked, and if the mark is unobservable, product control may hold it in a **reserve**.",
     "Freight, FX and costs move P&L too. Rising freight hurts an unfixed CFR sale, a weaker euro cuts the dollar value of a euro sale, and new demurrage or survey invoices book as costs. Each gets its own line.",
     "**Unexplained P&L** is what is left after every bucket. Small amounts are rounding; a large or repeated residual is a **red flag** for a booking error, a wrong mark, a missing deal or hidden trades, and is chased the same day."
    ],
@@ -467,7 +467,7 @@
        "+$80,000 from market moves"
       ]
      ],
-     "body": "Illustrative. Day-one P&L is only as good as the mark. If the true diff is +$1.20, the gain is zero."
+     "body": "Illustrative. Day-one P&L is only as good as the mark. If the diff has no market quotes, product control may hold the $200,000 in a reserve until trades confirm it."
     },
     "3": {
      "kind": "table",
@@ -637,7 +637,7 @@
       },
       {
        "key": "B",
-       "text": "Losses on deals older than a year"
+       "text": "Losses on deals booked more than a year ago"
       },
       {
        "key": "C",
@@ -662,7 +662,7 @@
       },
       {
        "key": "B",
-       "text": "Report it as profit to the trader"
+       "text": "Report it to the trader as a good profit"
       },
       {
        "key": "C",
@@ -744,7 +744,7 @@
       },
       {
        "key": "B",
-       "text": "A sign of hidden trades"
+       "text": "A sign of hidden trades somewhere in the book"
       },
       {
        "key": "C",
@@ -1217,7 +1217,7 @@
     "Financing is often the largest item: price × interest rate × time. At $70/bbl and 6% a year, one month costs about **$0.35/bbl**. It rises with the price and the rate, so dear oil is dearer to store.",
     "The **cash and carry** trade buys prompt, stores, and sells the later month forward at once. With both legs fixed the margin is the spread minus full carry; what stays at risk is costs, tank losses and the buyer.",
     "In **backwardation** the later month is cheaper, so stock costs carry and is worth less later. Traders run stocks down to **operating levels**, sell prompt, and buy forward if they need cover later.",
-    "The trade corrects itself. As traders store, prompt buying lifts the near month and tank and ship rates rise, until contango and full carry meet. In 2020 tanker rates jumped until **floating storage** barely paid."
+    "The trade corrects itself: storage buying lifts the prompt and raises tank and ship rates until spread and carry meet. Both move fast. In 2020 **floating storage** was marginal at end-March and paid well by mid-April, so the date of the numbers matters."
    ],
    "cards": {
     "0": {
@@ -1302,8 +1302,8 @@
     "4": {
      "kind": "case",
      "title": "The 2020 storage trade",
-     "body": "On 31 March 2020 the Brent June/December spread was $11.28/bbl, but six-month VLCC charters cost about $120,000 a day, roughly $10.80/bbl. Traders said the contango barely covered storage. Even so, oil in floating storage reached about 180 million barrels by mid-May (Kpler).",
-     "source": "Reuters, March 2020; S&P Global Platts, May 2020"
+     "body": "On 31 March 2020 the Brent June/December spread was $11.28/bbl and six-month VLCC charters cost about $120,000 a day, roughly $10.80/bbl, so storage was marginal. By 17 April the WTI first-to-sixth month spread was $14.96 and VLCCs about $86,000 a day, so the trade paid well (lesson 19.4). Floating storage reached about 180 mb by mid-May (Kpler).",
+     "source": "Reuters, March 2020; S&P Global Platts, April and May 2020"
     }
    },
    "questions": [
@@ -1321,7 +1321,7 @@
       },
       {
        "key": "C",
-       "text": "Financing, margin calls and brokerage"
+       "text": "Financing, margin calls, brokerage and fees"
       },
       {
        "key": "D",
@@ -1618,7 +1618,7 @@
    "title": "Limits and how risk watches you",
    "category": 17,
    "keyPoints": [
-    "**VaR** is the loss the book should beat on most days: a one-day 95% VaR of $1m means about 1 day in 20 loses more. It grows with **position size** and **volatility**, so the same book uses more VaR in a crisis.",
+    "**VaR** is the loss the book should beat on most days: a one-day 95% VaR of $1m means about 1 day in 20 loses more. It grows with **position size** and **volatility** and misses fat tails, so risk adds **stress limits** for days like April 2020.",
     "Each trader has a **mandate**: products, tenors and limits. **Position limits** cap net barrels or tonnes, **tenor limits** cap how far out you trade, **stop-loss limits** cap losses per month or year, and **VaR limits** cap risk.",
     "Risk reports **limit usage** every day. Near the limit comes a warning. A **breach** must be reported at once, then cut back or covered by a temporary increase that risk approves. Hiding a breach can cost you your job.",
     "A **stop-loss** forces you to cut a losing position, not add to it. Doubling up to win a loss back is how small losses become large ones, so risk acts on the number, not on your view.",
@@ -1977,27 +1977,27 @@
     },
     {
      "type": "mc",
-     "prompt": "In January 2019 Sinopec disclosed a trading loss at Unipec of about:",
+     "prompt": "Unipec's 2018 loss grew as oil fell for months. Which control is designed to stop that?",
      "options": [
       {
        "key": "A",
-       "text": "$687 million"
+       "text": "Independent risk monitoring and stop-losses"
       },
       {
        "key": "B",
-       "text": "$68.7 million"
+       "text": "A higher VaR limit so the desk can hold on"
       },
       {
        "key": "C",
-       "text": "$6.9 billion"
+       "text": "Monthly marks instead of daily, to cut noise"
       },
       {
        "key": "D",
-       "text": "$320 million"
+       "text": "More syndicated bank funding for margin calls"
       }
      ],
      "answer": "A",
-     "why": "4.65bn yuan, about $687m, from losses as oil fell in late 2018.",
+     "why": "Risk acts on the numbers, not the view, before a falling market turns a loss into $687m.",
      "point": 4
     },
     {
@@ -2013,9 +2013,9 @@
      "answer": "independently",
      "bank": [
       "independently",
-      "occasionally",
-      "voluntarily",
-      "privately"
+      "jointly",
+      "informally",
+      "retrospectively"
      ],
      "why": "Independent risk control does not rely on the trader's own account of the book.",
      "point": 4
@@ -2031,7 +2031,7 @@
     "**Quantity and quality losses** eat margin quietly. Buying on B/L figures and selling on **outturn** leaves the trader with transit losses: 0.3% of a 1 mb cargo at $70 is $210,000. Off-spec product sells at a discount.",
     "**Pricing period** mistakes: a hedge in the wrong month or on the wrong days, or a B/L date that moves the pricing window. The cargo then prices on different quotes from its hedge, leaving **basis** nobody chose.",
     "**Lot rounding** and **slippage** leak small sums on every deal. Futures trade in whole lots, so 25,350 t of gasoil leaves 50 t open, and hedging away from the price in the deal sheet costs cents a barrel on every lot.",
-    "**Finance and FX** costs run with time. A late payment is funded at the firm's cost of money: 10 days on a $70m cargo at 6% costs about $115,000. Costs in euros or local currency move with the exchange rate.",
+    "**Finance and FX** costs run with time. Treasury charges the desk a daily **funding charge** on stock and receivables, so 10 days' late payment on a $70m cargo at 6% costs about $115,000. Euro or local costs move with FX.",
     "To protect the margin, put every cost in the **deal economics** before trading, match terms **back to back**, fix freight and FX when the deal is done, and run a **post-deal review** of plan against actual."
    ],
    "cards": {
@@ -2466,6 +2466,407 @@
      ],
      "why": "A post-deal review turns one cargo's leaks into better terms on the next.",
      "point": 5
+    }
+   ]
+  },
+  {
+   "id": "17.7",
+   "title": "Product control and month-end",
+   "category": 17,
+   "keyPoints": [
+    "**Product control** (part of the middle office) owns the official P&L. Through **independent price verification (IPV)** it tests every mark against settlements, PRAs and broker quotes, and moves marks that sit outside tolerance.",
+    "Where no quote exists, product control holds **valuation reserves**: bid-offer, liquidity and model reserves that cut reported P&L. Under IFRS a **day-one gain** that rests on unobservable inputs is deferred until the market confirms it.",
+    "At **month-end** desk P&L and product control P&L are reconciled and **signed off** by the trader, head of desk and product control by a fixed deadline. An error found after sign-off is booked in the next month and explained.",
+    "Each book has a yearly **P&L budget** agreed with management and tracked month by month. A trader is judged on net P&L against budget, the risk used to make it and how steady it is, not on one good trade.",
+    "Treasury charges each book a **funding charge** on stock and receivables, and many houses add a **capital charge** for the risk capital a book uses. Results are judged after these charges, so idle stock and slow cash cost the trader."
+   ],
+   "cards": {
+    "0": {
+     "kind": "case",
+     "title": "When the check is not independent",
+     "body": "A Bank of Montreal natural gas options trader overstated marks on positions with no market prices. Risk checked them against quotes from the broker Optionable, which passed on the trader's own numbers. In May 2007 BMO found his book overvalued by about C$680m; he later pleaded guilty.",
+     "source": "US SEC press release, November 2008"
+    },
+    "1": {
+     "kind": "math",
+     "title": "From desk P&L to reported P&L",
+     "rows": [
+      [
+       "Desk P&L",
+       "+$1,000,000"
+      ],
+      [
+       "Bid-offer reserve",
+       "Long 1 mb marked at mid, bid $0.05 lower: −$50,000"
+      ],
+      [
+       "Day-one gain deferred",
+       "Diff with no quotes: −$200,000"
+      ],
+      [
+       "Reported P&L",
+       "$750,000"
+      ]
+     ],
+     "body": "Illustrative. The deferred $200,000 is released when trades or quotes confirm the mark."
+    },
+    "2": {
+     "kind": "figure",
+     "figure": "pnl-month-end",
+     "title": "The month-end chain",
+     "body": "Marks are tested, reserves taken, then three people sign. After that, the month is closed."
+    },
+    "3": {
+     "kind": "example",
+     "title": "Tracking against budget",
+     "rows": [
+      [
+       "Yearly budget",
+       "$12m"
+      ],
+      [
+       "Pro rata to end-June",
+       "$6m"
+      ],
+      [
+       "Net P&L to end-June",
+       "$4.5m"
+      ],
+      [
+       "Position",
+       "75% of plan, $1.5m behind"
+      ]
+     ],
+     "body": "Illustrative. A gap is explained each month: market, missed deals or leaks, and the plan to close it."
+    },
+    "4": {
+     "kind": "math",
+     "title": "Gross to net",
+     "rows": [
+      [
+       "Gross P&L for the month",
+       "$1,000,000"
+      ],
+      [
+       "Funding charge",
+       "$50m stock × 6% ÷ 12 = $250,000"
+      ],
+      [
+       "Capital charge",
+       "$50,000"
+      ],
+      [
+       "Net P&L",
+       "$700,000"
+      ]
+     ],
+     "body": "Illustrative. The same trade with half the stock days would have netted $825,000."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Who owns the official P&L of a trading desk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Product control"
+      },
+      {
+       "key": "B",
+       "text": "The trader"
+      },
+      {
+       "key": "C",
+       "text": "The credit team"
+      },
+      {
+       "key": "D",
+       "text": "The clearing broker"
+      }
+     ],
+     "answer": "A",
+     "why": "Product control verifies marks and produces the P&L that goes to management and the accounts.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your mark on an illiquid fuel oil diff is +$2.00. Product control's broker quotes average +$1.40, outside tolerance. What happens?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The mark is moved and the P&L adjusted"
+      },
+      {
+       "key": "B",
+       "text": "Your mark stands, as you know the market best"
+      },
+      {
+       "key": "C",
+       "text": "The deal is cancelled with the counterparty"
+      },
+      {
+       "key": "D",
+       "text": "The quotes are ignored until month-end close"
+      }
+     ],
+     "answer": "A",
+     "why": "IPV exists to override marks that the market does not support. You can argue with evidence, not with a view.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "In the BMO case, the broker quotes used to check the trader's marks were in fact the trader's own numbers.",
+     "answer": "True",
+     "why": "The broker passed on the trader's marks as independent quotes, so the check checked nothing.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "Desk P&L is +$1.0m. Product control takes a $50,000 bid-offer reserve and defers $200,000 of day-one gain. What P&L is reported?",
+     "options": [
+      {
+       "key": "A",
+       "text": "+$750,000"
+      },
+      {
+       "key": "B",
+       "text": "+$1,000,000"
+      },
+      {
+       "key": "C",
+       "text": "+$950,000"
+      },
+      {
+       "key": "D",
+       "text": "+$1,250,000"
+      }
+     ],
+     "answer": "A",
+     "why": "$1,000,000 − $50,000 − $200,000 = $750,000.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Why is a day-one gain on a diff with no quotes deferred?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The mark rests on unobservable inputs"
+      },
+      {
+       "key": "B",
+       "text": "The counterparty has not yet paid for it"
+      },
+      {
+       "key": "C",
+       "text": "Exchanges do not allow same-day profits"
+      },
+      {
+       "key": "D",
+       "text": "The trader's bonus year has already closed"
+      }
+     ],
+     "answer": "A",
+     "why": "Accounting rules let a day-one gain count only when the market can confirm it.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A valuation reserve is a cash payment to the counterparty.",
+     "answer": "False",
+     "why": "A reserve is an accounting deduction from reported P&L. No cash moves.",
+     "point": 1
+    },
+    {
+     "type": "fill",
+     "prompt": "A deduction from P&L for the cost of exiting at the bid rather than mid is a bid-offer ____.",
+     "answer": "reserve",
+     "bank": [
+      "reserve",
+      "margin",
+      "premium",
+      "spread"
+     ],
+     "why": "Bid-offer reserves cover the cost of closing a position at a realistic price.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Who signs off the month-end P&L?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Trader, head of desk and product control"
+      },
+      {
+       "key": "B",
+       "text": "Only the trader, by the last working day"
+      },
+      {
+       "key": "C",
+       "text": "The external auditors, every single month"
+      },
+      {
+       "key": "D",
+       "text": "The clearing house, with the margin call"
+      }
+     ],
+     "answer": "A",
+     "why": "Three signatures make the desk own the number and product control stand behind it.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "Two days after month-end sign-off you find a deal booked at the wrong price, worth −$80,000. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Report it; it is fixed in the next month"
+      },
+      {
+       "key": "B",
+       "text": "Leave it, as the month is already signed"
+      },
+      {
+       "key": "C",
+       "text": "Offset it with a kinder mark elsewhere"
+      },
+      {
+       "key": "D",
+       "text": "Ask Ops to change the invoice quietly"
+      }
+     ],
+     "answer": "A",
+     "why": "Errors are never hidden. It is booked next month with an explanation.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "A gap between desk P&L and product control P&L at month-end needs no explanation if it is small.",
+     "answer": "False",
+     "why": "Every break is explained before sign-off. Small breaks can hide a booking error that grows.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your book's budget is $12m a year. At end-June your net P&L is $4.5m. How are you tracking?",
+     "options": [
+      {
+       "key": "A",
+       "text": "75% of plan, $1.5m behind"
+      },
+      {
+       "key": "B",
+       "text": "37.5% of plan, which is on track"
+      },
+      {
+       "key": "C",
+       "text": "$7.5m behind the half-year plan"
+      },
+      {
+       "key": "D",
+       "text": "Ahead of plan by $1.5m"
+      }
+     ],
+     "answer": "A",
+     "why": "Pro rata to June the plan is $6m. $4.5m is 75% of that, $1.5m short.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "A junior trader is mainly judged on:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Net P&L against budget and risk used"
+      },
+      {
+       "key": "B",
+       "text": "Gross P&L on the single best trade"
+      },
+      {
+       "key": "C",
+       "text": "The number of deals booked each month"
+      },
+      {
+       "key": "D",
+       "text": "Volume traded compared with other desks"
+      }
+     ],
+     "answer": "A",
+     "why": "Management wants steady net P&L for the risk taken, not one lucky trade.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Why does a late payment show up in the trader's own P&L?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Treasury charges the book for funding"
+      },
+      {
+       "key": "B",
+       "text": "The bank fines the trader directly"
+      },
+      {
+       "key": "C",
+       "text": "The counterparty pays a lower price"
+      },
+      {
+       "key": "D",
+       "text": "The exchange raises initial margin"
+      }
+     ],
+     "answer": "A",
+     "why": "Money tied up in receivables is funded by treasury, which charges the book every day.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your book made $1.0m gross. It held $50m of stock all month at a 6% a year funding charge and pays a $50,000 capital charge. What is net P&L?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$700,000"
+      },
+      {
+       "key": "B",
+       "text": "$750,000"
+      },
+      {
+       "key": "C",
+       "text": "$950,000"
+      },
+      {
+       "key": "D",
+       "text": "$400,000"
+      }
+     ],
+     "answer": "A",
+     "why": "Funding $50m × 0.5% = $250,000. $1.0m − $250,000 − $50,000 = $700,000.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Holding stock the trader does not need costs P&L even if prices do not move.",
+     "answer": "True",
+     "why": "The funding charge runs every day the stock sits in the book.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "Treasury's internal charge on a book's stock and receivables is the ____ charge.",
+     "answer": "funding",
+     "bank": [
+      "funding",
+      "capital",
+      "demurrage",
+      "clearing"
+     ],
+     "why": "The funding charge prices the money tied up; the capital charge prices the risk.",
+     "point": 4
     }
    ]
   }

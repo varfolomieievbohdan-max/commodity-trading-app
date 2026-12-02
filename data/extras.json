@@ -8206,7 +8206,7 @@
    "kind": "case",
    "title": "A negative mark",
    "body": "On 20 April 2020 the expiring May NYMEX WTI contract settled at −$37.63/bbl, while June settled at $20.43. The settlement is the official mark, so any book still long May WTI was valued at a negative price that night. Near expiry, one tenor can move very differently from the next.",
-   "source": "S&P Global Platts, April 2020"
+   "source": "CME Group (NYMEX) settlement data, April 2020"
   },
   "3": {
    "kind": "example",
@@ -8229,7 +8229,7 @@
      "50,000 × $15 = $750,000"
     ]
    ],
-   "body": "Illustrative. If the true diff were −$25, the gain would be $250,000, not $750,000. The differential matters as much as the futures price."
+   "body": "Illustrative. If the true diff were −$25, the mark would be $675 and the stock would show a $250,000 loss, not a $750,000 gain. The differential matters as much as the futures price."
   },
   "4": {
    "kind": "math",
@@ -8256,7 +8256,7 @@
      "+$50,000"
     ]
    ],
-   "body": "Illustrative. The two big numbers nearly cancel, as they should. What is left is basis, stock and costs."
+   "body": "Illustrative. The two big numbers nearly cancel, as they should. Stock gained because its location diff firmed even as flat price fell. What is left is basis, stock and costs."
   }
  },
  "17.2": {
@@ -8306,7 +8306,7 @@
      "+$80,000 from market moves"
     ]
    ],
-   "body": "Illustrative. Day-one P&L is only as good as the mark. If the true diff is +$1.20, the gain is zero."
+   "body": "Illustrative. Day-one P&L is only as good as the mark. If the diff has no market quotes, product control may hold the $200,000 in a reserve until trades confirm it."
   },
   "3": {
    "kind": "table",
@@ -8505,8 +8505,8 @@
   "4": {
    "kind": "case",
    "title": "The 2020 storage trade",
-   "body": "On 31 March 2020 the Brent June/December spread was $11.28/bbl, but six-month VLCC charters cost about $120,000 a day, roughly $10.80/bbl. Traders said the contango barely covered storage. Even so, oil in floating storage reached about 180 million barrels by mid-May (Kpler).",
-   "source": "Reuters, March 2020; S&P Global Platts, May 2020"
+   "body": "On 31 March 2020 the Brent June/December spread was $11.28/bbl and six-month VLCC charters cost about $120,000 a day, roughly $10.80/bbl, so storage was marginal. By 17 April the WTI first-to-sixth month spread was $14.96 and VLCCs about $86,000 a day, so the trade paid well (lesson 19.4). Floating storage reached about 180 mb by mid-May (Kpler).",
+   "source": "Reuters, March 2020; S&P Global Platts, April and May 2020"
   }
  },
  "17.5": {
@@ -8746,7 +8746,7 @@
      "−$500,000"
     ]
    ],
-   "body": "Illustrative. The spread trader was right about tightness and made money in a falling market; the outright trader lost ten times as much."
+   "body": "Illustrative. The spread trader was right about tightness and made $50,000 in a falling market; the outright long lost $500,000."
   },
   "3": {
    "kind": "math",
@@ -8765,7 +8765,7 @@
      "$1.20/bbl backwardation"
     ],
     [
-     "Cost",
+     "Given up if the curve stays flat",
      "$1.20 × 200,000 bbl = $240,000"
     ],
     [
@@ -8773,13 +8773,13 @@
      "The same roll would earn the spread"
     ]
    ],
-   "body": "Illustrative. The new short sits $1.20 lower, so the hedge gives up $240,000 if prices then stay flat. Budget the roll in the storage economics."
+   "body": "Illustrative. The roll itself is done at market, but the new short sits $1.20 lower, so the hedge gives up $240,000 if prices then stay flat. Budget the roll in the storage economics."
   },
   "4": {
    "kind": "case",
    "title": "Negative WTI, April 2020",
    "body": "On 20 April 2020, the day before expiry, May WTI settled at −$37.63/bbl while June settled at $20.43, a gap of about $58. Holders of May could not find tank space at Cushing to take delivery, so they paid others to take the contracts.",
-   "source": "S&P Global Platts, April 2020"
+   "source": "CME Group (NYMEX) settlement data, April 2020"
   }
  },
  "18.2": {
@@ -8806,7 +8806,11 @@
     ],
     [
      "Hedge on",
-     "Sell 370 ICE gasoil lots as it loads"
+     "Sell about 276 NYMEX ULSD lots as it loads"
+    ],
+    [
+     "Switch",
+     "Buy back the ULSD, sell 370 ICE gasoil lots (the HOGO spread)"
     ],
     [
      "Sell",
@@ -8814,14 +8818,10 @@
     ],
     [
      "Hedge off",
-     "Buy back 74 lots on each of those 5 days"
-    ],
-    [
-     "Still at risk",
-     "Basis between US Gulf, ARA and ICE"
+     "Buy back 74 gasoil lots on each of those 5 days"
     ]
    ],
-   "body": "Illustrative. Flat price is locked from loading to sale; only the regional differentials still move."
+   "body": "Illustrative: 37,000 t × 7.45 is about 276,000 bbl. Flat price is locked from loading to sale; the HO/gasoil spread and the regional differentials are what still move."
   },
   "3": {
    "kind": "case",
@@ -8980,9 +8980,13 @@
     [
      "Flash point",
      "Not linear: the lightest part dominates"
+    ],
+    [
+     "Stability",
+     "Not additive: paraffinic and asphaltenic fuels can make sludge; test total sediment"
     ]
    ],
-   "body": "Rules of thumb. Confirm any blend near a limit with a lab test before the cargo loads."
+   "body": "Rules of thumb. Since IMO 2020, unstable VLSFO blends have been the most common failure, so confirm any blend with a lab test before loading."
   },
   "1": {
    "kind": "figure",
@@ -9051,8 +9055,8 @@
   "4": {
    "kind": "case",
    "title": "ARA fuels for West Africa",
-   "body": "In 2018 the Dutch inspectorate (ILT) checked 44 tankers loading in Amsterdam and Rotterdam for West Africa and found diesel with about 300 times the EU sulphur limit and gasoline with manganese up to 30 times. A Dutch policy rule capping sulphur, benzene and manganese in exported road fuels took effect in April 2023; Belgium followed in September 2024.",
-   "source": "ILT, 2018 and 2025; Public Eye, 2018"
+   "body": "In 2018 the Dutch inspectorate (ILT) checked 44 tankers loading in Amsterdam and Rotterdam for West Africa and found diesel with about 300 times the EU sulphur limit and gasoline with manganese up to 30 times. A Dutch policy rule capping sulphur, benzene and manganese in road fuels exported to low and middle income countries outside Europe entered into force in August 2022, and exporters were fully compliant by mid-2023. Belgium followed in September 2024.",
+   "source": "ILT, 2018, 2023 and 2025; Public Eye, 2018"
   }
  },
  "18.5": {
@@ -9087,19 +9091,19 @@
      "+$30/t × 5,000 t = $150,000"
     ]
    ],
-   "body": "Illustrative. If the contango narrows to under $150/t, the trade stops paying."
+   "body": "Illustrative. The margin is locked once both legs are done. At entry, a contango under $150/t would not have covered the carry."
   },
   "2": {
    "kind": "case",
    "title": "Copper squeeze, October 2021",
-   "body": "With free LME copper stocks down more than 90% in two months, the cash-3M backwardation passed $1,000/t on 18 October 2021, the widest in over 25 years. The next day the LME capped tom-next backwardation at 0.5% of the previous cash price and tightened lending rules.",
-   "source": "Bloomberg, 2021; LME Notice 21/202, 2021"
+   "body": "With on-warrant LME copper stocks near a 47-year low, the cash-3M backwardation hit a record $1,103.50/t on 18 October 2021. The next day the LME capped tom-next backwardation at 0.5% of the previous cash price and tightened lending rules.",
+   "source": "Bloomberg, October 2021; LME Notice 21/202, 2021"
   },
   "3": {
    "kind": "figure",
    "figure": "strategy-warrant-queue",
    "title": "Queues cut a warrant's value",
-   "body": "Illustrative. A 300-day queue at $0.50/t/day costs $150/t in rent before the metal is even out. Free metal elsewhere at a $40/t premium is far cheaper."
+   "body": "Illustrative. A 300-day queue ties up $10,000/t of metal for ten months: at 4% that is about $330/t of financing, plus rent until the LME rent cap applies. Free metal elsewhere at a $40/t premium is far cheaper."
   },
   "4": {
    "kind": "math",
@@ -9167,14 +9171,14 @@
    "kind": "number",
    "value": "≈ 130 cargoes",
    "title": "US LNG cancellations, 2020",
-   "body": "Between April and August 2020 buyers cancelled about 130 US LNG cargoes as gas prices in Europe and Asia collapsed. They still paid the fixed liquefaction fee: in option terms, the fee is the price of the right to walk away.",
-   "source": "S&P Global Platts, June 2020"
+   "body": "Between April and August 2020 buyers cancelled about 130 US LNG cargoes, and up to 167 by October, as gas prices in Europe and Asia collapsed. They still paid the fixed liquefaction fee: in option terms, the fee is the price of the right to walk away.",
+   "source": "S&P Global Platts, August 2020"
   },
   "3": {
    "kind": "case",
    "title": "The cheapest grade sets Dated Brent",
-   "body": "Since May 2023 Platts' Dated Brent basket has included US WTI Midland beside North Sea grades such as Forties and Ekofisk. Sellers can deliver any basket grade, so they deliver the cheapest, and WTI Midland was most often the most competitive grade in its first year.",
-   "source": "S&P Global Platts, 2024"
+   "body": "Since May 2023 Platts' Dated Brent basket has included US WTI Midland beside North Sea grades such as Forties and Ekofisk. Sellers can deliver any basket grade, so they deliver the cheapest, and WTI Midland set Dated Brent more than half the time in its first year.",
+   "source": "Reuters, June 2024"
   },
   "4": {
    "kind": "math",
@@ -9373,7 +9377,7 @@
   "4": {
    "kind": "case",
    "title": "Chad: repaid in oil, until oil fell",
-   "body": "In 2014 Chad's state oil firm SHT borrowed about $1.45bn from Glencore and banks, repayable in crude. After prices crashed, debt service took almost all of Chad's oil revenue. The loan was restructured in 2015 and again in 2018, stretching maturity to 2030 and cutting the rate from 7.5% to Libor plus 2%.",
+   "body": "In 2014 Chad's state oil firm SHT borrowed about $1.45bn from Glencore and banks, repayable in crude. After prices crashed, debt service took almost all of Chad's oil revenue. The loan was restructured in 2015 and again in 2018, stretching maturity to 2030 and cutting the margin over Libor from 7.5% to 2%.",
    "source": "Reuters, 2018"
   }
  },
@@ -9381,7 +9385,7 @@
   "0": {
    "kind": "case",
    "title": "Glencore takes a German toll",
-   "body": "In 2026 Glencore took over the processing deal at HES International's Wilhelmshaven refinery in Germany from Hartree. Glencore supplies the feed and sells the fuels, while HES runs the plant. The partly restarted site makes mostly low-sulphur marine fuel.",
+   "body": "In 2026 Glencore took over the processing deal at HES International's Wilhelmshaven refinery in Germany from Hartree. Glencore supplies the feed and sells the fuels, while HES runs the plant. The partly restarted site has made low-sulphur marine fuel and in 2026 exported mainly fuel oil and gasoil.",
    "source": "Reuters, July 2026"
   },
   "1": {
@@ -9477,9 +9481,9 @@
   },
   "5": {
    "kind": "number",
-   "value": "≈ −$300/t",
-   "title": "Spot copper TCs, October 2026",
-   "body": "Antofagasta sold concentrate in tenders at treatment charges of about minus $310 to minus $330 a tonne, so smelters paid the miner. The 2026 annual benchmark was already $0. A trader that earns TCs to pay a conversion fee has no margin left.",
+   "value": "≈ −$310/dmt",
+   "title": "Antofagasta tender TCs, October 2026",
+   "body": "Antofagasta sold concentrate in tenders at treatment charges of about minus $310 to minus $330 per dry tonne, so smelters paid the miner. The 2026 annual benchmark was already $0. A trader that earns TCs to pay a conversion fee has no margin left.",
    "source": "Reuters, December 2025 and October 2026"
   }
  },
@@ -9494,8 +9498,8 @@
    "kind": "number",
    "value": "$14.96/bbl",
    "title": "WTI contango, mid-April 2020",
-   "body": "NYMEX WTI's first-to-sixth month spread reached $14.96/bbl. Six months of VLCC storage cost about $86,000 a day, roughly $8/bbl on 2 mb. The curve paid for the ship with room to spare.",
-   "source": "S&P Global Platts, April 2020"
+   "body": "NYMEX WTI's first-to-sixth month spread reached $14.96/bbl, while six months of VLCC storage cost about $86,000 a day, roughly $8/bbl on 2 mb. Two weeks earlier, at about $120,000 a day, the same trade barely paid (lesson 17.4). Cushing is landlocked, so WTI must be piped to the Gulf Coast before it can go on a ship.",
+   "source": "S&P Global Platts, 17 April 2020; Reuters, 31 March 2020"
   },
   "2": {
    "kind": "math",
@@ -9564,8 +9568,8 @@
   "1": {
    "kind": "case",
    "title": "Metallgesellschaft, 1993",
-   "body": "MG's US arm sold fixed-price oil products for up to 10 years, about 160 mb, and hedged with near-month futures rolled each month. In 1993 prices fell and the curve moved into contango, so the long futures paid huge margin and roll costs while the gains on the sales sat years away. The parent closed the hedges at a loss of more than $1bn.",
-   "source": "Penn State EBF 301 case study"
+   "body": "MG's US arm sold fixed-price oil products for up to 10 years, about 160 to 180 mb, and hedged with near-month futures rolled each month. In 1993 prices fell and the curve moved into contango, so the long futures paid huge margin and roll costs while the gains on the sales sat years away. The parent closed the hedges at a loss of about $1.5bn.",
+   "source": "Penn State EBF 301, Case Study 3; Culp and Miller, Journal of Applied Corporate Finance, 1995"
   },
   "2": {
    "kind": "math",
@@ -9680,8 +9684,8 @@
   "1": {
    "kind": "case",
    "title": "Glencore, 2022",
-   "body": "In May 2022 Glencore pleaded guilty in the US and UK to bribery and in the US to market manipulation, and agreed to pay up to about $1.5bn across the US, UK and Brazil. Bribes had been paid through agents to win oil business in several African countries.",
-   "source": "US DOJ and UK SFO, 2022"
+   "body": "In May 2022 Glencore pleaded guilty in the US to bribery and market manipulation, and in June 2022 its UK unit pleaded guilty to seven counts of bribery. It agreed to pay up to about $1.5bn across the US, UK and Brazil. Bribes had been paid through agents to win oil business in several African countries.",
+   "source": "US DOJ, 24 May 2022; UK SFO, 21 June 2022"
   },
   "2": {
    "kind": "figure",
@@ -9750,6 +9754,89 @@
     ]
    ],
    "body": "Track your dead deals. They show where the desk wastes time."
+  }
+ },
+ "17.7": {
+  "0": {
+   "kind": "case",
+   "title": "When the check is not independent",
+   "body": "A Bank of Montreal natural gas options trader overstated marks on positions with no market prices. Risk checked them against quotes from the broker Optionable, which passed on the trader's own numbers. In May 2007 BMO found his book overvalued by about C$680m; he later pleaded guilty.",
+   "source": "US SEC press release, November 2008"
+  },
+  "1": {
+   "kind": "math",
+   "title": "From desk P&L to reported P&L",
+   "rows": [
+    [
+     "Desk P&L",
+     "+$1,000,000"
+    ],
+    [
+     "Bid-offer reserve",
+     "Long 1 mb marked at mid, bid $0.05 lower: −$50,000"
+    ],
+    [
+     "Day-one gain deferred",
+     "Diff with no quotes: −$200,000"
+    ],
+    [
+     "Reported P&L",
+     "$750,000"
+    ]
+   ],
+   "body": "Illustrative. The deferred $200,000 is released when trades or quotes confirm the mark."
+  },
+  "2": {
+   "kind": "figure",
+   "figure": "pnl-month-end",
+   "title": "The month-end chain",
+   "body": "Marks are tested, reserves taken, then three people sign. After that, the month is closed."
+  },
+  "3": {
+   "kind": "example",
+   "title": "Tracking against budget",
+   "rows": [
+    [
+     "Yearly budget",
+     "$12m"
+    ],
+    [
+     "Pro rata to end-June",
+     "$6m"
+    ],
+    [
+     "Net P&L to end-June",
+     "$4.5m"
+    ],
+    [
+     "Position",
+     "75% of plan, $1.5m behind"
+    ]
+   ],
+   "body": "Illustrative. A gap is explained each month: market, missed deals or leaks, and the plan to close it."
+  },
+  "4": {
+   "kind": "math",
+   "title": "Gross to net",
+   "rows": [
+    [
+     "Gross P&L for the month",
+     "$1,000,000"
+    ],
+    [
+     "Funding charge",
+     "$50m stock × 6% ÷ 12 = $250,000"
+    ],
+    [
+     "Capital charge",
+     "$50,000"
+    ],
+    [
+     "Net P&L",
+     "$700,000"
+    ]
+   ],
+   "body": "Illustrative. The same trade with half the stock days would have netted $825,000."
   }
  }
 }

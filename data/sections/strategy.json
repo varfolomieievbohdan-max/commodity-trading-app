@@ -8,7 +8,7 @@
     "A **calendar spread** buys one month and sells another of the same contract, such as long December and short February Brent. Flat price mostly cancels, so the trader bets on the **curve's shape**, where tightness shows first.",
     "Spreads follow **stocks**. Contango cannot stay wider than **full carry** (storage, financing, losses) for long, because traders would buy prompt and store. Backwardation has no cap: nobody can borrow barrels from the future.",
     "An **outright** moves with flat price; a spread moves only when the gap between months changes. Spreads need less margin and use less **VaR**, so a junior book often trades a tightness view as a spread, not an outright.",
-    "**Roll risk**: a futures position kept past expiry must be rolled into the next month, and the roll is itself a spread trade. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
+    "Choose **when** to roll: rolling early or late is itself a **spread trade** the junior owns. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
     "Near expiry the front spread is set by **delivery**: who can make or take the physical oil at the delivery point. With no storage or cargo behind a position, **get out before expiry**, as April 2020 showed in WTI."
    ],
    "cards": {
@@ -54,7 +54,7 @@
        "−$500,000"
       ]
      ],
-     "body": "Illustrative. The spread trader was right about tightness and made money in a falling market; the outright trader lost ten times as much."
+     "body": "Illustrative. The spread trader was right about tightness and made $50,000 in a falling market; the outright long lost $500,000."
     },
     "3": {
      "kind": "math",
@@ -73,7 +73,7 @@
        "$1.20/bbl backwardation"
       ],
       [
-       "Cost",
+       "Given up if the curve stays flat",
        "$1.20 × 200,000 bbl = $240,000"
       ],
       [
@@ -81,13 +81,13 @@
        "The same roll would earn the spread"
       ]
      ],
-     "body": "Illustrative. The new short sits $1.20 lower, so the hedge gives up $240,000 if prices then stay flat. Budget the roll in the storage economics."
+     "body": "Illustrative. The roll itself is done at market, but the new short sits $1.20 lower, so the hedge gives up $240,000 if prices then stay flat. Budget the roll in the storage economics."
     },
     "4": {
      "kind": "case",
      "title": "Negative WTI, April 2020",
      "body": "On 20 April 2020, the day before expiry, May WTI settled at −$37.63/bbl while June settled at $20.43, a gap of about $58. Holders of May could not find tank space at Cushing to take delivery, so they paid others to take the contracts.",
-     "source": "S&P Global Platts, April 2020"
+     "source": "CME Group (NYMEX) settlement data, April 2020"
     }
    },
    "questions": [
@@ -166,7 +166,7 @@
       },
       {
        "key": "D",
-       "text": "Producers stop selling in forward months"
+       "text": "Producers stop selling their output forward"
       }
      ],
      "answer": "A",
@@ -190,7 +190,7 @@
       },
       {
        "key": "B",
-       "text": "Sell M1, buy M2 to lock $1.40"
+       "text": "Sell M1 and buy M2 to lock the full $1.40"
       },
       {
        "key": "C",
@@ -264,7 +264,7 @@
       },
       {
        "key": "C",
-       "text": "Long a later month, short the front"
+       "text": "Long a later month, short the front month"
       },
       {
        "key": "D",
@@ -302,7 +302,7 @@
     },
     {
      "type": "scenario",
-     "prompt": "You are short 200 January Brent lots as a hedge for stored crude. You roll: buy January at $81.20 and sell February at $80.00. What does the roll cost the hedge?",
+     "prompt": "You are short 200 January Brent lots as a hedge for stored crude. You roll: buy January at $81.20 and sell February at $80.00. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
      "options": [
       {
        "key": "A",
@@ -318,7 +318,7 @@
       },
       {
        "key": "D",
-       "text": "Nothing, as the two legs offset"
+       "text": "$120,000, half the spread"
       }
      ],
      "answer": "A",
@@ -405,7 +405,7 @@
     "The **arb sum**: origin price + freight + insurance and losses + port, inspection and finance costs gives the **delivered cost**. The arb is open when the destination price beats it by more than the desk's **hurdle** for the risk.",
     "**Freight** is usually the swing input. It is quoted in **Worldscale** or as a lumpsum and must be turned into $/t or $/bbl. A freight spike can shut an arb while both product prices stand still.",
     "The two ends usually price at different times and on different benchmarks, so an arb carries **timing risk**. The trader **hedges both legs** once the cargo is fixed, so the margin on the sheet is the margin earned.",
-    "**Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises. Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window.",
+    "Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window. **Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises.",
     "For crude such as **WTI to Asia**, a **VLCC** spreads one lumpsum over 2 million barrels, so freight per barrel is low. Most US Gulf ports cannot fully load one, so cargoes are topped up offshore by **reverse lightering**."
    ],
    "cards": {
@@ -432,7 +432,11 @@
       ],
       [
        "Hedge on",
-       "Sell 370 ICE gasoil lots as it loads"
+       "Sell about 276 NYMEX ULSD lots as it loads"
+      ],
+      [
+       "Switch",
+       "Buy back the ULSD, sell 370 ICE gasoil lots (the HOGO spread)"
       ],
       [
        "Sell",
@@ -440,14 +444,10 @@
       ],
       [
        "Hedge off",
-       "Buy back 74 lots on each of those 5 days"
-      ],
-      [
-       "Still at risk",
-       "Basis between US Gulf, ARA and ICE"
+       "Buy back 74 gasoil lots on each of those 5 days"
       ]
      ],
-     "body": "Illustrative. Flat price is locked from loading to sale; only the regional differentials still move."
+     "body": "Illustrative: 37,000 t × 7.45 is about 276,000 bbl. Flat price is locked from loading to sale; the HO/gasoil spread and the regional differentials are what still move."
     },
     "3": {
      "kind": "case",
@@ -620,7 +620,7 @@
       },
       {
        "key": "C",
-       "text": "Because the LC requires a hedge"
+       "text": "Because the buyer's LC always requires one"
       },
       {
        "key": "D",
@@ -653,7 +653,7 @@
       }
      ],
      "answer": "A",
-     "why": "You are long from the purchase fix until the sale fix, so sell futures then and lift them on the sale pricing days.",
+     "why": "You are long from the purchase fix until the sale fix. Many desks sell NYMEX ULSD at loading and switch into ICE gasoil, then lift the gasoil on the sale pricing days.",
      "point": 2
     },
     {
@@ -695,10 +695,28 @@
      "point": 3
     },
     {
-     "type": "tf",
-     "prompt": "In October 2026 Kpler said freight, not the diesel price, had shut the US Gulf to Europe diesel arb.",
-     "answer": "True",
-     "why": "TC14 rose from about WS250 to over WS400, and the arb closed by about $1/bbl.",
+     "type": "mc",
+     "prompt": "In October 2026 TC14 freight jumped from about WS250 to over WS400 while diesel prices barely moved. What happened to the US Gulf to Europe diesel arb?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It shut, as freight ate the margin"
+      },
+      {
+       "key": "B",
+       "text": "It widened, as Europe paid more for diesel"
+      },
+      {
+       "key": "C",
+       "text": "Nothing, as the buyer pays the freight"
+      },
+      {
+       "key": "D",
+       "text": "It shut, as the US Gulf price rose"
+      }
+     ],
+     "answer": "A",
+     "why": "With prices steady, higher freight comes straight off the margin. Kpler put the arb about $1/bbl closed, with a reopening level near WS330.",
      "point": 3
     },
     {
@@ -1055,27 +1073,27 @@
     },
     {
      "type": "mc",
-     "prompt": "In September 2026 Platts' ARA diesel crack hit a record of about:",
+     "prompt": "Diesel cracks hit a record while gasoline cracks are average. Which crude will refiners bid up most?",
      "options": [
       {
        "key": "A",
-       "text": "$98/bbl"
+       "text": "Grades rich in middle distillates"
       },
       {
        "key": "B",
-       "text": "$28/bbl"
+       "text": "Light grades rich in gasoline and naphtha"
       },
       {
        "key": "C",
-       "text": "$45/bbl"
+       "text": "Heavy grades rich in fuel oil"
       },
       {
        "key": "D",
-       "text": "$150/bbl"
+       "text": "Whichever grade is cheapest per barrel"
       }
      ],
      "answer": "A",
-     "why": "It reached $98/bbl on 1 September 2026, more than double the June average of $44.75.",
+     "why": "A record diesel crack makes every extra barrel of diesel valuable, so distillate-rich grades are bid up, as in Europe in 2026.",
      "point": 2
     },
     {
@@ -1212,11 +1230,11 @@
    "title": "Blending for value",
    "category": 18,
    "keyPoints": [
-    "**Blending** buys cheap components and sells the mix as a finished grade. Sulphur blends **linearly by mass**, so a weighted average sets the recipe. Octane, viscosity and flash point do not, so desks use **blending indices** and lab tests.",
+    "**Blending** buys cheap components and sells the mix as a finished grade. Sulphur blends **linearly by mass**, so a weighted average sets the recipe. Octane, viscosity and **stability** do not: mixed fuel oils can drop sediment, so test every blend.",
     "**Giveaway** is quality above spec that the buyer does not pay for. Blending closer to the limit captures value, but keep a **safety margin**, because test results vary between labs and an off-spec cargo costs far more.",
     "**Blend margin** is the finished price minus the **weighted cost** of components, minus tank rent, mixing, inspection and losses. Margins are a few dollars a tonne, so every cost line decides whether a blend is worth doing.",
     "Gasoline blending trades **octane** against **vapour pressure (RVP)**. Cheap **butane** adds octane but raises RVP, so winter grades, which allow higher RVP, take more butane than summer ones. Seasons change component values.",
-    "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** now cap sulphur, benzene and manganese. Check the law, not just the buyer's spec."
+    "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** (Netherlands from 2022, Belgium from 2024) now cap sulphur, benzene and manganese."
    ],
    "cards": {
     "0": {
@@ -1242,9 +1260,13 @@
       [
        "Flash point",
        "Not linear: the lightest part dominates"
+      ],
+      [
+       "Stability",
+       "Not additive: paraffinic and asphaltenic fuels can make sludge; test total sediment"
       ]
      ],
-     "body": "Rules of thumb. Confirm any blend near a limit with a lab test before the cargo loads."
+     "body": "Rules of thumb. Since IMO 2020, unstable VLSFO blends have been the most common failure, so confirm any blend with a lab test before loading."
     },
     "1": {
      "kind": "figure",
@@ -1313,14 +1335,14 @@
     "4": {
      "kind": "case",
      "title": "ARA fuels for West Africa",
-     "body": "In 2018 the Dutch inspectorate (ILT) checked 44 tankers loading in Amsterdam and Rotterdam for West Africa and found diesel with about 300 times the EU sulphur limit and gasoline with manganese up to 30 times. A Dutch policy rule capping sulphur, benzene and manganese in exported road fuels took effect in April 2023; Belgium followed in September 2024.",
-     "source": "ILT, 2018 and 2025; Public Eye, 2018"
+     "body": "In 2018 the Dutch inspectorate (ILT) checked 44 tankers loading in Amsterdam and Rotterdam for West Africa and found diesel with about 300 times the EU sulphur limit and gasoline with manganese up to 30 times. A Dutch policy rule capping sulphur, benzene and manganese in road fuels exported to low and middle income countries outside Europe entered into force in August 2022, and exporters were fully compliant by mid-2023. Belgium followed in September 2024.",
+     "source": "ILT, 2018, 2023 and 2025; Public Eye, 2018"
     }
    },
    "questions": [
     {
      "type": "mc",
-     "prompt": "You blend 80% of a 0.30% sulphur fuel with 20% of a 1.30% sulphur fuel. What is the blend's sulphur?",
+     "prompt": "You blend 80% by mass of a 0.30% sulphur fuel with 20% by mass of a 1.30% sulphur fuel. What is the blend's sulphur?",
      "options": [
       {
        "key": "A",
@@ -1373,6 +1395,13 @@
      ],
      "answer": "A",
      "why": "Viscosity does not blend linearly, so a simple average can be well off. Check before the cargo loads.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "Two fuel oils that are each on spec will always make an on-spec blend.",
+     "answer": "False",
+     "why": "Stability does not blend: paraffinic low sulphur resid mixed with asphaltenic HSFO can drop sediment. Test total sediment before loading.",
      "point": 0
     },
     {
@@ -1612,14 +1641,14 @@
       }
      ],
      "answer": "A",
-     "why": "Dutch and Belgian rules now cap these in exported road fuels. Meeting a contract spec does not make a blend legal.",
+     "why": "Dutch and Belgian rules now cap these in road fuels exported to low and middle income countries. Meeting a contract spec does not make a blend legal.",
      "point": 4
     },
     {
      "type": "tf",
-     "prompt": "Since April 2023 a Dutch rule limits sulphur, benzene and manganese in road fuels exported outside the EU.",
+     "prompt": "Since August 2022 a Dutch policy rule has limited sulphur, benzene and manganese in road fuels exported to low and middle income countries outside Europe.",
      "answer": "True",
-     "why": "The ILT policy rule took effect in April 2023, and Belgium adopted similar rules in September 2024.",
+     "why": "The ILT policy rule entered into force on 15 August 2022. Belgium adopted similar rules in September 2024.",
      "point": 4
     }
    ]
@@ -1629,10 +1658,10 @@
    "title": "Metals premiums and LME spreads",
    "category": 18,
    "keyPoints": [
-    "A physical metal price is **LME plus a premium**. The LME leg is hedged, so the trader's margin is the **premium spread**: buy at one premium, sell at a higher one, net of freight, finance and storage. Premiums are hard to hedge.",
+    "A physical metal price is **LME plus a premium**. With LME hedged, the risk is the **premium**. A few, such as US Midwest and Rotterdam duty-paid aluminium, have thin **futures**; most premium risk is managed by matching buys and sells.",
     "The **cash-3M spread** prices holding metal. In contango a stockholder can **cash-and-carry**: buy cash, sell 3M and earn the contango if it beats rent plus financing. In backwardation a warrant holder earns by **lending**: selling cash, buying 3M.",
-    "A short with no metal must deliver or roll daily through **tom-next**. If one holder controls most warrants, the spread can **squeeze** far beyond carry. LME rules make dominant holders **lend** at capped spreads.",
-    "Warrants are not all equal. The seller picks which warrant to deliver, so buyers often get metal in the worst place. Metal in a long **load-out queue** keeps paying **rent** until it leaves, so it is worth less than free metal.",
+    "A short with no metal must deliver at its prompt or roll through **tom-next**, so a holder of most warrants can **squeeze** it. Since October 2021, holders of 80% or more must **lend** at up to 0.25% of cash; tom-next backwardation is capped at 0.5%.",
+    "Value a warrant as LME cash minus the cost of getting the metal out and to where you need it. Metal in a long **load-out queue** is locked up for months: the owner **finances** it throughout and pays **rent** until the LME's **rent cap** applies.",
     "In concentrates the **TC/RC** is a trading margin: buy from the mine at one TC, sell to a smelter at a lower one. Margin = **TC bought minus TC sold**, plus blending and freight gains. It still works when TCs are negative."
    ],
    "cards": {
@@ -1667,19 +1696,19 @@
        "+$30/t × 5,000 t = $150,000"
       ]
      ],
-     "body": "Illustrative. If the contango narrows to under $150/t, the trade stops paying."
+     "body": "Illustrative. The margin is locked once both legs are done. At entry, a contango under $150/t would not have covered the carry."
     },
     "2": {
      "kind": "case",
      "title": "Copper squeeze, October 2021",
-     "body": "With free LME copper stocks down more than 90% in two months, the cash-3M backwardation passed $1,000/t on 18 October 2021, the widest in over 25 years. The next day the LME capped tom-next backwardation at 0.5% of the previous cash price and tightened lending rules.",
-     "source": "Bloomberg, 2021; LME Notice 21/202, 2021"
+     "body": "With on-warrant LME copper stocks near a 47-year low, the cash-3M backwardation hit a record $1,103.50/t on 18 October 2021. The next day the LME capped tom-next backwardation at 0.5% of the previous cash price and tightened lending rules.",
+     "source": "Bloomberg, October 2021; LME Notice 21/202, 2021"
     },
     "3": {
      "kind": "figure",
      "figure": "strategy-warrant-queue",
      "title": "Queues cut a warrant's value",
-     "body": "Illustrative. A 300-day queue at $0.50/t/day costs $150/t in rent before the metal is even out. Free metal elsewhere at a $40/t premium is far cheaper."
+     "body": "Illustrative. A 300-day queue ties up $10,000/t of metal for ten months: at 4% that is about $330/t of financing, plus rent until the LME rent cap applies. Free metal elsewhere at a $40/t premium is far cheaper."
     },
     "4": {
      "kind": "math",
@@ -1724,7 +1753,7 @@
       },
       {
        "key": "C",
-       "text": "Rebates from LME warehouses"
+       "text": "Rebates paid by LME warehouses on stock"
       },
       {
        "key": "D",
@@ -1883,7 +1912,7 @@
     },
     {
      "type": "fill",
-     "prompt": "In a squeeze, LME rules make a dominant warrant holder ____ metal at a capped spread.",
+     "prompt": "Since October 2021, LME rules make a holder of 80% or more of copper warrants ____ metal at no more than 0.25% of cash.",
      "answer": "lend",
      "bank": [
       "lend",
@@ -1891,37 +1920,37 @@
       "export",
       "insure"
      ],
-     "why": "Lending rules cap how much a dominant holder can charge to roll shorts.",
+     "why": "Lending rules cap what a dominant holder can charge shorts who need to roll.",
      "point": 2
     },
     {
      "type": "mc",
-     "prompt": "Why does a buyer of LME cash often get metal it does not want?",
+     "prompt": "A warrant is in a shed with a 6-month load-out queue. The metal is worth $10,000/t, you fund at 4% a year, and rent until the cap applies is $20/t. What does the wait cost you?",
      "options": [
       {
        "key": "A",
-       "text": "The seller picks the warrant"
+       "text": "$220/t"
       },
       {
        "key": "B",
-       "text": "The LME allocates by lottery"
+       "text": "$200/t"
       },
       {
        "key": "C",
-       "text": "Buyers must take the oldest metal"
+       "text": "$420/t"
       },
       {
        "key": "D",
-       "text": "Warehouses pick the brand"
+       "text": "$20/t"
       }
      ],
      "answer": "A",
-     "why": "The short delivers its least valuable warrant: the worst brand or location for the buyer.",
+     "why": "Financing is 10,000 × 4% × 0.5 = $200/t, plus $20/t rent. Knock that off the warrant's value against free metal.",
      "point": 3
     },
     {
      "type": "scenario",
-     "prompt": "A warrant sits in a shed with a 300-day load-out queue at $0.50/t/day rent. Free metal elsewhere costs LME plus $40/t. Which is cheaper?",
+     "prompt": "A warrant sits in a shed with a 300-day load-out queue. Your metal is worth $10,000/t and you fund at 4% a year. Free metal elsewhere costs LME plus $40/t. Which is cheaper?",
      "options": [
       {
        "key": "A",
@@ -1937,16 +1966,16 @@
       },
       {
        "key": "D",
-       "text": "The warrant, rent stops on cancel"
+       "text": "The warrant, the rent cap stops costs"
       }
      ],
      "answer": "A",
-     "why": "Rent of $0.50 × 300 = $150/t, plus the wait, is far more than a $40/t premium.",
+     "why": "Ten months of financing alone is about $330/t (10,000 × 4% × 300/365), far more than a $40/t premium, and you wait for the metal.",
      "point": 3
     },
     {
      "type": "fill",
-     "prompt": "While metal waits in the load-out ____, its owner keeps paying rent.",
+     "prompt": "Metal waiting in a long load-out ____ is worth less than free metal, because it cannot be used for months.",
      "answer": "queue",
      "bank": [
       "queue",
@@ -1954,7 +1983,7 @@
       "contango",
       "prompt"
      ],
-     "why": "Rent runs until the metal leaves, which is why long queues cut a warrant's value.",
+     "why": "The metal is financed but unusable until it leaves the shed, so long queues cut a warrant's value.",
      "point": 3
     },
     {
@@ -2065,14 +2094,14 @@
      "kind": "number",
      "value": "≈ 130 cargoes",
      "title": "US LNG cancellations, 2020",
-     "body": "Between April and August 2020 buyers cancelled about 130 US LNG cargoes as gas prices in Europe and Asia collapsed. They still paid the fixed liquefaction fee: in option terms, the fee is the price of the right to walk away.",
-     "source": "S&P Global Platts, June 2020"
+     "body": "Between April and August 2020 buyers cancelled about 130 US LNG cargoes, and up to 167 by October, as gas prices in Europe and Asia collapsed. They still paid the fixed liquefaction fee: in option terms, the fee is the price of the right to walk away.",
+     "source": "S&P Global Platts, August 2020"
     },
     "3": {
      "kind": "case",
      "title": "The cheapest grade sets Dated Brent",
-     "body": "Since May 2023 Platts' Dated Brent basket has included US WTI Midland beside North Sea grades such as Forties and Ekofisk. Sellers can deliver any basket grade, so they deliver the cheapest, and WTI Midland was most often the most competitive grade in its first year.",
-     "source": "S&P Global Platts, 2024"
+     "body": "Since May 2023 Platts' Dated Brent basket has included US WTI Midland beside North Sea grades such as Forties and Ekofisk. Sellers can deliver any basket grade, so they deliver the cheapest, and WTI Midland set Dated Brent more than half the time in its first year.",
+     "source": "Reuters, June 2024"
     },
     "4": {
      "kind": "math",
@@ -2317,10 +2346,28 @@
      "point": 3
     },
     {
-     "type": "tf",
-     "prompt": "Under an LME short delivery, the buyer chooses the brand and location.",
-     "answer": "False",
-     "why": "The seller chooses which warrant to deliver, so buyers face a quality and location option against them.",
+     "type": "scenario",
+     "prompt": "You are long LME cash aluminium and need the metal in Rotterdam. The seller may deliver Rotterdam warrants, or Port Klang warrants that cost you $90/t in freight plus $60/t in queue financing. How do you value the delivery?",
+     "options": [
+      {
+       "key": "A",
+       "text": "As Port Klang, $150/t worse"
+      },
+      {
+       "key": "B",
+       "text": "As Rotterdam, where you need it"
+      },
+      {
+       "key": "C",
+       "text": "As the average of the two sheds"
+      },
+      {
+       "key": "D",
+       "text": "As Port Klang, $90/t worse"
+      }
+     ],
+     "answer": "A",
+     "why": "The seller chooses, so expect the warrant worst for you: 90 + 60 = $150/t below Rotterdam metal.",
      "point": 3
     },
     {

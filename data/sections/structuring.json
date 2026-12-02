@@ -419,7 +419,7 @@
    "category": 19,
    "keyPoints": [
     "In a **prepayment** the trader pays a producer cash now and is repaid in **cargoes** over months or years. The real prize is the **offtake**: the right to market those barrels or tonnes, which earns a trading margin on every cargo.",
-    "Traders rarely fund big prepays alone. They keep a slice and **syndicate** the rest to banks as **pre-export finance**. Glencore and Vitol arranged a bank loan to fund Rosneft's 2013 prepayment of up to $10bn.",
+    "Traders rarely carry big prepays alone. They **syndicate** most of the funding to banks as **pre-export finance**, and may sell **risk participations** or buy **credit insurance** on their own slice. Glencore and Vitol arranged a bank loan for Rosneft's 2013 prepay of up to $10bn.",
     "Security makes the loan bankable: the offtake contract and its **receivables are assigned** to lenders, buyers pay into a **collection account** the lenders control, and a **cover ratio** requires the cargoes still due to be worth well above the debt.",
     "The trader earns twice: **interest** on its own slice, usually a margin over SOFR, and the **marketing margin** on every cargo. On a big offtake the marketing margin can be worth more than the interest.",
     "Repayment needs production, prices and the state to hold up. When **Kurdistan's** pipeline exports stopped in March 2023, so did the cargoes repaying traders; exports restarted only in September 2025. **Chad's** oil-backed loan was restructured twice after prices fell."
@@ -494,7 +494,7 @@
     "4": {
      "kind": "case",
      "title": "Chad: repaid in oil, until oil fell",
-     "body": "In 2014 Chad's state oil firm SHT borrowed about $1.45bn from Glencore and banks, repayable in crude. After prices crashed, debt service took almost all of Chad's oil revenue. The loan was restructured in 2015 and again in 2018, stretching maturity to 2030 and cutting the rate from 7.5% to Libor plus 2%.",
+     "body": "In 2014 Chad's state oil firm SHT borrowed about $1.45bn from Glencore and banks, repayable in crude. After prices crashed, debt service took almost all of Chad's oil revenue. The loan was restructured in 2015 and again in 2018, stretching maturity to 2030 and cutting the margin over Libor from 7.5% to 2%.",
      "source": "Reuters, 2018"
     }
    },
@@ -537,7 +537,7 @@
      "options": [
       {
        "key": "A",
-       "text": "You lose the offtake, the deal's main prize"
+       "text": "You lose the offtake, the main prize"
       },
       {
        "key": "B",
@@ -606,7 +606,7 @@
       },
       {
        "key": "D",
-       "text": "Hedge the $350m with futures"
+       "text": "Sell futures on the other $350m of value"
       }
      ],
      "answer": "A",
@@ -627,6 +627,13 @@
      "point": 1
     },
     {
+     "type": "tf",
+     "prompt": "A trader can pass part of the default risk on its own prepay slice to banks or insurers.",
+     "answer": "True",
+     "why": "Selling risk participations to banks or buying credit insurance means a default costs the trader only the share it keeps.",
+     "point": 1
+    },
+    {
      "type": "mc",
      "prompt": "Why do lenders want buyers to pay into a collection account?",
      "options": [
@@ -636,7 +643,7 @@
       },
       {
        "key": "B",
-       "text": "It earns a higher interest rate"
+       "text": "It pays a higher rate on the cash balance"
       },
       {
        "key": "C",
@@ -685,27 +692,27 @@
     },
     {
      "type": "scenario",
-     "prompt": "Your house keeps $40m of a prepay at 5% over SOFR and markets 10 mb a year at $0.40/bbl. What does it earn each year from each part?",
+     "prompt": "Your house keeps $40m of a prepay at SOFR plus 5% and markets 10 mb a year at $0.40/bbl. Above its own funding cost, what does it earn each year from each part?",
      "options": [
       {
        "key": "A",
-       "text": "$2m interest, $4m marketing"
+       "text": "$2m interest margin, $4m marketing"
       },
       {
        "key": "B",
-       "text": "$4m interest, $2m marketing"
+       "text": "$4m interest margin, $2m marketing"
       },
       {
        "key": "C",
-       "text": "$2m interest, $0.4m marketing"
+       "text": "$2m interest margin, $0.4m marketing"
       },
       {
        "key": "D",
-       "text": "$20m interest, $4m marketing"
+       "text": "$20m interest margin, $4m marketing"
       }
      ],
      "answer": "A",
-     "why": "5% of $40m is $2m. 10 mb at $0.40 is $4m. Marketing earns twice the interest.",
+     "why": "The 5% margin on $40m is $2m above funding cost. 10 mb at $0.40 is $4m. Marketing earns twice the interest margin.",
      "point": 3
     },
     {
@@ -752,7 +759,7 @@
      "options": [
       {
        "key": "A",
-       "text": "Pipeline exports to Ceyhan were halted"
+       "text": "Pipeline exports to Ceyhan stopped"
       },
       {
        "key": "B",
@@ -760,7 +767,7 @@
       },
       {
        "key": "C",
-       "text": "Traders cancelled their offtakes"
+       "text": "Traders cancelled their offtake contracts"
       },
       {
        "key": "D",
@@ -821,7 +828,7 @@
     "0": {
      "kind": "case",
      "title": "Glencore takes a German toll",
-     "body": "In 2026 Glencore took over the processing deal at HES International's Wilhelmshaven refinery in Germany from Hartree. Glencore supplies the feed and sells the fuels, while HES runs the plant. The partly restarted site makes mostly low-sulphur marine fuel.",
+     "body": "In 2026 Glencore took over the processing deal at HES International's Wilhelmshaven refinery in Germany from Hartree. Glencore supplies the feed and sells the fuels, while HES runs the plant. The partly restarted site has made low-sulphur marine fuel and in 2026 exported mainly fuel oil and gasoil.",
      "source": "Reuters, July 2026"
     },
     "1": {
@@ -917,9 +924,9 @@
     },
     "5": {
      "kind": "number",
-     "value": "≈ −$300/t",
-     "title": "Spot copper TCs, October 2026",
-     "body": "Antofagasta sold concentrate in tenders at treatment charges of about minus $310 to minus $330 a tonne, so smelters paid the miner. The 2026 annual benchmark was already $0. A trader that earns TCs to pay a conversion fee has no margin left.",
+     "value": "≈ −$310/dmt",
+     "title": "Antofagasta tender TCs, October 2026",
+     "body": "Antofagasta sold concentrate in tenders at treatment charges of about minus $310 to minus $330 per dry tonne, so smelters paid the miner. The 2026 annual benchmark was already $0. A trader that earns TCs to pay a conversion fee has no margin left.",
      "source": "Reuters, December 2025 and October 2026"
     }
    },
@@ -1236,7 +1243,7 @@
    "category": 19,
    "keyPoints": [
     "A **storage lease** rents tank space for a term at a fixed fee, paid whether the tank is full or empty. It works like an **option on the curve**: in contango you fill and sell forward; in backwardation you sublet or leave it empty.",
-    "A carry trade pays when the contango beats storage, **financing**, insurance and losses. Financing scales with price, so cheap oil is cheap to carry. In April 2020 the WTI contango was so steep it paid even for **floating storage**.",
+    "A carry trade pays when the contango beats storage, **financing**, insurance and losses. Financing scales with price, so cheap oil is cheap to carry. By mid-April 2020 the contango had widened so far that even **floating storage** paid well, though two weeks earlier it had barely covered the ship.",
     "In **inventory financing** a bank lends against stock or buys it under a **repo**. It advances only part of the value, the **haircut** being funded by the trader, and wants the stock hedged. It frees cash, not price risk.",
     "In a **supply and offtake** (intermediation) deal, a bank or trader owns the crude in a refinery's tanks and buys its products. The refiner frees **working capital**; the intermediary earns fees but depends on the refiner's operations and credit.",
     "Hedged stock still carries risk: the **counterparty** (refiner, terminal or buyer) can fail, stock can be **pledged twice** or missing, and the short hedge pays **margin** when prices rise while the barrels cannot be sold early."
@@ -1252,8 +1259,8 @@
      "kind": "number",
      "value": "$14.96/bbl",
      "title": "WTI contango, mid-April 2020",
-     "body": "NYMEX WTI's first-to-sixth month spread reached $14.96/bbl. Six months of VLCC storage cost about $86,000 a day, roughly $8/bbl on 2 mb. The curve paid for the ship with room to spare.",
-     "source": "S&P Global Platts, April 2020"
+     "body": "NYMEX WTI's first-to-sixth month spread reached $14.96/bbl, while six months of VLCC storage cost about $86,000 a day, roughly $8/bbl on 2 mb. Two weeks earlier, at about $120,000 a day, the same trade barely paid (lesson 17.4). Cushing is landlocked, so WTI must be piped to the Gulf Coast before it can go on a ship.",
+     "source": "S&P Global Platts, 17 April 2020; Reuters, 31 March 2020"
     },
     "2": {
      "kind": "math",
@@ -1422,9 +1429,9 @@
     },
     {
      "type": "tf",
-     "prompt": "In April 2020 the WTI contango was steep enough to pay for floating storage on tankers.",
+     "prompt": "In April 2020 the crude contango was steep enough to pay for floating storage on tankers.",
      "answer": "True",
-     "why": "A $14.96 first-to-sixth month spread beat roughly $8/bbl for six months on a VLCC.",
+     "why": "A $14.96 first-to-sixth month WTI spread beat roughly $8/bbl for six months on a VLCC, once ship rates had fallen.",
      "point": 1
     },
     {
@@ -1640,8 +1647,8 @@
     "1": {
      "kind": "case",
      "title": "Metallgesellschaft, 1993",
-     "body": "MG's US arm sold fixed-price oil products for up to 10 years, about 160 mb, and hedged with near-month futures rolled each month. In 1993 prices fell and the curve moved into contango, so the long futures paid huge margin and roll costs while the gains on the sales sat years away. The parent closed the hedges at a loss of more than $1bn.",
-     "source": "Penn State EBF 301 case study"
+     "body": "MG's US arm sold fixed-price oil products for up to 10 years, about 160 to 180 mb, and hedged with near-month futures rolled each month. In 1993 prices fell and the curve moved into contango, so the long futures paid huge margin and roll costs while the gains on the sales sat years away. The parent closed the hedges at a loss of about $1.5bn.",
+     "source": "Penn State EBF 301, Case Study 3; Culp and Miller, Journal of Applied Corporate Finance, 1995"
     },
     "2": {
      "kind": "math",
@@ -2074,8 +2081,8 @@
     "1": {
      "kind": "case",
      "title": "Glencore, 2022",
-     "body": "In May 2022 Glencore pleaded guilty in the US and UK to bribery and in the US to market manipulation, and agreed to pay up to about $1.5bn across the US, UK and Brazil. Bribes had been paid through agents to win oil business in several African countries.",
-     "source": "US DOJ and UK SFO, 2022"
+     "body": "In May 2022 Glencore pleaded guilty in the US to bribery and market manipulation, and in June 2022 its UK unit pleaded guilty to seven counts of bribery. It agreed to pay up to about $1.5bn across the US, UK and Brazil. Bribes had been paid through agents to win oil business in several African countries.",
+     "source": "US DOJ, 24 May 2022; UK SFO, 21 June 2022"
     },
     "2": {
      "kind": "figure",

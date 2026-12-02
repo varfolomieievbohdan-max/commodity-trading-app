@@ -344,7 +344,7 @@
    "options": [
     {
      "key": "A",
-     "text": "You lose the offtake, the deal's main prize"
+     "text": "You lose the offtake, the main prize"
     },
     {
      "key": "B",
@@ -413,7 +413,7 @@
     },
     {
      "key": "D",
-     "text": "Hedge the $350m with futures"
+     "text": "Sell futures on the other $350m of value"
     }
    ],
    "answer": "A",
@@ -434,6 +434,13 @@
    "point": 1
   },
   {
+   "type": "tf",
+   "prompt": "A trader can pass part of the default risk on its own prepay slice to banks or insurers.",
+   "answer": "True",
+   "why": "Selling risk participations to banks or buying credit insurance means a default costs the trader only the share it keeps.",
+   "point": 1
+  },
+  {
    "type": "mc",
    "prompt": "Why do lenders want buyers to pay into a collection account?",
    "options": [
@@ -443,7 +450,7 @@
     },
     {
      "key": "B",
-     "text": "It earns a higher interest rate"
+     "text": "It pays a higher rate on the cash balance"
     },
     {
      "key": "C",
@@ -492,27 +499,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "Your house keeps $40m of a prepay at 5% over SOFR and markets 10 mb a year at $0.40/bbl. What does it earn each year from each part?",
+   "prompt": "Your house keeps $40m of a prepay at SOFR plus 5% and markets 10 mb a year at $0.40/bbl. Above its own funding cost, what does it earn each year from each part?",
    "options": [
     {
      "key": "A",
-     "text": "$2m interest, $4m marketing"
+     "text": "$2m interest margin, $4m marketing"
     },
     {
      "key": "B",
-     "text": "$4m interest, $2m marketing"
+     "text": "$4m interest margin, $2m marketing"
     },
     {
      "key": "C",
-     "text": "$2m interest, $0.4m marketing"
+     "text": "$2m interest margin, $0.4m marketing"
     },
     {
      "key": "D",
-     "text": "$20m interest, $4m marketing"
+     "text": "$20m interest margin, $4m marketing"
     }
    ],
    "answer": "A",
-   "why": "5% of $40m is $2m. 10 mb at $0.40 is $4m. Marketing earns twice the interest.",
+   "why": "The 5% margin on $40m is $2m above funding cost. 10 mb at $0.40 is $4m. Marketing earns twice the interest margin.",
    "point": 3
   },
   {
@@ -559,7 +566,7 @@
    "options": [
     {
      "key": "A",
-     "text": "Pipeline exports to Ceyhan were halted"
+     "text": "Pipeline exports to Ceyhan stopped"
     },
     {
      "key": "B",
@@ -567,7 +574,7 @@
     },
     {
      "key": "C",
-     "text": "Traders cancelled their offtakes"
+     "text": "Traders cancelled their offtake contracts"
     },
     {
      "key": "D",
@@ -1027,9 +1034,9 @@
   },
   {
    "type": "tf",
-   "prompt": "In April 2020 the WTI contango was steep enough to pay for floating storage on tankers.",
+   "prompt": "In April 2020 the crude contango was steep enough to pay for floating storage on tankers.",
    "answer": "True",
-   "why": "A $14.96 first-to-sixth month spread beat roughly $8/bbl for six months on a VLCC.",
+   "why": "A $14.96 first-to-sixth month WTI spread beat roughly $8/bbl for six months on a VLCC, once ship rates had fallen.",
    "point": 1
   },
   {

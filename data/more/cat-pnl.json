@@ -149,7 +149,7 @@
    "type": "tf",
    "prompt": "The trader sets the end-of-day marks for the book, because the trader knows the market best.",
    "answer": "False",
-   "why": "Marks come from settlements or PRA assessments and are checked by risk. A trader marking their own book is a conflict of interest.",
+   "why": "Marks come from settlements or PRA assessments and are verified by product control. A trader marking their own book unchecked is a conflict of interest.",
    "point": 2
   },
   {
@@ -179,7 +179,7 @@
   },
   {
    "type": "mc",
-   "prompt": "Trading houses usually carry commodity stock in the book at:",
+   "prompt": "Under the IFRS broker-trader rule, a trading house may carry commodity stock at:",
    "options": [
     {
      "key": "A",
@@ -443,7 +443,7 @@
     },
     {
      "key": "B",
-     "text": "Losses on deals older than a year"
+     "text": "Losses on deals booked more than a year ago"
     },
     {
      "key": "C",
@@ -468,7 +468,7 @@
     },
     {
      "key": "B",
-     "text": "Report it as profit to the trader"
+     "text": "Report it to the trader as a good profit"
     },
     {
      "key": "C",
@@ -550,7 +550,7 @@
     },
     {
      "key": "B",
-     "text": "A sign of hidden trades"
+     "text": "A sign of hidden trades somewhere in the book"
     },
     {
      "key": "C",
@@ -932,7 +932,7 @@
     },
     {
      "key": "C",
-     "text": "Financing, margin calls and brokerage"
+     "text": "Financing, margin calls, brokerage and fees"
     },
     {
      "key": "D",
@@ -1485,27 +1485,27 @@
   },
   {
    "type": "mc",
-   "prompt": "In January 2019 Sinopec disclosed a trading loss at Unipec of about:",
+   "prompt": "Unipec's 2018 loss grew as oil fell for months. Which control is designed to stop that?",
    "options": [
     {
      "key": "A",
-     "text": "$687 million"
+     "text": "Independent risk monitoring and stop-losses"
     },
     {
      "key": "B",
-     "text": "$68.7 million"
+     "text": "A higher VaR limit so the desk can hold on"
     },
     {
      "key": "C",
-     "text": "$6.9 billion"
+     "text": "Monthly marks instead of daily, to cut noise"
     },
     {
      "key": "D",
-     "text": "$320 million"
+     "text": "More syndicated bank funding for margin calls"
     }
    ],
    "answer": "A",
-   "why": "4.65bn yuan, about $687m, from losses as oil fell in late 2018.",
+   "why": "Risk acts on the numbers, not the view, before a falling market turns a loss into $687m.",
    "point": 4
   },
   {
@@ -1521,9 +1521,9 @@
    "answer": "independently",
    "bank": [
     "independently",
-    "occasionally",
-    "voluntarily",
-    "privately"
+    "jointly",
+    "informally",
+    "retrospectively"
    ],
    "why": "Independent risk control does not rely on the trader's own account of the book.",
    "point": 4
@@ -1858,6 +1858,312 @@
    ],
    "why": "A post-deal review turns one cargo's leaks into better terms on the next.",
    "point": 5
+  }
+ ],
+ "17.7": [
+  {
+   "type": "mc",
+   "prompt": "Who owns the official P&L of a trading desk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Product control"
+    },
+    {
+     "key": "B",
+     "text": "The trader"
+    },
+    {
+     "key": "C",
+     "text": "The credit team"
+    },
+    {
+     "key": "D",
+     "text": "The clearing broker"
+    }
+   ],
+   "answer": "A",
+   "why": "Product control verifies marks and produces the P&L that goes to management and the accounts.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your mark on an illiquid fuel oil diff is +$2.00. Product control's broker quotes average +$1.40, outside tolerance. What happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The mark is moved and the P&L adjusted"
+    },
+    {
+     "key": "B",
+     "text": "Your mark stands, as you know the market best"
+    },
+    {
+     "key": "C",
+     "text": "The deal is cancelled with the counterparty"
+    },
+    {
+     "key": "D",
+     "text": "The quotes are ignored until month-end close"
+    }
+   ],
+   "answer": "A",
+   "why": "IPV exists to override marks that the market does not support. You can argue with evidence, not with a view.",
+   "point": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "In the BMO case, the broker quotes used to check the trader's marks were in fact the trader's own numbers.",
+   "answer": "True",
+   "why": "The broker passed on the trader's marks as independent quotes, so the check checked nothing.",
+   "point": 0
+  },
+  {
+   "type": "scenario",
+   "prompt": "Desk P&L is +$1.0m. Product control takes a $50,000 bid-offer reserve and defers $200,000 of day-one gain. What P&L is reported?",
+   "options": [
+    {
+     "key": "A",
+     "text": "+$750,000"
+    },
+    {
+     "key": "B",
+     "text": "+$1,000,000"
+    },
+    {
+     "key": "C",
+     "text": "+$950,000"
+    },
+    {
+     "key": "D",
+     "text": "+$1,250,000"
+    }
+   ],
+   "answer": "A",
+   "why": "$1,000,000 − $50,000 − $200,000 = $750,000.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Why is a day-one gain on a diff with no quotes deferred?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The mark rests on unobservable inputs"
+    },
+    {
+     "key": "B",
+     "text": "The counterparty has not yet paid for it"
+    },
+    {
+     "key": "C",
+     "text": "Exchanges do not allow same-day profits"
+    },
+    {
+     "key": "D",
+     "text": "The trader's bonus year has already closed"
+    }
+   ],
+   "answer": "A",
+   "why": "Accounting rules let a day-one gain count only when the market can confirm it.",
+   "point": 1
+  },
+  {
+   "type": "tf",
+   "prompt": "A valuation reserve is a cash payment to the counterparty.",
+   "answer": "False",
+   "why": "A reserve is an accounting deduction from reported P&L. No cash moves.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "prompt": "A deduction from P&L for the cost of exiting at the bid rather than mid is a bid-offer ____.",
+   "answer": "reserve",
+   "bank": [
+    "reserve",
+    "margin",
+    "premium",
+    "spread"
+   ],
+   "why": "Bid-offer reserves cover the cost of closing a position at a realistic price.",
+   "point": 1
+  },
+  {
+   "type": "mc",
+   "prompt": "Who signs off the month-end P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trader, head of desk and product control"
+    },
+    {
+     "key": "B",
+     "text": "Only the trader, by the last working day"
+    },
+    {
+     "key": "C",
+     "text": "The external auditors, every single month"
+    },
+    {
+     "key": "D",
+     "text": "The clearing house, with the margin call"
+    }
+   ],
+   "answer": "A",
+   "why": "Three signatures make the desk own the number and product control stand behind it.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Two days after month-end sign-off you find a deal booked at the wrong price, worth −$80,000. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it; it is fixed in the next month"
+    },
+    {
+     "key": "B",
+     "text": "Leave it, as the month is already signed"
+    },
+    {
+     "key": "C",
+     "text": "Offset it with a kinder mark elsewhere"
+    },
+    {
+     "key": "D",
+     "text": "Ask Ops to change the invoice quietly"
+    }
+   ],
+   "answer": "A",
+   "why": "Errors are never hidden. It is booked next month with an explanation.",
+   "point": 2
+  },
+  {
+   "type": "tf",
+   "prompt": "A gap between desk P&L and product control P&L at month-end needs no explanation if it is small.",
+   "answer": "False",
+   "why": "Every break is explained before sign-off. Small breaks can hide a booking error that grows.",
+   "point": 2
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your book's budget is $12m a year. At end-June your net P&L is $4.5m. How are you tracking?",
+   "options": [
+    {
+     "key": "A",
+     "text": "75% of plan, $1.5m behind"
+    },
+    {
+     "key": "B",
+     "text": "37.5% of plan, which is on track"
+    },
+    {
+     "key": "C",
+     "text": "$7.5m behind the half-year plan"
+    },
+    {
+     "key": "D",
+     "text": "Ahead of plan by $1.5m"
+    }
+   ],
+   "answer": "A",
+   "why": "Pro rata to June the plan is $6m. $4.5m is 75% of that, $1.5m short.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "A junior trader is mainly judged on:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Net P&L against budget and risk used"
+    },
+    {
+     "key": "B",
+     "text": "Gross P&L on the single best trade"
+    },
+    {
+     "key": "C",
+     "text": "The number of deals booked each month"
+    },
+    {
+     "key": "D",
+     "text": "Volume traded compared with other desks"
+    }
+   ],
+   "answer": "A",
+   "why": "Management wants steady net P&L for the risk taken, not one lucky trade.",
+   "point": 3
+  },
+  {
+   "type": "mc",
+   "prompt": "Why does a late payment show up in the trader's own P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treasury charges the book for funding"
+    },
+    {
+     "key": "B",
+     "text": "The bank fines the trader directly"
+    },
+    {
+     "key": "C",
+     "text": "The counterparty pays a lower price"
+    },
+    {
+     "key": "D",
+     "text": "The exchange raises initial margin"
+    }
+   ],
+   "answer": "A",
+   "why": "Money tied up in receivables is funded by treasury, which charges the book every day.",
+   "point": 4
+  },
+  {
+   "type": "scenario",
+   "prompt": "Your book made $1.0m gross. It held $50m of stock all month at a 6% a year funding charge and pays a $50,000 capital charge. What is net P&L?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$700,000"
+    },
+    {
+     "key": "B",
+     "text": "$750,000"
+    },
+    {
+     "key": "C",
+     "text": "$950,000"
+    },
+    {
+     "key": "D",
+     "text": "$400,000"
+    }
+   ],
+   "answer": "A",
+   "why": "Funding $50m × 0.5% = $250,000. $1.0m − $250,000 − $50,000 = $700,000.",
+   "point": 4
+  },
+  {
+   "type": "tf",
+   "prompt": "Holding stock the trader does not need costs P&L even if prices do not move.",
+   "answer": "True",
+   "why": "The funding charge runs every day the stock sits in the book.",
+   "point": 4
+  },
+  {
+   "type": "fill",
+   "prompt": "Treasury's internal charge on a book's stock and receivables is the ____ charge.",
+   "answer": "funding",
+   "bank": [
+    "funding",
+    "capital",
+    "demurrage",
+    "clearing"
+   ],
+   "why": "The funding charge prices the money tied up; the capital charge prices the risk.",
+   "point": 4
   }
  ]
 }
