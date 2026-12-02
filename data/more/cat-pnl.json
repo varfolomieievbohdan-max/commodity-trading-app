@@ -204,27 +204,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You hold 50,000 t of diesel in ARA, bought at $680/t. ICE gasoil is $700 and your diesel is worth $5 under it. What is the unrealised P&L?",
+   "prompt": "You hold 40,000 t of diesel in ARA, bought at $690/t. ICE gasoil is $720 and your diesel is worth $8 under it. What is the unrealised P&L?",
    "options": [
     {
      "key": "A",
-     "text": "+$750,000"
+     "text": "+$880,000"
     },
     {
      "key": "B",
-     "text": "+$1,000,000"
+     "text": "+$1,200,000"
     },
     {
      "key": "C",
-     "text": "+$1,250,000"
+     "text": "+$1,520,000"
     },
     {
      "key": "D",
-     "text": "−$250,000"
+     "text": "+$320,000"
     }
    ],
    "answer": "A",
-   "why": "Mark = $700 − $5 = $695. Gain = $15 × 50,000 = $750,000. Forgetting the diff gives $1m.",
+   "why": "Mark = $720 − $8 = $712. Gain = $22 × 40,000 = $880,000. Forgetting the diff gives $1.2m.",
    "point": 3
   },
   {
@@ -353,27 +353,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You are net long 200,000 bbl and Brent rises $1.50. You are also long 100 lots of the Feb/Mar spread (Feb minus Mar), which falls $0.20. What is the explained P&L?",
+   "prompt": "You are net long 300,000 bbl and Brent rises $1.20. You are also long 50 lots of the Feb/Mar spread (Feb minus Mar), which falls $0.40. What is the explained P&L?",
    "options": [
     {
      "key": "A",
-     "text": "+$280,000"
+     "text": "+$340,000"
     },
     {
      "key": "B",
-     "text": "+$300,000"
+     "text": "+$360,000"
     },
     {
      "key": "C",
-     "text": "+$320,000"
+     "text": "+$380,000"
     },
     {
      "key": "D",
-     "text": "+$100,000"
+     "text": "+$160,000"
     }
    ],
    "answer": "A",
-   "why": "Flat price +$300,000. Spread 100,000 bbl × −$0.20 = −$20,000. Total +$280,000.",
+   "why": "Flat price 300,000 × $1.20 = +$360,000. Spread 50,000 bbl × −$0.40 = −$20,000. Total +$340,000.",
    "point": 1
   },
   {
@@ -410,19 +410,19 @@
   },
   {
    "type": "scenario",
-   "prompt": "You sell 500,000 bbl at Dated +$1.20. The desk's mark for that differential is +$0.80. What does the explain show?",
+   "prompt": "You sell 600,000 bbl at Dated +$1.45. The desk's mark for that differential is +$1.10. What does the explain show?",
    "options": [
     {
      "key": "A",
-     "text": "+$200,000 in new deals"
+     "text": "+$210,000 in new deals"
     },
     {
      "key": "B",
-     "text": "+$600,000 in new deals"
+     "text": "+$870,000 in new deals"
     },
     {
      "key": "C",
-     "text": "+$400,000 in the old book"
+     "text": "+$210,000 in the old book"
     },
     {
      "key": "D",
@@ -430,7 +430,7 @@
     }
    ],
    "answer": "A",
-   "why": "Day-one P&L is ($1.20 − $0.80) × 500,000 = $200,000, shown under new deals.",
+   "why": "Day-one P&L is ($1.45 − $1.10) × 600,000 = $210,000, shown under new deals, not the old book.",
    "point": 2
   },
   {
@@ -659,27 +659,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You bought 600,000 bbl at a fixed price and sold it at the average of 20 March pricing days. Eight days have priced. What is your physical position?",
+   "prompt": "You bought 900,000 bbl at a fixed price and sold it at the average of 15 March pricing days. Six days have priced. What is your physical position?",
    "options": [
     {
      "key": "A",
-     "text": "Long 360,000 bbl"
+     "text": "Long 540,000 bbl"
     },
     {
      "key": "B",
-     "text": "Long 240,000 bbl"
+     "text": "Long 360,000 bbl"
     },
     {
      "key": "C",
-     "text": "Short 360,000 bbl"
+     "text": "Short 540,000 bbl"
     },
     {
      "key": "D",
-     "text": "Long 600,000 bbl"
+     "text": "Long 900,000 bbl"
     }
    ],
    "answer": "A",
-   "why": "Each pricing day fixes 30,000 bbl of the sale. 600,000 − 240,000 = 360,000 bbl still long.",
+   "why": "Each pricing day fixes 60,000 bbl of the sale. 6 × 60,000 = 360,000 priced, so 540,000 bbl is still long.",
    "point": 1
   },
   {
@@ -773,27 +773,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You hold 200 Brent call lots (1,000 bbl each) with a delta of 0.5. How do they show in the position?",
+   "prompt": "You hold 150 Brent call lots (1,000 bbl each) with a delta of 0.4. How do they show in the position?",
    "options": [
     {
      "key": "A",
-     "text": "Long 100,000 bbl"
+     "text": "Long 60,000 bbl"
     },
     {
      "key": "B",
-     "text": "Long 200,000 bbl"
+     "text": "Long 150,000 bbl"
     },
     {
      "key": "C",
-     "text": "Short 100,000 bbl"
+     "text": "Short 60,000 bbl"
     },
     {
      "key": "D",
-     "text": "Long 50,000 bbl"
+     "text": "Long 90,000 bbl"
     }
    ],
    "answer": "A",
-   "why": "200 × 1,000 × 0.5 = 100,000 bbl. Bought calls are long delta.",
+   "why": "150 × 1,000 × 0.4 = 60,000 bbl. Bought calls are long delta.",
    "point": 3
   },
   {
@@ -1251,27 +1251,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "Your VaR is $825,000 on a long of 500,000 bbl. Volatility doubles and the position does not change. Roughly what is the VaR now?",
+   "prompt": "Your VaR is $600,000 on a long of 400,000 bbl. Volatility rises by half and the position does not change. Roughly what is the VaR now?",
    "options": [
     {
      "key": "A",
-     "text": "$1.65m"
+     "text": "$900,000"
     },
     {
      "key": "B",
-     "text": "$825,000"
+     "text": "$600,000"
     },
     {
      "key": "C",
-     "text": "$412,500"
+     "text": "$1.2m"
     },
     {
      "key": "D",
-     "text": "$3.3m"
+     "text": "$300,000"
     }
    ],
    "answer": "A",
-   "why": "VaR scales with volatility. Twice the daily move gives twice the VaR.",
+   "why": "VaR scales with volatility. 1.5 times the daily move gives 1.5 times the VaR: $900,000.",
    "point": 0
   },
   {
@@ -1589,27 +1589,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You bought 1 mb on B/L figures at $70 and sold on outturn. Outturn is 997,000 bbl. What did the loss cost?",
+   "prompt": "You bought 800,000 bbl on B/L figures at $75 and sold on outturn. Outturn is 798,000 bbl. What did the loss cost?",
    "options": [
     {
      "key": "A",
-     "text": "$210,000"
+     "text": "$150,000"
     },
     {
      "key": "B",
-     "text": "$21,000"
+     "text": "$15,000"
     },
     {
      "key": "C",
-     "text": "$70,000"
+     "text": "$75,000"
     },
     {
      "key": "D",
-     "text": "$2.1m"
+     "text": "$1.5m"
     }
    ],
    "answer": "A",
-   "why": "3,000 bbl × $70 = $210,000.",
+   "why": "2,000 bbl lost × $75 = $150,000.",
    "point": 1
   },
   {
@@ -1684,52 +1684,52 @@
   },
   {
    "type": "scenario",
-   "prompt": "You must hedge 25,350 t of gasoil in 100 t lots. What is the best you can do?",
+   "prompt": "You must hedge 31,270 t of gasoil in 100 t lots. What is the closest hedge?",
    "options": [
     {
      "key": "A",
-     "text": "253 or 254 lots, leaving 50 t open"
+     "text": "313 lots, 30 t over-hedged"
     },
     {
      "key": "B",
-     "text": "254 lots, which hedges the cargo exactly"
+     "text": "312 lots, which hedges it exactly"
     },
     {
      "key": "C",
-     "text": "2,535 lots, one for each 10 t"
+     "text": "3,127 lots, one for each 10 t"
     },
     {
      "key": "D",
-     "text": "25 lots, rounded to the nearest 1,000 t"
+     "text": "31 lots, rounded to the nearest 1,000 t"
     }
    ],
    "answer": "A",
-   "why": "25,350 ÷ 100 = 253.5. Whole lots only, so 50 t stays open either way.",
+   "why": "31,270 ÷ 100 = 312.7. 313 lots is 30 t over; 312 would leave 70 t open, so 313 is closer.",
    "point": 3
   },
   {
    "type": "mc",
-   "prompt": "You sell 600 Brent lots $0.03 below the price in your deal sheet. What did slippage cost?",
+   "prompt": "You sell 400 Brent lots $0.05 below the price in your deal sheet. What did slippage cost?",
    "options": [
     {
      "key": "A",
-     "text": "$18,000"
+     "text": "$20,000"
     },
     {
      "key": "B",
-     "text": "$1,800"
+     "text": "$2,000"
     },
     {
      "key": "C",
-     "text": "$180,000"
+     "text": "$200,000"
     },
     {
      "key": "D",
-     "text": "$600"
+     "text": "$400"
     }
    ],
    "answer": "A",
-   "why": "600 × 1,000 bbl × $0.03 = $18,000.",
+   "why": "400 × 1,000 bbl × $0.05 = $20,000.",
    "point": 3
   },
   {
@@ -2047,27 +2047,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "Your book's budget is $12m a year. At end-June your net P&L is $4.5m. How are you tracking?",
+   "prompt": "Your book's budget is $18m a year. At end-September your net P&L is $10.8m. How are you tracking?",
    "options": [
     {
      "key": "A",
-     "text": "75% of plan, $1.5m behind"
+     "text": "80% of plan, $2.7m behind"
     },
     {
      "key": "B",
-     "text": "37.5% of plan, which is on track"
+     "text": "60% of plan, which is on track"
     },
     {
      "key": "C",
-     "text": "$7.5m behind the half-year plan"
+     "text": "$7.2m behind the year-to-date plan"
     },
     {
      "key": "D",
-     "text": "Ahead of plan by $1.5m"
+     "text": "Ahead of plan by $2.7m"
     }
    ],
    "answer": "A",
-   "why": "Pro rata to June the plan is $6m. $4.5m is 75% of that, $1.5m short.",
+   "why": "Pro rata to September the plan is 9/12 × $18m = $13.5m. $10.8m is 80% of that, $2.7m short.",
    "point": 3
   },
   {

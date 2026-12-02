@@ -7,7 +7,7 @@ export const RANKS = [
   { n: 2, title: 'Trader Assistant or Operator', short: 'TA / Operator', scope: "Both tracks open: Trader's Desk and Operations Room" },
   { n: 3, title: 'Senior TA or Operator', short: 'Senior', scope: 'Chartering, Legal Suite, Document Vault, Research Library' },
   { n: 4, title: 'Junior Trader', short: 'Junior Trader', scope: 'Junior Desk: P&L, running a book, strategies and structuring. The map, where you run cargoes yourself, is being built' },
-  { n: 5, title: 'Head of Desk', short: 'Head of Desk', scope: 'Boardroom: strategy and risk. Coming later' },
+  { n: 5, title: 'Head of Desk', short: 'Head of Desk', scope: 'Running the whole desk: strategy, people and risk. Coming later' },
 ];
 
 export const PROMOTION_RULES = {
@@ -94,5 +94,6 @@ export function nextRankNeeds(p: Progress): Need[] {
       { label: 'Rank 3 interview offers', done: Math.min(offers(p, R.toRank4.rooms), R.toRank4.offers), need: R.toRank4.offers, hint: 'Score 80% or more in the interviews of two rank 3 rooms.' },
     ];
   }
-  return [];
+  const s = roomShare(p, 'junior-desk');
+  return s.total ? [{ label: 'Junior Desk lessons', done: s.done, need: s.total, href: '/room/junior-desk/', hint: 'Rank 5, Head of Desk, is coming later. Until then, master your book here.' }] : [];
 }

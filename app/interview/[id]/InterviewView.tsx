@@ -14,6 +14,7 @@ import { nextLesson } from '@/lib/access';
 import { todayKey } from '@/lib/dates';
 import { XP, finishInterview, markMissed, useHydrated, useProgress } from '@/lib/progress';
 import { getRoom, roomLessons, type RoomId } from '@/lib/rooms';
+import { TOP_RANK } from '@/lib/ranks';
 
 type Phase = 'intro' | 'ask' | 'result';
 
@@ -155,7 +156,7 @@ export function InterviewView({ id }: { id: RoomId }) {
                 {phase === 'ask' ? (picked === null ? 'The Head of Desk asks' : results[q!.id] ? 'Right' : 'Wrong') : 'The Head of Desk'}
               </span>
               {phase === 'ask' && picked !== null && <p className="mt-2 text-[13px] leading-snug text-muted">{promptText(q!)}</p>}
-              <p className={`mt-2 ${phase === 'ask' && picked === null ? 'font-serif text-[21px] leading-[1.25] text-cream' : 'text-[15px] leading-relaxed text-paper'}`}>{bubble}</p>
+              <p className={`mt-2 ${phase === 'ask' && picked === null ? `font-serif ${bubble.length > 140 ? 'text-[18px]' : 'text-[21px]'} leading-[1.25] text-cream` : 'text-[15px] leading-relaxed text-paper'}`}>{bubble}</p>
               {phase === 'ask' && picked !== null && !results[q!.id] && (
                 <p className="mt-2 text-[13px] text-muted">
                   The answer: <span className="text-cream">{opts.find((o) => o.key === q!.answer)?.text ?? q!.answer}</span>
@@ -251,7 +252,9 @@ export function InterviewView({ id }: { id: RoomId }) {
               {p.demo
                 ? 'Demo mode: this sit does not count toward promotion.'
                 : score >= PASS
-                  ? 'Offers count toward promotion. '
+                  ? room.unlockRank >= TOP_RANK
+                    ? 'An offer from the Head of Desk. Rank 5, Head of Desk, is coming later. '
+                    : 'Offers count toward promotion. '
                   : `Score ${Math.round(PASS * 100)}% or more for an offer. ${missed.length ? 'Clear your misses in review, then come back tomorrow for another sit. ' : ''}`}
               {!p.demo && (
                 <Link href="/career/" className="text-brass underline decoration-line3 underline-offset-4">

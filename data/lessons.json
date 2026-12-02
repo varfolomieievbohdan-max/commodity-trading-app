@@ -33833,7 +33833,7 @@
    "Stock is marked too, at the benchmark plus a **location and quality differential**. Under IFRS, **broker-traders** may carry stock at **fair value less costs to sell**, so a wrong diff can hide a loss. US GAAP firms mostly use lower of cost and net realisable value.",
    "The book adds up: physical MTM, **paper (hedge) MTM**, stock revaluation, realised deals and costs. On a hedged book physical and paper should largely cancel, so a big net move means something is unhedged or mislinked."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -34059,29 +34059,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You hold 50,000 t of diesel in ARA, bought at $680/t. ICE gasoil is $700 and your diesel is worth $5 under it. What is the unrealised P&L?",
+    "prompt": "You hold 40,000 t of diesel in ARA, bought at $690/t. ICE gasoil is $720 and your diesel is worth $8 under it. What is the unrealised P&L?",
     "options": [
      {
       "key": "A",
-      "text": "+$1,250,000"
+      "text": "+$880,000"
      },
      {
       "key": "B",
-      "text": "+$750,000"
+      "text": "+$320,000"
      },
      {
       "key": "C",
-      "text": "−$250,000"
+      "text": "+$1,520,000"
      },
      {
       "key": "D",
-      "text": "+$1,000,000"
+      "text": "+$1,200,000"
      }
     ],
-    "answer": "B",
-    "why": "Mark = $700 − $5 = $695. Gain = $15 × 50,000 = $750,000. Forgetting the diff gives $1m.",
+    "answer": "A",
+    "why": "Mark = $720 − $8 = $712. Gain = $22 × 40,000 = $880,000. Forgetting the diff gives $1.2m.",
     "point": 3,
-    "id": "17.1-q11",
+    "id": "17.1-q18",
     "rank": "junior"
    },
    {
@@ -34184,7 +34184,7 @@
    "Freight, FX and costs move P&L too. Rising freight hurts an unfixed CFR sale, a weaker euro cuts the dollar value of a euro sale, and new demurrage or survey invoices book as costs. Each gets its own line.",
    "**Unexplained P&L** is what is left after every bucket. Small amounts are rounding; a large or repeated residual is a **red flag** for a booking error, a wrong mark, a missing deal or hidden trades, and is chased the same day."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -34239,29 +34239,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are net long 200,000 bbl and Brent rises $1.50. You are also long 100 lots of the Feb/Mar spread (Feb minus Mar), which falls $0.20. What is the explained P&L?",
+    "prompt": "You are net long 300,000 bbl and Brent rises $1.20. You are also long 50 lots of the Feb/Mar spread (Feb minus Mar), which falls $0.40. What is the explained P&L?",
     "options": [
      {
       "key": "A",
-      "text": "+$300,000"
+      "text": "+$380,000"
      },
      {
       "key": "B",
-      "text": "+$320,000"
+      "text": "+$160,000"
      },
      {
       "key": "C",
-      "text": "+$280,000"
+      "text": "+$360,000"
      },
      {
       "key": "D",
-      "text": "+$100,000"
+      "text": "+$340,000"
      }
     ],
-    "answer": "C",
-    "why": "Flat price +$300,000. Spread 100,000 bbl × −$0.20 = −$20,000. Total +$280,000.",
+    "answer": "D",
+    "why": "Flat price 300,000 × $1.20 = +$360,000. Spread 50,000 bbl × −$0.40 = −$20,000. Total +$340,000.",
     "point": 1,
-    "id": "17.2-q4",
+    "id": "17.2-q17",
     "rank": "junior"
    },
    {
@@ -34302,29 +34302,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You sell 500,000 bbl at Dated +$1.20. The desk's mark for that differential is +$0.80. What does the explain show?",
+    "prompt": "You sell 600,000 bbl at Dated +$1.45. The desk's mark for that differential is +$1.10. What does the explain show?",
     "options": [
      {
       "key": "A",
-      "text": "+$400,000 in the old book"
+      "text": "+$210,000 in the old book"
      },
      {
       "key": "B",
-      "text": "+$600,000 in new deals"
-     },
-     {
-      "key": "C",
       "text": "Nothing until the cargo loads"
      },
      {
+      "key": "C",
+      "text": "+$210,000 in new deals"
+     },
+     {
       "key": "D",
-      "text": "+$200,000 in new deals"
+      "text": "+$870,000 in new deals"
      }
     ],
-    "answer": "D",
-    "why": "Day-one P&L is ($1.20 − $0.80) × 500,000 = $200,000, shown under new deals.",
+    "answer": "C",
+    "why": "Day-one P&L is ($1.45 − $1.10) × 600,000 = $210,000, shown under new deals, not the old book.",
     "point": 2,
-    "id": "17.2-q7",
+    "id": "17.2-q18",
     "rank": "junior"
    },
    {
@@ -34535,7 +34535,7 @@
    "Options count by **delta** in barrels or tonnes. 200 calls on 1,000 bbl lots with a delta of 0.5 are 100,000 bbl long. Delta moves with price, so the option position is refreshed every day.",
    "**Sensitivities** turn volume into dollars: the P&L for a $1 move. Net long 300,000 bbl is +$300,000 per $1/bbl; long 2,000 t of copper is +$2,000 per $1/t. Traders compare and limit risk this way."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -34590,29 +34590,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You bought 600,000 bbl at a fixed price and sold it at the average of 20 March pricing days. Eight days have priced. What is your physical position?",
+    "prompt": "You bought 900,000 bbl at a fixed price and sold it at the average of 15 March pricing days. Six days have priced. What is your physical position?",
     "options": [
      {
       "key": "A",
-      "text": "Short 360,000 bbl"
-     },
-     {
-      "key": "B",
-      "text": "Long 600,000 bbl"
-     },
-     {
-      "key": "C",
       "text": "Long 360,000 bbl"
      },
      {
+      "key": "B",
+      "text": "Long 540,000 bbl"
+     },
+     {
+      "key": "C",
+      "text": "Long 900,000 bbl"
+     },
+     {
       "key": "D",
-      "text": "Long 240,000 bbl"
+      "text": "Short 540,000 bbl"
      }
     ],
-    "answer": "C",
-    "why": "Each pricing day fixes 30,000 bbl of the sale. 600,000 − 240,000 = 360,000 bbl still long.",
+    "answer": "B",
+    "why": "Each pricing day fixes 60,000 bbl of the sale. 6 × 60,000 = 360,000 priced, so 540,000 bbl is still long.",
     "point": 1,
-    "id": "17.3-q4",
+    "id": "17.3-q17",
     "rank": "junior"
    },
    {
@@ -34716,29 +34716,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You hold 200 Brent call lots (1,000 bbl each) with a delta of 0.5. How do they show in the position?",
+    "prompt": "You hold 150 Brent call lots (1,000 bbl each) with a delta of 0.4. How do they show in the position?",
     "options": [
      {
       "key": "A",
-      "text": "Long 50,000 bbl"
+      "text": "Long 150,000 bbl"
      },
      {
       "key": "B",
-      "text": "Long 200,000 bbl"
+      "text": "Long 90,000 bbl"
      },
      {
       "key": "C",
-      "text": "Short 100,000 bbl"
+      "text": "Short 60,000 bbl"
      },
      {
       "key": "D",
-      "text": "Long 100,000 bbl"
+      "text": "Long 60,000 bbl"
      }
     ],
     "answer": "D",
-    "why": "200 × 1,000 × 0.5 = 100,000 bbl. Bought calls are long delta.",
+    "why": "150 × 1,000 × 0.4 = 60,000 bbl. Bought calls are long delta.",
     "point": 3,
-    "id": "17.3-q10",
+    "id": "17.3-q18",
     "rank": "junior"
    },
    {
@@ -34886,7 +34886,7 @@
    "In **backwardation** the later month is cheaper, so stock costs carry and is worth less later. Traders run stocks down to **operating levels**, sell prompt, and buy forward if they need cover later.",
    "The trade corrects itself: storage buying lifts the prompt and raises tank and ship rates until spread and carry meet. Both move fast. In 2020 **floating storage** was marginal at end-March and paid well by mid-April, so the date of the numbers matters."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -35237,7 +35237,7 @@
    "A **stop-loss** forces you to cut a losing position, not add to it. Doubling up to win a loss back is how small losses become large ones, so risk acts on the number, not on your view.",
    "Risk watches positions **independently** because a trader's view can be wrong for a long time. In late 2018 Sinopec's trading arm **Unipec** lost about 4.65bn yuan ($687m) as oil fell, and its president was suspended."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -35268,29 +35268,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "Your VaR is $825,000 on a long of 500,000 bbl. Volatility doubles and the position does not change. Roughly what is the VaR now?",
+    "prompt": "Your VaR is $600,000 on a long of 400,000 bbl. Volatility rises by half and the position does not change. Roughly what is the VaR now?",
     "options": [
      {
       "key": "A",
-      "text": "$412,500"
+      "text": "$600,000"
      },
      {
       "key": "B",
-      "text": "$1.65m"
+      "text": "$1.2m"
      },
      {
       "key": "C",
-      "text": "$3.3m"
+      "text": "$300,000"
      },
      {
       "key": "D",
-      "text": "$825,000"
+      "text": "$900,000"
      }
     ],
-    "answer": "B",
-    "why": "VaR scales with volatility. Twice the daily move gives twice the VaR.",
+    "answer": "D",
+    "why": "VaR scales with volatility. 1.5 times the daily move gives 1.5 times the VaR: $900,000.",
     "point": 0,
-    "id": "17.5-q2",
+    "id": "17.5-q18",
     "rank": "junior"
    },
    {
@@ -35589,7 +35589,7 @@
    "**Finance and FX** costs run with time. Treasury charges the desk a daily **funding charge** on stock and receivables, so 10 days' late payment on a $70m cargo at 6% costs about $115,000. Euro or local costs move with FX.",
    "To protect the margin, put every cost in the **deal economics** before trading, match terms **back to back**, fix freight and FX when the deal is done, and run a **post-deal review** of plan against actual."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "scenario",
@@ -35656,29 +35656,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You bought 1 mb on B/L figures at $70 and sold on outturn. Outturn is 997,000 bbl. What did the loss cost?",
+    "prompt": "You bought 800,000 bbl on B/L figures at $75 and sold on outturn. Outturn is 798,000 bbl. What did the loss cost?",
     "options": [
      {
       "key": "A",
-      "text": "$210,000"
+      "text": "$1.5m"
      },
      {
       "key": "B",
-      "text": "$21,000"
+      "text": "$150,000"
      },
      {
       "key": "C",
-      "text": "$70,000"
+      "text": "$75,000"
      },
      {
       "key": "D",
-      "text": "$2.1m"
+      "text": "$15,000"
      }
     ],
-    "answer": "A",
-    "why": "3,000 bbl × $70 = $210,000.",
+    "answer": "B",
+    "why": "2,000 bbl lost × $75 = $150,000.",
     "point": 1,
-    "id": "17.6-q4",
+    "id": "17.6-q18",
     "rank": "junior"
    },
    {
@@ -35761,56 +35761,56 @@
    },
    {
     "type": "scenario",
-    "prompt": "You must hedge 25,350 t of gasoil in 100 t lots. What is the best you can do?",
+    "prompt": "You must hedge 31,270 t of gasoil in 100 t lots. What is the closest hedge?",
     "options": [
      {
       "key": "A",
-      "text": "254 lots, which hedges the cargo exactly"
+      "text": "31 lots, rounded to the nearest 1,000 t"
      },
      {
       "key": "B",
-      "text": "2,535 lots, one for each 10 t"
+      "text": "313 lots, 30 t over-hedged"
      },
      {
       "key": "C",
-      "text": "253 or 254 lots, leaving 50 t open"
+      "text": "3,127 lots, one for each 10 t"
      },
      {
       "key": "D",
-      "text": "25 lots, rounded to the nearest 1,000 t"
+      "text": "312 lots, which hedges it exactly"
      }
     ],
-    "answer": "C",
-    "why": "25,350 ÷ 100 = 253.5. Whole lots only, so 50 t stays open either way.",
+    "answer": "B",
+    "why": "31,270 ÷ 100 = 312.7. 313 lots is 30 t over; 312 would leave 70 t open, so 313 is closer.",
     "point": 3,
-    "id": "17.6-q9",
+    "id": "17.6-q19",
     "rank": "junior"
    },
    {
     "type": "mc",
-    "prompt": "You sell 600 Brent lots $0.03 below the price in your deal sheet. What did slippage cost?",
+    "prompt": "You sell 400 Brent lots $0.05 below the price in your deal sheet. What did slippage cost?",
     "options": [
      {
       "key": "A",
-      "text": "$18,000"
+      "text": "$20,000"
      },
      {
       "key": "B",
-      "text": "$600"
+      "text": "$400"
      },
      {
       "key": "C",
-      "text": "$1,800"
+      "text": "$2,000"
      },
      {
       "key": "D",
-      "text": "$180,000"
+      "text": "$200,000"
      }
     ],
     "answer": "A",
-    "why": "600 × 1,000 bbl × $0.03 = $18,000.",
+    "why": "400 × 1,000 bbl × $0.05 = $20,000.",
     "point": 3,
-    "id": "17.6-q10",
+    "id": "17.6-q20",
     "rank": "junior"
    },
    {
@@ -35967,7 +35967,7 @@
    "Each book has a yearly **P&L budget** agreed with management and tracked month by month. A trader is judged on net P&L against budget, the risk used to make it and how steady it is, not on one good trade.",
    "Treasury charges each book a **funding charge** on stock and receivables, and many houses add a **capital charge** for the risk capital a book uses. Results are judged after these charges, so idle stock and slow cash cost the trader."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -36175,29 +36175,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "Your book's budget is $12m a year. At end-June your net P&L is $4.5m. How are you tracking?",
+    "prompt": "Your book's budget is $18m a year. At end-September your net P&L is $10.8m. How are you tracking?",
     "options": [
      {
       "key": "A",
-      "text": "Ahead of plan by $1.5m"
+      "text": "Ahead of plan by $2.7m"
      },
      {
       "key": "B",
-      "text": "75% of plan, $1.5m behind"
+      "text": "$7.2m behind the year-to-date plan"
      },
      {
       "key": "C",
-      "text": "37.5% of plan, which is on track"
+      "text": "60% of plan, which is on track"
      },
      {
       "key": "D",
-      "text": "$7.5m behind the half-year plan"
+      "text": "80% of plan, $2.7m behind"
      }
     ],
-    "answer": "B",
-    "why": "Pro rata to June the plan is $6m. $4.5m is 75% of that, $1.5m short.",
+    "answer": "D",
+    "why": "Pro rata to September the plan is 9/12 × $18m = $13.5m. $10.8m is 80% of that, $2.7m short.",
     "point": 3,
-    "id": "17.7-q11",
+    "id": "17.7-q17",
     "rank": "junior"
    },
    {
@@ -36318,7 +36318,7 @@
    "Choose **when** to roll: rolling early or late is itself a **spread trade** the junior owns. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
    "Near expiry the front spread is set by **delivery**: who can make or take the physical oil at the delivery point. With no storage or cargo behind a position, **get out before expiry**, as April 2020 showed in WTI."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -36553,29 +36553,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are short 200 January Brent lots as a hedge for stored crude. You roll: buy January at $81.20 and sell February at $80.00. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
+    "prompt": "You are short 150 January Brent lots as a hedge for stored crude. You roll: buy January at $79.50 and sell February at $78.60. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
     "options": [
      {
       "key": "A",
-      "text": "$24,000"
+      "text": "$135,000"
      },
      {
       "key": "B",
-      "text": "$240,000"
+      "text": "$1.35 million"
      },
      {
       "key": "C",
-      "text": "$2.4 million"
+      "text": "$67,500, half the spread"
      },
      {
       "key": "D",
-      "text": "$120,000, half the spread"
+      "text": "$13,500"
      }
     ],
-    "answer": "B",
-    "why": "The new short sits $1.20 lower: $1.20 × 200,000 bbl = $240,000 given up if prices stay where they are.",
+    "answer": "A",
+    "why": "The new short sits $0.90 lower: $0.90 × 150,000 bbl = $135,000 given up if prices stay where they are.",
     "point": 3,
-    "id": "18.1-q17",
+    "id": "18.1-q18",
     "rank": "junior"
    },
    {
@@ -36669,7 +36669,7 @@
    "Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window. **Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises.",
    "For crude such as **WTI to Asia**, a **VLCC** spreads one lumpsum over 2 million barrels, so freight per barrel is low. Most US Gulf ports cannot fully load one, so cargoes are topped up offshore by **reverse lightering**."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -36700,29 +36700,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are the junior trader. The arb sheet shows +$3/t on a 37,000 t diesel cargo. The desk's hurdle for this route is $10/t. What do you do?",
+    "prompt": "You are the junior trader. US Gulf diesel is $705/t FOB, freight $48/t and other costs $10/t. Rotterdam pays $770/t. The desk's hurdle for this route is $10/t. What do you do?",
     "options": [
      {
       "key": "A",
-      "text": "Pass for now and keep watching it"
+      "text": "Pass for now: it makes $7/t, under the hurdle"
      },
      {
       "key": "B",
-      "text": "Do it, but only with a bigger ship"
+      "text": "Fix a ship at once: it makes $17/t, over the hurdle"
      },
      {
       "key": "C",
-      "text": "Fix a ship at once, the arb is open"
+      "text": "Treat it as a $3/t loss and close the arb"
      },
      {
       "key": "D",
-      "text": "Treat it as closed, freight is too high"
+      "text": "Fix a ship at once: it makes $65/t"
      }
     ],
     "answer": "A",
-    "why": "A positive margin below the hurdle does not pay for the timing, freight and quality risk. Keep watching for it to widen.",
+    "why": "Delivered cost is 705 + 48 + 10 = $763/t, so the margin is $7/t: positive, but below the $10/t hurdle for the risk.",
     "point": 0,
-    "id": "18.2-q2",
+    "id": "18.2-q18",
     "rank": "junior"
    },
    {
@@ -37038,7 +37038,7 @@
    "To **hedge a crack**, a refiner sells it forward: it sells product swaps or futures and buys crude in the matching ratio. This locks the margin but leaves **basis** between its own crude and products and the benchmarks.",
    "Traders watch cracks because they drive **refinery demand** for crude, product arbs and storage plays. Cracks are **seasonal**: gasoline firms into the US driving season, diesel into winter. A trader **tolling** crude earns the crack directly."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -37147,15 +37147,15 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are the TA. The trader's refinery makes far more diesel than gasoline. Which measure best tracks its margin?",
+    "prompt": "You are the junior trader. Your senior's refinery makes far more diesel than gasoline. Which measure best tracks its margin?",
     "options": [
      {
       "key": "A",
-      "text": "The Brent-WTI spread"
+      "text": "A diesel-weighted crack"
      },
      {
       "key": "B",
-      "text": "The gasoline crack alone"
+      "text": "The Brent-WTI spread"
      },
      {
       "key": "C",
@@ -37163,13 +37163,13 @@
      },
      {
       "key": "D",
-      "text": "A diesel-weighted crack"
+      "text": "The gasoline crack alone"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "why": "The 3-2-1 assumes a 2:1 gasoline-heavy yield. Match the crack to the refinery's real yields.",
     "point": 1,
-    "id": "18.3-q6",
+    "id": "18.3-q18",
     "rank": "junior"
    },
    {
@@ -37264,29 +37264,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "You sold a crack swap at $28/bbl on 300,000 bbl. It settles at $20/bbl. What happens?",
+    "prompt": "You sold a crack swap at $26/bbl on 400,000 bbl. It settles at $19/bbl. What happens?",
     "options": [
      {
       "key": "A",
-      "text": "The swap pays you $8.4m"
+      "text": "You pay $2.8m on the swap"
      },
      {
       "key": "B",
-      "text": "You pay $2.4m on the swap"
+      "text": "The swap pays you $280,000"
      },
      {
       "key": "C",
-      "text": "The swap pays you $2.4m"
+      "text": "The swap pays you $2.8m"
      },
      {
       "key": "D",
-      "text": "The swap pays you $240,000"
+      "text": "The swap pays you $10.4m"
      }
     ],
     "answer": "C",
-    "why": "(28 − 20) × 300,000 = $2.4m, offsetting the weaker physical margin.",
+    "why": "(26 − 19) × 400,000 = $2.8m, offsetting the weaker physical margin.",
     "point": 3,
-    "id": "18.3-q11",
+    "id": "18.3-q19",
     "rank": "junior"
    },
    {
@@ -37389,7 +37389,7 @@
    "Gasoline blending trades **octane** against **vapour pressure (RVP)**. Cheap **butane** adds octane but raises RVP, so winter grades, which allow higher RVP, take more butane than summer ones. Seasons change component values.",
    "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** (Netherlands from 2022, Belgium from 2024) now cap sulphur, benzene and manganese."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -37429,15 +37429,15 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are the TA. Ops says a simple weighted average puts a fuel oil blend at 380 cSt, right on the viscosity limit. What do you do?",
+    "prompt": "You are the junior trader. Ops says a simple weighted average puts a fuel oil blend at 380 cSt, right on the viscosity limit. What do you do?",
     "options": [
      {
       "key": "A",
-      "text": "Use a blending index or lab test first"
+      "text": "Add more of the heaviest component"
      },
      {
       "key": "B",
-      "text": "Ask the buyer to waive viscosity"
+      "text": "Use a blending index or lab test first"
      },
      {
       "key": "C",
@@ -37445,13 +37445,13 @@
      },
      {
       "key": "D",
-      "text": "Add more of the heaviest component"
+      "text": "Ask the buyer to waive viscosity"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "why": "Viscosity does not blend linearly, so a simple average can be well off. Check before the cargo loads.",
     "point": 0,
-    "id": "18.4-q3",
+    "id": "18.4-q20",
     "rank": "junior"
    },
    {
@@ -37492,29 +37492,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "Each extra 1% of HSFO in your blend saves $1/t. You can go from 4% to 6% HSFO and still meet 0.50% sulphur with a margin. What is the saving on 50,000 t?",
+    "prompt": "Each extra 1% of HSFO in your blend saves $1/t. You can go from 3% to 6% HSFO and still meet 0.50% sulphur with a margin. What is the saving on 40,000 t?",
     "options": [
      {
       "key": "A",
-      "text": "$200,000"
+      "text": "$240,000"
      },
      {
       "key": "B",
-      "text": "$1,000,000"
+      "text": "$120,000"
      },
      {
       "key": "C",
-      "text": "$100,000"
+      "text": "$40,000"
      },
      {
       "key": "D",
-      "text": "$50,000"
+      "text": "$1,200,000"
      }
     ],
-    "answer": "C",
-    "why": "2% more HSFO saves $2/t, and $2 × 50,000 t = $100,000.",
+    "answer": "B",
+    "why": "3% more HSFO saves $3/t, and $3 × 40,000 t = $120,000.",
     "point": 1,
-    "id": "18.4-q5",
+    "id": "18.4-q21",
     "rank": "junior"
    },
    {
@@ -37633,29 +37633,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "Gasoline is $800/t and butane $500/t. The winter spec lets you add 5% more butane. What is the saving per tonne of blend?",
+    "prompt": "Gasoline is $820/t and butane $520/t. The winter spec lets you add 4% more butane. What is the saving per tonne of blend?",
     "options": [
      {
       "key": "A",
-      "text": "$25/t"
-     },
-     {
-      "key": "B",
-      "text": "$40/t"
-     },
-     {
-      "key": "C",
       "text": "$15/t"
      },
      {
+      "key": "B",
+      "text": "$32.80/t"
+     },
+     {
+      "key": "C",
+      "text": "$12/t"
+     },
+     {
       "key": "D",
-      "text": "$30/t"
+      "text": "$20.80/t"
      }
     ],
     "answer": "C",
-    "why": "5% of the $300/t price gap is $15/t.",
+    "why": "The price gap is 820 − 520 = $300/t, and 4% of $300 is $12/t.",
     "point": 3,
-    "id": "18.4-q12",
+    "id": "18.4-q22",
     "rank": "junior"
    },
    {
@@ -37749,7 +37749,7 @@
    "Value a warrant as LME cash minus the cost of getting the metal out and to where you need it. Metal in a long **load-out queue** is locked up for months: the owner **finances** it throughout and pays **rent** until the LME's **rent cap** applies.",
    "In concentrates the **TC/RC** is a trading margin: buy from the mine at one TC, sell to a smelter at a lower one. Margin = **TC bought minus TC sold**, plus blending and freight gains. It still works when TCs are negative."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -37984,29 +37984,29 @@
    },
    {
     "type": "scenario",
-    "prompt": "A warrant sits in a shed with a 300-day load-out queue. Your metal is worth $10,000/t and you fund at 4% a year. Free metal elsewhere costs LME plus $40/t. Which is cheaper?",
+    "prompt": "A warrant sits in a shed with an 8-month load-out queue. Your metal is worth $9,000/t and you fund at 5% a year. Free metal elsewhere costs LME plus $60/t. Which is cheaper?",
     "options": [
      {
       "key": "A",
-      "text": "Buy the free metal at +$40/t"
+      "text": "The warrant, as it has no premium"
      },
      {
       "key": "B",
-      "text": "Either, they cost the same"
-     },
-     {
-      "key": "C",
       "text": "The warrant, the rent cap stops costs"
      },
      {
+      "key": "C",
+      "text": "Either, they cost the same"
+     },
+     {
       "key": "D",
-      "text": "The warrant, as it has no premium"
+      "text": "Buy the free metal at +$60/t"
      }
     ],
-    "answer": "A",
-    "why": "Ten months of financing alone is about $330/t (10,000 × 4% × 300/365), far more than a $40/t premium, and you wait for the metal.",
+    "answer": "D",
+    "why": "Eight months of financing alone is 9,000 × 5% × 8/12 = $300/t, far more than a $60/t premium, and you wait for the metal.",
     "point": 3,
-    "id": "18.5-q19",
+    "id": "18.5-q21",
     "rank": "junior"
    },
    {
@@ -38100,7 +38100,7 @@
    "**Quality options** let a seller deliver any of several grades or brands, so it delivers the **cheapest**. Basket benchmarks such as Dated Brent and LME deliveries both price in this seller's choice.",
    "Value an option roughly as **intrinsic value** (the best choice today) plus **time value** (what future moves may add). A rule of thumb: an at-the-money option is worth about **0.4 × volatility × √time × price**. Never give one away free."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -38469,7 +38469,7 @@
    "Buy priced at loading and sell priced at discharge weeks later, and during the voyage you hold a **time spread**, not flat price. Hedge it with CFDs or swaps. In **contango** the later pricing earns you the spread; in backwardation it costs you.",
    "**Optionality** hides in formulas: a buyer's choice of pricing month, a **trigger** to fix when it likes, or pricing on B/L or discharge at its choice. Each is an option given away unless it is priced, and its value grows with **volatility**."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -38578,7 +38578,7 @@
    },
    {
     "type": "scenario",
-    "prompt": "You are the TA. The trader buys on Dated plus $0.50 and sells on the ICE Brent futures average plus $1.00 for the same month. He says $0.50 is locked. What is missing?",
+    "prompt": "You are the junior trader. Your senior buys on Dated plus $0.50 and sells on the ICE Brent futures average plus $1.00 for the same month. They say $0.50 is locked. What is missing?",
     "options": [
      {
       "key": "A",
@@ -38586,7 +38586,7 @@
      },
      {
       "key": "B",
-      "text": "Nothing, the margin is fixed"
+      "text": "The Dated versus futures basis is open"
      },
      {
       "key": "C",
@@ -38594,13 +38594,13 @@
      },
      {
       "key": "D",
-      "text": "The Dated versus futures basis is open"
+      "text": "Nothing, the margin is fixed"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "why": "Dated and ICE futures are different prices. Until that basis is hedged, the $0.50 is not locked.",
     "point": 1,
-    "id": "19.1-q6",
+    "id": "19.1-q17",
     "rank": "junior"
    },
    {
@@ -38820,7 +38820,7 @@
    "The trader earns twice: **interest** on its own slice, usually a margin over SOFR, and the **marketing margin** on every cargo. On a big offtake the marketing margin can be worth more than the interest.",
    "Repayment needs production, prices and the state to hold up. When **Kurdistan's** pipeline exports stopped in March 2023, so did the cargoes repaying traders; exports restarted only in September 2025. **Chad's** oil-backed loan was restructured twice after prices fell."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -39181,7 +39181,7 @@
    "To lock the margin, the trader **buys crude swaps and sells product swaps** for each month's planned runs, sized to the yield slate. If the plant has an **outage**, the physical margin stops but the hedges stay, so they must be unwound.",
    "In metals, the trader buys concentrate, earning a **TC/RC** from the mine, and pays a smelter a **conversion fee** to make cathode. The margin is roughly TC/RC earned minus fee paid. When TC/RCs collapse, as in 2025 and 2026, it vanishes."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "fill",
@@ -39532,7 +39532,7 @@
    "In a **supply and offtake** (intermediation) deal, a bank or trader owns the crude in a refinery's tanks and buys its products. The refiner frees **working capital**; the intermediary earns fees but depends on the refiner's operations and credit.",
    "Hedged stock still carries risk: the **counterparty** (refiner, terminal or buyer) can fail, stock can be **pledged twice** or missing, and the short hedge pays **margin** when prices rise while the barrels cannot be sold early."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",
@@ -39883,7 +39883,7 @@
    "After flat price, hedge the **basis** where a market exists: Dated against forward Brent with **CFDs**, WTI Midland against Cushing, product cracks. Where none exists, a **proxy hedge** leaves the gap open and the trader prices it in.",
    "Some risk cannot be hedged: **volume** (the field or plant stops), **credit** (the producer defaults and your swaps lose their barrels) and **liquidity**. The hedge plan names these **residual risks** for the risk committee."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "scenario",
@@ -40234,7 +40234,7 @@
    "Price the deal fully: gross margin minus financing, insurance, credit cover and hedging costs, then a **capital charge** for the balance sheet it uses. A deal with positive P&L can still fail the house's **hurdle rate**.",
    "The **pitch** leads with return on capital, the main risks and how each is covered. Most deals die: KYC fails, credit cannot be secured, prices move before signing, or terms creep until the numbers fail. Good traders keep a **pipeline**."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": [
    {
     "type": "mc",

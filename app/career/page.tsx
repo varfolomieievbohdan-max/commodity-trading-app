@@ -66,9 +66,9 @@ export default function Career() {
                         ) : (
                           n.label
                         )}
-                        : {n.done} of {n.need} to promotion
+                        : {n.done} of {n.need}{rank < TOP_RANK ? ' to promotion' : ''}
                       </span>
-                      {n.hint && n.done < n.need && <span className="text-[11px] text-dim">{n.hint}</span>}
+                      {n.hint && (n.done < n.need || rank >= TOP_RANK) && <span className="text-[11px] text-dim">{n.hint}</span>}
                     </div>
                   ))}
                   {rank >= TOP_RANK && <span className="text-[11px] text-muted">The top rank for now.</span>}

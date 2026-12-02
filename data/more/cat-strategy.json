@@ -211,27 +211,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You are short 200 January Brent lots as a hedge for stored crude. You roll: buy January at $81.20 and sell February at $80.00. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
+   "prompt": "You are short 150 January Brent lots as a hedge for stored crude. You roll: buy January at $79.50 and sell February at $78.60. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
    "options": [
     {
      "key": "A",
-     "text": "$240,000"
+     "text": "$135,000"
     },
     {
      "key": "B",
-     "text": "$24,000"
+     "text": "$13,500"
     },
     {
      "key": "C",
-     "text": "$2.4 million"
+     "text": "$1.35 million"
     },
     {
      "key": "D",
-     "text": "$120,000, half the spread"
+     "text": "$67,500, half the spread"
     }
    ],
    "answer": "A",
-   "why": "The new short sits $1.20 lower: $1.20 × 200,000 bbl = $240,000 given up if prices stay where they are.",
+   "why": "The new short sits $0.90 lower: $0.90 × 150,000 bbl = $135,000 given up if prices stay where they are.",
    "point": 3
   },
   {
@@ -333,27 +333,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You are the junior trader. The arb sheet shows +$3/t on a 37,000 t diesel cargo. The desk's hurdle for this route is $10/t. What do you do?",
+   "prompt": "You are the junior trader. US Gulf diesel is $705/t FOB, freight $48/t and other costs $10/t. Rotterdam pays $770/t. The desk's hurdle for this route is $10/t. What do you do?",
    "options": [
     {
      "key": "A",
-     "text": "Pass for now and keep watching it"
+     "text": "Pass for now: it makes $7/t, under the hurdle"
     },
     {
      "key": "B",
-     "text": "Fix a ship at once, the arb is open"
+     "text": "Fix a ship at once: it makes $65/t"
     },
     {
      "key": "C",
-     "text": "Treat it as closed, freight is too high"
+     "text": "Fix a ship at once: it makes $17/t, over the hurdle"
     },
     {
      "key": "D",
-     "text": "Do it, but only with a bigger ship"
+     "text": "Treat it as a $3/t loss and close the arb"
     }
    ],
    "answer": "A",
-   "why": "A positive margin below the hurdle does not pay for the timing, freight and quality risk. Keep watching for it to widen.",
+   "why": "Delivered cost is 705 + 48 + 10 = $763/t, so the margin is $7/t: positive, but below the $10/t hurdle for the risk.",
    "point": 0
   },
   {
@@ -727,7 +727,7 @@
   },
   {
    "type": "scenario",
-   "prompt": "You are the TA. The trader's refinery makes far more diesel than gasoline. Which measure best tracks its margin?",
+   "prompt": "You are the junior trader. Your senior's refinery makes far more diesel than gasoline. Which measure best tracks its margin?",
    "options": [
     {
      "key": "A",
@@ -834,27 +834,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "You sold a crack swap at $28/bbl on 300,000 bbl. It settles at $20/bbl. What happens?",
+   "prompt": "You sold a crack swap at $26/bbl on 400,000 bbl. It settles at $19/bbl. What happens?",
    "options": [
     {
      "key": "A",
-     "text": "The swap pays you $2.4m"
+     "text": "The swap pays you $2.8m"
     },
     {
      "key": "B",
-     "text": "You pay $2.4m on the swap"
+     "text": "You pay $2.8m on the swap"
     },
     {
      "key": "C",
-     "text": "The swap pays you $8.4m"
+     "text": "The swap pays you $10.4m"
     },
     {
      "key": "D",
-     "text": "The swap pays you $240,000"
+     "text": "The swap pays you $280,000"
     }
    ],
    "answer": "A",
-   "why": "(28 − 20) × 300,000 = $2.4m, offsetting the weaker physical margin.",
+   "why": "(26 − 19) × 400,000 = $2.8m, offsetting the weaker physical margin.",
    "point": 3
   },
   {
@@ -970,7 +970,7 @@
   },
   {
    "type": "scenario",
-   "prompt": "You are the TA. Ops says a simple weighted average puts a fuel oil blend at 380 cSt, right on the viscosity limit. What do you do?",
+   "prompt": "You are the junior trader. Ops says a simple weighted average puts a fuel oil blend at 380 cSt, right on the viscosity limit. What do you do?",
    "options": [
     {
      "key": "A",
@@ -1027,27 +1027,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "Each extra 1% of HSFO in your blend saves $1/t. You can go from 4% to 6% HSFO and still meet 0.50% sulphur with a margin. What is the saving on 50,000 t?",
+   "prompt": "Each extra 1% of HSFO in your blend saves $1/t. You can go from 3% to 6% HSFO and still meet 0.50% sulphur with a margin. What is the saving on 40,000 t?",
    "options": [
     {
      "key": "A",
-     "text": "$100,000"
+     "text": "$120,000"
     },
     {
      "key": "B",
-     "text": "$50,000"
+     "text": "$40,000"
     },
     {
      "key": "C",
-     "text": "$200,000"
+     "text": "$240,000"
     },
     {
      "key": "D",
-     "text": "$1,000,000"
+     "text": "$1,200,000"
     }
    ],
    "answer": "A",
-   "why": "2% more HSFO saves $2/t, and $2 × 50,000 t = $100,000.",
+   "why": "3% more HSFO saves $3/t, and $3 × 40,000 t = $120,000.",
    "point": 1
   },
   {
@@ -1154,27 +1154,27 @@
   },
   {
    "type": "scenario",
-   "prompt": "Gasoline is $800/t and butane $500/t. The winter spec lets you add 5% more butane. What is the saving per tonne of blend?",
+   "prompt": "Gasoline is $820/t and butane $520/t. The winter spec lets you add 4% more butane. What is the saving per tonne of blend?",
    "options": [
     {
      "key": "A",
-     "text": "$15/t"
+     "text": "$12/t"
     },
     {
      "key": "B",
-     "text": "$25/t"
+     "text": "$20.80/t"
     },
     {
      "key": "C",
-     "text": "$40/t"
+     "text": "$32.80/t"
     },
     {
      "key": "D",
-     "text": "$30/t"
+     "text": "$15/t"
     }
    ],
    "answer": "A",
-   "why": "5% of the $300/t price gap is $15/t.",
+   "why": "The price gap is 820 − 520 = $300/t, and 4% of $300 is $12/t.",
    "point": 3
   },
   {
@@ -1460,11 +1460,11 @@
   },
   {
    "type": "scenario",
-   "prompt": "A warrant sits in a shed with a 300-day load-out queue. Your metal is worth $10,000/t and you fund at 4% a year. Free metal elsewhere costs LME plus $40/t. Which is cheaper?",
+   "prompt": "A warrant sits in a shed with an 8-month load-out queue. Your metal is worth $9,000/t and you fund at 5% a year. Free metal elsewhere costs LME plus $60/t. Which is cheaper?",
    "options": [
     {
      "key": "A",
-     "text": "Buy the free metal at +$40/t"
+     "text": "Buy the free metal at +$60/t"
     },
     {
      "key": "B",
@@ -1480,7 +1480,7 @@
     }
    ],
    "answer": "A",
-   "why": "Ten months of financing alone is about $330/t (10,000 × 4% × 300/365), far more than a $40/t premium, and you wait for the metal.",
+   "why": "Eight months of financing alone is 9,000 × 5% × 8/12 = $300/t, far more than a $60/t premium, and you wait for the metal.",
    "point": 3
   },
   {

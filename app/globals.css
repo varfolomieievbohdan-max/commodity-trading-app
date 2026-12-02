@@ -63,3 +63,6 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Cormorant uses old-style figures by default: 1.0 reads as 1.o. Numbers matter here. */
+.font-serif { font-variant-numeric: lining-nums; }

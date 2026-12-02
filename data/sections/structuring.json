@@ -204,7 +204,7 @@
     },
     {
      "type": "scenario",
-     "prompt": "You are the TA. The trader buys on Dated plus $0.50 and sells on the ICE Brent futures average plus $1.00 for the same month. He says $0.50 is locked. What is missing?",
+     "prompt": "You are the junior trader. Your senior buys on Dated plus $0.50 and sells on the ICE Brent futures average plus $1.00 for the same month. They say $0.50 is locked. What is missing?",
      "options": [
       {
        "key": "A",

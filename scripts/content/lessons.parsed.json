@@ -4736,7 +4736,7 @@
    "Stock is marked too, at the benchmark plus a **location and quality differential**. Under IFRS, **broker-traders** may carry stock at **fair value less costs to sell**, so a wrong diff can hide a loss. US GAAP firms mostly use lower of cost and net realisable value.",
    "The book adds up: physical MTM, **paper (hedge) MTM**, stock revaluation, realised deals and costs. On a hedged book physical and paper should largely cancel, so a big net move means something is unhedged or mislinked."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4750,7 +4750,7 @@
    "Freight, FX and costs move P&L too. Rising freight hurts an unfixed CFR sale, a weaker euro cuts the dollar value of a euro sale, and new demurrage or survey invoices book as costs. Each gets its own line.",
    "**Unexplained P&L** is what is left after every bucket. Small amounts are rounding; a large or repeated residual is a **red flag** for a booking error, a wrong mark, a missing deal or hidden trades, and is chased the same day."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4764,7 +4764,7 @@
    "Options count by **delta** in barrels or tonnes. 200 calls on 1,000 bbl lots with a delta of 0.5 are 100,000 bbl long. Delta moves with price, so the option position is refreshed every day.",
    "**Sensitivities** turn volume into dollars: the P&L for a $1 move. Net long 300,000 bbl is +$300,000 per $1/bbl; long 2,000 t of copper is +$2,000 per $1/t. Traders compare and limit risk this way."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4778,7 +4778,7 @@
    "In **backwardation** the later month is cheaper, so stock costs carry and is worth less later. Traders run stocks down to **operating levels**, sell prompt, and buy forward if they need cover later.",
    "The trade corrects itself: storage buying lifts the prompt and raises tank and ship rates until spread and carry meet. Both move fast. In 2020 **floating storage** was marginal at end-March and paid well by mid-April, so the date of the numbers matters."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4792,7 +4792,7 @@
    "A **stop-loss** forces you to cut a losing position, not add to it. Doubling up to win a loss back is how small losses become large ones, so risk acts on the number, not on your view.",
    "Risk watches positions **independently** because a trader's view can be wrong for a long time. In late 2018 Sinopec's trading arm **Unipec** lost about 4.65bn yuan ($687m) as oil fell, and its president was suspended."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4807,7 +4807,7 @@
    "**Finance and FX** costs run with time. Treasury charges the desk a daily **funding charge** on stock and receivables, so 10 days' late payment on a $70m cargo at 6% costs about $115,000. Euro or local costs move with FX.",
    "To protect the margin, put every cost in the **deal economics** before trading, match terms **back to back**, fix freight and FX when the deal is done, and run a **post-deal review** of plan against actual."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4821,7 +4821,7 @@
    "Each book has a yearly **P&L budget** agreed with management and tracked month by month. A trader is judged on net P&L against budget, the risk used to make it and how steady it is, not on one good trade.",
    "Treasury charges each book a **funding charge** on stock and receivables, and many houses add a **capital charge** for the risk capital a book uses. Results are judged after these charges, so idle stock and slow cash cost the trader."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4835,7 +4835,7 @@
    "Choose **when** to roll: rolling early or late is itself a **spread trade** the junior owns. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
    "Near expiry the front spread is set by **delivery**: who can make or take the physical oil at the delivery point. With no storage or cargo behind a position, **get out before expiry**, as April 2020 showed in WTI."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4849,7 +4849,7 @@
    "Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window. **Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises.",
    "For crude such as **WTI to Asia**, a **VLCC** spreads one lumpsum over 2 million barrels, so freight per barrel is low. Most US Gulf ports cannot fully load one, so cargoes are topped up offshore by **reverse lightering**."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4863,7 +4863,7 @@
    "To **hedge a crack**, a refiner sells it forward: it sells product swaps or futures and buys crude in the matching ratio. This locks the margin but leaves **basis** between its own crude and products and the benchmarks.",
    "Traders watch cracks because they drive **refinery demand** for crude, product arbs and storage plays. Cracks are **seasonal**: gasoline firms into the US driving season, diesel into winter. A trader **tolling** crude earns the crack directly."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4877,7 +4877,7 @@
    "Gasoline blending trades **octane** against **vapour pressure (RVP)**. Cheap **butane** adds octane but raises RVP, so winter grades, which allow higher RVP, take more butane than summer ones. Seasons change component values.",
    "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** (Netherlands from 2022, Belgium from 2024) now cap sulphur, benzene and manganese."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4891,7 +4891,7 @@
    "Value a warrant as LME cash minus the cost of getting the metal out and to where you need it. Metal in a long **load-out queue** is locked up for months: the owner **finances** it throughout and pays **rent** until the LME's **rent cap** applies.",
    "In concentrates the **TC/RC** is a trading margin: buy from the mine at one TC, sell to a smelter at a lower one. Margin = **TC bought minus TC sold**, plus blending and freight gains. It still works when TCs are negative."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4905,7 +4905,7 @@
    "**Quality options** let a seller deliver any of several grades or brands, so it delivers the **cheapest**. Basket benchmarks such as Dated Brent and LME deliveries both price in this seller's choice.",
    "Value an option roughly as **intrinsic value** (the best choice today) plus **time value** (what future moves may add). A rule of thumb: an at-the-money option is worth about **0.4 × volatility × √time × price**. Never give one away free."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4919,7 +4919,7 @@
    "Buy priced at loading and sell priced at discharge weeks later, and during the voyage you hold a **time spread**, not flat price. Hedge it with CFDs or swaps. In **contango** the later pricing earns you the spread; in backwardation it costs you.",
    "**Optionality** hides in formulas: a buyer's choice of pricing month, a **trigger** to fix when it likes, or pricing on B/L or discharge at its choice. Each is an option given away unless it is priced, and its value grows with **volatility**."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4933,7 +4933,7 @@
    "The trader earns twice: **interest** on its own slice, usually a margin over SOFR, and the **marketing margin** on every cargo. On a big offtake the marketing margin can be worth more than the interest.",
    "Repayment needs production, prices and the state to hold up. When **Kurdistan's** pipeline exports stopped in March 2023, so did the cargoes repaying traders; exports restarted only in September 2025. **Chad's** oil-backed loan was restructured twice after prices fell."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4948,7 +4948,7 @@
    "To lock the margin, the trader **buys crude swaps and sells product swaps** for each month's planned runs, sized to the yield slate. If the plant has an **outage**, the physical margin stops but the hedges stay, so they must be unwound.",
    "In metals, the trader buys concentrate, earning a **TC/RC** from the mine, and pays a smelter a **conversion fee** to make cathode. The margin is roughly TC/RC earned minus fee paid. When TC/RCs collapse, as in 2025 and 2026, it vanishes."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4962,7 +4962,7 @@
    "In a **supply and offtake** (intermediation) deal, a bank or trader owns the crude in a refinery's tanks and buys its products. The refiner frees **working capital**; the intermediary earns fees but depends on the refiner's operations and credit.",
    "Hedged stock still carries risk: the **counterparty** (refiner, terminal or buyer) can fail, stock can be **pledged twice** or missing, and the short hedge pays **margin** when prices rise while the barrels cannot be sold early."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4976,7 +4976,7 @@
    "After flat price, hedge the **basis** where a market exists: Dated against forward Brent with **CFDs**, WTI Midland against Cushing, product cracks. Where none exists, a **proxy hedge** leaves the gap open and the trader prices it in.",
    "Some risk cannot be hedged: **volume** (the field or plant stops), **credit** (the producer defaults and your swaps lose their barrels) and **liquidity**. The hedge plan names these **residual risks** for the risk committee."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  },
  {
@@ -4990,7 +4990,7 @@
    "Price the deal fully: gross margin minus financing, insurance, credit cover and hedging costs, then a **capital charge** for the balance sheet it uses. A deal with positive P&L can still fail the house's **hurdle rate**.",
    "The **pitch** leads with return on capital, the main risks and how each is covered. Most deals die: KYC fails, credit cannot be secured, prices move before signing, or terms creep until the numbers fail. Good traders keep a **pipeline**."
   ],
-  "rank": "senior",
+  "rank": "junior",
   "questions": []
  }
 ]
