@@ -5,7 +5,7 @@ import { BottomNav } from '@/components/BottomNav';
 import { Hanko } from '@/components/Hanko';
 import { LESSONS, hasQuestion } from '@/lib/content';
 import { RANKS, earnedRank } from '@/lib/ranks';
-import { dueReview, liveStreak, resetProgress, setDemo, setTrack, useHydrated, useProgress } from '@/lib/progress';
+import { dueReview, liveStreak, resetProgress, setDemo, useHydrated, useProgress } from '@/lib/progress';
 
 export default function Profile() {
   const p = useProgress();
@@ -42,23 +42,6 @@ export default function Profile() {
 
       <section className="mt-10 flex flex-col gap-3">
         <span className="label text-brass">Settings</span>
-        <div className="flex flex-col gap-2 border border-line3 bg-panel p-4">
-          <span className="text-sm">Your goal</span>
-          <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Your goal">
-            {([['ta', 'Trader Assistant'], ['ops', 'Operator'], [null, 'Not sure']] as const).map(([id, name]) => (
-              <button
-                key={name}
-                type="button"
-                role="radio"
-                aria-checked={p.track === id}
-                onClick={() => setTrack(id)}
-                className={`min-h-11 rounded-[2px] border px-2 py-2 text-xs ${p.track === id ? 'border-brass text-cream' : 'border-line3 text-muted'}`}
-              >
-                {name}
-              </button>
-            ))}
-          </div>
-        </div>
         <details className="border border-line3 bg-panel p-4" open={p.demo}>
           <summary className="cursor-pointer text-sm text-muted">Tester tools</summary>
           <label className="mt-3 flex cursor-pointer items-center justify-between gap-4">

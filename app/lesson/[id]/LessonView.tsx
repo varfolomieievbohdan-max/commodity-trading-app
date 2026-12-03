@@ -15,7 +15,8 @@ import { lessonOpen } from '@/lib/access';
 import { interviewOpen } from '@/lib/interview';
 import { checksFor, getLesson, lessonParts, type Part, type Question } from '@/lib/content';
 import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
-import { XP, finishPart, liveStreak, useHydrated, useProgress } from '@/lib/progress';
+import { XP, finishPart, liveStreak, markIntroSeen, useHydrated, useProgress } from '@/lib/progress';
+import { Onboarding } from '@/components/Onboarding';
 import { roomLessons, roomOfLesson } from '@/lib/rooms';
 
 type Summary = { right: number; total: number; xp: number };
@@ -67,7 +68,12 @@ export function LessonView({ id }: { id: string }) {
     } else setPhase('saved');
   };
 
+  // First lesson ever: explain how a shift works, once, over the lesson.
+  const showIntro = !p.introSeen && Object.keys(p.completed).length === 0 && Object.keys(p.parts).length === 0;
+
   return (
+    <>
+    <AnimatePresence>{showIntro && <Onboarding onClose={markIntroSeen} />}</AnimatePresence>
     <AnimatePresence mode="wait">
       {phase === 'part' && (
         <motion.div key={`part-${partIdx}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.25 }}>
@@ -96,6 +102,7 @@ export function LessonView({ id }: { id: string }) {
         </motion.div>
       )}
     </AnimatePresence>
+    </>
   );
 }
 
