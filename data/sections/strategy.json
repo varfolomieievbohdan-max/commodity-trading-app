@@ -1,0 +1,2464 @@
+{
+ "lessons": [
+  {
+   "id": "18.1",
+   "title": "Trading time spreads",
+   "category": 18,
+   "keyPoints": [
+    "A **calendar spread** buys one month and sells another of the same contract, such as long December and short February Brent. Flat price mostly cancels, so the trader bets on the **curve's shape**, where tightness shows first.",
+    "Spreads follow **stocks**. Contango cannot stay wider than **full carry** (storage, financing, losses) for long, because traders would buy prompt and store. Backwardation has no cap: nobody can borrow barrels from the future.",
+    "An **outright** moves with flat price; a spread moves only when the gap between months changes. Spreads need less margin and use less **VaR**, so a junior book often trades a tightness view as a spread, not an outright.",
+    "Choose **when** to roll: rolling early or late is itself a **spread trade** the junior owns. Longs lose the spread when rolling in **contango** and earn it in backwardation; short hedges do the opposite.",
+    "Near expiry the front spread is set by **delivery**: who can make or take the physical oil at the delivery point. With no storage or cargo behind a position, **get out before expiry**, as April 2020 showed in WTI."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "strategy-calendar-spread",
+     "title": "What a calendar spread owns",
+     "body": "Long December and short February Brent gains if December strengthens against February. If the whole curve moves in parallel, the spread position barely moves."
+    },
+    "1": {
+     "kind": "number",
+     "value": "> $25/bbl",
+     "title": "Spot over futures, April 2026",
+     "body": "After the Strait of Hormuz closed, Dated Brent rose more than $25/bbl above front-month Brent futures in early April 2026. Buyers fought for prompt barrels, and no cost of carry capped the backwardation.",
+     "source": "EIA, April 2026"
+    },
+    "2": {
+     "kind": "math",
+     "title": "Outright vs spread when prices fall",
+     "rows": [
+      [
+       "Position",
+       "Long 100 Dec at $80, short 100 Feb at $78 (spread $2)"
+      ],
+      [
+       "Market falls",
+       "Dec $75.00, Feb $72.50 (spread $2.50)"
+      ],
+      [
+       "Dec leg",
+       "−$5.00 × 100,000 bbl = −$500,000"
+      ],
+      [
+       "Feb leg",
+       "+$5.50 × 100,000 bbl = +$550,000"
+      ],
+      [
+       "Spread net",
+       "+$50,000 (the $0.50 widening)"
+      ],
+      [
+       "Outright long 100 Dec",
+       "−$500,000"
+      ]
+     ],
+     "body": "Illustrative. The spread trader was right about tightness and made $50,000 in a falling market; the outright long lost $500,000."
+    },
+    "3": {
+     "kind": "math",
+     "title": "What a roll costs a short hedge",
+     "rows": [
+      [
+       "Hedge",
+       "Short 200 Jan Brent lots against stored crude"
+      ],
+      [
+       "Roll",
+       "Buy Jan at $81.20, sell Feb at $80.00"
+      ],
+      [
+       "Spread paid",
+       "$1.20/bbl backwardation"
+      ],
+      [
+       "Given up if the curve stays flat",
+       "$1.20 × 200,000 bbl = $240,000"
+      ],
+      [
+       "In contango",
+       "The same roll would earn the spread"
+      ]
+     ],
+     "body": "Illustrative. The roll itself is done at market, but the new short sits $1.20 lower, so the hedge gives up $240,000 if prices then stay flat. Budget the roll in the storage economics."
+    },
+    "4": {
+     "kind": "case",
+     "title": "Negative WTI, April 2020",
+     "body": "On 20 April 2020, the day before expiry, May WTI settled at −$37.63/bbl while June settled at $20.43, a gap of about $58. Holders of May could not find tank space at Cushing to take delivery, so they paid others to take the contracts.",
+     "source": "CME Group (NYMEX) settlement data, April 2020"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "You buy 50 lots of December Brent and sell 50 lots of February Brent. What are you betting on?",
+     "options": [
+      {
+       "key": "A",
+       "text": "December strengthening against February"
+      },
+      {
+       "key": "B",
+       "text": "Brent flat price rising by February"
+      },
+      {
+       "key": "C",
+       "text": "February strengthening against December"
+      },
+      {
+       "key": "D",
+       "text": "Brent volatility rising into December"
+      }
+     ],
+     "answer": "A",
+     "why": "Long the near month, short the far one profits if the backwardation widens or the contango narrows.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "If you are long December and short February Brent, a $3 parallel rise in the whole curve makes you money.",
+     "answer": "False",
+     "why": "Both legs rise by $3, so one gains what the other loses. Only a change in the gap between the months moves the spread.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. Cushing stocks are falling fast and you expect prompt tightness to grow, but you have no view on flat price. Which trade fits?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buy the front month, sell a later month"
+      },
+      {
+       "key": "B",
+       "text": "Buy the front month outright"
+      },
+      {
+       "key": "C",
+       "text": "Sell the front month, buy a later month"
+      },
+      {
+       "key": "D",
+       "text": "Sell a later month outright"
+      }
+     ],
+     "answer": "A",
+     "why": "A long front, short back spread captures prompt tightness while the two legs cancel most flat-price risk.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Why can a contango not stay wider than full carry for long?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Traders buy prompt, store and sell forward"
+      },
+      {
+       "key": "B",
+       "text": "Exchanges cap contango at storage cost"
+      },
+      {
+       "key": "C",
+       "text": "Refiners stop buying prompt barrels"
+      },
+      {
+       "key": "D",
+       "text": "Producers stop selling their output forward"
+      }
+     ],
+     "answer": "A",
+     "why": "If the contango beats storage, financing and losses, the cash-and-carry trade is free money, and that buying pulls the spread back in.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Backwardation is capped by the cost of carry, just as contango is.",
+     "answer": "False",
+     "why": "You cannot borrow barrels from the future to sell today, so nothing caps backwardation. In April 2026 Dated Brent ran over $25 above futures.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You have spare tank space. Full carry is $0.90/bbl a month: storage $0.50, finance $0.35, losses $0.05. The M1 to M2 contango is $1.40. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buy M1, store it, sell M2 to lock $0.50"
+      },
+      {
+       "key": "B",
+       "text": "Sell M1 and buy M2 to lock the full $1.40"
+      },
+      {
+       "key": "C",
+       "text": "Nothing, the contango is below carry"
+      },
+      {
+       "key": "D",
+       "text": "Buy M2, sell M1 to lock $0.90"
+      }
+     ],
+     "answer": "A",
+     "why": "The contango of $1.40 beats carry of $0.90, so cash-and-carry locks in $0.50/bbl.",
+     "point": 1
+    },
+    {
+     "type": "fill",
+     "prompt": "When the contango is wider than full carry, it pays to buy prompt, store and sell ____.",
+     "answer": "forward",
+     "bank": [
+      "forward",
+      "spot",
+      "outright",
+      "prompt"
+     ],
+     "why": "Selling the later month locks in the contango as the storage income.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "You are long 100 Dec and short 100 Feb Brent with the spread at +$2.00. Prices fall $4 and the spread narrows to +$1.50. What is your P&L?",
+     "options": [
+      {
+       "key": "A",
+       "text": "−$50,000"
+      },
+      {
+       "key": "B",
+       "text": "−$400,000"
+      },
+      {
+       "key": "C",
+       "text": "+$50,000"
+      },
+      {
+       "key": "D",
+       "text": "−$450,000"
+      }
+     ],
+     "answer": "A",
+     "why": "Dec falls $4 (−$400,000) and Feb falls $3.50 (+$350,000). Net is the $0.50 narrowing on 100,000 bbl.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "A spread position usually needs less exchange margin than the same number of outright lots.",
+     "answer": "True",
+     "why": "The legs offset most price risk, so exchanges give spread margin credits and risk counts less VaR.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader with a tight VaR limit. You expect the prompt to tighten but fear a flat-price crash. How do you trade the view?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Long the front month, short a later month"
+      },
+      {
+       "key": "B",
+       "text": "Outright long the front month"
+      },
+      {
+       "key": "C",
+       "text": "Long a later month, short the front month"
+      },
+      {
+       "key": "D",
+       "text": "Outright long a later month"
+      }
+     ],
+     "answer": "A",
+     "why": "The spread keeps the tightness view and drops most of the crash risk, using a fraction of the VaR.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "A fund holds long front-month futures and rolls every month in a steep contango. Each roll:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Loses the spread"
+      },
+      {
+       "key": "B",
+       "text": "Earns the spread"
+      },
+      {
+       "key": "C",
+       "text": "Costs only commission"
+      },
+      {
+       "key": "D",
+       "text": "Resets its exposure to zero"
+      }
+     ],
+     "answer": "A",
+     "why": "Rolling a long sells the cheap front and buys the dearer next month, paying the contango each time.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are short 150 January Brent lots as a hedge for stored crude. You roll: buy January at $79.50 and sell February at $78.60. If the curve does not move, how much does the new hedge give up by the time February is prompt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$135,000"
+      },
+      {
+       "key": "B",
+       "text": "$13,500"
+      },
+      {
+       "key": "C",
+       "text": "$1.35 million"
+      },
+      {
+       "key": "D",
+       "text": "$67,500, half the spread"
+      }
+     ],
+     "answer": "A",
+     "why": "The new short sits $0.90 lower: $0.90 × 150,000 bbl = $135,000 given up if prices stay where they are.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "Rolling a short hedge in contango earns the spread.",
+     "answer": "True",
+     "why": "The short buys back the cheaper front month and sells the dearer next one, so it collects the contango.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Why did May WTI settle at −$37.63 on 20 April 2020 while June stayed near $20?",
+     "options": [
+      {
+       "key": "A",
+       "text": "May holders could not find Cushing storage"
+      },
+      {
+       "key": "B",
+       "text": "OPEC+ cut its output for May only"
+      },
+      {
+       "key": "C",
+       "text": "NYMEX cancelled the June contract"
+      },
+      {
+       "key": "D",
+       "text": "Refiners refused to buy June crude"
+      }
+     ],
+     "answer": "A",
+     "why": "WTI is physically delivered at Cushing. With tanks full, longs paid to get out of May before delivery.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. By mistake you are long 20 front-month WTI lots three days before last trade, and you have no Cushing tank space. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Close or roll now, while liquidity is good"
+      },
+      {
+       "key": "B",
+       "text": "Hold to expiry and take delivery"
+      },
+      {
+       "key": "C",
+       "text": "Wait for expiry and cash settlement"
+      },
+      {
+       "key": "D",
+       "text": "Sell a later month to hedge it"
+      }
+     ],
+     "answer": "A",
+     "why": "WTI is physically delivered, so without storage you must be out. Liquidity thins and squeezes happen in the last days.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "NYMEX WTI futures are physically delivered at ____, Oklahoma.",
+     "answer": "Cushing",
+     "bank": [
+      "Cushing",
+      "Tulsa",
+      "Midland",
+      "Houston"
+     ],
+     "why": "Cushing's tank capacity sets how far the front WTI spread can fall near expiry.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "18.2",
+   "title": "Running a location arb",
+   "category": 18,
+   "keyPoints": [
+    "The **arb sum**: origin price + freight + insurance and losses + port, inspection and finance costs gives the **delivered cost**. The arb is open when the destination price beats it by more than the desk's **hurdle** for the risk.",
+    "**Freight** is usually the swing input. It is quoted in **Worldscale** or as a lumpsum and must be turned into $/t or $/bbl. A freight spike can shut an arb while both product prices stand still.",
+    "The two ends usually price at different times and on different benchmarks, so an arb carries **timing risk**. The trader **hedges both legs** once the cargo is fixed, so the margin on the sheet is the margin earned.",
+    "Before chasing a wide arb on the screen, check what is already **on the water** for the same arrival window. **Arbs close themselves**: cargoes flow, the origin firms, the destination softens and freight rises.",
+    "For crude such as **WTI to Asia**, a **VLCC** spreads one lumpsum over 2 million barrels, so freight per barrel is low. Most US Gulf ports cannot fully load one, so cargoes are topped up offshore by **reverse lightering**."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "strategy-arb-stack",
+     "title": "The arb sum, stacked",
+     "body": "Illustrative diesel arb: $700/t FOB plus $45 freight and $10 of other costs is $755 delivered. Selling at $770 leaves $15/t, about $555,000 on a 37,000 t MR."
+    },
+    "1": {
+     "kind": "number",
+     "value": "$124/t",
+     "title": "Transatlantic clean freight, March 2026",
+     "body": "Platts assessed a 38,000 t clean cargo from the US Gulf to the UK-Continent at $124.21/t on 24 March 2026, 185% above the five-year average. That is about $17/bbl of diesel in freight alone.",
+     "source": "S&P Global Commodity Insights, March 2026"
+    },
+    "2": {
+     "kind": "example",
+     "title": "Hedging both legs of a diesel arb",
+     "rows": [
+      [
+       "Buy",
+       "37,000 t US Gulf diesel, priced at loading"
+      ],
+      [
+       "Hedge on",
+       "Sell about 276 NYMEX ULSD lots as it loads"
+      ],
+      [
+       "Switch",
+       "Buy back the ULSD, sell 370 ICE gasoil lots (the HOGO spread)"
+      ],
+      [
+       "Sell",
+       "CIF Rotterdam, priced on 5 days around arrival"
+      ],
+      [
+       "Hedge off",
+       "Buy back 74 gasoil lots on each of those 5 days"
+      ]
+     ],
+     "body": "Illustrative: 37,000 t × 7.45 is about 276,000 bbl. Flat price is locked from loading to sale; the HO/gasoil spread and the regional differentials are what still move."
+    },
+    "3": {
+     "kind": "case",
+     "title": "Freight shuts the diesel arb, October 2026",
+     "body": "The US Gulf supplied almost half of Northwest Europe's diesel imports in the year to October 2026. Then TC14 freight jumped from about WS250 to over WS400 and the arb for November arrivals in Rotterdam closed by about $1/bbl; Kpler put the reopening level near WS330.",
+     "source": "Kpler, October 2026"
+    },
+    "4": {
+     "kind": "math",
+     "title": "WTI to Asia on a VLCC",
+     "rows": [
+      [
+       "WTI Houston",
+       "$70.00/bbl"
+      ],
+      [
+       "VLCC freight",
+       "$8m lumpsum ÷ 2m bbl = $4.00"
+      ],
+      [
+       "Reverse lightering, port",
+       "$0.50"
+      ],
+      [
+       "Insurance, losses",
+       "$0.20"
+      ],
+      [
+       "Finance, 50-day voyage",
+       "$0.50"
+      ],
+      [
+       "Delivered cost",
+       "$75.20 vs competing crude at $76.00"
+      ],
+      [
+       "Arb",
+       "+$0.80/bbl × 2m bbl = $1.6m"
+      ]
+     ],
+     "body": "Illustrative. On a long haul, a $0.40/bbl move in freight halves the margin, so freight is fixed or hedged with the cargo."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Gasoline costs $800/t FOB. Freight is $40/t and losses and costs $12/t. The destination pays $860/t. What is the arb margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$8/t"
+      },
+      {
+       "key": "B",
+       "text": "$60/t"
+      },
+      {
+       "key": "C",
+       "text": "$20/t"
+      },
+      {
+       "key": "D",
+       "text": "$48/t"
+      }
+     ],
+     "answer": "A",
+     "why": "Delivered cost is 800 + 40 + 12 = $852/t, so the margin is 860 − 852 = $8/t.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. US Gulf diesel is $705/t FOB, freight $48/t and other costs $10/t. Rotterdam pays $770/t. The desk's hurdle for this route is $10/t. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Pass for now: it makes $7/t, under the hurdle"
+      },
+      {
+       "key": "B",
+       "text": "Fix a ship at once: it makes $65/t"
+      },
+      {
+       "key": "C",
+       "text": "Fix a ship at once: it makes $17/t, over the hurdle"
+      },
+      {
+       "key": "D",
+       "text": "Treat it as a $3/t loss and close the arb"
+      }
+     ],
+     "answer": "A",
+     "why": "Delivered cost is 705 + 48 + 10 = $763/t, so the margin is $7/t: positive, but below the $10/t hurdle for the risk.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "An arb is open whenever the destination price is above the origin price.",
+     "answer": "False",
+     "why": "The gap must also cover freight, insurance, losses, port, inspection and finance, plus a margin for the risk.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "On a long-haul arb, which input most often decides whether it opens or shuts?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Freight"
+      },
+      {
+       "key": "B",
+       "text": "Inspection fees"
+      },
+      {
+       "key": "C",
+       "text": "Port dues at loading"
+      },
+      {
+       "key": "D",
+       "text": "Cargo insurance"
+      }
+     ],
+     "answer": "A",
+     "why": "Freight is the largest and most volatile cost; in March 2026 US Gulf to Europe clean freight hit about $124/t.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your arb shows a $6/t margin with freight at $45/t. Owners now ask $55/t for the same voyage. What happens to the arb?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It turns to −$4/t and shuts"
+      },
+      {
+       "key": "B",
+       "text": "Margin rises to $16/t"
+      },
+      {
+       "key": "C",
+       "text": "Nothing, the buyer pays freight"
+      },
+      {
+       "key": "D",
+       "text": "Margin falls to $1/t"
+      }
+     ],
+     "answer": "A",
+     "why": "Every extra dollar of freight comes straight off the margin: 6 − 10 = −$4/t.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Freight quoted in Worldscale must be turned into dollars per tonne before it goes into the arb sum.",
+     "answer": "True",
+     "why": "Worldscale is an index of a published flat rate, so convert it to $/t (and $/bbl if needed) first.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Why does the trader hedge both legs once an arb cargo is fixed?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To lock the margin while the cargo sails"
+      },
+      {
+       "key": "B",
+       "text": "To avoid paying the freight upfront"
+      },
+      {
+       "key": "C",
+       "text": "Because the buyer's LC always requires one"
+      },
+      {
+       "key": "D",
+       "text": "To shorten the voyage time"
+      }
+     ],
+     "answer": "A",
+     "why": "The purchase and sale price on different days. Hedging both locks the sheet margin, leaving only basis.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You bought US Gulf diesel priced at loading and sold it CIF Rotterdam, priced around arrival three weeks later. How do you hedge?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Sell gasoil futures at loading, buy back as it prices"
+      },
+      {
+       "key": "B",
+       "text": "Buy gasoil futures at loading, sell as it prices"
+      },
+      {
+       "key": "C",
+       "text": "Sell RBOB futures for the arrival month"
+      },
+      {
+       "key": "D",
+       "text": "Nothing, an arb has no price risk"
+      }
+     ],
+     "answer": "A",
+     "why": "You are long from the purchase fix until the sale fix. Many desks sell NYMEX ULSD at loading and switch into ICE gasoil, then lift the gasoil on the sale pricing days.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "When the two ends of an arb price on different days, the arb carries ____ risk.",
+     "answer": "timing",
+     "bank": [
+      "timing",
+      "credit",
+      "country",
+      "legal"
+     ],
+     "why": "Prices can move between the purchase fix and the sale fix, which is why both legs are hedged.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Why do location arbs tend to close once cargoes start to flow?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The origin firms, the destination softens, freight rises"
+      },
+      {
+       "key": "B",
+       "text": "Exchanges raise margins on both of the markets"
+      },
+      {
+       "key": "C",
+       "text": "Buyers cancel their term contracts for the route"
+      },
+      {
+       "key": "D",
+       "text": "Insurers stop covering cargoes on that route"
+      }
+     ],
+     "answer": "A",
+     "why": "Buying at origin, selling at destination and fixing ships all push the three inputs against the arb.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "In October 2026 TC14 freight jumped from about WS250 to over WS400 while diesel prices barely moved. What happened to the US Gulf to Europe diesel arb?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It shut, as freight ate the margin"
+      },
+      {
+       "key": "B",
+       "text": "It widened, as Europe paid more for diesel"
+      },
+      {
+       "key": "C",
+       "text": "Nothing, as the buyer pays the freight"
+      },
+      {
+       "key": "D",
+       "text": "It shut, as the US Gulf price rose"
+      }
+     ],
+     "answer": "A",
+     "why": "With prices steady, higher freight comes straight off the margin. Kpler put the arb about $1/bbl closed, with a reopening level near WS330.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "The arb looks wide on today's screen and every broker is talking about it. Twelve ships are already fixed on the route. What do you check first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "What arrives in your window and the likely price"
+      },
+      {
+       "key": "B",
+       "text": "Whether the buyer's LC is confirmed yet"
+      },
+      {
+       "key": "C",
+       "text": "The age and flag of your chosen ship"
+      },
+      {
+       "key": "D",
+       "text": "Yesterday's closing price at the origin"
+      }
+     ],
+     "answer": "A",
+     "why": "If many cargoes land at the same time, the destination price is likely to weaken before yours arrives.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "A VLCC is fixed at a lumpsum of $6m to carry 2 million barrels. What is freight per barrel?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$3.00"
+      },
+      {
+       "key": "B",
+       "text": "$0.30"
+      },
+      {
+       "key": "C",
+       "text": "$6.00"
+      },
+      {
+       "key": "D",
+       "text": "$1.20"
+      }
+     ],
+     "answer": "A",
+     "why": "$6,000,000 ÷ 2,000,000 bbl = $3.00/bbl.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "A bigger ship always opens the arb, whatever the loading port.",
+     "answer": "False",
+     "why": "Big ships cut freight per barrel, but if the port cannot fully load them, lightering adds cost and days.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are pricing WTI to China. A VLCC saves $1.00/bbl of freight against an Aframax, but reverse lightering adds $0.40/bbl and finance on extra days $0.20. What is the net saving?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$0.40/bbl"
+      },
+      {
+       "key": "B",
+       "text": "$1.00/bbl"
+      },
+      {
+       "key": "C",
+       "text": "$0.60/bbl"
+      },
+      {
+       "key": "D",
+       "text": "$1.60/bbl"
+      }
+     ],
+     "answer": "A",
+     "why": "1.00 − 0.40 − 0.20 = $0.40/bbl. The VLCC still wins, but by less than the headline freight saving.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "Most US Gulf ports cannot fully load a VLCC, so it is topped up offshore by reverse ____.",
+     "answer": "lightering",
+     "bank": [
+      "lightering",
+      "bunkering",
+      "blending",
+      "chartering"
+     ],
+     "why": "Smaller tankers shuttle crude out to the VLCC, which adds cost and several days.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "18.3",
+   "title": "Cracks and refinery margins",
+   "category": 18,
+   "keyPoints": [
+    "A **crack spread** is a product price minus the crude price, in the same unit. Diesel trades in $/t, so divide by about **7.45 bbl/t** before taking Brent off. Product cracks against Brent are how European desks talk about value.",
+    "The **3-2-1 crack** assumes 3 barrels of crude make 2 of gasoline and 1 of distillate. On NYMEX, **RBOB** and **ULSD** trade in $/gal, so multiply by 42 first. It is a quick proxy for a complex refiner's gross margin.",
+    "A crack is a **gross** margin. A refiner's real margin also depends on its own crude cost, yields, energy and running costs. Cracks show which product is short, and refiners shift **yields and runs** toward the strongest one.",
+    "To **hedge a crack**, a refiner sells it forward: it sells product swaps or futures and buys crude in the matching ratio. This locks the margin but leaves **basis** between its own crude and products and the benchmarks.",
+    "Traders watch cracks because they drive **refinery demand** for crude, product arbs and storage plays. Cracks are **seasonal**: gasoline firms into the US driving season, diesel into winter. A trader **tolling** crude earns the crack directly."
+   ],
+   "cards": {
+    "0": {
+     "kind": "math",
+     "title": "A gasoil crack against Brent",
+     "rows": [
+      [
+       "ICE gasoil",
+       "$745/t"
+      ],
+      [
+       "In $/bbl",
+       "745 ÷ 7.45 = $100.00/bbl"
+      ],
+      [
+       "Brent",
+       "$80.00/bbl"
+      ],
+      [
+       "Gasoil crack",
+       "100 − 80 = $20/bbl"
+      ]
+     ],
+     "body": "Illustrative. Forgetting the conversion gives a nonsense crack of $665, the most common slip on a new desk."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "strategy-321-crack",
+     "title": "The 3-2-1 crack",
+     "body": "Illustrative: RBOB $2.40/gal and ULSD $2.60/gal become $100.80 and $109.20/bbl. Against WTI at $75, the 3-2-1 crack is $28.60/bbl."
+    },
+    "2": {
+     "kind": "case",
+     "title": "Record diesel cracks, 2026",
+     "body": "Platts' ARA diesel crack hit a record $98/bbl on 1 September 2026, against a June average of $44.75. The Hormuz closure, Russia's diesel export ban and record low US East Coast stocks left Europe short of diesel.",
+     "source": "S&P Global Commodity Insights, September 2026"
+    },
+    "3": {
+     "kind": "example",
+     "title": "A refiner locks its Q1 margin",
+     "rows": [
+      [
+       "Hedge",
+       "Sell a Q1 3-2-1 crack swap at $28/bbl on 900,000 bbl"
+      ],
+      [
+       "Q1 outcome",
+       "Crack averages $20/bbl"
+      ],
+      [
+       "Swap pays",
+       "(28 − 20) × 900,000 = $7.2m"
+      ],
+      [
+       "Physical",
+       "Margin about $7.2m lower than at $28"
+      ],
+      [
+       "Net",
+       "About $28/bbl, before basis"
+      ]
+     ],
+     "body": "Illustrative. The swap gives up gains if cracks rise, in return for a known margin."
+    },
+    "4": {
+     "kind": "table",
+     "title": "Who uses cracks, and how",
+     "rows": [
+      [
+       "Refiner",
+       "Sets runs and yields; hedges margin"
+      ],
+      [
+       "Crude trader",
+       "Strong cracks mean refiners bid up crude"
+      ],
+      [
+       "Products trader",
+       "Regional crack gaps open arbs"
+      ],
+      [
+       "Storage trader",
+       "Builds stocks ahead of seasonal peaks"
+      ],
+      [
+       "Tolling trader",
+       "Earns the crack minus the toll fee"
+      ]
+     ],
+     "body": "Cracks link the crude and product books. A TA who tracks them daily can explain most refinery buying."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "ICE gasoil is $745/t and Brent is $75/bbl. Using 7.45 bbl/t, what is the gasoil crack?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$25/bbl"
+      },
+      {
+       "key": "B",
+       "text": "$670/bbl"
+      },
+      {
+       "key": "C",
+       "text": "$20/bbl"
+      },
+      {
+       "key": "D",
+       "text": "$32/bbl"
+      }
+     ],
+     "answer": "A",
+     "why": "745 ÷ 7.45 = $100/bbl, and 100 − 75 = $25/bbl. $670 is the slip of not converting.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "You can subtract Brent in $/bbl directly from ICE gasoil in $/t to get a crack.",
+     "answer": "False",
+     "why": "Convert gasoil to $/bbl first, using about 7.45 bbl/t.",
+     "point": 0
+    },
+    {
+     "type": "fill",
+     "prompt": "A product's price minus the price of the crude it is made from is its ____ spread.",
+     "answer": "crack",
+     "bank": [
+      "crack",
+      "spark",
+      "time",
+      "location"
+     ],
+     "why": "Crack spreads are the oil version of a processing margin; the spark spread is power's.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Gasoline is $95/bbl, diesel $110/bbl and crude $80/bbl. What is the 3-2-1 crack?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$20/bbl"
+      },
+      {
+       "key": "B",
+       "text": "$60/bbl"
+      },
+      {
+       "key": "C",
+       "text": "$25/bbl"
+      },
+      {
+       "key": "D",
+       "text": "$17.50/bbl"
+      }
+     ],
+     "answer": "A",
+     "why": "(2 × 95 + 110 − 3 × 80) ÷ 3 = (300 − 240) ÷ 3 = $20/bbl.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "In the NYMEX 3-2-1 crack, RBOB and ULSD prices in $/gal are first:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Multiplied by 42"
+      },
+      {
+       "key": "B",
+       "text": "Divided by 42"
+      },
+      {
+       "key": "C",
+       "text": "Multiplied by 7.45"
+      },
+      {
+       "key": "D",
+       "text": "Converted to $/t"
+      }
+     ],
+     "answer": "A",
+     "why": "There are 42 US gallons in a barrel, so $2.40/gal is $100.80/bbl.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. Your senior's refinery makes far more diesel than gasoline. Which measure best tracks its margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A diesel-weighted crack"
+      },
+      {
+       "key": "B",
+       "text": "The standard 3-2-1 crack"
+      },
+      {
+       "key": "C",
+       "text": "The gasoline crack alone"
+      },
+      {
+       "key": "D",
+       "text": "The Brent-WTI spread"
+      }
+     ],
+     "answer": "A",
+     "why": "The 3-2-1 assumes a 2:1 gasoline-heavy yield. Match the crack to the refinery's real yields.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A wide crack spread means every refinery is earning a wide net margin.",
+     "answer": "False",
+     "why": "Cracks are gross and benchmark-based. Own crude costs, yields, energy and running costs decide the real margin.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "Diesel cracks hit a record while gasoline cracks are average. Your refinery has spare hydrocracker capacity. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Shift yields toward diesel and raise runs"
+      },
+      {
+       "key": "B",
+       "text": "Cut runs to save on crude while it lasts"
+      },
+      {
+       "key": "C",
+       "text": "Shift yields toward gasoline instead"
+      },
+      {
+       "key": "D",
+       "text": "Sell crude stocks and wait for cracks"
+      }
+     ],
+     "answer": "A",
+     "why": "Refiners chase the strongest crack by moving yields and running harder while it pays.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Diesel cracks hit a record while gasoline cracks are average. Which crude will refiners bid up most?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Grades rich in middle distillates"
+      },
+      {
+       "key": "B",
+       "text": "Light grades rich in gasoline and naphtha"
+      },
+      {
+       "key": "C",
+       "text": "Heavy grades rich in fuel oil"
+      },
+      {
+       "key": "D",
+       "text": "Whichever grade is cheapest per barrel"
+      }
+     ],
+     "answer": "A",
+     "why": "A record diesel crack makes every extra barrel of diesel valuable, so distillate-rich grades are bid up, as in Europe in 2026.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "A refiner wants to lock its margin for next quarter. It:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Sells the crack forward"
+      },
+      {
+       "key": "B",
+       "text": "Buys the crack forward"
+      },
+      {
+       "key": "C",
+       "text": "Sells crude futures only"
+      },
+      {
+       "key": "D",
+       "text": "Buys product futures only"
+      }
+     ],
+     "answer": "A",
+     "why": "Selling the crack means selling products and buying crude forward, which fixes the gap it earns.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You sold a crack swap at $26/bbl on 400,000 bbl. It settles at $19/bbl. What happens?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The swap pays you $2.8m"
+      },
+      {
+       "key": "B",
+       "text": "You pay $2.8m on the swap"
+      },
+      {
+       "key": "C",
+       "text": "The swap pays you $10.4m"
+      },
+      {
+       "key": "D",
+       "text": "The swap pays you $280,000"
+      }
+     ],
+     "answer": "A",
+     "why": "(26 − 19) × 400,000 = $2.8m, offsetting the weaker physical margin.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "A crack hedge leaves the refiner exposed to the gap between its own crude cost and the benchmark crude.",
+     "answer": "True",
+     "why": "That is basis: a crack hedge on Brent does not cover a different crude's differential.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Why does a crude trader watch product cracks?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They show how hard refiners will bid"
+      },
+      {
+       "key": "B",
+       "text": "They set the Platts window timing"
+      },
+      {
+       "key": "C",
+       "text": "They fix tanker rates for crude"
+      },
+      {
+       "key": "D",
+       "text": "They remove the need to hedge crude"
+      }
+     ],
+     "answer": "A",
+     "why": "Strong cracks make refiners run harder and pay up for crude, especially grades rich in the strong product.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Gasoline cracks usually firm in spring, ahead of the US driving season.",
+     "answer": "True",
+     "why": "Stocks are built for summer demand and the costlier summer grade, which supports gasoline cracks in spring.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "Cracks fall below running costs for simple refineries in Europe. What do you expect next?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Run cuts and weaker crude buying"
+      },
+      {
+       "key": "B",
+       "text": "Higher crude imports into Europe"
+      },
+      {
+       "key": "C",
+       "text": "A sharp rise in refinery runs"
+      },
+      {
+       "key": "D",
+       "text": "Wider crude backwardation in Europe"
+      }
+     ],
+     "answer": "A",
+     "why": "When the margin does not cover costs, refiners cut runs and buy less crude, which in time lifts cracks again.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "A trader who pays a refinery a fee to process its own crude, keeping title, earns the crack through a ____ deal.",
+     "answer": "tolling",
+     "bank": [
+      "tolling",
+      "offtake",
+      "prepay",
+      "swap"
+     ],
+     "why": "Under tolling the trader buys crude, pays the fee, and sells the products.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "18.4",
+   "title": "Blending for value",
+   "category": 18,
+   "keyPoints": [
+    "**Blending** buys cheap components and sells the mix as a finished grade. Sulphur blends **linearly by mass**, so a weighted average sets the recipe. Octane, viscosity and **stability** do not: mixed fuel oils can drop sediment, so test every blend.",
+    "**Giveaway** is quality above spec that the buyer does not pay for. Blending closer to the limit captures value, but keep a **safety margin**, because test results vary between labs and an off-spec cargo costs far more.",
+    "**Blend margin** is the finished price minus the **weighted cost** of components, minus tank rent, mixing, inspection and losses. Margins are a few dollars a tonne, so every cost line decides whether a blend is worth doing.",
+    "Gasoline blending trades **octane** against **vapour pressure (RVP)**. Cheap **butane** adds octane but raises RVP, so winter grades, which allow higher RVP, take more butane than summer ones. Seasons change component values.",
+    "Blending has **legal and reputational limits**. In 2018 the Dutch inspectorate found West Africa-bound fuels blended in ARA far above EU limits; **export rules** (Netherlands from 2022, Belgium from 2024) now cap sulphur, benzene and manganese."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "How specs blend",
+     "rows": [
+      [
+       "Sulphur",
+       "Linear by mass"
+      ],
+      [
+       "Density",
+       "Close to linear by volume"
+      ],
+      [
+       "Octane",
+       "Not linear: use blending values"
+      ],
+      [
+       "Viscosity",
+       "Not linear: use a blending index"
+      ],
+      [
+       "Flash point",
+       "Not linear: the lightest part dominates"
+      ],
+      [
+       "Stability",
+       "Not additive: paraffinic and asphaltenic fuels can make sludge; test total sediment"
+      ]
+     ],
+     "body": "Rules of thumb. Since IMO 2020, unstable VLSFO blends have been the most common failure, so confirm any blend with a lab test before loading."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "strategy-blend-giveaway",
+     "title": "Giveaway vs safety margin",
+     "body": "Illustrative. Blending to 0.40% sulphur gives away 0.10% the buyer does not pay for. Blending to 0.48% keeps a small safety margin and uses more cheap HSFO."
+    },
+    "2": {
+     "kind": "math",
+     "title": "A VLSFO blend",
+     "rows": [
+      [
+       "Recipe",
+       "94% LS resid (0.30% S) + 6% HSFO (3.30% S)"
+      ],
+      [
+       "Sulphur",
+       "0.94 × 0.30 + 0.06 × 3.30 = 0.48%"
+      ],
+      [
+       "Cost",
+       "0.94 × $520 + 0.06 × $420 = $514/t"
+      ],
+      [
+       "Sell as VLSFO",
+       "$540/t, so gross $26/t"
+      ],
+      [
+       "Less costs",
+       "$6/t tank, mixing, inspection"
+      ],
+      [
+       "Net",
+       "$20/t × 50,000 t = $1.0m"
+      ]
+     ],
+     "body": "Illustrative. HSFO is $100/t cheaper here, so each extra 1% of it in the mix saves $1/t."
+    },
+    "3": {
+     "kind": "example",
+     "title": "Winter butane blending",
+     "rows": [
+      [
+       "Gasoline",
+       "$800/t"
+      ],
+      [
+       "Butane",
+       "$500/t"
+      ],
+      [
+       "Winter RVP allows",
+       "5% more butane"
+      ],
+      [
+       "Saving",
+       "5% × $300 = $15/t of blend"
+      ],
+      [
+       "Summer",
+       "Lower RVP cap, little or no extra butane"
+      ]
+     ],
+     "body": "Illustrative. Butane's value to blenders jumps each autumn when the winter grade starts."
+    },
+    "4": {
+     "kind": "case",
+     "title": "ARA fuels for West Africa",
+     "body": "In 2018 the Dutch inspectorate (ILT) checked 44 tankers loading in Amsterdam and Rotterdam for West Africa and found diesel with about 300 times the EU sulphur limit and gasoline with manganese up to 30 times. A Dutch policy rule capping sulphur, benzene and manganese in road fuels exported to low and middle income countries outside Europe entered into force in August 2022, and exporters were fully compliant by mid-2023. Belgium followed in September 2024.",
+     "source": "ILT, 2018, 2023 and 2025; Public Eye, 2018"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "You blend 80% by mass of a 0.30% sulphur fuel with 20% by mass of a 1.30% sulphur fuel. What is the blend's sulphur?",
+     "options": [
+      {
+       "key": "A",
+       "text": "0.50%"
+      },
+      {
+       "key": "B",
+       "text": "0.80%"
+      },
+      {
+       "key": "C",
+       "text": "0.60%"
+      },
+      {
+       "key": "D",
+       "text": "0.45%"
+      }
+     ],
+     "answer": "A",
+     "why": "Sulphur blends by mass: 0.8 × 0.30 + 0.2 × 1.30 = 0.24 + 0.26 = 0.50%.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "Octane blends linearly, so a simple weighted average always gives the right octane.",
+     "answer": "False",
+     "why": "Octane is not linear; blenders use blending values for each component and check with a lab test.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. Ops says a simple weighted average puts a fuel oil blend at 380 cSt, right on the viscosity limit. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Use a blending index or lab test first"
+      },
+      {
+       "key": "B",
+       "text": "Trust the average and load the blend"
+      },
+      {
+       "key": "C",
+       "text": "Add more of the heaviest component"
+      },
+      {
+       "key": "D",
+       "text": "Ask the buyer to waive viscosity"
+      }
+     ],
+     "answer": "A",
+     "why": "Viscosity does not blend linearly, so a simple average can be well off. Check before the cargo loads.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "Two fuel oils that are each on spec will always make an on-spec blend.",
+     "answer": "False",
+     "why": "Stability does not blend: paraffinic low sulphur resid mixed with asphaltenic HSFO can drop sediment. Test total sediment before loading.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "In blending, giveaway is:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Quality above spec that is unpaid"
+      },
+      {
+       "key": "B",
+       "text": "A discount given to win a cargo"
+      },
+      {
+       "key": "C",
+       "text": "Product lost in tank bottoms"
+      },
+      {
+       "key": "D",
+       "text": "The penalty for an off-spec cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "If the buyer pays for 0.50% sulphur and gets 0.40%, the extra quality is given away.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "Each extra 1% of HSFO in your blend saves $1/t. You can go from 3% to 6% HSFO and still meet 0.50% sulphur with a margin. What is the saving on 40,000 t?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$120,000"
+      },
+      {
+       "key": "B",
+       "text": "$40,000"
+      },
+      {
+       "key": "C",
+       "text": "$240,000"
+      },
+      {
+       "key": "D",
+       "text": "$1,200,000"
+      }
+     ],
+     "answer": "A",
+     "why": "3% more HSFO saves $3/t, and $3 × 40,000 t = $120,000.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Blending exactly to the spec limit, with no safety margin, gives the most value.",
+     "answer": "False",
+     "why": "Lab results vary. An off-spec result means claims, reblending or a distressed sale, which costs far more than a little giveaway.",
+     "point": 1
+    },
+    {
+     "type": "fill",
+     "prompt": "Quality above spec that the buyer does not pay for is called ____.",
+     "answer": "giveaway",
+     "bank": [
+      "giveaway",
+      "slippage",
+      "shrinkage",
+      "contango"
+     ],
+     "why": "Cutting giveaway, while keeping a safety margin, is where blenders earn.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Component A (90%) costs $500/t and component B (10%) costs $400/t. The blend sells at $510/t. What is the gross margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$20/t"
+      },
+      {
+       "key": "B",
+       "text": "$10/t"
+      },
+      {
+       "key": "C",
+       "text": "$110/t"
+      },
+      {
+       "key": "D",
+       "text": "$15/t"
+      }
+     ],
+     "answer": "A",
+     "why": "Weighted cost is 0.9 × 500 + 0.1 × 400 = $490/t, so 510 − 490 = $20/t.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "A blend shows $8/t gross. Tank rent and mixing cost $6/t, inspection and losses $3/t. Do you do it?",
+     "options": [
+      {
+       "key": "A",
+       "text": "No, it nets −$1/t"
+      },
+      {
+       "key": "B",
+       "text": "Yes, $8/t is positive"
+      },
+      {
+       "key": "C",
+       "text": "Yes, it nets $5/t"
+      },
+      {
+       "key": "D",
+       "text": "Yes, if the cargo is bigger"
+      }
+     ],
+     "answer": "A",
+     "why": "8 − 6 − 3 = −$1/t. A bigger cargo just loses more.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "Blend economics must include tank rent, mixing, inspection and losses, not just component prices.",
+     "answer": "True",
+     "why": "Blend margins are a few dollars a tonne, so these costs often decide the answer.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Why can winter gasoline take more butane than summer gasoline?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Winter specs allow higher RVP"
+      },
+      {
+       "key": "B",
+       "text": "Butane is dearer in winter"
+      },
+      {
+       "key": "C",
+       "text": "Octane specs are lower in winter"
+      },
+      {
+       "key": "D",
+       "text": "Ethanol is banned in winter"
+      }
+     ],
+     "answer": "A",
+     "why": "Butane raises vapour pressure. Summer caps are tighter to limit evaporation.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "Gasoline is $820/t and butane $520/t. The winter spec lets you add 4% more butane. What is the saving per tonne of blend?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$12/t"
+      },
+      {
+       "key": "B",
+       "text": "$20.80/t"
+      },
+      {
+       "key": "C",
+       "text": "$32.80/t"
+      },
+      {
+       "key": "D",
+       "text": "$15/t"
+      }
+     ],
+     "answer": "A",
+     "why": "The price gap is 820 − 520 = $300/t, and 4% of $300 is $12/t.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "Summer gasoline must have a lower vapour pressure, measured as ____.",
+     "answer": "RVP",
+     "bank": [
+      "RVP",
+      "RON",
+      "API",
+      "cSt"
+     ],
+     "why": "Reid vapour pressure limits evaporation in hot weather, which cuts how much butane can go in.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "In 2018 the Dutch ILT found that fuels loaded in Amsterdam and Rotterdam for West Africa:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Far exceeded EU sulphur and manganese limits"
+      },
+      {
+       "key": "B",
+       "text": "Were all within the EU road fuel specs"
+      },
+      {
+       "key": "C",
+       "text": "Were mostly biodiesel blends"
+      },
+      {
+       "key": "D",
+       "text": "Were sanctioned Russian products"
+      }
+     ],
+     "answer": "A",
+     "why": "Diesel had about 300 times the EU sulphur limit and gasoline up to 30 times the manganese limit.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "A cheap blendstock would let your West Africa gasoline meet the buyer's spec, but it is high in benzene and manganese. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Check export rules and ask compliance first"
+      },
+      {
+       "key": "B",
+       "text": "Blend it, as the buyer's spec is met"
+      },
+      {
+       "key": "C",
+       "text": "Blend it at sea to avoid port rules"
+      },
+      {
+       "key": "D",
+       "text": "Ask the buyer to sign a quality waiver"
+      }
+     ],
+     "answer": "A",
+     "why": "Dutch and Belgian rules now cap these in road fuels exported to low and middle income countries. Meeting a contract spec does not make a blend legal.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Since August 2022 a Dutch policy rule has limited sulphur, benzene and manganese in road fuels exported to low and middle income countries outside Europe.",
+     "answer": "True",
+     "why": "The ILT policy rule entered into force on 15 August 2022. Belgium adopted similar rules in September 2024.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "18.5",
+   "title": "Metals premiums and LME spreads",
+   "category": 18,
+   "keyPoints": [
+    "A physical metal price is **LME plus a premium**. With LME hedged, the risk is the **premium**. A few, such as US Midwest and Rotterdam duty-paid aluminium, have thin **futures**; most premium risk is managed by matching buys and sells.",
+    "The **cash-3M spread** prices holding metal. In contango a stockholder can **cash-and-carry**: buy cash, sell 3M and earn the contango if it beats rent plus financing. In backwardation a warrant holder earns by **lending**: selling cash, buying 3M.",
+    "A short with no metal must deliver at its prompt or roll through **tom-next**, so a holder of most warrants can **squeeze** it. Since October 2021, holders of 80% or more must **lend** at up to 0.25% of cash; tom-next backwardation is capped at 0.5%.",
+    "Value a warrant as LME cash minus the cost of getting the metal out and to where you need it. Metal in a long **load-out queue** is locked up for months: the owner **finances** it throughout and pays **rent** until the LME's **rent cap** applies.",
+    "In concentrates the **TC/RC** is a trading margin: buy from the mine at one TC, sell to a smelter at a lower one. Margin = **TC bought minus TC sold**, plus blending and freight gains. It still works when TCs are negative."
+   ],
+   "cards": {
+    "0": {
+     "kind": "case",
+     "title": "The COMEX premium vanishes, July 2025",
+     "body": "Traders had shipped copper to the US while COMEX traded far above LME on tariff fears. When cathode was spared the 50% tariff, the COMEX premium over LME fell from $2,716.83/t on 30 July 2025 to $18.18/t a day later. A hedged LME position did nothing for that premium.",
+     "source": "Argus Media, July 2025"
+    },
+    "1": {
+     "kind": "math",
+     "title": "A copper cash-and-carry",
+     "rows": [
+      [
+       "Buy cash, sell 3M",
+       "$10,000 vs $10,180: +$180/t"
+      ],
+      [
+       "Rent",
+       "90 days × $0.50 = −$45/t"
+      ],
+      [
+       "Finance",
+       "4% for 3 months on $10,000 = −$100/t"
+      ],
+      [
+       "Insurance, handling",
+       "−$5/t"
+      ],
+      [
+       "Net",
+       "+$30/t × 5,000 t = $150,000"
+      ]
+     ],
+     "body": "Illustrative. The margin is locked once both legs are done. At entry, a contango under $150/t would not have covered the carry."
+    },
+    "2": {
+     "kind": "case",
+     "title": "Copper squeeze, October 2021",
+     "body": "With on-warrant LME copper stocks near a 47-year low, the cash-3M backwardation hit a record $1,103.50/t on 18 October 2021. The next day the LME capped tom-next backwardation at 0.5% of the previous cash price and tightened lending rules.",
+     "source": "Bloomberg, October 2021; LME Notice 21/202, 2021"
+    },
+    "3": {
+     "kind": "figure",
+     "figure": "strategy-warrant-queue",
+     "title": "Queues cut a warrant's value",
+     "body": "Illustrative. A 300-day queue ties up $10,000/t of metal for ten months: at 4% that is about $330/t of financing, plus rent until the LME rent cap applies. Free metal elsewhere at a $40/t premium is far cheaper."
+    },
+    "4": {
+     "kind": "math",
+     "title": "TC as the trader's margin",
+     "rows": [
+      [
+       "Buy from mine",
+       "TC −$50/dmt"
+      ],
+      [
+       "Sell to smelter",
+       "TC −$65/dmt"
+      ],
+      [
+       "TC margin",
+       "−50 − (−65) = +$15/dmt"
+      ],
+      [
+       "Extra freight, costs",
+       "−$6/dmt"
+      ],
+      [
+       "Net",
+       "$9/dmt × 20,000 dmt = $180,000"
+      ]
+     ],
+     "body": "Illustrative, same payables both sides. The trader pays the mine value minus its TC and gets the smelter's value minus its TC, so it earns the gap."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "A metals trader hedged on the LME earns mainly from:",
+     "options": [
+      {
+       "key": "A",
+       "text": "The gap between buy and sell premiums"
+      },
+      {
+       "key": "B",
+       "text": "The LME price rising after purchase"
+      },
+      {
+       "key": "C",
+       "text": "Rebates paid by LME warehouses on stock"
+      },
+      {
+       "key": "D",
+       "text": "The cash-3M spread on every deal"
+      }
+     ],
+     "answer": "A",
+     "why": "The LME leg is hedged, so the margin is the premium spread net of costs.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You buy aluminium at LME + $250/t in Rotterdam and sell at LME + $340/t delivered. Freight, finance and storage cost $60/t. What is your margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$30/t"
+      },
+      {
+       "key": "B",
+       "text": "$90/t"
+      },
+      {
+       "key": "C",
+       "text": "$150/t"
+      },
+      {
+       "key": "D",
+       "text": "$40/t"
+      }
+     ],
+     "answer": "A",
+     "why": "340 − 250 = $90/t premium spread, less $60/t costs = $30/t.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "In July 2025 the COMEX premium over LME copper fell from over $2,700/t to under $20/t in a day.",
+     "answer": "True",
+     "why": "Cathode was spared the 50% tariff, so the premium built on tariff fears vanished. LME hedges did not cover it.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "LME copper is in an $80 backwardation and you hold warrants. How can you earn it?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Lend: sell cash, buy 3M"
+      },
+      {
+       "key": "B",
+       "text": "Borrow: buy cash, sell 3M"
+      },
+      {
+       "key": "C",
+       "text": "Cancel the warrants"
+      },
+      {
+       "key": "D",
+       "text": "Sell 3M outright"
+      }
+     ],
+     "answer": "A",
+     "why": "Lending gives up metal now, when it is dear, and takes it back later, cheaper.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "The 3-month contango is $120/t. Rent is $45/t and financing $90/t for the period. Should you do a cash-and-carry?",
+     "options": [
+      {
+       "key": "A",
+       "text": "No, it loses $15/t"
+      },
+      {
+       "key": "B",
+       "text": "Yes, it earns $120/t"
+      },
+      {
+       "key": "C",
+       "text": "Yes, it earns $75/t"
+      },
+      {
+       "key": "D",
+       "text": "Yes, it earns $30/t"
+      }
+     ],
+     "answer": "A",
+     "why": "Carry costs are 45 + 90 = $135/t, more than the $120 contango.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A cash-and-carry pays when the contango is wider than rent plus financing.",
+     "answer": "True",
+     "why": "Buy cash, sell 3M, and hold the metal: the contango is your income, rent and finance your costs.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Why can a short with no metal be squeezed near the prompt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It must deliver or pay up to roll"
+      },
+      {
+       "key": "B",
+       "text": "The LME bans shorts from rolling"
+      },
+      {
+       "key": "C",
+       "text": "Its broker sets the spread level"
+      },
+      {
+       "key": "D",
+       "text": "Warrants expire at the prompt"
+      }
+     ],
+     "answer": "A",
+     "why": "Without warrants, the short has to roll through tom-next at whatever price the holders demand.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are short 40 lots of copper for tomorrow's prompt with no warrants. Tom-next is a $60 backwardation and widening. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Roll now or buy warrants, and cut size"
+      },
+      {
+       "key": "B",
+       "text": "Wait for the backwardation to fade"
+      },
+      {
+       "key": "C",
+       "text": "Sell more cash to push it down"
+      },
+      {
+       "key": "D",
+       "text": "Deliver metal that is off-warrant"
+      }
+     ],
+     "answer": "A",
+     "why": "Only warrants can be delivered. Act early and shrink the position before the squeeze tightens.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "After the October 2021 squeeze, the LME capped copper tom-next backwardation at 5% of the previous cash price.",
+     "answer": "False",
+     "why": "The cap was 0.5% of the previous day's cash price.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "Since October 2021, LME rules make a holder of 80% or more of copper warrants ____ metal at no more than 0.25% of cash.",
+     "answer": "lend",
+     "bank": [
+      "lend",
+      "cancel",
+      "export",
+      "insure"
+     ],
+     "why": "Lending rules cap what a dominant holder can charge shorts who need to roll.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "A warrant is in a shed with a 6-month load-out queue. The metal is worth $10,000/t, you fund at 4% a year, and rent until the cap applies is $20/t. What does the wait cost you?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$220/t"
+      },
+      {
+       "key": "B",
+       "text": "$200/t"
+      },
+      {
+       "key": "C",
+       "text": "$420/t"
+      },
+      {
+       "key": "D",
+       "text": "$20/t"
+      }
+     ],
+     "answer": "A",
+     "why": "Financing is 10,000 × 4% × 0.5 = $200/t, plus $20/t rent. Knock that off the warrant's value against free metal.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "A warrant sits in a shed with an 8-month load-out queue. Your metal is worth $9,000/t and you fund at 5% a year. Free metal elsewhere costs LME plus $60/t. Which is cheaper?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buy the free metal at +$60/t"
+      },
+      {
+       "key": "B",
+       "text": "The warrant, as it has no premium"
+      },
+      {
+       "key": "C",
+       "text": "Either, they cost the same"
+      },
+      {
+       "key": "D",
+       "text": "The warrant, the rent cap stops costs"
+      }
+     ],
+     "answer": "A",
+     "why": "Eight months of financing alone is 9,000 × 5% × 8/12 = $300/t, far more than a $60/t premium, and you wait for the metal.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "Metal waiting in a long load-out ____ is worth less than free metal, because it cannot be used for months.",
+     "answer": "queue",
+     "bank": [
+      "queue",
+      "warrant",
+      "contango",
+      "prompt"
+     ],
+     "why": "The metal is financed but unusable until it leaves the shed, so long queues cut a warrant's value.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "You buy concentrate at a TC of $30/dmt and sell it to a smelter at a TC of $20/dmt, same payables. What is your TC margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "+$10/dmt"
+      },
+      {
+       "key": "B",
+       "text": "−$10/dmt"
+      },
+      {
+       "key": "C",
+       "text": "+$50/dmt"
+      },
+      {
+       "key": "D",
+       "text": "+$25/dmt"
+      }
+     ],
+     "answer": "A",
+     "why": "You pay the mine value minus $30 and receive value minus $20, so you keep $10/dmt.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "You buy at a TC of −$40/dmt and sell at −$55/dmt. Extra costs are $5/dmt. What do you make on 10,000 dmt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$100,000"
+      },
+      {
+       "key": "B",
+       "text": "$150,000"
+      },
+      {
+       "key": "C",
+       "text": "−$150,000"
+      },
+      {
+       "key": "D",
+       "text": "$50,000"
+      }
+     ],
+     "answer": "A",
+     "why": "−40 − (−55) = $15/dmt, less $5 = $10/dmt, times 10,000 dmt = $100,000.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "When TCs are negative, a trader cannot earn a TC margin.",
+     "answer": "False",
+     "why": "The margin is the gap between the two TCs. Buying at −$50 and selling at −$65 still earns $15/dmt.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "18.6",
+   "title": "Valuing the options in a deal",
+   "category": 18,
+   "keyPoints": [
+    "Physical contracts hide **embedded options**: volume tolerance, laycan and pricing-period choices, destination and grade. Whoever holds the choice owns an option; the other side is **short** it. List every choice in a recap and ask who holds it.",
+    "**Volume tolerance**: a seller with ±10% at its option on a fixed-price sale loads the maximum when prices fall and the minimum when they rise. It gains on a move either way, like a **straddle** on the tolerance volume.",
+    "**Destination and timing options** let the holder send, load or price the cargo where and when value is highest. They are worth most when regional prices **diverge**. US LNG offtakers' right to cancel for a fixed fee is a clear example.",
+    "**Quality options** let a seller deliver any of several grades or brands, so it delivers the **cheapest**. Basket benchmarks such as Dated Brent and LME deliveries both price in this seller's choice.",
+    "Value an option roughly as **intrinsic value** (the best choice today) plus **time value** (what future moves may add). A rule of thumb: an at-the-money option is worth about **0.4 × volatility × √time × price**. Never give one away free."
+   ],
+   "cards": {
+    "0": {
+     "kind": "table",
+     "title": "Options hiding in a recap",
+     "rows": [
+      [
+       "Volume tolerance",
+       "Holder picks the final quantity"
+      ],
+      [
+       "Laycan, QP",
+       "Holder picks when to load or price"
+      ],
+      [
+       "Destination",
+       "Holder picks the discharge port"
+      ],
+      [
+       "Quality, brand",
+       "Seller picks what to deliver"
+      ],
+      [
+       "Cancellation",
+       "Holder skips a cargo for a fee"
+      ]
+     ],
+     "body": "Each line is free money for one side and a cost for the other. Price it in, or trade it away for something."
+    },
+    "1": {
+     "kind": "figure",
+     "figure": "strategy-tolerance-payoff",
+     "title": "Tolerance pays both ways",
+     "body": "Illustrative: a fixed-price sale of 50,000 t with ±10% at the seller's option. Whichever way the market moves, the seller gains 5,000 t times the move."
+    },
+    "2": {
+     "kind": "number",
+     "value": "≈ 130 cargoes",
+     "title": "US LNG cancellations, 2020",
+     "body": "Between April and August 2020 buyers cancelled about 130 US LNG cargoes, and up to 167 by October, as gas prices in Europe and Asia collapsed. They still paid the fixed liquefaction fee: in option terms, the fee is the price of the right to walk away.",
+     "source": "S&P Global Platts, August 2020"
+    },
+    "3": {
+     "kind": "case",
+     "title": "The cheapest grade sets Dated Brent",
+     "body": "Since May 2023 Platts' Dated Brent basket has included US WTI Midland beside North Sea grades such as Forties and Ekofisk. Sellers can deliver any basket grade, so they deliver the cheapest, and WTI Midland set Dated Brent more than half the time in its first year.",
+     "source": "Reuters, June 2024"
+    },
+    "4": {
+     "kind": "math",
+     "title": "Rough value of a ±10% tolerance",
+     "rows": [
+      [
+       "Choice",
+       "±10% of 50,000 t = 5,000 t"
+      ],
+      [
+       "Payoff",
+       "Gains on a move either way: a straddle"
+      ],
+      [
+       "Rule",
+       "Straddle ≈ 0.8 × σ × √T × price"
+      ],
+      [
+       "Inputs",
+       "σ 30%, T 3 months (√T 0.5), $600/t"
+      ],
+      [
+       "Per tonne",
+       "0.8 × 0.30 × 0.5 × 600 = $72/t"
+      ],
+      [
+       "Value",
+       "5,000 t × $72 = $360,000"
+      ]
+     ],
+     "body": "Illustrative and rough: ships and terminals limit real tolerance. Still, the counterparty is handing over a real option."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "A ±10% quantity tolerance 'at seller's option' means:",
+     "options": [
+      {
+       "key": "A",
+       "text": "The seller picks the final volume"
+      },
+      {
+       "key": "B",
+       "text": "The buyer picks the final volume"
+      },
+      {
+       "key": "C",
+       "text": "The master picks it freely"
+      },
+      {
+       "key": "D",
+       "text": "The price can move by 10%"
+      }
+     ],
+     "answer": "A",
+     "why": "The holder of the option chooses within the range, and will choose what suits it.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "If your counterparty holds a choice in the contract, you are short that option.",
+     "answer": "True",
+     "why": "Its choice will be made against you whenever that pays, so you carry the cost.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are reviewing a sale recap. It gives the buyer a choice of three discharge ports at one price, and freight to them differs by up to $3/t. What do you flag?",
+     "options": [
+      {
+       "key": "A",
+       "text": "We are short a destination option"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, the price is fixed"
+      },
+      {
+       "key": "C",
+       "text": "We own a free destination option"
+      },
+      {
+       "key": "D",
+       "text": "The buyer pays freight on CIF"
+      }
+     ],
+     "answer": "A",
+     "why": "On a CIF sale the seller pays freight, so the buyer's free choice of port can cost up to $3/t.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You sold a cargo at a fixed price with ±10% at your option. The market falls sharply before loading. What do you load?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The maximum volume"
+      },
+      {
+       "key": "B",
+       "text": "The minimum volume"
+      },
+      {
+       "key": "C",
+       "text": "The nominal volume"
+      },
+      {
+       "key": "D",
+       "text": "Nothing, you cancel"
+      }
+     ],
+     "answer": "A",
+     "why": "Each extra tonne sells at the higher fixed price while it costs less in the market.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Nominal 50,000 t, ±10% at seller's option. The market falls $20/t below the fixed sale price. What extra does the seller make against nominal?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$100,000"
+      },
+      {
+       "key": "B",
+       "text": "$1,000,000"
+      },
+      {
+       "key": "C",
+       "text": "$50,000"
+      },
+      {
+       "key": "D",
+       "text": "$200,000"
+      }
+     ],
+     "answer": "A",
+     "why": "Load 5,000 t more and sell them $20 above market: 5,000 × $20 = $100,000.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A volume tolerance pays its holder only when prices rise.",
+     "answer": "False",
+     "why": "It pays on a move either way: load more when prices fall, less when they rise. That is a straddle.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "In 2020 many US LNG buyers cancelled cargoes. In option terms they:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Used a right they had paid for"
+      },
+      {
+       "key": "B",
+       "text": "Breached their supply contracts"
+      },
+      {
+       "key": "C",
+       "text": "Sold their offtake rights"
+      },
+      {
+       "key": "D",
+       "text": "Were forced out by the sellers"
+      }
+     ],
+     "answer": "A",
+     "why": "They paid the fixed fee and skipped the gas: exercising the cancel option the contract gave them.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your crude cargo has destination flexibility. Netbacks are Spain $12.00, Japan $11.50 and Brazil $12.40 per bbl. Brazil adds 5 days, costing $0.20/bbl in finance. Where do you send it?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Brazil"
+      },
+      {
+       "key": "B",
+       "text": "Spain"
+      },
+      {
+       "key": "C",
+       "text": "Japan"
+      },
+      {
+       "key": "D",
+       "text": "Split it between Spain and Brazil"
+      }
+     ],
+     "answer": "A",
+     "why": "Brazil nets 12.40 − 0.20 = $12.20, still above Spain's $12.00.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "A destination option is worth more when regional prices diverge widely.",
+     "answer": "True",
+     "why": "The wider the gaps between outlets, the more the best choice is worth over a fixed destination.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "When a seller may deliver any grade in a basket, it delivers the ____ one.",
+     "answer": "cheapest",
+     "bank": [
+      "cheapest",
+      "heaviest",
+      "nearest",
+      "newest"
+     ],
+     "why": "That is why basket benchmarks like Dated Brent track the most competitive grade.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You sold a cargo where you may deliver either grade X or grade Y at one price. X is worth $1/bbl more than Y today. Which do you deliver?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Grade Y"
+      },
+      {
+       "key": "B",
+       "text": "Grade X"
+      },
+      {
+       "key": "C",
+       "text": "Either, they price the same"
+      },
+      {
+       "key": "D",
+       "text": "A mix of both grades"
+      }
+     ],
+     "answer": "A",
+     "why": "Delivering the cheaper grade keeps the $1/bbl. The buyer priced this in, or should have.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are long LME cash aluminium and need the metal in Rotterdam. The seller may deliver Rotterdam warrants, or Port Klang warrants that cost you $90/t in freight plus $60/t in queue financing. How do you value the delivery?",
+     "options": [
+      {
+       "key": "A",
+       "text": "As Port Klang, $150/t worse"
+      },
+      {
+       "key": "B",
+       "text": "As Rotterdam, where you need it"
+      },
+      {
+       "key": "C",
+       "text": "As the average of the two sheds"
+      },
+      {
+       "key": "D",
+       "text": "As Port Klang, $90/t worse"
+      }
+     ],
+     "answer": "A",
+     "why": "The seller chooses, so expect the warrant worst for you: 90 + 60 = $150/t below Rotterdam metal.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Using the rule 0.4 × volatility × √time × price, what is an at-the-money option worth if the price is $500, volatility 20% and time 1 year?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$40"
+      },
+      {
+       "key": "B",
+       "text": "$100"
+      },
+      {
+       "key": "C",
+       "text": "$20"
+      },
+      {
+       "key": "D",
+       "text": "$4"
+      }
+     ],
+     "answer": "A",
+     "why": "0.4 × 0.20 × 1 × 500 = $40.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "Why does an embedded option gain value in volatile markets?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Bigger moves make the best choice worth more"
+      },
+      {
+       "key": "B",
+       "text": "Exchanges charge more margin on it"
+      },
+      {
+       "key": "C",
+       "text": "Contract tolerances widen automatically"
+      },
+      {
+       "key": "D",
+       "text": "Freight rates fall when prices swing"
+      }
+     ],
+     "answer": "A",
+     "why": "Option value comes from possible moves. More volatility means more chance a choice pays off well.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "A counterparty asks for ±10% at its option on a large term deal and offers nothing in return. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Price it or narrow it to operating needs"
+      },
+      {
+       "key": "B",
+       "text": "Accept, tolerances are standard and free"
+      },
+      {
+       "key": "C",
+       "text": "Refuse any tolerance at all"
+      },
+      {
+       "key": "D",
+       "text": "Ask for an LC instead of pricing it"
+      }
+     ],
+     "answer": "A",
+     "why": "A wide tolerance at the other side's option is a real cost. Charge for it or cut it to what ships and tanks need.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "An option's value is its intrinsic value plus its ____ value.",
+     "answer": "time",
+     "bank": [
+      "time",
+      "face",
+      "par",
+      "book"
+     ],
+     "why": "Time value is what future moves may still add before the choice must be made.",
+     "point": 4
+    }
+   ]
+  }
+ ]
+}

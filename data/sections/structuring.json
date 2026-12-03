@@ -1,0 +1,2464 @@
+{
+ "lessons": [
+  {
+   "id": "19.1",
+   "title": "Building a pricing formula",
+   "category": 19,
+   "keyPoints": [
+    "A formula has four parts: the **benchmark** quote, the **differential**, the **pricing period** and the **pricing event** that anchors it. Lesson 4.2 named them. A Junior Trader negotiates each one, because each moves value between buyer and seller.",
+    "Buy and sell on the **same benchmark** and period, and the margin is just the gap between the two differentials. Use different benchmarks and you hold a **basis** position, such as Dated Brent against WTI, that must be hedged or priced in.",
+    "The **pricing period** sets how many quotes are averaged and when. Five quotes around B/L tie the price to the physical event; a **month average** smooths spikes and is easy to hedge with swaps. Mismatched periods on buy and sell leave **timing exposure**.",
+    "Buy priced at loading and sell priced at discharge weeks later, and during the voyage you hold a **time spread**, not flat price. Hedge it with CFDs or swaps. In **contango** the later pricing earns you the spread; in backwardation it costs you.",
+    "**Optionality** hides in formulas: a buyer's choice of pricing month, a **trigger** to fix when it likes, or pricing on B/L or discharge at its choice. Each is an option given away unless it is priced, and its value grows with **volatility**."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "structuring-formula-parts",
+     "title": "Four parts, four negotiations",
+     "body": "The differential gets the attention, but the benchmark, the period and the event decide what the average turns out to be. Each one is a term to trade."
+    },
+    "1": {
+     "kind": "case",
+     "title": "Dated Brent changed under live deals",
+     "body": "From June 2023 deliveries, Platts let WTI Midland cargoes set Dated Brent. Every deal priced on Dated now referenced a basket that US crude could set. A formula is only as stable as its benchmark's methodology, so traders read PRA notices.",
+     "source": "S&P Global Platts, 2022 and 2023"
+    },
+    "2": {
+     "kind": "table",
+     "title": "Common pricing windows",
+     "rows": [
+      [
+       "5 quotes around B/L",
+       "Crude cargoes; tracks the physical event"
+      ],
+      [
+       "Month average",
+       "Products and term deals; easy to swap-hedge"
+      ],
+      [
+       "QP M+1 (metals)",
+       "LME average of the month after shipment"
+      ],
+      [
+       "Trigger pricing",
+       "Buyer fixes on chosen days before a deadline"
+      ]
+     ],
+     "body": "Illustrative. Whichever window the purchase uses, the sale or the hedge should match it, or the gap is a position."
+    },
+    "3": {
+     "kind": "math",
+     "title": "Earning the voyage spread",
+     "rows": [
+      [
+       "Buy",
+       "1 mb at Dated around B/L minus $1.00"
+      ],
+      [
+       "Sell",
+       "Same cargo at Dated around discharge minus $0.20"
+      ],
+      [
+       "Differential margin",
+       "$1.00 − $0.20 = $0.80/bbl"
+      ],
+      [
+       "Curve at deal",
+       "Load week $80.00, discharge week $80.60"
+      ],
+      [
+       "Hedge locks spread",
+       "+$0.60/bbl"
+      ],
+      [
+       "Total before costs",
+       "$1.40/bbl × 1 mb = $1.4m"
+      ]
+     ],
+     "body": "Illustrative. The trader pays the load-week price and receives the discharge-week price, so contango adds to the margin. Freight and other costs come off next."
+    },
+    "4": {
+     "kind": "example",
+     "title": "An option given away",
+     "rows": [
+      [
+       "Clause",
+       "Buyer picks B/L or discharge pricing after both are known"
+      ],
+      [
+       "B/L average",
+       "$80.00"
+      ],
+      [
+       "Discharge average",
+       "$77.00"
+      ],
+      [
+       "Buyer picks",
+       "Discharge: pays $77.00"
+      ],
+      [
+       "Seller gives up",
+       "$3.00/bbl × 1 mb = $3m"
+      ]
+     ],
+     "body": "Illustrative. A choice made with hindsight always goes against you. Real options are usually declared in advance, which makes them cheaper but never free."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "Which part of a pricing formula is fixed on the deal date?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The differential"
+      },
+      {
+       "key": "B",
+       "text": "The benchmark average"
+      },
+      {
+       "key": "C",
+       "text": "The quotes in the period"
+      },
+      {
+       "key": "D",
+       "text": "The final invoice price"
+      }
+     ],
+     "answer": "A",
+     "why": "The differential is agreed at the deal. The benchmark average is known only once the pricing period has passed.",
+     "point": 0
+    },
+    {
+     "type": "fill",
+     "prompt": "The ____ anchors the pricing period, for example the B/L date.",
+     "answer": "pricing event",
+     "bank": [
+      "pricing event",
+      "differential",
+      "benchmark",
+      "laycan"
+     ],
+     "why": "The event, such as B/L or NOR, fixes which days' quotes are averaged.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "Once the differential is agreed, the rest of a formula moves no value between buyer and seller.",
+     "answer": "False",
+     "why": "The benchmark, period and event all change the final average, so each is worth negotiating.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. You buy a cargo at Dated Brent plus $0.40 and sell it at Dated Brent plus $1.10, same pricing period. What is your margin before costs?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$0.70/bbl"
+      },
+      {
+       "key": "B",
+       "text": "$1.50/bbl"
+      },
+      {
+       "key": "C",
+       "text": "$1.10/bbl"
+      },
+      {
+       "key": "D",
+       "text": "It depends on Dated Brent"
+      }
+     ],
+     "answer": "A",
+     "why": "Same benchmark and period, so the Dated averages cancel. The margin is $1.10 minus $0.40.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "You buy a cargo priced on Dated Brent and sell it priced on WTI. What do you hold?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A basis position between the two"
+      },
+      {
+       "key": "B",
+       "text": "No price risk, as both are crude"
+      },
+      {
+       "key": "C",
+       "text": "A flat-price short in WTI only"
+      },
+      {
+       "key": "D",
+       "text": "A freight position on the voyage"
+      }
+     ],
+     "answer": "A",
+     "why": "The two benchmarks can move apart. That gap is basis, which must be hedged or priced in.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. Your senior buys on Dated plus $0.50 and sells on the ICE Brent futures average plus $1.00 for the same month. They say $0.50 is locked. What is missing?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The Dated versus futures basis is open"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, the margin is fixed"
+      },
+      {
+       "key": "C",
+       "text": "The freight on the sale leg"
+      },
+      {
+       "key": "D",
+       "text": "Swaps to lock both of the differentials"
+      }
+     ],
+     "answer": "A",
+     "why": "Dated and ICE futures are different prices. Until that basis is hedged, the $0.50 is not locked.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Why might a products buyer prefer a month average to five quotes around B/L?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It smooths spikes and is easy to swap-hedge"
+      },
+      {
+       "key": "B",
+       "text": "It removes the need for a differential"
+      },
+      {
+       "key": "C",
+       "text": "It always gives a lower final price"
+      },
+      {
+       "key": "D",
+       "text": "It ties the price to the loading date"
+      }
+     ],
+     "answer": "A",
+     "why": "A month of quotes damps one-day spikes, and a monthly swap settles on exactly that average.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You buy at the March average and sell at five quotes around a B/L in mid-April. What should you hedge?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The timing gap between the two periods"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, as both prices float"
+      },
+      {
+       "key": "C",
+       "text": "Only the freight cost for the whole voyage"
+      },
+      {
+       "key": "D",
+       "text": "The differential on the sale"
+      }
+     ],
+     "answer": "A",
+     "why": "Floating on both sides is not flat. You pay March and receive mid-April, so a move between them hits you.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "A longer averaging period makes a single day's price spike matter less.",
+     "answer": "True",
+     "why": "Each day is a smaller share of the average, so one bad print moves the final price less.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "You buy priced around loading and sell priced around discharge. When you hedge, the curve shows load week $70.00 and discharge week $70.50. The differentials give $0.30/bbl. What do you lock in on 1 mb?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$800,000"
+      },
+      {
+       "key": "B",
+       "text": "$300,000"
+      },
+      {
+       "key": "C",
+       "text": "$500,000"
+      },
+      {
+       "key": "D",
+       "text": "$200,000"
+      }
+     ],
+     "answer": "A",
+     "why": "You pay the load-week price and receive the discharge-week price: $0.50 plus $0.30 is $0.80 on 1 mb.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "During the voyage, a cargo bought at load pricing and sold at discharge pricing carries:",
+     "options": [
+      {
+       "key": "A",
+       "text": "A time spread exposure"
+      },
+      {
+       "key": "B",
+       "text": "A full flat-price exposure"
+      },
+      {
+       "key": "C",
+       "text": "No price exposure at all"
+      },
+      {
+       "key": "D",
+       "text": "Only credit exposure"
+      }
+     ],
+     "answer": "A",
+     "why": "Both legs float, so flat price largely cancels. What is left is the gap between the two periods' prices.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "In backwardation, buying at load pricing and selling at discharge pricing adds to the margin.",
+     "answer": "False",
+     "why": "In backwardation the later price is lower, so you receive less than you pay. The spread costs you.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "Buy at loading, sell at discharge: in ____ the later pricing earns you the spread.",
+     "answer": "contango",
+     "bank": [
+      "contango",
+      "backwardation",
+      "arbitrage",
+      "tolerance"
+     ],
+     "why": "Contango means later prices are higher, so the later sale price beats the earlier purchase price.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "A buyer asks, at no cost, to choose B/L or discharge pricing once both averages are known. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Refuse, or charge for the option"
+      },
+      {
+       "key": "B",
+       "text": "Accept, since both prices are fair"
+      },
+      {
+       "key": "C",
+       "text": "Accept, but hedge only the B/L leg"
+      },
+      {
+       "key": "D",
+       "text": "Accept if the differential is unchanged"
+      }
+     ],
+     "answer": "A",
+     "why": "The buyer will always pick the cheaper average. That is a free option, worth the gap between the two.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "When does a pricing option given to a buyer cost the seller most?",
+     "options": [
+      {
+       "key": "A",
+       "text": "When prices are volatile"
+      },
+      {
+       "key": "B",
+       "text": "When prices are flat"
+      },
+      {
+       "key": "C",
+       "text": "When the cargo is small"
+      },
+      {
+       "key": "D",
+       "text": "When the differential is wide"
+      }
+     ],
+     "answer": "A",
+     "why": "Options are worth more when prices can move further between the choices.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "A trigger clause that lets the buyer fix when it likes is an option the seller has sold.",
+     "answer": "True",
+     "why": "The buyer picks its moment and the seller cannot. That right has value and should be priced.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "19.2",
+   "title": "Prepayments and offtake deals",
+   "category": 19,
+   "keyPoints": [
+    "In a **prepayment** the trader pays a producer cash now and is repaid in **cargoes** over months or years. The real prize is the **offtake**: the right to market those barrels or tonnes, which earns a trading margin on every cargo.",
+    "Traders rarely carry big prepays alone. They **syndicate** most of the funding to banks as **pre-export finance**, and may sell **risk participations** or buy **credit insurance** on their own slice. Glencore and Vitol arranged a bank loan for Rosneft's 2013 prepay of up to $10bn.",
+    "Security makes the loan bankable: the offtake contract and its **receivables are assigned** to lenders, buyers pay into a **collection account** the lenders control, and a **cover ratio** requires the cargoes still due to be worth well above the debt.",
+    "The trader earns twice: **interest** on its own slice, usually a margin over SOFR, and the **marketing margin** on every cargo. On a big offtake the marketing margin can be worth more than the interest.",
+    "Repayment needs production, prices and the state to hold up. When **Kurdistan's** pipeline exports stopped in March 2023, so did the cargoes repaying traders; exports restarted only in September 2025. **Chad's** oil-backed loan was restructured twice after prices fell."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "structuring-prepay-flow",
+     "title": "Cash now, cargoes later",
+     "body": "Banks fund the advance through the trader. Each cargo's sale proceeds pass through a collection account and repay the loan first; the surplus goes back to the producer."
+    },
+    "1": {
+     "kind": "case",
+     "title": "Rosneft, 2013",
+     "body": "In March 2013 Rosneft signed long-term supply contracts with Glencore for up to 46.9 Mt of crude and with Vitol for up to 20.1 Mt, backed by a prepayment of up to $10bn. The traders arranged a syndicated bank loan to fund it. The cash bought them about 67 Mt of crude to market.",
+     "source": "Vitol and Rosneft press releases, 2013"
+    },
+    "2": {
+     "kind": "math",
+     "title": "Cover ratio",
+     "rows": [
+      [
+       "Loan outstanding",
+       "$300m"
+      ],
+      [
+       "Cargoes still due",
+       "6 cargoes of 1 mb"
+      ],
+      [
+       "At $75/bbl",
+       "6 × $75m = $450m, cover 1.5x"
+      ],
+      [
+       "Price falls to $50",
+       "6 × $50m = $300m, cover 1.0x"
+      ],
+      [
+       "Result",
+       "No buffer left: lenders ask for more cargoes"
+      ]
+     ],
+     "body": "Illustrative. Deals set a minimum cover ratio. A breach can trigger extra cargoes or stop surplus payments to the producer."
+    },
+    "3": {
+     "kind": "math",
+     "title": "Where the trader earns",
+     "rows": [
+      [
+       "Prepay",
+       "$300m: trader keeps $50m, banks $250m"
+      ],
+      [
+       "Interest margin",
+       "4% over SOFR on $50m = $2m a year"
+      ],
+      [
+       "Offtake",
+       "12 mb a year at a $0.50/bbl margin"
+      ],
+      [
+       "Marketing margin",
+       "$6m a year"
+      ],
+      [
+       "Total",
+       "$8m a year, three quarters from marketing"
+      ]
+     ],
+     "body": "Illustrative. The loan is the price of admission; the barrels are the business."
+    },
+    "4": {
+     "kind": "case",
+     "title": "Chad: repaid in oil, until oil fell",
+     "body": "In 2014 Chad's state oil firm SHT borrowed about $1.45bn from Glencore and banks, repayable in crude. After prices crashed, debt service took almost all of Chad's oil revenue. The loan was restructured in 2015 and again in 2018, stretching maturity to 2030 and cutting the margin over Libor from 7.5% to 2%.",
+     "source": "Reuters, 2018"
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "In a prepayment, how is the producer's advance usually repaid?",
+     "options": [
+      {
+       "key": "A",
+       "text": "By delivering cargoes over time"
+      },
+      {
+       "key": "B",
+       "text": "By cash from the state budget"
+      },
+      {
+       "key": "C",
+       "text": "By issuing shares to the trader"
+      },
+      {
+       "key": "D",
+       "text": "By one cash payment at maturity"
+      }
+     ],
+     "answer": "A",
+     "why": "The producer repays in kind: cargoes are sold and the proceeds go to the lenders first.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "For the trader, the offtake rights are often the main reason to do a prepay.",
+     "answer": "True",
+     "why": "The loan earns interest, but the right to market years of output is what the trader is really buying.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. A mine wants your prepay but also wants to sell its output to anyone it likes. What is the problem?",
+     "options": [
+      {
+       "key": "A",
+       "text": "You lose the offtake, the main prize"
+      },
+      {
+       "key": "B",
+       "text": "The loan can then only be repaid in cash"
+      },
+      {
+       "key": "C",
+       "text": "Banks are not allowed to lend to mines"
+      },
+      {
+       "key": "D",
+       "text": "The interest margin must then be zero"
+      }
+     ],
+     "answer": "A",
+     "why": "Without the offtake you are just a lender, and banks lend more cheaply than traders.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "How do traders usually fund large prepays?",
+     "options": [
+      {
+       "key": "A",
+       "text": "By syndicating most of it to banks"
+      },
+      {
+       "key": "B",
+       "text": "From cash in their trading book"
+      },
+      {
+       "key": "C",
+       "text": "By selling futures on the volume"
+      },
+      {
+       "key": "D",
+       "text": "With an LC opened by the producer"
+      }
+     ],
+     "answer": "A",
+     "why": "The trader keeps a slice and lends the rest through a bank syndicate, as pre-export finance.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "In the 2013 Rosneft deal, Glencore and Vitol funded the full $10bn from their own cash.",
+     "answer": "False",
+     "why": "The traders arranged a syndicated bank loan to fund the prepayment.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. Credit says the house can hold only $50m of a $400m prepay. How can the deal still happen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Syndicate the other $350m to banks"
+      },
+      {
+       "key": "B",
+       "text": "Cut the prepay to $50m"
+      },
+      {
+       "key": "C",
+       "text": "Ask the producer for an LC"
+      },
+      {
+       "key": "D",
+       "text": "Sell futures on the other $350m of value"
+      }
+     ],
+     "answer": "A",
+     "why": "Syndication keeps the trader's own exposure inside its limit while the producer still gets the full amount.",
+     "point": 1
+    },
+    {
+     "type": "fill",
+     "prompt": "Bank lending against a producer's future exports is called ____ finance.",
+     "answer": "pre-export",
+     "bank": [
+      "pre-export",
+      "trade",
+      "project",
+      "bridge"
+     ],
+     "why": "Pre-export finance (PXF) is repaid from the sale of future export cargoes.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A trader can pass part of the default risk on its own prepay slice to banks or insurers.",
+     "answer": "True",
+     "why": "Selling risk participations to banks or buying credit insurance means a default costs the trader only the share it keeps.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Why do lenders want buyers to pay into a collection account?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They control the cash before the producer"
+      },
+      {
+       "key": "B",
+       "text": "It pays a higher rate on the cash balance"
+      },
+      {
+       "key": "C",
+       "text": "It removes the need for any LC"
+      },
+      {
+       "key": "D",
+       "text": "It lowers the freight on each cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "Cash reaches the lenders' account first, so debt service is paid before the producer gets the surplus.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "$200m is outstanding and 5 cargoes of 1 mb each are still due. Oil is at $60. What is the cover ratio?",
+     "options": [
+      {
+       "key": "A",
+       "text": "1.5x"
+      },
+      {
+       "key": "B",
+       "text": "1.2x"
+      },
+      {
+       "key": "C",
+       "text": "3.0x"
+      },
+      {
+       "key": "D",
+       "text": "0.67x"
+      }
+     ],
+     "answer": "A",
+     "why": "Cargoes due are worth 5 × $60m = $300m. $300m divided by $200m is 1.5x.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "If prices fall, the same cargoes cover less of the loan.",
+     "answer": "True",
+     "why": "The debt is fixed in dollars but each cargo is worth less, so the cover ratio drops.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your house keeps $40m of a prepay at SOFR plus 5% and markets 10 mb a year at $0.40/bbl. Above its own funding cost, what does it earn each year from each part?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$2m interest margin, $4m marketing"
+      },
+      {
+       "key": "B",
+       "text": "$4m interest margin, $2m marketing"
+      },
+      {
+       "key": "C",
+       "text": "$2m interest margin, $0.4m marketing"
+      },
+      {
+       "key": "D",
+       "text": "$20m interest margin, $4m marketing"
+      }
+     ],
+     "answer": "A",
+     "why": "The 5% margin on $40m is $2m above funding cost. 10 mb at $0.40 is $4m. Marketing earns twice the interest margin.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "How is the interest on a prepay loan usually priced?",
+     "options": [
+      {
+       "key": "A",
+       "text": "As a margin over SOFR"
+      },
+      {
+       "key": "B",
+       "text": "As a share of the producer's profit"
+      },
+      {
+       "key": "C",
+       "text": "As a Platts differential"
+      },
+      {
+       "key": "D",
+       "text": "As a fixed share of each cargo"
+      }
+     ],
+     "answer": "A",
+     "why": "Prepay loans float: a margin over SOFR, the dollar reference rate that replaced Libor.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "On a big offtake, the ____ margin on cargoes can beat the loan interest.",
+     "answer": "marketing",
+     "bank": [
+      "marketing",
+      "interest",
+      "demurrage",
+      "credit"
+     ],
+     "why": "Years of cargoes at a small margin each can add up to more than the interest on the trader's slice.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "What stopped Kurdistan's cargo repayments to traders in 2023?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Pipeline exports to Ceyhan stopped"
+      },
+      {
+       "key": "B",
+       "text": "Oil prices briefly turned negative"
+      },
+      {
+       "key": "C",
+       "text": "Traders cancelled their offtake contracts"
+      },
+      {
+       "key": "D",
+       "text": "Banks called the syndicated loans"
+      }
+     ],
+     "answer": "A",
+     "why": "Exports stopped in March 2023 after an arbitration ruling and did not restart until September 2025.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "Output at your prepaid producer drops 40% after a field problem. What happens first?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Fewer cargoes arrive and cover falls"
+      },
+      {
+       "key": "B",
+       "text": "The loan is cancelled automatically"
+      },
+      {
+       "key": "C",
+       "text": "Banks take over the oilfield"
+      },
+      {
+       "key": "D",
+       "text": "Your margin per barrel doubles"
+      }
+     ],
+     "answer": "A",
+     "why": "Repayment comes from cargoes, so less output means slower repayment and a weaker cover ratio.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Chad's oil-backed loan ran to plan after the 2015 price crash.",
+     "answer": "False",
+     "why": "Debt service ate nearly all of Chad's oil revenue, and the loan was restructured in 2015 and 2018.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "19.3",
+   "title": "Tolling and processing deals",
+   "category": 19,
+   "keyPoints": [
+    "In a **tolling deal** the trader buys the feed, keeps **title** through the plant and sells the products. The plant owner gets a fixed **toll fee** per barrel or tonne and no price risk. Plants accept tolls when they lack crude, cash or market access.",
+    "Toll margin is product value, or **gross product worth**, minus crude cost, minus the toll fee. So the trader is long the **crack spread**: it earns when products rise against crude and loses when they fall.",
+    "The contract sets the **yield slate**. With **guaranteed yields** the plant owes the trader fixed volumes of each product, so underperformance is the plant's problem. With **actual yields** the trader carries it, and should pay a lower fee.",
+    "Title is the weak point. Feed sits in the plant's tanks, often **commingled** with other crude, and a liquidator may claim it if the owner fails. Protect it with clear title terms, regular **stock reconciliations** and independent inspection.",
+    "To lock the margin, the trader **buys crude swaps and sells product swaps** for each month's planned runs, sized to the yield slate. If the plant has an **outage**, the physical margin stops but the hedges stay, so they must be unwound.",
+    "In metals, the trader buys concentrate, earning a **TC/RC** from the mine, and pays a smelter a **conversion fee** to make cathode. The margin is roughly TC/RC earned minus fee paid. When TC/RCs collapse, as in 2025 and 2026, it vanishes."
+   ],
+   "cards": {
+    "0": {
+     "kind": "case",
+     "title": "Glencore takes a German toll",
+     "body": "In 2026 Glencore took over the processing deal at HES International's Wilhelmshaven refinery in Germany from Hartree. Glencore supplies the feed and sells the fuels, while HES runs the plant. The partly restarted site has made low-sulphur marine fuel and in 2026 exported mainly fuel oil and gasoil.",
+     "source": "Reuters, July 2026"
+    },
+    "1": {
+     "kind": "math",
+     "title": "Toll margin per barrel",
+     "rows": [
+      [
+       "Gasoline 30%",
+       "0.30 × $90 = $27.00"
+      ],
+      [
+       "Diesel 40%",
+       "0.40 × $95 = $38.00"
+      ],
+      [
+       "Fuel oil 25%",
+       "0.25 × $65 = $16.25"
+      ],
+      [
+       "Loss and fuel 5%",
+       "$0"
+      ],
+      [
+       "Gross product worth",
+       "$81.25"
+      ],
+      [
+       "Less crude $75, toll fee $3",
+       "$3.25/bbl"
+      ]
+     ],
+     "body": "Illustrative. On 1 mb of crude that is $3.25m. A $1 fall in every product price cuts it by $0.95m, because only 95% of the barrel becomes product."
+    },
+    "2": {
+     "kind": "example",
+     "title": "Who carries a yield shortfall",
+     "rows": [
+      [
+       "Guaranteed diesel yield",
+       "40%"
+      ],
+      [
+       "Actual diesel yield",
+       "37%"
+      ],
+      [
+       "Gap on 1 mb of crude",
+       "30,000 bbl of diesel"
+      ],
+      [
+       "Guaranteed slate",
+       "Plant delivers or pays for 30,000 bbl"
+      ],
+      [
+       "Actual slate",
+       "Trader simply gets 30,000 bbl less"
+      ]
+     ],
+     "body": "Illustrative. At $95 the gap is worth about $2.9m. The yield terms decide who loses it."
+    },
+    "3": {
+     "kind": "figure",
+     "figure": "structuring-toll-flow",
+     "title": "Who owns what",
+     "body": "The plant owner runs the barrel but never owns it. The trader's title must survive the tanks, the units and the plant owner's creditors."
+    },
+    "4": {
+     "kind": "example",
+     "title": "Hedging a month of runs",
+     "rows": [
+      [
+       "Planned run",
+       "1 mb of crude in June"
+      ],
+      [
+       "Buy",
+       "1 mb of June crude swaps"
+      ],
+      [
+       "Sell",
+       "June swaps: 300,000 bbl gasoline, 400,000 bbl diesel, 250,000 bbl fuel oil"
+      ],
+      [
+       "Locked",
+       "The June crack at swap prices"
+      ],
+      [
+       "Outage in June",
+       "No products, so the swaps are now an open position"
+      ]
+     ],
+     "body": "Illustrative. Product hedges follow the yield slate, not the crude volume."
+    },
+    "5": {
+     "kind": "number",
+     "value": "≈ −$310/dmt",
+     "title": "Antofagasta tender TCs, October 2026",
+     "body": "Antofagasta sold concentrate in tenders at treatment charges of about minus $310 to minus $330 per dry tonne, so smelters paid the miner. The 2026 annual benchmark was already $0. A trader that earns TCs to pay a conversion fee has no margin left.",
+     "source": "Reuters, December 2025 and October 2026"
+    }
+   },
+   "questions": [
+    {
+     "type": "fill",
+     "prompt": "In a toll, the plant owner earns a fixed ____ fee per barrel.",
+     "answer": "toll",
+     "bank": [
+      "toll",
+      "demurrage",
+      "storage",
+      "freight"
+     ],
+     "why": "The toll fee is the plant's whole income from the deal, whatever crude and products do.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "In a toll, the plant owner's income rises when the crack spread widens.",
+     "answer": "False",
+     "why": "The owner gets a fixed fee. The crack spread belongs to the trader who owns the barrel.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "A refinery owner has no cash to buy crude and no marketing team. What deal suits it?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A tolling deal with a trader"
+      },
+      {
+       "key": "B",
+       "text": "A prepayment to a crude producer"
+      },
+      {
+       "key": "C",
+       "text": "A fixed-price crude purchase"
+      },
+      {
+       "key": "D",
+       "text": "A storage lease on its own tanks"
+      }
+     ],
+     "answer": "A",
+     "why": "A toll fills the plant without the owner buying crude or selling products.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your toll yields products worth $84/bbl. Crude costs $78 and the toll fee is $3.50. What is your margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$2.50/bbl"
+      },
+      {
+       "key": "B",
+       "text": "$6.00/bbl"
+      },
+      {
+       "key": "C",
+       "text": "$9.50/bbl"
+      },
+      {
+       "key": "D",
+       "text": "$5.50/bbl"
+      }
+     ],
+     "answer": "A",
+     "why": "$84 minus $78 minus $3.50 is $2.50 per barrel.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "In a tolling deal, the trader is effectively:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Long the crack spread"
+      },
+      {
+       "key": "B",
+       "text": "Short the crack spread"
+      },
+      {
+       "key": "C",
+       "text": "Long crude flat price only"
+      },
+      {
+       "key": "D",
+       "text": "Flat on all prices"
+      }
+     ],
+     "answer": "A",
+     "why": "It owns crude in and products out, so it gains when products rise against crude.",
+     "point": 1
+    },
+    {
+     "type": "fill",
+     "prompt": "The trader in a toll is long the ____ spread.",
+     "answer": "crack",
+     "bank": [
+      "crack",
+      "time",
+      "basis",
+      "freight"
+     ],
+     "why": "The crack spread is product value minus crude cost, the margin a toll captures.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "With guaranteed yields, who carries a yield shortfall?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The plant owner"
+      },
+      {
+       "key": "B",
+       "text": "The trader"
+      },
+      {
+       "key": "C",
+       "text": "The crude seller"
+      },
+      {
+       "key": "D",
+       "text": "The inspector"
+      }
+     ],
+     "answer": "A",
+     "why": "The plant promised fixed volumes, so it must deliver them or pay for the gap.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "With actual yields, the trader should expect to pay a lower toll fee.",
+     "answer": "True",
+     "why": "The trader takes on the plant's performance risk, so it should be paid for it through the fee.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "The guaranteed diesel yield is 40% on 500,000 bbl of crude; the plant makes 38%. What does it owe you?",
+     "options": [
+      {
+       "key": "A",
+       "text": "10,000 bbl of diesel or its value"
+      },
+      {
+       "key": "B",
+       "text": "Nothing, as it is within tolerance"
+      },
+      {
+       "key": "C",
+       "text": "20,000 bbl of diesel or its value"
+      },
+      {
+       "key": "D",
+       "text": "A lower toll fee next month"
+      }
+     ],
+     "answer": "A",
+     "why": "2% of 500,000 bbl is 10,000 bbl, which the plant must deliver or pay for.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Why is commingled feed a risk for the trader?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A liquidator may claim the barrels"
+      },
+      {
+       "key": "B",
+       "text": "It lowers the toll fee"
+      },
+      {
+       "key": "C",
+       "text": "It changes the crude's API gravity"
+      },
+      {
+       "key": "D",
+       "text": "It cancels the yield slate"
+      }
+     ],
+     "answer": "A",
+     "why": "Mixed barrels are hard to identify. Clear title terms and reconciliations show which are yours.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "Regular stock reconciliations help protect the trader's title to feed in the plant.",
+     "answer": "True",
+     "why": "Matching the plant's figures with your own and an inspector's shows what you own and where.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "The plant has a fire and will be down all June. You hold June crude and product swaps. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Unwind the June hedges"
+      },
+      {
+       "key": "B",
+       "text": "Keep them, as they protect the margin"
+      },
+      {
+       "key": "C",
+       "text": "Buy more June crude swaps"
+      },
+      {
+       "key": "D",
+       "text": "Ask the plant to take over the swaps"
+      }
+     ],
+     "answer": "A",
+     "why": "With no run there is no physical crack to protect, so the swaps are now a naked spread position.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "To lock a toll's margin, the trader:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buys crude swaps and sells product swaps"
+      },
+      {
+       "key": "B",
+       "text": "Sells crude swaps and buys product swaps"
+      },
+      {
+       "key": "C",
+       "text": "Sells both crude and product swaps"
+      },
+      {
+       "key": "D",
+       "text": "Buys both crude and product swaps"
+      }
+     ],
+     "answer": "A",
+     "why": "It must buy crude and will sell products, so it fixes both: long crude swaps, short product swaps.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Product hedge volumes should match the crude volume, whatever the yields.",
+     "answer": "False",
+     "why": "Hedge each product by its expected yield. Losses and fuel mean products come to less than the crude.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "In a metals toll, the trader's margin is roughly:",
+     "options": [
+      {
+       "key": "A",
+       "text": "TC/RC earned minus the conversion fee"
+      },
+      {
+       "key": "B",
+       "text": "LME price minus the TC/RC"
+      },
+      {
+       "key": "C",
+       "text": "The cathode premium alone"
+      },
+      {
+       "key": "D",
+       "text": "Conversion fee plus the TC/RC"
+      }
+     ],
+     "answer": "A",
+     "why": "The mine pays the trader a TC/RC; the trader pays the smelter a fee. The gap is the margin.",
+     "point": 5
+    },
+    {
+     "type": "scenario",
+     "prompt": "Spot TCs are minus $300/t and a smelter wants a $100/t conversion fee. Should you toll new concentrate?",
+     "options": [
+      {
+       "key": "A",
+       "text": "No: you pay both the mine and the smelter"
+      },
+      {
+       "key": "B",
+       "text": "Yes: you earn $400/t"
+      },
+      {
+       "key": "C",
+       "text": "Yes: you earn $200/t"
+      },
+      {
+       "key": "D",
+       "text": "Yes, as long as copper stays above $9,000/t"
+      }
+     ],
+     "answer": "A",
+     "why": "A negative TC means you pay the mine $300, then $100 to the smelter: a $400/t cost, not a margin.",
+     "point": 5
+    }
+   ]
+  },
+  {
+   "id": "19.4",
+   "title": "Storage and inventory deals",
+   "category": 19,
+   "keyPoints": [
+    "A **storage lease** rents tank space for a term at a fixed fee, paid whether the tank is full or empty. It works like an **option on the curve**: in contango you fill and sell forward; in backwardation you sublet or leave it empty.",
+    "A carry trade pays when the contango beats storage, **financing**, insurance and losses. Financing scales with price, so cheap oil is cheap to carry. By mid-April 2020 the contango had widened so far that even **floating storage** paid well, though two weeks earlier it had barely covered the ship.",
+    "In **inventory financing** a bank lends against stock or buys it under a **repo**. It advances only part of the value, the **haircut** being funded by the trader, and wants the stock hedged. It frees cash, not price risk.",
+    "In a **supply and offtake** (intermediation) deal, a bank or trader owns the crude in a refinery's tanks and buys its products. The refiner frees **working capital**; the intermediary earns fees but depends on the refiner's operations and credit.",
+    "Hedged stock still carries risk: the **counterparty** (refiner, terminal or buyer) can fail, stock can be **pledged twice** or missing, and the short hedge pays **margin** when prices rise while the barrels cannot be sold early."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "structuring-storage-curve",
+     "title": "A lease is an option on the curve",
+     "body": "The fee is fixed. Contango lets you earn it back by filling and selling forward; backwardation leaves the tank idle or sublet."
+    },
+    "1": {
+     "kind": "number",
+     "value": "$14.96/bbl",
+     "title": "WTI contango, mid-April 2020",
+     "body": "NYMEX WTI's first-to-sixth month spread reached $14.96/bbl, while six months of VLCC storage cost about $86,000 a day, roughly $8/bbl on 2 mb. Two weeks earlier, at about $120,000 a day, the same trade barely paid (lesson 17.4). Cushing is landlocked, so WTI must be piped to the Gulf Coast before it can go on a ship.",
+     "source": "S&P Global Platts, 17 April 2020; Reuters, 31 March 2020"
+    },
+    "2": {
+     "kind": "math",
+     "title": "A repo in numbers",
+     "rows": [
+      [
+       "Stock",
+       "500,000 bbl at $80 = $40m"
+      ],
+      [
+       "Bank advance at 90%",
+       "$36m"
+      ],
+      [
+       "Haircut funded by trader",
+       "$4m"
+      ],
+      [
+       "Repo cost, 3 months at 6% a year",
+       "$36m × 1.5% = $540,000"
+      ],
+      [
+       "Price risk",
+       "Stays with the trader, so hedge it"
+      ]
+     ],
+     "body": "Illustrative. A repo moves the funding to the bank, not the price risk."
+    },
+    "3": {
+     "kind": "case",
+     "title": "Vertex and Macquarie at Mobile",
+     "body": "Vertex Energy bought the 88,000 b/d Mobile refinery in Alabama in April 2022 with a supply and offtake deal: Macquarie owned nearly all the crude on site until it was run and took title to products in the tanks. Vertex filed for Chapter 11 in September 2024, a reminder of the intermediary's exposure to a weak refiner.",
+     "source": "Vertex Energy 10-K, 2023; Argus, 2024"
+    },
+    "4": {
+     "kind": "table",
+     "title": "Risks left in hedged stock",
+     "rows": [
+      [
+       "Counterparty",
+       "Refiner, terminal or buyer fails"
+      ],
+      [
+       "Title",
+       "Stock pledged twice or missing (Hin Leong, 2020)"
+      ],
+      [
+       "Liquidity",
+       "Margin calls on the short hedge"
+      ],
+      [
+       "Operations",
+       "Contamination, losses, tank outage"
+      ]
+     ],
+     "body": "Price risk is hedged; these are not. Each needs its own control."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "The fixed fee on a storage lease is paid:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Whether the tank is full or empty"
+      },
+      {
+       "key": "B",
+       "text": "Only when the tank is full"
+      },
+      {
+       "key": "C",
+       "text": "Only while the market is in contango"
+      },
+      {
+       "key": "D",
+       "text": "Per barrel moved, not per month"
+      }
+     ],
+     "answer": "A",
+     "why": "A lease is take-or-pay: the fee is due for the term whatever you store.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your leased tanks are empty and the curve flips into steep backwardation. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Sublet the space or leave it empty"
+      },
+      {
+       "key": "B",
+       "text": "Buy prompt and sell forward to fill them"
+      },
+      {
+       "key": "C",
+       "text": "Cancel the lease at no cost"
+      },
+      {
+       "key": "D",
+       "text": "Borrow stock to fill the tanks"
+      }
+     ],
+     "answer": "A",
+     "why": "Backwardation pays you to sell now, not store. The fee is sunk, so recover what you can by subletting.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "A storage lease earns money in every market structure.",
+     "answer": "False",
+     "why": "The fee is fixed but the carry is not. In backwardation the lease is a cost with little to earn.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "The six-month contango is $3.00/bbl. Storage costs $1.50, insurance and losses $0.30, and financing $0.60 for six months. What is the carry margin?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$0.60/bbl"
+      },
+      {
+       "key": "B",
+       "text": "$1.50/bbl"
+      },
+      {
+       "key": "C",
+       "text": "$1.20/bbl"
+      },
+      {
+       "key": "D",
+       "text": "−$0.60/bbl"
+      }
+     ],
+     "answer": "A",
+     "why": "$3.00 minus $1.50, $0.30 and $0.60 leaves $0.60 per barrel.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Why is carry cheaper when oil prices are low?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Financing scales with the stock's value"
+      },
+      {
+       "key": "B",
+       "text": "Tank fees fall with the oil price"
+      },
+      {
+       "key": "C",
+       "text": "Insurance is not needed at low prices"
+      },
+      {
+       "key": "D",
+       "text": "Contango is always wider at low prices"
+      }
+     ],
+     "answer": "A",
+     "why": "Interest is charged on the money tied up. A $20 barrel costs a quarter as much to finance as an $80 one.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "In April 2020 the crude contango was steep enough to pay for floating storage on tankers.",
+     "answer": "True",
+     "why": "A $14.96 first-to-sixth month WTI spread beat roughly $8/bbl for six months on a VLCC, once ship rates had fallen.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "A bank advances 85% against $20m of stock. How much must the trader fund itself?",
+     "options": [
+      {
+       "key": "A",
+       "text": "$3m"
+      },
+      {
+       "key": "B",
+       "text": "$17m"
+      },
+      {
+       "key": "C",
+       "text": "$2m"
+      },
+      {
+       "key": "D",
+       "text": "$15m"
+      }
+     ],
+     "answer": "A",
+     "why": "The bank lends 85% of $20m, which is $17m. The 15% haircut, $3m, is the trader's.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "In a repo of stock, who keeps the price risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The trader, who must buy it back"
+      },
+      {
+       "key": "B",
+       "text": "The bank, which owns it for now"
+      },
+      {
+       "key": "C",
+       "text": "The terminal storing the stock"
+      },
+      {
+       "key": "D",
+       "text": "The collateral manager"
+      }
+     ],
+     "answer": "A",
+     "why": "The buy-back price is fixed, so the trader gains or loses on the stock's value. The bank wants it hedged.",
+     "point": 2
+    },
+    {
+     "type": "fill",
+     "prompt": "The part of the stock's value a bank will not lend against is the ____.",
+     "answer": "haircut",
+     "bank": [
+      "haircut",
+      "spread",
+      "coupon",
+      "premium"
+     ],
+     "why": "The haircut protects the bank if the stock falls in value; the trader funds it.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "In a supply and offtake deal, the refiner mainly gains:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Freed working capital"
+      },
+      {
+       "key": "B",
+       "text": "A wider crack spread"
+      },
+      {
+       "key": "C",
+       "text": "Ownership of the tanks"
+      },
+      {
+       "key": "D",
+       "text": "A guaranteed yield slate"
+      }
+     ],
+     "answer": "A",
+     "why": "The intermediary owns the crude and products, so the refiner does not tie up cash in stock.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "In Vertex's 2022 deal, Macquarie owned nearly all the crude at the Mobile refinery until it was run.",
+     "answer": "True",
+     "why": "That is the core of intermediation: the intermediary holds title until the refiner consumes the crude.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "You work for the intermediary. The refiner's rating is cut and its debt is rising. What worries you most?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Your stock stuck in a failing refiner"
+      },
+      {
+       "key": "B",
+       "text": "That the crack spread may widen"
+      },
+      {
+       "key": "C",
+       "text": "That the refiner's yields will improve"
+      },
+      {
+       "key": "D",
+       "text": "That your fee will look too low"
+      }
+     ],
+     "answer": "A",
+     "why": "Your barrels sit on its site. If it fails, getting them out and sold is slow and costly.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your stored crude is fully hedged with short futures. Prices jump $10. What is the immediate issue?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Margin calls on the futures"
+      },
+      {
+       "key": "B",
+       "text": "A loss on the stored crude"
+      },
+      {
+       "key": "C",
+       "text": "The stock loses its title"
+      },
+      {
+       "key": "D",
+       "text": "The tank lease is cancelled"
+      }
+     ],
+     "answer": "A",
+     "why": "The stock is worth more but turns to cash only when sold. The short futures pay variation margin today.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "Which of these is a title risk in stored oil?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The same stock pledged to two banks"
+      },
+      {
+       "key": "B",
+       "text": "Margin calls on the hedge"
+      },
+      {
+       "key": "C",
+       "text": "A refiner's credit downgrade"
+      },
+      {
+       "key": "D",
+       "text": "The contango narrowing"
+      }
+     ],
+     "answer": "A",
+     "why": "Title risk is about who really owns the barrels. Double pledging leaves two lenders claiming one stock.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "Once stored barrels are hedged, the only risk left is the contango.",
+     "answer": "False",
+     "why": "Counterparty, title, liquidity and operational risks all remain after the price hedge.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "Hin Leong showed that stock can be ____ twice to different banks.",
+     "answer": "pledged",
+     "bank": [
+      "pledged",
+      "hedged",
+      "blended",
+      "nominated"
+     ],
+     "why": "The same oil backed loans from several banks, so the cover was not there when it failed.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "19.5",
+   "title": "Hedging a structured deal",
+   "category": 19,
+   "keyPoints": [
+    "Start with an **exposure map**: list every leg that sets a price (benchmark, period, volume), then net them by month and benchmark. Hedge the **net** profile, not each leg alone, or you pay twice for risks that already offset.",
+    "**Averaging swaps** match average-priced legs exactly, but liquidity thins after a year or two. For far years desks **stack** the volume in liquid near months and roll it forward, swapping price risk for **roll** and cash risk.",
+    "Structured deals hide **options**: a volume tolerance at the buyer's choice, QP or trigger choices, a producer's right to defer. Value each one, hedge its **delta**, or buy options to cover what you sold.",
+    "After flat price, hedge the **basis** where a market exists: Dated against forward Brent with **CFDs**, WTI Midland against Cushing, product cracks. Where none exists, a **proxy hedge** leaves the gap open and the trader prices it in.",
+    "Some risk cannot be hedged: **volume** (the field or plant stops), **credit** (the producer defaults and your swaps lose their barrels) and **liquidity**. The hedge plan names these **residual risks** for the risk committee."
+   ],
+   "cards": {
+    "0": {
+     "kind": "figure",
+     "figure": "structuring-exposure-net",
+     "title": "Hedge the net",
+     "body": "A prepay offtake makes you long; a term sale makes you short. Only the difference needs a flat-price hedge."
+    },
+    "1": {
+     "kind": "case",
+     "title": "Metallgesellschaft, 1993",
+     "body": "MG's US arm sold fixed-price oil products for up to 10 years, about 160 to 180 mb, and hedged with near-month futures rolled each month. In 1993 prices fell and the curve moved into contango, so the long futures paid huge margin and roll costs while the gains on the sales sat years away. The parent closed the hedges at a loss of about $1.5bn.",
+     "source": "Penn State EBF 301, Case Study 3; Culp and Miller, Journal of Applied Corporate Finance, 1995"
+    },
+    "2": {
+     "kind": "math",
+     "title": "A volume option in numbers",
+     "rows": [
+      [
+       "Sale",
+       "500,000 bbl at fixed $70, ±10% at buyer's option"
+      ],
+      [
+       "Hedge",
+       "Long 500 lots at $70"
+      ],
+      [
+       "Prices rise to $80",
+       "Buyer takes 550,000: −$5.5m physical, +$5.0m futures = −$0.5m"
+      ],
+      [
+       "Prices fall to $60",
+       "Buyer takes 450,000: +$4.5m physical, −$5.0m futures = −$0.5m"
+      ],
+      [
+       "Lesson",
+       "You are short a straddle on 50,000 bbl"
+      ]
+     ],
+     "body": "Illustrative. The trader loses whichever way prices move, so the option needs a price or a hedge, such as bought calls and puts on 50,000 bbl."
+    },
+    "3": {
+     "kind": "table",
+     "title": "Basis hedges that exist",
+     "rows": [
+      [
+       "Dated vs forward Brent",
+       "CFDs, week by week"
+      ],
+      [
+       "Dated vs ICE Brent futures",
+       "DFL swaps"
+      ],
+      [
+       "WTI Midland vs Cushing",
+       "Midland basis swaps"
+      ],
+      [
+       "Diesel vs crude",
+       "Crack swaps"
+      ],
+      [
+       "Small grade vs Dated",
+       "No liquid market: price it in"
+      ]
+     ],
+     "body": "Pick the hedge that matches what the deal prices on. What is left is the trader's to price."
+    },
+    "4": {
+     "kind": "example",
+     "title": "When the barrels stop",
+     "rows": [
+      [
+       "Producer",
+       "Stops delivering after a coup"
+      ],
+      [
+       "Your swaps",
+       "Still short 1 mb a month"
+      ],
+      [
+       "Prices rise $10",
+       "Swaps lose $10m a month, with no barrels to offset"
+      ],
+      [
+       "Lesson",
+       "A default turns a hedge into a position"
+      ]
+     ],
+     "body": "Illustrative. Hedge the volume you are confident will arrive, and consider options for the doubtful part."
+    }
+   },
+   "questions": [
+    {
+     "type": "scenario",
+     "prompt": "Your prepay offtake makes you long 1.2 mb a month on Dated. You sell 0.8 mb a month to a refiner on Dated. What flat-price hedge do you need?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Sell swaps on 0.4 mb a month"
+      },
+      {
+       "key": "B",
+       "text": "Sell swaps on 1.2 mb a month"
+      },
+      {
+       "key": "C",
+       "text": "Buy swaps on 0.8 mb a month"
+      },
+      {
+       "key": "D",
+       "text": "Sell swaps on 2.0 mb a month"
+      }
+     ],
+     "answer": "A",
+     "why": "Long 1.2 and short 0.8 nets to long 0.4, so sell 0.4 mb a month.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Why hedge the net exposure rather than each leg?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Offsetting legs already cancel"
+      },
+      {
+       "key": "B",
+       "text": "Swaps cannot cover a single leg"
+      },
+      {
+       "key": "C",
+       "text": "Risk reports show only gross volumes"
+      },
+      {
+       "key": "D",
+       "text": "Netting removes all timing exposure"
+      }
+     ],
+     "answer": "A",
+     "why": "Hedging both legs would pay twice to remove a risk the book does not have.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "Two legs on the same benchmark but different pricing periods net to zero risk.",
+     "answer": "False",
+     "why": "They cancel on flat price but leave timing exposure between the two periods.",
+     "point": 0
+    },
+    {
+     "type": "mc",
+     "prompt": "Why do desks stack far-year volume in near months?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Far-dated swaps are thin or missing"
+      },
+      {
+       "key": "B",
+       "text": "Near months have no roll cost"
+      },
+      {
+       "key": "C",
+       "text": "Far months cannot be priced at all"
+      },
+      {
+       "key": "D",
+       "text": "Rules forbid long-dated swaps"
+      }
+     ],
+     "answer": "A",
+     "why": "Liquidity is in the front. Stacking hedges the flat price now and rolls it out over time.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "Metallgesellschaft's losses came partly from rolling long futures in contango.",
+     "answer": "True",
+     "why": "Each roll sold the cheaper near month and bought the dearer next one, a cost every month.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You hedge a 3-year fixed-price sale by stacking long front-month futures. The curve moves into steep contango. What happens?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Each roll costs you the spread"
+      },
+      {
+       "key": "B",
+       "text": "Each roll earns you the spread"
+      },
+      {
+       "key": "C",
+       "text": "Nothing changes until year 3"
+      },
+      {
+       "key": "D",
+       "text": "The fixed sale price resets"
+      }
+     ],
+     "answer": "A",
+     "why": "To roll a long you sell the near month and buy the next. In contango the next is dearer, so you pay.",
+     "point": 1
+    },
+    {
+     "type": "scenario",
+     "prompt": "You sold 1 mb at a fixed price with ±5% at the buyer's option, hedged with 1,000 long lots. Prices rise $4 and the buyer takes the maximum. What is your net?",
+     "options": [
+      {
+       "key": "A",
+       "text": "−$200,000"
+      },
+      {
+       "key": "B",
+       "text": "+$200,000"
+      },
+      {
+       "key": "C",
+       "text": "−$4.2m"
+      },
+      {
+       "key": "D",
+       "text": "Zero"
+      }
+     ],
+     "answer": "A",
+     "why": "You buy 1.05 mb at $4 more: −$4.2m. The futures make +$4.0m. Net −$0.2m.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "A buyer's volume option at a fixed price leaves the seller:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Short a straddle on the tolerance"
+      },
+      {
+       "key": "B",
+       "text": "Long a call on the tolerance"
+      },
+      {
+       "key": "C",
+       "text": "Fully hedged by the futures"
+      },
+      {
+       "key": "D",
+       "text": "Exposed only if prices fall"
+      }
+     ],
+     "answer": "A",
+     "why": "The buyer takes more when prices rise and less when they fall, so the seller loses either way.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "A ±10% tolerance at the buyer's option costs the seller nothing if the base volume is hedged.",
+     "answer": "False",
+     "why": "The futures cover the base volume only. The tolerance is an option the seller has sold.",
+     "point": 2
+    },
+    {
+     "type": "mc",
+     "prompt": "Which instrument hedges Dated Brent against forward Brent week by week?",
+     "options": [
+      {
+       "key": "A",
+       "text": "CFDs"
+      },
+      {
+       "key": "B",
+       "text": "FFAs"
+      },
+      {
+       "key": "C",
+       "text": "LME futures"
+      },
+      {
+       "key": "D",
+       "text": "Henry Hub swaps"
+      }
+     ],
+     "answer": "A",
+     "why": "CFDs are weekly swaps between Dated and forward Brent.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your deal prices on a small West African grade with no swap market. How do you hedge?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hedge Dated and price the grade's basis in"
+      },
+      {
+       "key": "B",
+       "text": "Leave the whole cargo unhedged"
+      },
+      {
+       "key": "C",
+       "text": "Hedge with WTI futures and ignore the basis"
+      },
+      {
+       "key": "D",
+       "text": "Buy FFAs on the voyage route"
+      }
+     ],
+     "answer": "A",
+     "why": "Dated removes most flat-price risk. The grade's differential has no market, so it is priced into the deal.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "Hedging with a related but different benchmark is a ____ hedge.",
+     "answer": "proxy",
+     "bank": [
+      "proxy",
+      "stack",
+      "crack",
+      "rolling"
+     ],
+     "why": "A proxy hedge works only while the two prices move together.",
+     "point": 3
+    },
+    {
+     "type": "scenario",
+     "prompt": "Your prepaid producer stops delivering after a coup. You are short swaps for its next 12 months. What is your risk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The swaps are now an open short"
+      },
+      {
+       "key": "B",
+       "text": "None, as the swaps still match"
+      },
+      {
+       "key": "C",
+       "text": "Only the interest on the loan"
+      },
+      {
+       "key": "D",
+       "text": "Basis between Dated and futures"
+      }
+     ],
+     "answer": "A",
+     "why": "The barrels the swaps were hedging will not come, so a price rise now loses money.",
+     "point": 4
+    },
+    {
+     "type": "mc",
+     "prompt": "Which risk can a price hedge NOT remove?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The plant stopping production"
+      },
+      {
+       "key": "B",
+       "text": "A fall in the benchmark"
+      },
+      {
+       "key": "C",
+       "text": "A rise in the swap price"
+      },
+      {
+       "key": "D",
+       "text": "A move in the month average"
+      }
+     ],
+     "answer": "A",
+     "why": "Hedges cover price. If the volume does not come, the hedge is left on its own.",
+     "point": 4
+    },
+    {
+     "type": "tf",
+     "prompt": "A hedge plan for a risk committee should name the risks left after hedging.",
+     "answer": "True",
+     "why": "Committees approve what they understand. Naming residual risk shows what could still go wrong.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "Risk that remains after all the hedges is ____ risk.",
+     "answer": "residual",
+     "bank": [
+      "residual",
+      "flat",
+      "price",
+      "systemic"
+     ],
+     "why": "Volume, credit and liquidity risk remain whatever is hedged.",
+     "point": 4
+    }
+   ]
+  },
+  {
+   "id": "19.6",
+   "title": "From idea to signed deal",
+   "category": 19,
+   "keyPoints": [
+    "Every non-standard deal starts with a **deal sheet**: one page on counterparty, volume, tenor, pricing, payment and security, hedge plan, expected P&L, capital used and key risks. If it does not fit on a page, approvers will not follow it.",
+    "**Compliance** runs KYC on the counterparty, its owners, any **agent** and the payment route, and screens sanctions. Glencore's 2022 bribery pleas, costing up to about $1.5bn, are why houses now reject deals with vague agents or odd payments.",
+    "**Credit** sets the limit and the security needed. Large, long or unusual deals then go to a **risk committee** of senior trading, risk, credit, finance and legal staff, which can approve, change the terms or say no.",
+    "Price the deal fully: gross margin minus financing, insurance, credit cover and hedging costs, then a **capital charge** for the balance sheet it uses. A deal with positive P&L can still fail the house's **hurdle rate**.",
+    "The **pitch** leads with return on capital, the main risks and how each is covered. Most deals die: KYC fails, credit cannot be secured, prices move before signing, or terms creep until the numbers fail. Good traders keep a **pipeline**."
+   ],
+   "cards": {
+    "0": {
+     "kind": "example",
+     "title": "A deal sheet, in brief",
+     "rows": [
+      [
+       "Counterparty",
+       "Mid-size refiner, unrated"
+      ],
+      [
+       "Deal",
+       "6 mb of crude over 12 months"
+      ],
+      [
+       "Margin",
+       "Gross $1.20/bbl"
+      ],
+      [
+       "Security",
+       "SBLC from a bank for one cargo"
+      ],
+      [
+       "Hedge",
+       "Monthly Dated swaps; basis open"
+      ],
+      [
+       "Return",
+       "$3.9m on $30m of capital"
+      ]
+     ],
+     "body": "Illustrative. Approvers read this first; the detail comes after."
+    },
+    "1": {
+     "kind": "case",
+     "title": "Glencore, 2022",
+     "body": "In May 2022 Glencore pleaded guilty in the US to bribery and market manipulation, and in June 2022 its UK unit pleaded guilty to seven counts of bribery. It agreed to pay up to about $1.5bn across the US, UK and Brazil. Bribes had been paid through agents to win oil business in several African countries.",
+     "source": "US DOJ, 24 May 2022; UK SFO, 21 June 2022"
+    },
+    "2": {
+     "kind": "figure",
+     "figure": "structuring-deal-gates",
+     "title": "Gates before signing",
+     "body": "A deal moves left to right. Each gate can stop it, and a change of terms can send it back."
+    },
+    "3": {
+     "kind": "math",
+     "title": "Pricing the deal fully",
+     "rows": [
+      [
+       "Gross margin",
+       "$1.20/bbl × 6 mb = $7.2m"
+      ],
+      [
+       "Financing",
+       "−$0.25/bbl = −$1.5m"
+      ],
+      [
+       "Insurance and inspection",
+       "−$0.10/bbl = −$0.6m"
+      ],
+      [
+       "Credit insurance",
+       "−$0.15/bbl = −$0.9m"
+      ],
+      [
+       "Hedging costs",
+       "−$0.05/bbl = −$0.3m"
+      ],
+      [
+       "Net P&L",
+       "$3.9m on $30m capital = 13%"
+      ],
+      [
+       "Hurdle 15%",
+       "Needs $4.5m: fails by $0.6m"
+      ]
+     ],
+     "body": "Illustrative. A profitable deal that misses the hurdle uses capital the house could earn more with elsewhere."
+    },
+    "4": {
+     "kind": "table",
+     "title": "Why deals die",
+     "rows": [
+      [
+       "KYC",
+       "Owners or agent cannot be verified"
+      ],
+      [
+       "Credit",
+       "No bank will issue the LC or SBLC"
+      ],
+      [
+       "Market",
+       "Prices move before signing"
+      ],
+      [
+       "Terms creep",
+       "Each concession eats the margin"
+      ],
+      [
+       "Ops",
+       "The port or ship cannot do the job"
+      ]
+     ],
+     "body": "Track your dead deals. They show where the desk wastes time."
+    }
+   },
+   "questions": [
+    {
+     "type": "mc",
+     "prompt": "What is a deal sheet?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A one-page summary for approvers"
+      },
+      {
+       "key": "B",
+       "text": "The signed sale contract"
+      },
+      {
+       "key": "C",
+       "text": "The daily position report"
+      },
+      {
+       "key": "D",
+       "text": "The ETRM booking screen"
+      }
+     ],
+     "answer": "A",
+     "why": "It sums up the deal, its economics and its risks so approvers can decide quickly.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "You are the junior trader. Your deal sheet lists price, volume and counterparty only. What is missing for approvers?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Security, hedge plan, capital and risks"
+      },
+      {
+       "key": "B",
+       "text": "The name and IMO number of the performing ship"
+      },
+      {
+       "key": "C",
+       "text": "The inspector's fee schedule"
+      },
+      {
+       "key": "D",
+       "text": "The LC's list of documents"
+      }
+     ],
+     "answer": "A",
+     "why": "Approvers need to see how the deal is secured, hedged and funded, and what could go wrong.",
+     "point": 0
+    },
+    {
+     "type": "tf",
+     "prompt": "A deal sheet should show the capital the deal uses.",
+     "answer": "True",
+     "why": "Return on capital is what the house compares deals by, so capital must be on the page.",
+     "point": 0
+    },
+    {
+     "type": "scenario",
+     "prompt": "The counterparty wants payment sent to a company in a third country that is not party to the deal. What do you do?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Stop and escalate to compliance"
+      },
+      {
+       "key": "B",
+       "text": "Agree if the price is good"
+      },
+      {
+       "key": "C",
+       "text": "Ask credit to raise the limit"
+      },
+      {
+       "key": "D",
+       "text": "Pay half now and check later"
+      }
+     ],
+     "answer": "A",
+     "why": "Payment to an unrelated party is a classic red flag for bribery or money laundering.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "KYC on a structured deal covers:",
+     "options": [
+      {
+       "key": "A",
+       "text": "Counterparty, owners, agents and payment route"
+      },
+      {
+       "key": "B",
+       "text": "Only the counterparty's credit rating and accounts"
+      },
+      {
+       "key": "C",
+       "text": "Only the cargo's quality certificate"
+      },
+      {
+       "key": "D",
+       "text": "Only the ship's sanctions status"
+      }
+     ],
+     "answer": "A",
+     "why": "Each link can hide a sanctioned owner or a bribe, so compliance checks them all.",
+     "point": 1
+    },
+    {
+     "type": "tf",
+     "prompt": "A large agent commission is a normal cost and needs no review.",
+     "answer": "False",
+     "why": "Agents were the route for Glencore's bribes. A high or vague commission is a red flag to escalate.",
+     "point": 1
+    },
+    {
+     "type": "mc",
+     "prompt": "Who sets a counterparty's limit and the security needed?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Credit"
+      },
+      {
+       "key": "B",
+       "text": "Operations"
+      },
+      {
+       "key": "C",
+       "text": "Chartering"
+      },
+      {
+       "key": "D",
+       "text": "Compliance"
+      }
+     ],
+     "answer": "A",
+     "why": "Credit assesses the counterparty and decides how much exposure is allowed and on what cover.",
+     "point": 2
+    },
+    {
+     "type": "tf",
+     "prompt": "A risk committee can only approve or reject a deal, not change its terms.",
+     "answer": "False",
+     "why": "Committees often approve on conditions: smaller size, more security or a shorter tenor.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "A 5-year prepay into a new country is far above your desk's limits. Where does it go?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To the risk committee"
+      },
+      {
+       "key": "B",
+       "text": "Straight to signing by the trader"
+      },
+      {
+       "key": "C",
+       "text": "To Ops for nomination"
+      },
+      {
+       "key": "D",
+       "text": "To the auditors for review"
+      }
+     ],
+     "answer": "A",
+     "why": "Large, long and unusual deals need committee approval before anyone signs.",
+     "point": 2
+    },
+    {
+     "type": "scenario",
+     "prompt": "A deal's net P&L is $6m on $40m of capital. The hurdle is 12%. Does it pass?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Yes: 15% beats 12%"
+      },
+      {
+       "key": "B",
+       "text": "No: 6.7% is below 12%"
+      },
+      {
+       "key": "C",
+       "text": "No: it needs $6m more"
+      },
+      {
+       "key": "D",
+       "text": "Yes: any profit passes"
+      }
+     ],
+     "answer": "A",
+     "why": "$6m divided by $40m is 15%, above the 12% hurdle.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "Why can a profitable deal still be rejected?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Its return on capital is below the hurdle"
+      },
+      {
+       "key": "B",
+       "text": "Its P&L is above the desk's annual budget"
+      },
+      {
+       "key": "C",
+       "text": "It carries no freight cost"
+      },
+      {
+       "key": "D",
+       "text": "It uses a master agreement"
+      }
+     ],
+     "answer": "A",
+     "why": "Capital is scarce. A deal must earn enough on the capital it ties up, not just make a profit.",
+     "point": 3
+    },
+    {
+     "type": "tf",
+     "prompt": "Financing and credit insurance costs belong in a deal's price before approval.",
+     "answer": "True",
+     "why": "Leave them out and a deal looks better than it is. Approvers judge the fully costed number.",
+     "point": 3
+    },
+    {
+     "type": "fill",
+     "prompt": "A charge for the balance sheet a deal uses is the ____ charge.",
+     "answer": "capital",
+     "bank": [
+      "capital",
+      "credit",
+      "toll",
+      "storage"
+     ],
+     "why": "The capital charge is capital used times the hurdle rate.",
+     "point": 3
+    },
+    {
+     "type": "mc",
+     "prompt": "What should a deal pitch lead with?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Return on capital and how risks are covered"
+      },
+      {
+       "key": "B",
+       "text": "The counterparty's history with the desk"
+      },
+      {
+       "key": "C",
+       "text": "Every clause of the draft contract"
+      },
+      {
+       "key": "D",
+       "text": "The trader's view on flat price"
+      }
+     ],
+     "answer": "A",
+     "why": "Committees decide on return against risk. Lead with both.",
+     "point": 4
+    },
+    {
+     "type": "scenario",
+     "prompt": "Prices move $2 against you during three weeks of talks, and the buyer asks for a better differential. What is the right call?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Re-run the numbers and walk if they fail"
+      },
+      {
+       "key": "B",
+       "text": "Sign anyway to keep the client relationship"
+      },
+      {
+       "key": "C",
+       "text": "Ask risk to waive the hurdle"
+      },
+      {
+       "key": "D",
+       "text": "Drop the hedge to save cost"
+      }
+     ],
+     "answer": "A",
+     "why": "Terms creep kills margins quietly. If the fully costed deal fails, walking away is the right result.",
+     "point": 4
+    },
+    {
+     "type": "fill",
+     "prompt": "Most deals die, so a good trader keeps a ____ of ideas.",
+     "answer": "pipeline",
+     "bank": [
+      "pipeline",
+      "position",
+      "ledger",
+      "limit"
+     ],
+     "why": "Many ideas are needed for a few signed deals.",
+     "point": 4
+    }
+   ]
+  }
+ ]
+}

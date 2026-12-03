@@ -20,7 +20,7 @@ for f in sorted(glob.glob('data/sections/*.json')):
     L = [l for l in L if l['id'] not in ids]
     more = {}
     for l in sec['lessons']:
-        L.append({'id': l['id'], 'title': l['title'], 'category': l['category'], 'keyPoints': l['keyPoints'], 'rank': 'senior', 'questions': []})
+        L.append({'id': l['id'], 'title': l['title'], 'category': l['category'], 'keyPoints': l['keyPoints'], 'rank': 'junior' if l['category'] >= 17 else 'senior', 'questions': []})
         more[l['id']] = l['questions']
         extras[l['id']] = l['cards']
     json.dump(more, open(f'data/more/cat-{name}.json', 'w'), ensure_ascii=False, indent=1)

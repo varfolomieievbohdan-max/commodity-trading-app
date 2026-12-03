@@ -8,6 +8,9 @@ import { FIGURES_ENERGY } from './figures/energy';
 import { FIGURES_METALS } from './figures/metals';
 import { FIGURES_QUALITY } from './figures/quality';
 import { FIGURES_MARKETS } from './figures/markets';
+import { FIGURES_PNL } from './figures/pnl';
+import { FIGURES_STRATEGY } from './figures/strategy';
+import { FIGURES_STRUCTURING } from './figures/structuring';
 
 function TwoContracts() {
   return (
@@ -875,6 +878,9 @@ export const FIGURES: Record<string, () => React.ReactElement> = {
   ...FIGURES_METALS,
   ...FIGURES_QUALITY,
   ...FIGURES_MARKETS,
+  ...FIGURES_PNL,
+  ...FIGURES_STRATEGY,
+  ...FIGURES_STRUCTURING,
   'incoterms-risk': IncotermsRisk,
   'risk-title': RiskTitle,
   'bl-functions': BlFunctions,

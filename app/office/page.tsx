@@ -46,7 +46,9 @@ export default function Office() {
   const upNext = useMemo(() => {
     const mine = p.track === 'ta' ? 'traders-desk' : p.track === 'ops' ? 'operations-room' : null;
     const needed = nextRankNeeds(p).flatMap((n) => (n.href ? [n.href.split('/')[2]] : []));
-    const score = (id: string) => (needed.includes(id) ? (id === mine ? 0 : 1) : 2);
+    // At the top rank nothing is "needed": the room that opened last comes first.
+    const top = Math.max(...ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r)).map((r) => r.unlockRank));
+    const score = (id: string) => (needed.length ? (needed.includes(id) ? (id === mine ? 0 : 1) : 2) : ROOMS.find((r) => r.id === id)!.unlockRank === top ? 0 : 2);
     const rooms = ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r));
     const lessons = [...rooms].sort((a, b) => score(a.id) - score(b.id)).map((r) => nextLesson(p, r)).filter((l) => !!l);
     return lessons.find((l) => p.parts[l.id]) ?? lessons[0];

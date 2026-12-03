@@ -47,7 +47,7 @@ src = json.load(open(sys.argv[1]))
 
 # Extra questions written straight for the app live in data/more/cat*.json, keyed by lesson id.
 import glob
-RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops', 7: 'senior', 8: 'senior'}
+RANK = {1: 'intern', 2: 'intern', 3: 'intern', 4: 'intern', 5: 'ta', 6: 'ops', 7: 'senior', 8: 'senior', 17: 'junior', 18: 'junior', 19: 'junior'}
 # Question ids must never move: saved review progress and data/fixes are keyed by them.
 # data/qids.json maps a fingerprint (lesson + question text as written) to its id. A known question keeps
 # its id; a new or reworded one gets the next unused number in its lesson. Ids are never reused.

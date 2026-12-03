@@ -1,6 +1,6 @@
 import raw from '@/data/lessons.json';
 
-export type Rank = 'intern' | 'ta' | 'ops' | 'senior';
+export type Rank = 'intern' | 'ta' | 'ops' | 'senior' | 'junior';
 export type QType = 'mc' | 'scenario' | 'tf' | 'fill';
 
 export interface Question {
@@ -44,6 +44,9 @@ export const CATEGORY_TITLES: Record<number, string> = {
   14: 'Metals markets',
   15: 'Market drivers',
   16: 'Firm profiles',
+  17: 'P&L and the book',
+  18: 'Trading strategies',
+  19: 'Structuring deals',
 };
 
 const byId = new Map(LESSONS.map((l) => [l.id, l]));
