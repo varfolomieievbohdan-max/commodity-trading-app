@@ -29,12 +29,12 @@ export const ROOMS: Room[] = [
     categories: [1, 2, 3, 4], unlockRank: 1, box: { x: 0, y: 0, w: 350, h: 170 },
   },
   {
-    id: 'traders-desk', name: "Trader's Desk", short: 'TA track',
+    id: 'traders-desk', name: "Trader's Desk", short: 'Rank 2',
     blurb: 'Morning reports, positions, P&L, recaps and arb sheets.',
     categories: [5], unlockRank: 2, box: { x: 0, y: 168, w: 176, h: 152 }, door: { x: 77, y: 169 },
   },
   {
-    id: 'operations-room', name: 'Operations Room', short: 'Ops track',
+    id: 'operations-room', name: 'Operations Room', short: 'Rank 2',
     blurb: 'Nominations, vetting, laytime, pipelines, payment and claims.',
     categories: [6], unlockRank: 2, box: { x: 174, y: 168, w: 176, h: 152 }, door: { x: 253, y: 169 },
   },

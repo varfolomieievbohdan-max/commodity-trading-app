@@ -1,8 +1,7 @@
 'use client';
 
-import { AnimatePresence, motion } from 'framer-motion';
-import { useEffect, useRef, useState } from 'react';
-import type { Progress } from '@/lib/progress';
+import { motion } from 'framer-motion';
+import { useEffect, useRef } from 'react';
 
 const LOOP: [string, string][] = [
   ['Read', 'A lesson is a few short points, each with a real-world card.'],
@@ -12,22 +11,15 @@ const LOOP: [string, string][] = [
   ['Promotion', 'Lessons plus interview offers move you up: Intern to Junior Trader.'],
 ];
 
-const TRACKS: { id: Progress['track']; title: string; line: string }[] = [
-  { id: 'ta', title: 'Trader Assistant', line: 'Prices, deals, hedges and the P&L, next to the trader.' },
-  { id: 'ops', title: 'Operator', line: 'Ships, documents, payments and getting the cargo delivered.' },
-  { id: null, title: 'Not sure yet', line: 'You will see both. Most people learn both sides anyway.' },
-];
-
-/** First-run sheet: how a shift works, then which seat you are aiming for. */
-export function Onboarding({ onDone, onClose }: { onDone: (track: Progress['track']) => void; onClose: () => void }) {
-  const [step, setStep] = useState(0);
+/** Shown once, as the first lesson opens: how a shift works. */
+export function Onboarding({ onClose }: { onClose: () => void }) {
   const first = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     first.current?.focus();
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onClose, step]);
+  }, [onClose]);
 
   return (
     <motion.div className="fixed inset-0 z-50 flex items-end justify-center bg-black/70" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose}>
@@ -41,14 +33,7 @@ export function Onboarding({ onDone, onClose }: { onDone: (track: Progress['trac
         transition={{ type: 'spring', stiffness: 300, damping: 30 }}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="mb-4 flex gap-1.5" aria-hidden>
-          {[0, 1].map((i) => (
-            <span key={i} className={`h-[3px] w-6 rounded-full ${i <= step ? 'bg-brass' : 'bg-line2'}`} />
-          ))}
-        </div>
-        <AnimatePresence mode="wait">
-          {step === 0 ? (
-            <motion.div key="loop" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
+            <div>
               <span className="label text-brass">How a shift works</span>
               <h2 id="onb-title" className="mb-4 mt-2 font-serif text-[28px] leading-tight text-cream">
                 Five minutes at a time
@@ -63,35 +48,10 @@ export function Onboarding({ onDone, onClose }: { onDone: (track: Progress['trac
                   </li>
                 ))}
               </ol>
-              <button ref={first} type="button" onClick={() => setStep(1)} className="mt-6 h-[54px] w-full rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
-                NEXT
+              <button ref={first} type="button" onClick={onClose} className="mt-6 h-[54px] w-full rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
+                START THE LESSON
               </button>
-            </motion.div>
-          ) : (
-            <motion.div key="track" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
-              <span className="label text-brass">Your goal</span>
-              <h2 id="onb-title" className="mb-4 mt-2 font-serif text-[28px] leading-tight text-cream">
-                Which seat are you aiming for?
-              </h2>
-              <div className="flex flex-col gap-2.5">
-                {TRACKS.map((t, i) => (
-                  <motion.button
-                    key={t.title}
-                    ref={i === 0 ? first : undefined}
-                    type="button"
-                    whileTap={{ scale: 0.985 }}
-                    onClick={() => onDone(t.id)}
-                    className="flex flex-col gap-1 border border-line3 p-4 text-left"
-                  >
-                    <span className="text-[15px] text-cream">{t.title}</span>
-                    <span className="text-[13px] text-muted">{t.line}</span>
-                  </motion.button>
-                ))}
-              </div>
-              <p className="mb-0 mt-4 text-xs text-dim">Your first lesson starts right after. You can change this later on your profile.</p>
-            </motion.div>
-          )}
-        </AnimatePresence>
+            </div>
       </motion.div>
     </motion.div>
   );

@@ -18,14 +18,14 @@ export interface Progress {
   /** Best interview score per room (0-1). */
   interviews: Record<string, { best: number; at: string; last?: number }>;
   rank: number; // last rank the player has been shown (for promotion moments)
-  /** The seat the player is aiming for, picked at onboarding. */
-  track: 'ta' | 'ops' | null;
+  /** Has the player seen "how a shift works" (shown before the first lesson)? */
+  introSeen: boolean;
   demo: boolean;
 }
 
 const KEY = 'traders-book-progress-v1';
 const DEFAULT: Progress = {
-  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, track: null, demo: false,
+  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, introSeen: false, demo: false,
 };
 
 let state: Progress | null = null;
@@ -55,7 +55,7 @@ export function sanitize(raw: unknown): Progress {
     parts: pick(raw.parts, (v) => typeof v.done === 'number' && typeof v.right === 'number' && typeof v.total === 'number'),
     interviews: pick(raw.interviews, (v) => typeof v.best === 'number'),
     rank: Math.min(4, Math.max(1, num(raw.rank, 1))),
-    track: raw.track === 'ta' || raw.track === 'ops' ? raw.track : null,
+    introSeen: raw.introSeen === true,
     demo: raw.demo === true,
   };
 }
@@ -115,11 +115,11 @@ export function useHydrated() {
 
 export const XP = { firstTry: 10, retry: 0, lessonBonus: 20, review: 5 };
 
-export function startCareer(track: Progress['track'] = null) {
-  update((p) => ({ ...p, started: true, track: track ?? p.track }));
+export function startCareer() {
+  update((p) => ({ ...p, started: true }));
 }
-export function setTrack(track: Progress['track']) {
-  update((p) => ({ ...p, track }));
+export function markIntroSeen() {
+  update((p) => ({ ...p, introSeen: true }));
 }
 
 /** About one in three right answers comes back after a week as a spot check; the rest leave review. Stable per question. */

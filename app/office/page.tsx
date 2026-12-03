@@ -42,13 +42,12 @@ export default function Office() {
 
   const due = ready ? dueReview(p, hasQuestion).length : 0;
   // What to continue: a half-played lesson first, then the rooms the next promotion needs
-  // (your chosen track before the other), then everything else that is open.
+  // then everything else that is open.
   const upNext = useMemo(() => {
-    const mine = p.track === 'ta' ? 'traders-desk' : p.track === 'ops' ? 'operations-room' : null;
     const needed = nextRankNeeds(p).flatMap((n) => (n.href ? [n.href.split('/')[2]] : []));
     // At the top rank nothing is "needed": the room that opened last comes first.
     const top = Math.max(...ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r)).map((r) => r.unlockRank));
-    const score = (id: string) => (needed.length ? (needed.includes(id) ? (id === mine ? 0 : 1) : 2) : ROOMS.find((r) => r.id === id)!.unlockRank === top ? 0 : 2);
+    const score = (id: string) => (needed.length ? (needed.includes(id) ? 0 : 2) : ROOMS.find((r) => r.id === id)!.unlockRank === top ? 0 : 2);
     const rooms = ROOMS.filter((r) => openIds.has(r.id) && roomHasContent(r));
     const lessons = [...rooms].sort((a, b) => score(a.id) - score(b.id)).map((r) => nextLesson(p, r)).filter((l) => !!l);
     return lessons.find((l) => p.parts[l.id]) ?? lessons[0];
@@ -115,12 +114,12 @@ export default function Office() {
               {open ? (
                 <>
                   {isFloor && <span className="absolute left-4 top-3 text-[11.5px] tracking-[0.2em] text-brass">OPEN</span>}
-                  <span className={`absolute flex items-end justify-between ${isFloor ? 'bottom-3 left-4 right-4' : 'bottom-3 left-3.5 right-3'}`}>
+                  <span className={`absolute flex items-end justify-between ${isFloor ? 'bottom-3 left-4 right-4' : room.box.w < 130 ? 'bottom-2 left-2.5 right-2' : 'bottom-3 left-3.5 right-3'}`}>
                     <span className="flex flex-col gap-0.5">
-                      <span className={`font-serif leading-[1.1] text-cream ${isFloor ? 'text-2xl' : 'text-xl'}`}>{room.name}</span>
+                      <span className={`font-serif leading-[1.1] text-cream ${isFloor ? 'text-2xl' : room.box.w < 130 ? 'text-[17px]' : 'text-xl'}`}>{room.name}</span>
                       <span className="text-[11px] text-muted">
                         {roomHasContent(room)
-                          ? `${(p.track === 'ta' && room.id === 'traders-desk') || (p.track === 'ops' && room.id === 'operations-room') ? 'Your track' : room.short} · ${Math.round(share.share * 100)}% done`
+                          ? `${room.short} · ${Math.round(share.share * 100)}%${room.box.w < 130 ? '' : ' done'}`
                           : 'Coming soon'}
                       </span>
                     </span>
