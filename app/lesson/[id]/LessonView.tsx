@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { CountUp } from '@/components/CountUp';
 import { Hanko } from '@/components/Hanko';
 import { QuestionPlayer, type PlayerResult } from '@/components/QuestionPlayer';
+import { PromotionGate } from '@/components/Promotion';
 import { RealWorldCard } from '@/components/RealWorldCard';
 import { RichText } from '@/components/RichText';
 import { extraFor } from '@/lib/extras';
@@ -251,7 +252,7 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
               onClick={() => window.scrollBy({ top: window.innerHeight * 0.6, behavior: 'smooth' })}
-              className="pointer-events-auto absolute -top-9 left-1/2 -translate-x-1/2 rounded-full border border-line3 bg-panel2 px-3 py-1 text-[11px] tracking-[0.14em] text-muted"
+              className="absolute right-5 top-1.5 rounded-full border border-line3 bg-panel2 px-2.5 py-0.5 text-[11px] tracking-[0.12em] text-muted"
             >
               MORE BELOW ↓
             </motion.button>
@@ -398,6 +399,7 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
         ))}
       </motion.dl>
 
+      <PromotionGate />
       {(() => {
         const needs = nextRankNeeds(p);
         const rank = earnedRank(p);

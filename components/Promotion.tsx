@@ -1,11 +1,29 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
+import { useEffect, useRef } from 'react';
 import { Hanko } from './Hanko';
-import { RANKS } from '@/lib/ranks';
+import { RANKS, earnedRank } from '@/lib/ranks';
+import { markRankSeen, useHydrated, useProgress } from '@/lib/progress';
+
+/** Shows the promotion moment wherever the player earns it (office, lesson result, interview result). */
+export function PromotionGate() {
+  const p = useProgress();
+  const ready = useHydrated();
+  const rank = earnedRank(p);
+  const show = ready && !p.demo && rank > p.rank;
+  return <AnimatePresence>{show && <Promotion rank={rank} onClose={() => markRankSeen(rank)} />}</AnimatePresence>;
+}
 
 export function Promotion({ rank, onClose }: { rank: number; onClose: () => void }) {
   const r = RANKS[rank - 1];
+  const seat = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    seat.current?.focus();
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
   return (
     <motion.div
       className="fixed inset-y-0 left-1/2 z-40 flex w-full max-w-[430px] -translate-x-1/2 flex-col items-center justify-center gap-6 bg-ink/95 px-8 text-center backdrop-blur-sm"
@@ -13,11 +31,13 @@ export function Promotion({ rank, onClose }: { rank: number; onClose: () => void
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       role="dialog"
-      aria-label="Promotion"
+      aria-modal="true"
+      aria-labelledby="promotion-title"
     >
       <span className="label text-brass">Promotion</span>
       <Hanko size={88} text="昇進" stamp delay={0.35} />
       <motion.h2
+        id="promotion-title"
         className="m-0 font-serif text-[40px] font-medium leading-[1.05]"
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
@@ -29,6 +49,7 @@ export function Promotion({ rank, onClose }: { rank: number; onClose: () => void
         Rank {r.n} of 5. {r.scope}.
       </motion.p>
       <motion.button
+        ref={seat}
         type="button"
         onClick={onClose}
         whileTap={{ scale: 0.98 }}

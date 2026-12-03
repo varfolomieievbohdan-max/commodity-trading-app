@@ -16,14 +16,16 @@ export interface Progress {
   /** Lessons in progress: parts done so far and the running first-try score. */
   parts: Record<string, { done: number; right: number; total: number; xp?: number }>;
   /** Best interview score per room (0-1). */
-  interviews: Record<string, { best: number; at: string }>;
+  interviews: Record<string, { best: number; at: string; last?: number }>;
   rank: number; // last rank the player has been shown (for promotion moments)
+  /** The seat the player is aiming for, picked at onboarding. */
+  track: 'ta' | 'ops' | null;
   demo: boolean;
 }
 
 const KEY = 'traders-book-progress-v1';
 const DEFAULT: Progress = {
-  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, demo: false,
+  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, track: null, demo: false,
 };
 
 let state: Progress | null = null;
@@ -52,7 +54,8 @@ export function sanitize(raw: unknown): Progress {
     review: pick(raw.review, (v) => typeof v.box === 'number' && isDay(v.due)),
     parts: pick(raw.parts, (v) => typeof v.done === 'number' && typeof v.right === 'number' && typeof v.total === 'number'),
     interviews: pick(raw.interviews, (v) => typeof v.best === 'number'),
-    rank: Math.max(1, num(raw.rank, 1)),
+    rank: Math.min(4, Math.max(1, num(raw.rank, 1))),
+    track: raw.track === 'ta' || raw.track === 'ops' ? raw.track : null,
     demo: raw.demo === true,
   };
 }
@@ -112,13 +115,23 @@ export function useHydrated() {
 
 export const XP = { firstTry: 10, retry: 0, lessonBonus: 20, review: 5 };
 
-export function startCareer() {
-  update((p) => ({ ...p, started: true }));
+export function startCareer(track: Progress['track'] = null) {
+  update((p) => ({ ...p, started: true, track: track ?? p.track }));
+}
+export function setTrack(track: Progress['track']) {
+  update((p) => ({ ...p, track }));
+}
+
+/** About one in three right answers comes back after a week as a spot check; the rest leave review. Stable per question. */
+function spotCheck(qid: string) {
+  let h = 0;
+  for (let i = 0; i < qid.length; i++) h = (h * 31 + qid.charCodeAt(i)) | 0;
+  return Math.abs(h) % 3 === 0;
 }
 
 /**
- * Save one part of a lesson. Every question answered goes into spaced review:
- * misses come back today, first-try rights after 3 days. Finishing the last part completes the lesson.
+ * Save one part of a lesson. Misses go into spaced review for today; about a third of first-try rights
+ * come back after a week. Finishing the last part completes the lesson.
  */
 export function finishPart(lessonId: string, partIndex: number, partCount: number, firstTry: Record<string, boolean>, xp: number) {
   const today = todayKey();
@@ -126,7 +139,7 @@ export function finishPart(lessonId: string, partIndex: number, partCount: numbe
     const review = { ...p.review };
     for (const [q, ok] of Object.entries(firstTry)) {
       if (!ok) review[q] = { box: 0, due: today };
-      else if (!review[q]) review[q] = { box: 2, due: addDays(today, INTERVALS[2]) };
+      else if (!review[q] && spotCheck(q)) review[q] = { box: 3, due: addDays(today, INTERVALS[3]) };
     }
     const right = Object.values(firstTry).filter(Boolean).length;
     const total = Object.keys(firstTry).length;
@@ -165,6 +178,7 @@ export function reviewAnswer(qid: string, correct: boolean) {
 
 /** An interview miss goes into review for today; right answers leave the review schedule alone. No XP here. */
 export function markMissed(qid: string) {
+  if (get().demo) return; // demo sits are for show and leave no trace
   const today = todayKey();
   update((p) => ({ ...p, review: { ...p.review, [qid]: { box: 0, due: today } } }));
 }
@@ -174,11 +188,12 @@ export function markMissed(qid: string) {
  * Returns the XP actually paid.
  */
 export function finishInterview(roomId: string, score: number, xpFor: (score: number) => number): number {
+  if (get().demo) return 0; // demo sits never count toward real progress or promotion
   const today = todayKey();
   const prevBest = get().interviews[roomId]?.best;
   const paid = prevBest === undefined ? xpFor(score) : score > prevBest ? Math.max(0, xpFor(score) - xpFor(prevBest)) : 0;
   update((p) => {
-    const interviews = { ...p.interviews, [roomId]: { best: Math.max(prevBest ?? 0, score), at: today } };
+    const interviews = { ...p.interviews, [roomId]: { best: Math.max(prevBest ?? 0, score), at: today, last: score } };
     return { ...p, interviews, xp: p.xp + paid, streak: { count: nextStreak(p.streak.last, p.streak.count, today), last: today } };
   });
   return paid;
