@@ -7,7 +7,8 @@ import { BottomNav } from '@/components/BottomNav';
 import { Hanko } from '@/components/Hanko';
 import { QuestionPlayer, type PlayerResult } from '@/components/QuestionPlayer';
 import { getQuestion, hasQuestion, lessonOfQuestion, type Question } from '@/lib/content';
-import { XP, dueReview, finishReview, reviewAnswer, useHydrated, useProgress } from '@/lib/progress';
+import { XP, addXp, dueReview, finishReview, reviewAnswer, useHydrated, useProgress } from '@/lib/progress';
+import { dropBonus, takeBonus } from '@/lib/combo';
 
 const SESSION = 15;
 
@@ -32,6 +33,7 @@ export default function Review() {
         onAnswer={(q, ok, first) => first && reviewAnswer(q.id, ok)}
         onFinish={(r: PlayerResult) => {
           finishReview();
+          addXp(takeBonus().bonus);
           setDone({ right: Object.values(r.firstTry).filter(Boolean).length, total: session.length });
           setSession(null);
         }}
@@ -83,6 +85,7 @@ export default function Review() {
             whileTap={{ scale: 0.98 }}
             onClick={() => {
               setDone(null);
+              dropBonus();
               setSession(due.slice(0, SESSION).map((id) => getQuestion(id)!).filter(Boolean));
             }}
             className="mt-8 h-14 rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink"

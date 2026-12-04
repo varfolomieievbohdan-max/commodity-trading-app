@@ -17,9 +17,12 @@ import { checksFor, getLesson, lessonParts, type Part, type Question } from '@/l
 import { RANKS, earnedRank, nextRankNeeds } from '@/lib/ranks';
 import { XP, finishPart, liveStreak, markIntroSeen, useHydrated, useProgress } from '@/lib/progress';
 import { Onboarding } from '@/components/Onboarding';
+import { LeafFall } from '@/components/Celebrate';
+import { dropBonus, takeBonus } from '@/lib/combo';
+import { sfx } from '@/lib/sound';
 import { roomLessons, roomOfLesson } from '@/lib/rooms';
 
-type Summary = { right: number; total: number; xp: number };
+type Summary = { right: number; total: number; xp: number; best: number; bonus: number };
 
 export function LessonView({ id }: { id: string }) {
   const lesson = getLesson(id)!;
@@ -33,6 +36,8 @@ export function LessonView({ id }: { id: string }) {
   const [phase, setPhase] = useState<'part' | 'saved' | 'done'>('part');
   const [last, setLast] = useState<Summary | null>(null);
   const [whole, setWhole] = useState<Summary | null>(null);
+  // Best run and streak bonus across the parts played in this visit.
+  const runAcc = useRef({ best: 0, bonus: 0 });
 
   if (!ready) return <main className="min-h-dvh" />;
   if (partIdx === null) {
@@ -57,13 +62,17 @@ export function LessonView({ id }: { id: string }) {
     const total = Object.keys(firstTry).length;
     const isLast = partIdx + 1 >= parts.length;
     const replay = !!p.completed[lesson.id];
+    // Streak-milestone XP earned during the part (none on replays: the player was told not to pay it).
+    const { bonus, best } = takeBonus();
     // A replay still earns something, but far less than the first run, so XP can't be farmed.
-    const xp = replay ? Math.round((right * XP.firstTry) / 4) : right * XP.firstTry + (isLast ? XP.lessonBonus : 0);
+    const xp = (replay ? Math.round((right * XP.firstTry) / 4) : right * XP.firstTry + (isLast ? XP.lessonBonus : 0)) + bonus;
     const before = partIdx > 0 ? p.parts[lesson.id] ?? { right: 0, total: 0, xp: 0 } : { right: 0, total: 0, xp: 0 };
     finishPart(lesson.id, partIdx, parts.length, firstTry, xp);
-    setLast({ right, total, xp });
+    if (p.sound) sfx.done();
+    setLast({ right, total, xp, best, bonus });
+    runAcc.current = { best: Math.max(runAcc.current.best, best), bonus: runAcc.current.bonus + bonus };
     if (isLast) {
-      setWhole({ right: before.right + right, total: before.total + total, xp: (before.xp ?? 0) + xp });
+      setWhole({ right: before.right + right, total: before.total + total, xp: (before.xp ?? 0) + xp, ...runAcc.current });
       setPhase('done');
     } else setPhase('saved');
   };
@@ -77,7 +86,7 @@ export function LessonView({ id }: { id: string }) {
     <AnimatePresence mode="wait">
       {phase === 'part' && (
         <motion.div key={`part-${partIdx}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.25 }}>
-          <PartRun lessonId={lesson.id} title={lesson.title} kicker={room.name} points={lesson.keyPoints} part={parts[partIdx]} partCount={parts.length} roomHref={roomHref} onFinish={finish} />
+          <PartRun streakBonus={!p.completed[lesson.id]} lessonId={lesson.id} title={lesson.title} kicker={room.name} points={lesson.keyPoints} part={parts[partIdx]} partCount={parts.length} roomHref={roomHref} onFinish={finish} />
         </motion.div>
       )}
       {phase === 'saved' && last && (
@@ -109,7 +118,7 @@ export function LessonView({ id }: { id: string }) {
 type Step = { kind: 'read'; point: number } | { kind: 'check'; point: number; qs: Question[] };
 
 /** One part: read a point, answer 1-2 questions on it, repeat, then a short mixed recap. */
-function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, onFinish }: { lessonId: string; title: string; kicker: string; points: string[]; part: Part; partCount: number; roomHref: string; onFinish: (firstTry: Record<string, boolean>) => void }) {
+function PartRun({ streakBonus, lessonId, title, kicker, points, part, partCount, roomHref, onFinish }: { streakBonus: boolean; lessonId: string; title: string; kicker: string; points: string[]; part: Part; partCount: number; roomHref: string; onFinish: (firstTry: Record<string, boolean>) => void }) {
   const plan = useMemo(() => {
     const steps: Step[] = [];
     const used = new Set<string>();
@@ -128,6 +137,8 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
   const [leaving, setLeaving] = useState(false);
   const router = useRouter();
   const more = useMoreBelow(step);
+  // A part left half way keeps no streak bonus; start this part's count clean.
+  useEffect(() => dropBonus(), []);
 
   const advance = (ft: Record<string, boolean>) => {
     const n = step + 1;
@@ -157,6 +168,7 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
           closeHref={roomHref}
           onClose={askLeave}
           requeue
+          streakBonus={streakBonus}
           xpPerCorrect={XP.firstTry}
           onFinish={(r: PlayerResult) => onFinish({ ...r.firstTry, ...firstTry })}
         />
@@ -176,6 +188,7 @@ function PartRun({ lessonId, title, kicker, points, part, partCount, roomHref, o
           closeHref={roomHref}
           onClose={askLeave}
           requeue={false}
+          streakBonus={streakBonus}
           xpPerCorrect={XP.firstTry}
           onFinish={(r: PlayerResult) => {
             const ft = { ...firstTry, ...r.firstTry };
@@ -343,8 +356,10 @@ function LeaveSheet({ partsSaved, roomHref, onStay }: { partsSaved: number; room
 }
 
 function PartSaved({ lessonId, title, done, count, summary, roomHref, onNext }: { lessonId: string; title: string; done: number; count: number; summary: Summary; roomHref: string; onNext: () => void }) {
+  const clean = summary.total > 0 && summary.right === summary.total;
   return (
     <main className="flex min-h-dvh flex-col items-center px-6 pb-10 pt-20 text-center">
+      <LeafFall count={clean ? 30 : 16} seed={done * 13} />
       <span className="label text-brass">
         Lesson {lessonId} · Part {done} of {count} saved
       </span>
@@ -357,6 +372,7 @@ function PartSaved({ lessonId, title, done, count, summary, roomHref, onNext }: 
       <p className="m-0 max-w-[300px] text-sm text-paper">
         {summary.right} of {summary.total} right first time · +{summary.xp} XP. You can stop here and pick up later.
       </p>
+      <RunStats summary={summary} />
       <div className="mt-auto flex w-full flex-col gap-3 pt-10">
         <motion.button type="button" whileTap={{ scale: 0.98 }} onClick={onNext} className="flex h-14 items-center justify-center rounded-[2px] bg-cream text-sm font-semibold tracking-[0.08em] text-ink">
           CONTINUE: PART {done + 1}
@@ -369,7 +385,36 @@ function PartSaved({ lessonId, title, done, count, summary, roomHref, onNext }: 
   );
 }
 
-function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; summary: { right: number; total: number; xp: number }; roomHref: string; streak: number }) {
+/** Best run and streak bonus, shown on the end-of-part and end-of-lesson screens. */
+function RunStats({ summary, delay = 0.5 }: { summary: Summary; delay?: number }) {
+  const { bestRun } = useProgress();
+  if (summary.best < 2) return null;
+  const record = summary.best >= bestRun && summary.best >= 5;
+  return (
+    <motion.div
+      className="mt-6 flex items-center gap-3 border border-line3 bg-panel2 px-4 py-3 text-left"
+      initial={{ opacity: 0, y: 8 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ delay }}
+    >
+      <span className="font-jp text-[22px] leading-none text-brass" aria-hidden>
+        連
+      </span>
+      <span className="text-[13px] leading-snug text-paper">
+        Best run: <span className="font-semibold text-cream">{summary.best} in a row</span>
+        {record ? <span className="text-brassHi"> · your record</span> : null}
+        {summary.bonus > 0 ? (
+          <>
+            <br />
+            Streak bonus <span className="text-brassHi">+{summary.bonus} XP</span> (included)
+          </>
+        ) : null}
+      </span>
+    </motion.div>
+  );
+}
+
+function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; summary: Summary; roomHref: string; streak: number }) {
   const p = useProgress();
   const lesson = getLesson(lessonId)!;
   const next = useMemo(() => {
@@ -382,6 +427,7 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
 
   return (
     <main className="flex min-h-dvh flex-col items-center px-6 pb-10 pt-20 text-center">
+      <LeafFall count={share === 1 ? 44 : 26} seed={lessonId.length * 17} />
       <span className="label text-brass">Lesson {lessonId} · Complete</span>
       <div className="mt-8">
         <Hanko size={96} text="済" stamp delay={0.25} />
@@ -405,6 +451,7 @@ function Result({ lessonId, summary, roomHref, streak }: { lessonId: string; sum
           </div>
         ))}
       </motion.dl>
+      <RunStats summary={summary} delay={1.05} />
 
       <PromotionGate />
       {(() => {
