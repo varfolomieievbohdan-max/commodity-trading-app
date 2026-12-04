@@ -21,11 +21,15 @@ export interface Progress {
   /** Has the player seen "how a shift works" (shown before the first lesson)? */
   introSeen: boolean;
   demo: boolean;
+  /** Longest run of correct answers in a row, ever. */
+  bestRun: number;
+  /** Answer sounds on or off. */
+  sound: boolean;
 }
 
 const KEY = 'traders-book-progress-v1';
 const DEFAULT: Progress = {
-  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, introSeen: false, demo: false,
+  v: 1, started: false, xp: 0, completed: {}, streak: { count: 0, last: null }, review: {}, parts: {}, interviews: {}, rank: 1, introSeen: false, demo: false, bestRun: 0, sound: true,
 };
 
 let state: Progress | null = null;
@@ -57,6 +61,8 @@ export function sanitize(raw: unknown): Progress {
     rank: Math.min(4, Math.max(1, num(raw.rank, 1))),
     introSeen: raw.introSeen === true,
     demo: raw.demo === true,
+    bestRun: Math.max(0, num(raw.bestRun, 0)),
+    sound: raw.sound !== false,
   };
 }
 
@@ -219,6 +225,17 @@ export const didShiftToday = (p: Progress) => p.streak.last === todayKey();
 
 export function markRankSeen(rank: number) {
   update((p) => ({ ...p, rank }));
+}
+export function setSound(sound: boolean) {
+  update((p) => ({ ...p, sound }));
+}
+/** Remember the longest run of right answers. Demo play counts too: it is the same questions. */
+export function noteRun(run: number) {
+  if (run > get().bestRun) update((p) => ({ ...p, bestRun: run }));
+}
+/** Pay streak-milestone XP earned in a review session. */
+export function addXp(n: number) {
+  if (n > 0) update((p) => ({ ...p, xp: p.xp + n }));
 }
 export function setDemo(demo: boolean) {
   update((p) => ({ ...p, demo }));

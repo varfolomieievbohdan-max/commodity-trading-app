@@ -66,3 +66,28 @@ button {
 
 /* Cormorant uses old-style figures by default: 1.0 reads as 1.o. Numbers matter here. */
 .font-serif { font-variant-numeric: lining-nums; }
+
+/* Answer rewards (components/Celebrate.tsx) */
+@keyframes runglow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201, 169, 97, 0); }
+  50% { box-shadow: 0 0 14px 2px rgba(201, 169, 97, 0.45); }
+}
+@keyframes tape {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes sheen {
+  from { transform: translateX(-120%) skewX(-20deg); }
+  to { transform: translateX(320%) skewX(-20deg); }
+}
+/* The progress bar shimmers while a run of 5 or more is alive. */
+.bar-hot {
+  background-image: linear-gradient(90deg, #c9a961 0%, #f2ebdd 50%, #c9a961 100%);
+  background-size: 200% 100%;
+  animation: barhot 1.8s linear infinite;
+  box-shadow: 0 0 10px rgba(201, 169, 97, 0.5);
+}
+@keyframes barhot {
+  from { background-position: 200% 0; }
+  to { background-position: 0 0; }
+}
